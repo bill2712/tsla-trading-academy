@@ -1,351 +1,360 @@
 {
- "version": 3,
- "date": "2026-11-30",
- "generatedAt": "2026-11-30T13:08:49Z",
- "status": "premarket",
- "dataQuality": "partial",
- "scanTime": "08:15",
- "rules": {
-  "gapAbs": 3,
-  "rvol": 2,
-  "pmVolume": 200000,
-  "pmVolumeEarly": 100000,
-  "floatM": 30,
-  "atrPct": 2,
-  "spreadPct": 0.1
- },
- "sources": [
-  {
-   "name": "⚠️ Alpaca key 仍然冇",
-   "ok": false,
-   "note": "私人檔 ~/.config/tsla-picks/alpaca.env 未恢復"
+  "version": 3,
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T13:08:49Z",
+  "status": "premarket",
+  "dataQuality": "partial",
+  "scanTime": "08:15",
+  "rules": {
+    "gapAbs": 3,
+    "rvol": 2,
+    "pmVolume": 200000,
+    "pmVolumeEarly": 100000,
+    "floatM": 30,
+    "atrPct": 2,
+    "spreadPct": 0.1
   },
-  {
-   "name": "⚠️ IBKR 連接器",
-   "ok": false,
-   "note": "要重新登入（連接被拒）"
+  "sources": [
+    {
+      "name": "⚠️ Alpaca key 仍然冇",
+      "ok": false,
+      "note": "私人檔 ~/.config/tsla-picks/alpaca.env 未恢復"
+    },
+    {
+      "name": "⚠️ IBKR 連接器",
+      "ok": false,
+      "note": "要重新登入（連接被拒）"
+    },
+    {
+      "name": "Yahoo（後備）",
+      "ok": false,
+      "note": "HTTP 429 限流"
+    },
+    {
+      "name": "StockAnalysis 盤前榜",
+      "ok": true,
+      "note": "只有升跌幅，冇 RVOL"
+    },
+    {
+      "name": "新聞：Seeking Alpha、Google News、Finviz",
+      "ok": true
+    },
+    {
+      "name": "ForexFactory 經濟日曆",
+      "ok": true
+    },
+    {
+      "name": "TradingCalc",
+      "ok": false,
+      "note": "冇價格數據，冇做"
+    }
+  ],
+  "headline": "⚠️ 今日冇選股：所有價格數據源仍然斷咗（冇 Alpaca key、Yahoo 限流、IBKR 要重新登入），計唔到 RVOL。",
+  "market": {
+    "bias": "中性",
+    "summary": "今日冇即時指數數據（IBKR 要重新登入、Yahoo 限流），冇辦法判斷大市傾向。",
+    "base": {
+      "spy": null,
+      "qqq": null
+    },
+    "indices": [],
+    "events": [],
+    "earnings": []
   },
-  {
-   "name": "Yahoo（後備）",
-   "ok": false,
-   "note": "HTTP 429 限流"
+  "scan": [
+    {
+      "sym": "LAES",
+      "price": 2.12,
+      "gapPct": 54.38,
+      "rvol": null,
+      "pmVolume": 21791225,
+      "avgVolume": 4950000,
+      "floatM": 215.91,
+      "atrPct": 16.06,
+      "spreadPct": null,
+      "rsQqq": null,
+      "ema9Pct": null,
+      "trend": null,
+      "catalyst": "LAES261204C00001000 Interactive Stock Chart | LAES Dec 2026 1.000 call Stock",
+      "verdict": "skip",
+      "note": "冇價格數據源，計唔到 RVOL／差價，唔可以入選"
+    },
+    {
+      "sym": "ZYN",
+      "price": 1.44,
+      "gapPct": -40.74,
+      "rvol": null,
+      "pmVolume": 462523,
+      "avgVolume": 218190,
+      "floatM": 6.14,
+      "atrPct": 61.73,
+      "spreadPct": null,
+      "rsQqq": null,
+      "ema9Pct": null,
+      "trend": null,
+      "catalyst": "PTLE Announces 1-for-80 Share Consolidation",
+      "verdict": "skip",
+      "note": "冇價格數據源，計唔到 RVOL／差價，唔可以入選"
+    },
+    {
+      "sym": "MNDR",
+      "price": 1.29,
+      "gapPct": 39.97,
+      "rvol": null,
+      "pmVolume": 10602533,
+      "avgVolume": 4480000,
+      "floatM": 0.43,
+      "atrPct": 26.09,
+      "spreadPct": null,
+      "rsQqq": null,
+      "ema9Pct": null,
+      "trend": null,
+      "catalyst": "Mobile-health Network Solutions Launches MaNaDr Health Operating Ecosystem Conne",
+      "verdict": "skip",
+      "note": "冇價格數據源，計唔到 RVOL／差價，唔可以入選"
+    },
+    {
+      "sym": "VESI",
+      "price": 1.04,
+      "gapPct": 36.23,
+      "rvol": null,
+      "pmVolume": 5983840,
+      "avgVolume": 354900,
+      "floatM": 3.68,
+      "atrPct": 167.11,
+      "spreadPct": null,
+      "rsQqq": null,
+      "ema9Pct": null,
+      "trend": null,
+      "catalyst": "Vesicor Therapeutics Holdings, Inc. (VESI) Stock Price, News, Quote & History",
+      "verdict": "skip",
+      "note": "冇價格數據源，計唔到 RVOL／差價，唔可以入選"
+    },
+    {
+      "sym": "EVRL",
+      "price": 1.09,
+      "gapPct": 29.07,
+      "rvol": null,
+      "pmVolume": 2424114,
+      "avgVolume": 148800,
+      "floatM": 3.92,
+      "atrPct": 259.52,
+      "spreadPct": null,
+      "rsQqq": null,
+      "ema9Pct": null,
+      "trend": null,
+      "catalyst": "Class B shares carry 30 votes each, and Palella reports a voting majority after ",
+      "verdict": "skip",
+      "note": "冇價格數據源，計唔到 RVOL／差價，唔可以入選"
+    },
+    {
+      "sym": "LICN",
+      "price": 1.28,
+      "gapPct": 26.73,
+      "rvol": null,
+      "pmVolume": 2015142,
+      "avgVolume": 177700,
+      "floatM": 0,
+      "atrPct": 507.92,
+      "spreadPct": null,
+      "rsQqq": null,
+      "ema9Pct": null,
+      "trend": null,
+      "catalyst": "Lichen International (LICN) Forms Hong Kong Capital Unit to Purs",
+      "verdict": "skip",
+      "note": "冇價格數據源，計唔到 RVOL／差價，唔可以入選"
+    },
+    {
+      "sym": "AEHL",
+      "price": 16.1,
+      "gapPct": 24.81,
+      "rvol": null,
+      "pmVolume": 431891,
+      "avgVolume": 2350000,
+      "floatM": 16.46,
+      "atrPct": 20,
+      "spreadPct": null,
+      "rsQqq": null,
+      "ema9Pct": null,
+      "trend": null,
+      "catalyst": "Antelope Enterprise stock falls on $100M share offering plan",
+      "verdict": "skip",
+      "note": "冇價格數據源，計唔到 RVOL／差價，唔可以入選"
+    },
+    {
+      "sym": "POM",
+      "price": 2.45,
+      "gapPct": -21.47,
+      "rvol": null,
+      "pmVolume": 251698,
+      "avgVolume": 2890000,
+      "floatM": 0,
+      "atrPct": 15.71,
+      "spreadPct": null,
+      "rsQqq": null,
+      "ema9Pct": null,
+      "trend": null,
+      "catalyst": "POMDOCTOR LIMITED Highlights Real-World Data as a Strategic Foundation for AI-En",
+      "verdict": "skip",
+      "note": "冇價格數據源，計唔到 RVOL／差價，唔可以入選"
+    },
+    {
+      "sym": "SHAZ",
+      "price": 20.55,
+      "gapPct": 18.92,
+      "rvol": null,
+      "pmVolume": 195502,
+      "avgVolume": 2170000,
+      "floatM": 33.44,
+      "atrPct": 20.31,
+      "spreadPct": null,
+      "rsQqq": null,
+      "ema9Pct": null,
+      "trend": null,
+      "catalyst": "SHAZ Dec 2026 15.000 call (SHAZ261218C00015000) stock price, news, quote and his",
+      "verdict": "skip",
+      "note": "冇價格數據源，計唔到 RVOL／差價，唔可以入選"
+    },
+    {
+      "sym": "DCX",
+      "price": 1,
+      "gapPct": -14.53,
+      "rvol": null,
+      "pmVolume": 523366,
+      "avgVolume": 1550000,
+      "floatM": 2.24,
+      "atrPct": 71.79,
+      "spreadPct": null,
+      "rsQqq": null,
+      "ema9Pct": null,
+      "trend": null,
+      "catalyst": "DCX and Whales AI Sign Strategic Investment and Exclusive Commercialization Agre",
+      "verdict": "skip",
+      "note": "冇價格數據源，計唔到 RVOL／差價，唔可以入選"
+    },
+    {
+      "sym": "RETO",
+      "price": 4.34,
+      "gapPct": -20.8,
+      "rvol": null,
+      "pmVolume": 94594,
+      "avgVolume": 646560,
+      "floatM": 7.29,
+      "atrPct": 150.55,
+      "spreadPct": null,
+      "rsQqq": null,
+      "ema9Pct": null,
+      "trend": null,
+      "catalyst": "Why Is ReTo Eco-Solutions Stock Rising 8% Today?",
+      "verdict": "skip",
+      "note": "冇價格數據源，計唔到 RVOL／差價，唔可以入選"
+    },
+    {
+      "sym": "ARQQ",
+      "price": 16.4,
+      "gapPct": 19.14,
+      "rvol": null,
+      "pmVolume": 79444,
+      "avgVolume": 338590,
+      "floatM": 6.21,
+      "atrPct": 14.31,
+      "spreadPct": null,
+      "rsQqq": null,
+      "ema9Pct": null,
+      "trend": null,
+      "catalyst": "ARQQ Futures Price",
+      "verdict": "skip",
+      "note": "冇價格數據源，計唔到 RVOL／差價，唔可以入選"
+    },
+    {
+      "sym": "UFG",
+      "price": 1.98,
+      "gapPct": -17.84,
+      "rvol": null,
+      "pmVolume": 64756,
+      "avgVolume": 859990,
+      "floatM": 0,
+      "atrPct": 21.16,
+      "spreadPct": null,
+      "rsQqq": null,
+      "ema9Pct": null,
+      "trend": null,
+      "catalyst": "Uni-Fuels Reports 62% Revenue Growth and Raises Full-Year Guidance to US$410 Mil",
+      "verdict": "skip",
+      "note": "冇價格數據源，計唔到 RVOL／差價，唔可以入選"
+    },
+    {
+      "sym": "FIEE",
+      "price": 2.29,
+      "gapPct": -12.6,
+      "rvol": null,
+      "pmVolume": null,
+      "avgVolume": 12230,
+      "floatM": 0.24,
+      "atrPct": 9.16,
+      "spreadPct": null,
+      "rsQqq": null,
+      "ema9Pct": null,
+      "trend": null,
+      "catalyst": "FiEE, Inc. Announces Third Quarter 2026 Unaudited Financial Results",
+      "verdict": "skip",
+      "note": "冇價格數據源，計唔到 RVOL／差價，唔可以入選"
+    }
+  ],
+  "fewPicksReason": "今日所有價格數據源都用唔到（冇 Alpaca key、Yahoo HTTP 429、IBKR 要重新登入），計唔到盤前 RVOL，按規則唔可以揀任何股。唔會估數。",
+  "longFocus": {
+    "summary": "今日冇做多股：冇價格數據，計唔到 RVOL。建議今日唔做，或者自己用券商平台核實數據先決定。",
+    "items": []
   },
-  {
-   "name": "StockAnalysis 盤前榜",
-   "ok": true,
-   "note": "只有升跌幅，冇 RVOL"
+  "carryover": {
+    "fromDate": "2026-11-27",
+    "summary": "上一份報告（11/27）冇選股，冇候選股要跟進。",
+    "items": []
   },
-  {
-   "name": "新聞：Seeking Alpha、Google News、Finviz",
-   "ok": true
-  },
-  {
-   "name": "ForexFactory 經濟日曆",
-   "ok": true
-  },
-  {
-   "name": "TradingCalc",
-   "ok": false,
-   "note": "冇價格數據，冇做"
+  "picks": [],
+  "watch": [],
+  "avoid": [],
+  "news": [
+    {
+      "title": "Global X Ethereum Covered Call ETF declares $0.1296 dividend",
+      "source": "Seeking Alpha 快訊",
+      "url": "https://seekingalpha.com/news/4677287-global-x-ethereum-covered-call-etf-declares-0_1296-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "time": "2026-11-30T13:05"
+    },
+    {
+      "title": "Global X Bitcoin Covered Call ETF declares $0.06 dividend",
+      "source": "Seeking Alpha 快訊",
+      "url": "https://seekingalpha.com/news/4677286-global-x-bitcoin-covered-call-etf-declares-0_06-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "time": "2026-11-30T13:04"
+    },
+    {
+      "title": "Oportun issues $372M in asset-backed notes at 6.33% average coupon",
+      "source": "Seeking Alpha 快訊",
+      "url": "https://seekingalpha.com/news/4677283-oportun-issues-372m-in-asset-backed-notes-at-633-average-coupon?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "time": "2026-11-30T13:02"
+    },
+    {
+      "title": "Liftoff announces launch of secondary offering of common stock and concurrent share repurchase",
+      "source": "Seeking Alpha 快訊",
+      "url": "https://seekingalpha.com/news/4677284-liftoff-announces-launch-of-secondary-offering-of-common-stock-and-concurrent-share-repurchase?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "time": "2026-11-30T13:01"
+    },
+    {
+      "title": "Accenture to acquire 70% stake in Volkswagen-backed IAV",
+      "source": "Seeking Alpha 快訊",
+      "url": "https://seekingalpha.com/news/4677233-accenture-to-acquire-70-percent-stake-in-volkswagen-backed-iav?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "time": "2026-11-30T13:01"
+    }
+  ],
+  "lesson": "冇可靠數據嗰日，最好嘅交易就係唔交易。",
+  "disclaimer": "Day Trade 風險極高，可能損失全部本金。報告由 AI 整理；今日冇價格數據，冇任何選股。",
+  "preopen": {
+    "at": "2026-11-30T13:59:03.636Z",
+    "atET": "08:59",
+    "source": "IBKR",
+    "market": [],
+    "items": [],
+    "summary": "今日冇選股，開市前冇嘢要檢查。IBKR 連接器要重新登入（連接被拒），冇即時報價；Alpaca key 都仲未恢復，所以今日冇數據揀股。",
+    "newMovers": []
   }
- ],
- "headline": "⚠️ 今日冇選股：所有價格數據源仍然斷咗（冇 Alpaca key、Yahoo 限流、IBKR 要重新登入），計唔到 RVOL。",
- "market": {
-  "bias": "中性",
-  "summary": "今日冇即時指數數據（IBKR 要重新登入、Yahoo 限流），冇辦法判斷大市傾向。",
-  "base": {
-   "spy": null,
-   "qqq": null
-  },
-  "indices": [],
-  "events": [],
-  "earnings": []
- },
- "scan": [
-  {
-   "sym": "LAES",
-   "price": 2.12,
-   "gapPct": 54.38,
-   "rvol": null,
-   "pmVolume": 21791225,
-   "avgVolume": 4950000,
-   "floatM": 215.91,
-   "atrPct": 16.06,
-   "spreadPct": null,
-   "rsQqq": null,
-   "ema9Pct": null,
-   "trend": null,
-   "catalyst": "LAES261204C00001000 Interactive Stock Chart | LAES Dec 2026 1.000 call Stock",
-   "verdict": "skip",
-   "note": "冇價格數據源，計唔到 RVOL／差價，唔可以入選"
-  },
-  {
-   "sym": "ZYN",
-   "price": 1.44,
-   "gapPct": -40.74,
-   "rvol": null,
-   "pmVolume": 462523,
-   "avgVolume": 218190,
-   "floatM": 6.14,
-   "atrPct": 61.73,
-   "spreadPct": null,
-   "rsQqq": null,
-   "ema9Pct": null,
-   "trend": null,
-   "catalyst": "PTLE Announces 1-for-80 Share Consolidation",
-   "verdict": "skip",
-   "note": "冇價格數據源，計唔到 RVOL／差價，唔可以入選"
-  },
-  {
-   "sym": "MNDR",
-   "price": 1.29,
-   "gapPct": 39.97,
-   "rvol": null,
-   "pmVolume": 10602533,
-   "avgVolume": 4480000,
-   "floatM": 0.43,
-   "atrPct": 26.09,
-   "spreadPct": null,
-   "rsQqq": null,
-   "ema9Pct": null,
-   "trend": null,
-   "catalyst": "Mobile-health Network Solutions Launches MaNaDr Health Operating Ecosystem Conne",
-   "verdict": "skip",
-   "note": "冇價格數據源，計唔到 RVOL／差價，唔可以入選"
-  },
-  {
-   "sym": "VESI",
-   "price": 1.04,
-   "gapPct": 36.23,
-   "rvol": null,
-   "pmVolume": 5983840,
-   "avgVolume": 354900,
-   "floatM": 3.68,
-   "atrPct": 167.11,
-   "spreadPct": null,
-   "rsQqq": null,
-   "ema9Pct": null,
-   "trend": null,
-   "catalyst": "Vesicor Therapeutics Holdings, Inc. (VESI) Stock Price, News, Quote & History",
-   "verdict": "skip",
-   "note": "冇價格數據源，計唔到 RVOL／差價，唔可以入選"
-  },
-  {
-   "sym": "EVRL",
-   "price": 1.09,
-   "gapPct": 29.07,
-   "rvol": null,
-   "pmVolume": 2424114,
-   "avgVolume": 148800,
-   "floatM": 3.92,
-   "atrPct": 259.52,
-   "spreadPct": null,
-   "rsQqq": null,
-   "ema9Pct": null,
-   "trend": null,
-   "catalyst": "Class B shares carry 30 votes each, and Palella reports a voting majority after ",
-   "verdict": "skip",
-   "note": "冇價格數據源，計唔到 RVOL／差價，唔可以入選"
-  },
-  {
-   "sym": "LICN",
-   "price": 1.28,
-   "gapPct": 26.73,
-   "rvol": null,
-   "pmVolume": 2015142,
-   "avgVolume": 177700,
-   "floatM": 0,
-   "atrPct": 507.92,
-   "spreadPct": null,
-   "rsQqq": null,
-   "ema9Pct": null,
-   "trend": null,
-   "catalyst": "Lichen International (LICN) Forms Hong Kong Capital Unit to Purs",
-   "verdict": "skip",
-   "note": "冇價格數據源，計唔到 RVOL／差價，唔可以入選"
-  },
-  {
-   "sym": "AEHL",
-   "price": 16.1,
-   "gapPct": 24.81,
-   "rvol": null,
-   "pmVolume": 431891,
-   "avgVolume": 2350000,
-   "floatM": 16.46,
-   "atrPct": 20,
-   "spreadPct": null,
-   "rsQqq": null,
-   "ema9Pct": null,
-   "trend": null,
-   "catalyst": "Antelope Enterprise stock falls on $100M share offering plan",
-   "verdict": "skip",
-   "note": "冇價格數據源，計唔到 RVOL／差價，唔可以入選"
-  },
-  {
-   "sym": "POM",
-   "price": 2.45,
-   "gapPct": -21.47,
-   "rvol": null,
-   "pmVolume": 251698,
-   "avgVolume": 2890000,
-   "floatM": 0,
-   "atrPct": 15.71,
-   "spreadPct": null,
-   "rsQqq": null,
-   "ema9Pct": null,
-   "trend": null,
-   "catalyst": "POMDOCTOR LIMITED Highlights Real-World Data as a Strategic Foundation for AI-En",
-   "verdict": "skip",
-   "note": "冇價格數據源，計唔到 RVOL／差價，唔可以入選"
-  },
-  {
-   "sym": "SHAZ",
-   "price": 20.55,
-   "gapPct": 18.92,
-   "rvol": null,
-   "pmVolume": 195502,
-   "avgVolume": 2170000,
-   "floatM": 33.44,
-   "atrPct": 20.31,
-   "spreadPct": null,
-   "rsQqq": null,
-   "ema9Pct": null,
-   "trend": null,
-   "catalyst": "SHAZ Dec 2026 15.000 call (SHAZ261218C00015000) stock price, news, quote and his",
-   "verdict": "skip",
-   "note": "冇價格數據源，計唔到 RVOL／差價，唔可以入選"
-  },
-  {
-   "sym": "DCX",
-   "price": 1,
-   "gapPct": -14.53,
-   "rvol": null,
-   "pmVolume": 523366,
-   "avgVolume": 1550000,
-   "floatM": 2.24,
-   "atrPct": 71.79,
-   "spreadPct": null,
-   "rsQqq": null,
-   "ema9Pct": null,
-   "trend": null,
-   "catalyst": "DCX and Whales AI Sign Strategic Investment and Exclusive Commercialization Agre",
-   "verdict": "skip",
-   "note": "冇價格數據源，計唔到 RVOL／差價，唔可以入選"
-  },
-  {
-   "sym": "RETO",
-   "price": 4.34,
-   "gapPct": -20.8,
-   "rvol": null,
-   "pmVolume": 94594,
-   "avgVolume": 646560,
-   "floatM": 7.29,
-   "atrPct": 150.55,
-   "spreadPct": null,
-   "rsQqq": null,
-   "ema9Pct": null,
-   "trend": null,
-   "catalyst": "Why Is ReTo Eco-Solutions Stock Rising 8% Today?",
-   "verdict": "skip",
-   "note": "冇價格數據源，計唔到 RVOL／差價，唔可以入選"
-  },
-  {
-   "sym": "ARQQ",
-   "price": 16.4,
-   "gapPct": 19.14,
-   "rvol": null,
-   "pmVolume": 79444,
-   "avgVolume": 338590,
-   "floatM": 6.21,
-   "atrPct": 14.31,
-   "spreadPct": null,
-   "rsQqq": null,
-   "ema9Pct": null,
-   "trend": null,
-   "catalyst": "ARQQ Futures Price",
-   "verdict": "skip",
-   "note": "冇價格數據源，計唔到 RVOL／差價，唔可以入選"
-  },
-  {
-   "sym": "UFG",
-   "price": 1.98,
-   "gapPct": -17.84,
-   "rvol": null,
-   "pmVolume": 64756,
-   "avgVolume": 859990,
-   "floatM": 0,
-   "atrPct": 21.16,
-   "spreadPct": null,
-   "rsQqq": null,
-   "ema9Pct": null,
-   "trend": null,
-   "catalyst": "Uni-Fuels Reports 62% Revenue Growth and Raises Full-Year Guidance to US$410 Mil",
-   "verdict": "skip",
-   "note": "冇價格數據源，計唔到 RVOL／差價，唔可以入選"
-  },
-  {
-   "sym": "FIEE",
-   "price": 2.29,
-   "gapPct": -12.6,
-   "rvol": null,
-   "pmVolume": null,
-   "avgVolume": 12230,
-   "floatM": 0.24,
-   "atrPct": 9.16,
-   "spreadPct": null,
-   "rsQqq": null,
-   "ema9Pct": null,
-   "trend": null,
-   "catalyst": "FiEE, Inc. Announces Third Quarter 2026 Unaudited Financial Results",
-   "verdict": "skip",
-   "note": "冇價格數據源，計唔到 RVOL／差價，唔可以入選"
-  }
- ],
- "fewPicksReason": "今日所有價格數據源都用唔到（冇 Alpaca key、Yahoo HTTP 429、IBKR 要重新登入），計唔到盤前 RVOL，按規則唔可以揀任何股。唔會估數。",
- "longFocus": {
-  "summary": "今日冇做多股：冇價格數據，計唔到 RVOL。建議今日唔做，或者自己用券商平台核實數據先決定。",
-  "items": []
- },
- "carryover": {
-  "fromDate": "2026-11-27",
-  "summary": "上一份報告（11/27）冇選股，冇候選股要跟進。",
-  "items": []
- },
- "picks": [],
- "watch": [],
- "avoid": [],
- "news": [
-  {
-   "title": "Global X Ethereum Covered Call ETF declares $0.1296 dividend",
-   "source": "Seeking Alpha 快訊",
-   "url": "https://seekingalpha.com/news/4677287-global-x-ethereum-covered-call-etf-declares-0_1296-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "time": "2026-11-30T13:05"
-  },
-  {
-   "title": "Global X Bitcoin Covered Call ETF declares $0.06 dividend",
-   "source": "Seeking Alpha 快訊",
-   "url": "https://seekingalpha.com/news/4677286-global-x-bitcoin-covered-call-etf-declares-0_06-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "time": "2026-11-30T13:04"
-  },
-  {
-   "title": "Oportun issues $372M in asset-backed notes at 6.33% average coupon",
-   "source": "Seeking Alpha 快訊",
-   "url": "https://seekingalpha.com/news/4677283-oportun-issues-372m-in-asset-backed-notes-at-633-average-coupon?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "time": "2026-11-30T13:02"
-  },
-  {
-   "title": "Liftoff announces launch of secondary offering of common stock and concurrent share repurchase",
-   "source": "Seeking Alpha 快訊",
-   "url": "https://seekingalpha.com/news/4677284-liftoff-announces-launch-of-secondary-offering-of-common-stock-and-concurrent-share-repurchase?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "time": "2026-11-30T13:01"
-  },
-  {
-   "title": "Accenture to acquire 70% stake in Volkswagen-backed IAV",
-   "source": "Seeking Alpha 快訊",
-   "url": "https://seekingalpha.com/news/4677233-accenture-to-acquire-70-percent-stake-in-volkswagen-backed-iav?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "time": "2026-11-30T13:01"
-  }
- ],
- "lesson": "冇可靠數據嗰日，最好嘅交易就係唔交易。",
- "disclaimer": "Day Trade 風險極高，可能損失全部本金。報告由 AI 整理；今日冇價格數據，冇任何選股。"
 }
