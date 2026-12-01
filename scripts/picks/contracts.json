@@ -255,5 +255,50 @@
   "id": 436980133,
   "type": "STK",
   "name": "Li Auto ADR"
+ },
+ "CBRS": {
+  "id": 882732191,
+  "type": "STK",
+  "name": "Cerebras Systems"
+ },
+ "BE": {
+  "id": 326398514,
+  "type": "STK",
+  "name": "Bloom Energy"
+ },
+ "HOOD": {
+  "id": 504546674,
+  "type": "STK",
+  "name": "Robinhood Markets"
+ },
+ "HUT": {
+  "id": 669228291,
+  "type": "STK",
+  "name": "Hut 8"
+ },
+ "RBRK": {
+  "id": 699030013,
+  "type": "STK",
+  "name": "Rubrik"
+ },
+ "INFQ": {
+  "id": 854083840,
+  "type": "STK",
+  "name": "Infleqtion"
+ },
+ "PCVX": {
+  "id": 426832794,
+  "type": "STK",
+  "name": "Vaxcyte"
+ },
+ "CPRT": {
+  "id": 4728523,
+  "type": "STK",
+  "name": "Copart"
+ },
+ "MSTR": {
+  "id": 272110,
+  "type": "STK",
+  "name": "Strategy"
  }
 }
