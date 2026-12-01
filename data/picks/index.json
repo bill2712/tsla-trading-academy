@@ -1,6 +1,53 @@
 {
- "updated": "2026-11-30T13:59:06.380Z",
+ "updated": "2026-12-01T13:13:30.624Z",
  "days": [
+  {
+   "date": "2026-12-01",
+   "version": 3,
+   "status": "premarket",
+   "bias": "偏好",
+   "headline": "AI 基建同加密股盤前造好（QQQ +0.7%、SMH +2.6%）；Long 專區 3 隻（CBRS、BE、HOOD），冇日線升勢股；RBRK 好業績反而急跌，係唯一沽空。",
+   "n": 5,
+   "top": [
+    {
+     "sym": "CBRS",
+     "gapPct": 22.03,
+     "rvol": 14.82,
+     "beginner": "高風險",
+     "grade": "B"
+    },
+    {
+     "sym": "BE",
+     "gapPct": 9.36,
+     "rvol": 3.13,
+     "beginner": "高風險",
+     "grade": "B"
+    },
+    {
+     "sym": "HOOD",
+     "gapPct": 6.85,
+     "rvol": 2.26,
+     "beginner": "中等",
+     "grade": "C"
+    },
+    {
+     "sym": "HUT",
+     "gapPct": 9.41,
+     "rvol": 10.12,
+     "beginner": "高風險",
+     "grade": "C"
+    },
+    {
+     "sym": "RBRK",
+     "gapPct": -16.82,
+     "rvol": 53.7,
+     "beginner": "高風險",
+     "grade": "B"
+    }
+   ],
+   "reviewed": false,
+   "again": []
+  },
   {
    "date": "2026-11-30",
    "version": 3,
