@@ -300,5 +300,50 @@
   "id": 272110,
   "type": "STK",
   "name": "Strategy"
+ },
+ "RKT": {
+  "id": 438058842,
+  "type": "STK",
+  "name": "Rocket Companies"
+ },
+ "GTLB": {
+  "id": 520512263,
+  "type": "STK",
+  "name": "GitLab"
+ },
+ "UMAC": {
+  "id": 698227338,
+  "type": "STK",
+  "name": "Unusual Machines"
+ },
+ "CRDO": {
+  "id": 541265127,
+  "type": "STK",
+  "name": "Credo Technology"
+ },
+ "ALAB": {
+  "id": 692196414,
+  "type": "STK",
+  "name": "Astera Labs"
+ },
+ "MDB": {
+  "id": 292833239,
+  "type": "STK",
+  "name": "MongoDB"
+ },
+ "OKTA": {
+  "id": 272356196,
+  "type": "STK",
+  "name": "Okta"
+ },
+ "NWL": {
+  "id": 10627,
+  "type": "STK",
+  "name": "Newell Brands"
+ },
+ "MRVL": {
+  "id": 483492393,
+  "type": "STK",
+  "name": "Marvell Technology"
  }
 }

@@ -1192,5 +1192,66 @@
     ],
     "summary": "4 隻做多仲等觸發：Long 專區最近入場價係 HOOD（73.90，差 0.29 ATR），CBRS（118.45，差 0.49 ATR）同 BE（204.70，差 0.45 ATR）盤前都由高位回落；HUT 差 0.2 ATR 但差價仍然闊（約 0.9%）。RBRK 盤前反彈到 98.50，升穿 Stop 96.00 同 97.85，今日沽空計劃作廢。QQQ 即時 +0.57%（IBKR REALTIME）。",
     "newMovers": []
+  },
+  "review": {
+    "writtenAt": "2026-12-02T13:08:07.813Z",
+    "summary": "主計劃 4 隻觸發：BE 09:35 觸發（跳過入場價，成交約 215.79），收市約 +0.95R；HUT 09:35 觸發，收市約 +0.71R；CBRS 09:45 觸發，最高 128.17 未到 T1，12:45 中 Stop（−1R）；HOOD 11:45 先觸發（已過 11:30 放棄時限，按規則唔應該做），收市約 −0.6R。RBRK 一開市已經反彈到 98.77，沽空冇觸發。4 隻合計約 +0.06R（按規則唔計 HOOD 就約 +0.66R）。後備 ORB（只作記錄）：今日只有 RBRK 適用，冇觸發。用 Alpaca 補計舊日子：11/24 DKS ORB 12:10 觸發、收市約 −0.79R；11/25 AMBA 冇觸發；11/20、11/23 主計劃有觸發，唔計 ORB。由 10/29 起累計 18 次、贏 2 次、約 −11.5R。",
+    "items": [
+      {
+        "sym": "CBRS",
+        "open": 115.49,
+        "high": 128.17,
+        "low": 112.21,
+        "close": 116.76,
+        "chgFromOpenPct": 1.1,
+        "hitPmh": true,
+        "verdict": "09:45 觸發 → 12:45 中 Stop（−1R）",
+        "note": ""
+      },
+      {
+        "sym": "BE",
+        "open": 211.07,
+        "high": 232.25,
+        "low": 208.68,
+        "close": 227.23,
+        "chgFromOpenPct": 7.66,
+        "hitPmh": true,
+        "verdict": "09:35 觸發 → 收市前未到 Stop／Target（收市計 0.95R）；成交價 215.79（跳過入場價）",
+        "note": ""
+      },
+      {
+        "sym": "HOOD",
+        "open": 73.42,
+        "high": 75.87,
+        "low": 72,
+        "close": 73.87,
+        "chgFromOpenPct": 0.61,
+        "hitPmh": true,
+        "verdict": "11:45 觸發 → 收市前未到 Stop／Target（收市計 -0.6R）",
+        "note": ""
+      },
+      {
+        "sym": "HUT",
+        "open": 60.53,
+        "high": 67.15,
+        "low": 60.52,
+        "close": 64.95,
+        "chgFromOpenPct": 7.3,
+        "hitPmh": true,
+        "verdict": "09:35 觸發 → 收市前未到 Stop／Target（收市計 0.71R）",
+        "note": ""
+      },
+      {
+        "sym": "RBRK",
+        "open": 98.77,
+        "high": 104.23,
+        "low": 98,
+        "close": 100.84,
+        "chgFromOpenPct": 2.1,
+        "hitPmh": true,
+        "verdict": "未觸發（入場價冇到）｜後備 5 分鐘 ORB：入 97.99／Stop 102.07／目標 89.84 → 冇觸發",
+        "note": ""
+      }
+    ]
   }
 }
