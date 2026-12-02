@@ -1,1164 +1,1298 @@
 {
- "version": 3,
- "date": "2026-12-02",
- "generatedAt": "2026-12-02T13:11:45Z",
- "status": "premarket",
- "dataQuality": "full",
- "scanTime": "08:10",
- "rules": {
-  "gapAbs": 3,
-  "rvol": 2,
-  "pmVolume": 200000,
-  "pmVolumeEarly": 100000,
-  "floatM": 30,
-  "atrPct": 2,
-  "spreadPct": 0.1
- },
- "sources": [
-  {
-   "name": "Alpaca SIP（K 線、RVOL、ATR、EMA 9、日線趨勢）",
-   "ok": true,
-   "note": "數據截至美東約 07:50"
+  "version": 3,
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T13:11:45Z",
+  "status": "premarket",
+  "dataQuality": "full",
+  "scanTime": "08:10",
+  "rules": {
+    "gapAbs": 3,
+    "rvol": 2,
+    "pmVolume": 200000,
+    "pmVolumeEarly": 100000,
+    "floatM": 30,
+    "atrPct": 2,
+    "spreadPct": 0.1
   },
-  {
-   "name": "IBKR 掃描器（升跌幅、短線成交）",
-   "ok": true,
-   "note": "美東 08:09"
-  },
-  {
-   "name": "IBKR 即時報價（指數同 5 隻候選股）",
-   "ok": true,
-   "note": "REALTIME，美東 08:10"
-  },
-  {
-   "name": "IBKR 15 分鐘 K 線（Long 專區）",
-   "ok": false,
-   "note": "今日冇攞；RVOL 用 Alpaca 同時段計"
-  },
-  {
-   "name": "新聞：Alpaca/Benzinga、Seeking Alpha、Google News、MarketWatch、Investing.com、SEC EDGAR",
-   "ok": true
-  },
-  {
-   "name": "Finviz",
-   "ok": true
-  },
-  {
-   "name": "ForexFactory + Nasdaq 經濟日曆",
-   "ok": true
-  },
-  {
-   "name": "Yahoo（後備）",
-   "ok": false,
-   "note": "HTTP 429；有 Alpaca，唔需要"
-  },
-  {
-   "name": "TradingCalc（Market Profile + R:R 核對）",
-   "ok": false,
-   "note": "今日冇做；R:R 人手計"
-  },
-  {
-   "name": "trader-news／trader-analyst／trader-pelosi",
-   "ok": false,
-   "note": "skill 未裝，今日冇跑"
-  },
-  {
-   "name": "CNBC／TradeThatSwing 網上搜尋",
-   "ok": false,
-   "note": "今日冇做"
-  },
-  {
-   "name": "IBKR 即時報價同盤前 K 線",
-   "ok": true,
-   "note": "5 隻 pick，美東 08:11"
-  }
- ],
- "headline": "半導體網絡股業績後急跌（SMH −2.3%、QQQ −0.7%）；Long 專區 3 隻，RKT（加入 S&P 500）係唯一日線升勢股；沽空 CRDO、ALAB。",
- "market": {
-  "bias": "偏淡",
-  "summary": "IBKR 即時（08:10）：QQQ −0.66%、SPY 0.0%、IWM −0.06%、SMH −2.3%、VIX 19.27。半導體網絡股業績後急跌（MRVL −6%、CRDO −10%，ALAB 跟跌），軟件股分化（GTLB 大升、MDB／OKTA 跌）。08:15 ADP 就業、10:30 原油庫存，都係低影響。",
-  "base": {
-   "spy": -0.01,
-   "qqq": -0.66
-  },
-  "indices": [
-   {
-    "sym": "QQQ",
-    "last": 665.62,
-    "chgPct": -0.66,
-    "note": "IBKR 即時 08:10"
-   },
-   {
-    "sym": "SPY",
-    "last": 738.98,
-    "chgPct": -0.01,
-    "note": "IBKR 即時"
-   },
-   {
-    "sym": "IWM",
-    "last": 275.35,
-    "chgPct": -0.06,
-    "note": "IBKR 即時"
-   },
-   {
-    "sym": "SMH",
-    "last": 456.31,
-    "chgPct": -2.32,
-    "note": "IBKR 即時"
-   },
-   {
-    "sym": "VIX",
-    "last": 19.27,
-    "chgPct": 0.05,
-    "note": "IBKR"
-   }
+  "sources": [
+    {
+      "name": "Alpaca SIP（K 線、RVOL、ATR、EMA 9、日線趨勢）",
+      "ok": true,
+      "note": "數據截至美東約 07:50"
+    },
+    {
+      "name": "IBKR 掃描器（升跌幅、短線成交）",
+      "ok": true,
+      "note": "美東 08:09"
+    },
+    {
+      "name": "IBKR 即時報價（指數同 5 隻候選股）",
+      "ok": true,
+      "note": "REALTIME，美東 08:10"
+    },
+    {
+      "name": "IBKR 15 分鐘 K 線（Long 專區）",
+      "ok": false,
+      "note": "今日冇攞；RVOL 用 Alpaca 同時段計"
+    },
+    {
+      "name": "新聞：Alpaca/Benzinga、Seeking Alpha、Google News、MarketWatch、Investing.com、SEC EDGAR",
+      "ok": true
+    },
+    {
+      "name": "Finviz",
+      "ok": true
+    },
+    {
+      "name": "ForexFactory + Nasdaq 經濟日曆",
+      "ok": true
+    },
+    {
+      "name": "Yahoo（後備）",
+      "ok": false,
+      "note": "HTTP 429；有 Alpaca，唔需要"
+    },
+    {
+      "name": "TradingCalc（Market Profile + R:R 核對）",
+      "ok": false,
+      "note": "今日冇做；R:R 人手計"
+    },
+    {
+      "name": "trader-news／trader-analyst／trader-pelosi",
+      "ok": false,
+      "note": "skill 未裝，今日冇跑"
+    },
+    {
+      "name": "CNBC／TradeThatSwing 網上搜尋",
+      "ok": false,
+      "note": "今日冇做"
+    },
+    {
+      "name": "IBKR 即時報價同盤前 K 線",
+      "ok": true,
+      "note": "5 隻 pick，美東 08:11"
+    }
   ],
-  "events": [
-   {
-    "time": "08:15 ET",
-    "name": "ADP 非農就業",
-    "impact": "低",
-    "note": "預期 8 萬，前值 8.6 萬"
-   },
-   {
-    "time": "10:30 ET",
-    "name": "EIA 原油庫存",
-    "impact": "低",
-    "note": "預期 100 萬桶"
-   }
+  "headline": "半導體網絡股業績後急跌（SMH −2.3%、QQQ −0.7%）；Long 專區 3 隻，RKT（加入 S&P 500）係唯一日線升勢股；沽空 CRDO、ALAB。",
+  "market": {
+    "bias": "偏淡",
+    "summary": "IBKR 即時（08:10）：QQQ −0.66%、SPY 0.0%、IWM −0.06%、SMH −2.3%、VIX 19.27。半導體網絡股業績後急跌（MRVL −6%、CRDO −10%，ALAB 跟跌），軟件股分化（GTLB 大升、MDB／OKTA 跌）。08:15 ADP 就業、10:30 原油庫存，都係低影響。",
+    "base": {
+      "spy": -0.01,
+      "qqq": -0.66
+    },
+    "indices": [
+      {
+        "sym": "QQQ",
+        "last": 665.62,
+        "chgPct": -0.66,
+        "note": "IBKR 即時 08:10"
+      },
+      {
+        "sym": "SPY",
+        "last": 738.98,
+        "chgPct": -0.01,
+        "note": "IBKR 即時"
+      },
+      {
+        "sym": "IWM",
+        "last": 275.35,
+        "chgPct": -0.06,
+        "note": "IBKR 即時"
+      },
+      {
+        "sym": "SMH",
+        "last": 456.31,
+        "chgPct": -2.32,
+        "note": "IBKR 即時"
+      },
+      {
+        "sym": "VIX",
+        "last": 19.27,
+        "chgPct": 0.05,
+        "note": "IBKR"
+      }
+    ],
+    "events": [
+      {
+        "time": "08:15 ET",
+        "name": "ADP 非農就業",
+        "impact": "低",
+        "note": "預期 8 萬，前值 8.6 萬"
+      },
+      {
+        "time": "10:30 ET",
+        "name": "EIA 原油庫存",
+        "impact": "低",
+        "note": "預期 100 萬桶"
+      }
+    ],
+    "earnings": [
+      {
+        "sym": "MRVL",
+        "when": "昨日盤後",
+        "note": "業績好但股價跌"
+      },
+      {
+        "sym": "CRDO",
+        "when": "昨日盤後",
+        "note": "指引令人失望"
+      },
+      {
+        "sym": "GTLB",
+        "when": "昨日盤後",
+        "note": "好過預期"
+      },
+      {
+        "sym": "MDB",
+        "when": "昨日盤後",
+        "note": "股價跌"
+      },
+      {
+        "sym": "OKTA",
+        "when": "昨日盤後",
+        "note": "指引疲弱"
+      }
+    ]
+  },
+  "scan": [
+    {
+      "sym": "RKT",
+      "price": 15.94,
+      "gapPct": 5.77,
+      "rvol": 23.72,
+      "pmVolume": 929371,
+      "avgVolume": 37262170,
+      "floatM": 1880,
+      "atrPct": 4.05,
+      "spreadPct": 0.19,
+      "rsQqq": 6.28,
+      "ema9Pct": -0.23,
+      "trend": "up",
+      "catalyst": "加入 S&P 500",
+      "verdict": "pick",
+      "note": "日線升勢；RVOL 23.7、差價 0.06%"
+    },
+    {
+      "sym": "GTLB",
+      "price": 60.4,
+      "gapPct": 26.97,
+      "rvol": 42.45,
+      "pmVolume": 313960,
+      "avgVolume": 2943098,
+      "floatM": 144.72,
+      "atrPct": 4.73,
+      "spreadPct": 0.33,
+      "rsQqq": 27.48,
+      "ema9Pct": 0.36,
+      "trend": "mixed",
+      "catalyst": "Q3 業績好、評級上調",
+      "verdict": "pick",
+      "note": "RVOL 42；已升 27%"
+    },
+    {
+      "sym": "UMAC",
+      "price": 11.55,
+      "gapPct": 5.19,
+      "rvol": 3.84,
+      "pmVolume": 118157,
+      "avgVolume": 3295267,
+      "floatM": 47.85,
+      "atrPct": 9.74,
+      "spreadPct": 0.86,
+      "rsQqq": 5.7,
+      "ema9Pct": -0.18,
+      "trend": "mixed",
+      "catalyst": "CEO 買入約 10 萬股",
+      "verdict": "pick",
+      "note": "C 級：盤口薄"
+    },
+    {
+      "sym": "CRDO",
+      "price": 105.8,
+      "gapPct": -9.59,
+      "rvol": 3.08,
+      "pmVolume": 495509,
+      "avgVolume": 8761133,
+      "floatM": 169.38,
+      "atrPct": 12.2,
+      "spreadPct": 0.22,
+      "rsQqq": -9.08,
+      "ema9Pct": 0.35,
+      "trend": "down",
+      "catalyst": "Q2 好但指引令人失望",
+      "verdict": "pick",
+      "note": "日線跌勢、板塊同向"
+    },
+    {
+      "sym": "ALAB",
+      "price": 204.51,
+      "gapPct": -9.64,
+      "rvol": 2.36,
+      "pmVolume": 210337,
+      "avgVolume": 5884137,
+      "floatM": 143.81,
+      "atrPct": 10.65,
+      "spreadPct": 0.32,
+      "rsQqq": -9.13,
+      "ema9Pct": 0.41,
+      "trend": "mixed",
+      "catalyst": "板塊跟跌",
+      "verdict": "pick",
+      "note": "C 級：冇自己消息"
+    },
+    {
+      "sym": "MDB",
+      "price": 295,
+      "gapPct": -12.2,
+      "rvol": 19.99,
+      "pmVolume": 89359,
+      "avgVolume": 1272343,
+      "floatM": 77.6,
+      "atrPct": 5.65,
+      "spreadPct": 0.84,
+      "rsQqq": -11.69,
+      "ema9Pct": 0.15,
+      "trend": "mixed",
+      "catalyst": "Q3 業績後下跌",
+      "verdict": "watch",
+      "note": "盤前成交約 9 萬股（< 10 萬）、差價 0.84%"
+    },
+    {
+      "sym": "OKTA",
+      "price": 198.95,
+      "gapPct": -3.55,
+      "rvol": 10.24,
+      "pmVolume": 117342,
+      "avgVolume": 5182280,
+      "floatM": 166.27,
+      "atrPct": 7,
+      "spreadPct": 0.6,
+      "rsQqq": -3.04,
+      "ema9Pct": 1.73,
+      "trend": "mixed",
+      "catalyst": "指引疲弱",
+      "verdict": "watch",
+      "note": "盤前已經反彈到盤前高，唔係理想沽空"
+    },
+    {
+      "sym": "NWL",
+      "price": 6.26,
+      "gapPct": 6.83,
+      "rvol": 22.2,
+      "pmVolume": 70590,
+      "avgVolume": 5673508,
+      "floatM": 419.77,
+      "atrPct": 3.75,
+      "spreadPct": 0.8,
+      "rsQqq": 7.34,
+      "ema9Pct": 0.75,
+      "trend": "up",
+      "catalyst": "RBC 上調評級",
+      "verdict": "watch",
+      "note": "盤前成交約 7 萬股（< 10 萬）、差價 0.8%"
+    },
+    {
+      "sym": "MRVL",
+      "price": 144.65,
+      "gapPct": -5.87,
+      "rvol": 1.99,
+      "pmVolume": 1423526,
+      "avgVolume": 33204731,
+      "floatM": 872.33,
+      "atrPct": 9.44,
+      "spreadPct": 0.15,
+      "rsQqq": -5.36,
+      "ema9Pct": 0.77,
+      "trend": "mixed",
+      "catalyst": "業績後下跌、評級下調",
+      "verdict": "skip",
+      "note": "RVOL 1.99 未夠 2"
+    },
+    {
+      "sym": "BE",
+      "price": 218.25,
+      "gapPct": -3.95,
+      "rvol": 1.41,
+      "pmVolume": 874411,
+      "avgVolume": 19856850,
+      "floatM": 277.97,
+      "atrPct": 10.09,
+      "spreadPct": 0.21,
+      "rsQqq": -3.44,
+      "ema9Pct": 0.47,
+      "trend": "mixed",
+      "catalyst": "昨日 SpaceX 消息",
+      "verdict": "skip",
+      "note": "RVOL 1.41 未夠 2（昨日候選股）"
+    },
+    {
+      "sym": "HUT",
+      "price": 64.5,
+      "gapPct": -0.65,
+      "rvol": 1.89,
+      "pmVolume": 74476,
+      "avgVolume": 7216500,
+      "floatM": null,
+      "atrPct": 10.8,
+      "spreadPct": 1.55,
+      "rsQqq": -0.14,
+      "ema9Pct": 0.77,
+      "trend": "mixed",
+      "catalyst": "昨日 AI 租約消息",
+      "verdict": "skip",
+      "note": "RVOL 1.89 未夠 2（昨日候選股）"
+    },
+    {
+      "sym": "TWG",
+      "price": 6.1,
+      "gapPct": 286.08,
+      "rvol": 58.06,
+      "pmVolume": 33516336,
+      "avgVolume": 1343376,
+      "floatM": null,
+      "atrPct": 24.68,
+      "spreadPct": 0.5,
+      "rsQqq": 286.59,
+      "ema9Pct": 4.13,
+      "trend": "down",
+      "catalyst": "不明",
+      "verdict": "avoid",
+      "note": "細價股、冇 Float 數據、日線跌勢，升 286% 屬炒作"
+    }
   ],
-  "earnings": [
-   {
-    "sym": "MRVL",
-    "when": "昨日盤後",
-    "note": "業績好但股價跌"
-   },
-   {
-    "sym": "CRDO",
-    "when": "昨日盤後",
-    "note": "指引令人失望"
-   },
-   {
-    "sym": "GTLB",
-    "when": "昨日盤後",
-    "note": "好過預期"
-   },
-   {
-    "sym": "MDB",
-    "when": "昨日盤後",
-    "note": "股價跌"
-   },
-   {
-    "sym": "OKTA",
-    "when": "昨日盤後",
-    "note": "指引疲弱"
-   }
-  ]
- },
- "scan": [
-  {
-   "sym": "RKT",
-   "price": 15.94,
-   "gapPct": 5.77,
-   "rvol": 23.72,
-   "pmVolume": 929371,
-   "avgVolume": 37262170,
-   "floatM": 1880,
-   "atrPct": 4.05,
-   "spreadPct": 0.19,
-   "rsQqq": 6.28,
-   "ema9Pct": -0.23,
-   "trend": "up",
-   "catalyst": "加入 S&P 500",
-   "verdict": "pick",
-   "note": "日線升勢；RVOL 23.7、差價 0.06%"
-  },
-  {
-   "sym": "GTLB",
-   "price": 60.4,
-   "gapPct": 26.97,
-   "rvol": 42.45,
-   "pmVolume": 313960,
-   "avgVolume": 2943098,
-   "floatM": 144.72,
-   "atrPct": 4.73,
-   "spreadPct": 0.33,
-   "rsQqq": 27.48,
-   "ema9Pct": 0.36,
-   "trend": "mixed",
-   "catalyst": "Q3 業績好、評級上調",
-   "verdict": "pick",
-   "note": "RVOL 42；已升 27%"
-  },
-  {
-   "sym": "UMAC",
-   "price": 11.55,
-   "gapPct": 5.19,
-   "rvol": 3.84,
-   "pmVolume": 118157,
-   "avgVolume": 3295267,
-   "floatM": 47.85,
-   "atrPct": 9.74,
-   "spreadPct": 0.86,
-   "rsQqq": 5.7,
-   "ema9Pct": -0.18,
-   "trend": "mixed",
-   "catalyst": "CEO 買入約 10 萬股",
-   "verdict": "pick",
-   "note": "C 級：盤口薄"
-  },
-  {
-   "sym": "CRDO",
-   "price": 105.8,
-   "gapPct": -9.59,
-   "rvol": 3.08,
-   "pmVolume": 495509,
-   "avgVolume": 8761133,
-   "floatM": 169.38,
-   "atrPct": 12.2,
-   "spreadPct": 0.22,
-   "rsQqq": -9.08,
-   "ema9Pct": 0.35,
-   "trend": "down",
-   "catalyst": "Q2 好但指引令人失望",
-   "verdict": "pick",
-   "note": "日線跌勢、板塊同向"
-  },
-  {
-   "sym": "ALAB",
-   "price": 204.51,
-   "gapPct": -9.64,
-   "rvol": 2.36,
-   "pmVolume": 210337,
-   "avgVolume": 5884137,
-   "floatM": 143.81,
-   "atrPct": 10.65,
-   "spreadPct": 0.32,
-   "rsQqq": -9.13,
-   "ema9Pct": 0.41,
-   "trend": "mixed",
-   "catalyst": "板塊跟跌",
-   "verdict": "pick",
-   "note": "C 級：冇自己消息"
-  },
-  {
-   "sym": "MDB",
-   "price": 295,
-   "gapPct": -12.2,
-   "rvol": 19.99,
-   "pmVolume": 89359,
-   "avgVolume": 1272343,
-   "floatM": 77.6,
-   "atrPct": 5.65,
-   "spreadPct": 0.84,
-   "rsQqq": -11.69,
-   "ema9Pct": 0.15,
-   "trend": "mixed",
-   "catalyst": "Q3 業績後下跌",
-   "verdict": "watch",
-   "note": "盤前成交約 9 萬股（< 10 萬）、差價 0.84%"
-  },
-  {
-   "sym": "OKTA",
-   "price": 198.95,
-   "gapPct": -3.55,
-   "rvol": 10.24,
-   "pmVolume": 117342,
-   "avgVolume": 5182280,
-   "floatM": 166.27,
-   "atrPct": 7,
-   "spreadPct": 0.6,
-   "rsQqq": -3.04,
-   "ema9Pct": 1.73,
-   "trend": "mixed",
-   "catalyst": "指引疲弱",
-   "verdict": "watch",
-   "note": "盤前已經反彈到盤前高，唔係理想沽空"
-  },
-  {
-   "sym": "NWL",
-   "price": 6.26,
-   "gapPct": 6.83,
-   "rvol": 22.2,
-   "pmVolume": 70590,
-   "avgVolume": 5673508,
-   "floatM": 419.77,
-   "atrPct": 3.75,
-   "spreadPct": 0.8,
-   "rsQqq": 7.34,
-   "ema9Pct": 0.75,
-   "trend": "up",
-   "catalyst": "RBC 上調評級",
-   "verdict": "watch",
-   "note": "盤前成交約 7 萬股（< 10 萬）、差價 0.8%"
-  },
-  {
-   "sym": "MRVL",
-   "price": 144.65,
-   "gapPct": -5.87,
-   "rvol": 1.99,
-   "pmVolume": 1423526,
-   "avgVolume": 33204731,
-   "floatM": 872.33,
-   "atrPct": 9.44,
-   "spreadPct": 0.15,
-   "rsQqq": -5.36,
-   "ema9Pct": 0.77,
-   "trend": "mixed",
-   "catalyst": "業績後下跌、評級下調",
-   "verdict": "skip",
-   "note": "RVOL 1.99 未夠 2"
-  },
-  {
-   "sym": "BE",
-   "price": 218.25,
-   "gapPct": -3.95,
-   "rvol": 1.41,
-   "pmVolume": 874411,
-   "avgVolume": 19856850,
-   "floatM": 277.97,
-   "atrPct": 10.09,
-   "spreadPct": 0.21,
-   "rsQqq": -3.44,
-   "ema9Pct": 0.47,
-   "trend": "mixed",
-   "catalyst": "昨日 SpaceX 消息",
-   "verdict": "skip",
-   "note": "RVOL 1.41 未夠 2（昨日候選股）"
-  },
-  {
-   "sym": "HUT",
-   "price": 64.5,
-   "gapPct": -0.65,
-   "rvol": 1.89,
-   "pmVolume": 74476,
-   "avgVolume": 7216500,
-   "floatM": null,
-   "atrPct": 10.8,
-   "spreadPct": 1.55,
-   "rsQqq": -0.14,
-   "ema9Pct": 0.77,
-   "trend": "mixed",
-   "catalyst": "昨日 AI 租約消息",
-   "verdict": "skip",
-   "note": "RVOL 1.89 未夠 2（昨日候選股）"
-  },
-  {
-   "sym": "TWG",
-   "price": 6.1,
-   "gapPct": 286.08,
-   "rvol": 58.06,
-   "pmVolume": 33516336,
-   "avgVolume": 1343376,
-   "floatM": null,
-   "atrPct": 24.68,
-   "spreadPct": 0.5,
-   "rsQqq": 286.59,
-   "ema9Pct": 4.13,
-   "trend": "down",
-   "catalyst": "不明",
-   "verdict": "avoid",
-   "note": "細價股、冇 Float 數據、日線跌勢，升 286% 屬炒作"
-  }
- ],
- "fewPicksReason": "合格嘅 5 隻都寫咗。MDB、NWL 盤前成交未夠 10 萬股；OKTA 已經反彈到盤前高；MRVL、BE、HUT RVOL 未夠 2。唔會為咗湊數降低標準。",
- "longFocus": {
-  "summary": "日線升勢嘅做多股得 RKT（加入 S&P 500，RVOL 23.7、差價 0.06%），係今日最乾淨嘅做多。GTLB 業績好但已升 27%；UMAC 只係 C 級。全部都係突破計劃：09:35 後升穿盤前高先入，QQQ 要喺 VWAP 上面（今日大市偏淡，未必齊），11:30 前未觸發就放棄。",
-  "items": [
-   {
-    "sym": "RKT",
-    "trend": "up",
-    "setups": "Flat Top（16.19）→ EMA 9 回調 → Bull Flag → 30 分鐘 ORB",
-    "note": "ATR 細（0.61），入場要準"
-   },
-   {
-    "sym": "GTLB",
-    "trend": "mixed",
-    "setups": "Flat Top（62.66）→ EMA 9 回調 → Bull Flag → 30 分鐘 ORB",
-    "note": "已升 27%，提防開市回吐"
-   },
-   {
-    "sym": "UMAC",
-    "trend": "mixed",
-    "setups": "Flat Top（11.75）→ 30 分鐘 ORB",
-    "note": "C 級，盤口薄"
-   }
-  ]
- },
- "carryover": {
-  "fromDate": "2026-12-01",
-  "summary": "昨日 5 隻冇一隻今日盤前 RVOL ≥ 2，冇 again。BE（RVOL 1.41）同 HUT（RVOL 1.89）列 watch，其餘 skip。",
-  "items": [
-   {
-    "sym": "CBRS",
-    "prevSide": "Long",
-    "prevResult": "09:45 觸發 → 12:45 中 Stop（−1R）",
-    "yClose": 116.77,
-    "yChgPct": 17.29,
-    "yClosePos": 0.29,
-    "yVolRatio": 2.59,
-    "price": 113.36,
-    "gapPct": -2.92,
-    "rvol": 0.55,
-    "verdict": "skip",
-    "side": null,
-    "reason": "今日盤前 113.36（−2.9%）、RVOL 0.55，未夠 2；昨日中 Stop。",
-    "levels": "昨日低 112.21、昨日收 116.77"
-   },
-   {
-    "sym": "BE",
-    "prevSide": "Long",
-    "prevResult": "09:35 觸發 → 收市前未到 Stop／Target（收市計 0.95R）；成交價 215.79（跳過入場價）",
-    "yClose": 227.22,
-    "yChgPct": 18.09,
-    "yClosePos": 0.79,
-    "yVolRatio": 2.25,
-    "price": 218.25,
-    "gapPct": -3.95,
-    "rvol": 1.41,
-    "verdict": "watch",
-    "side": null,
-    "reason": "今日盤前 218.25（−4.0%）、RVOL 1.41，未夠 2。開市成交 ≥ 平時 2 倍兼企返昨日收市 227.22 上面先考慮。",
-    "levels": "昨日收 227.22、昨日低 208.68、昨日高 232.25"
-   },
-   {
-    "sym": "HOOD",
-    "prevSide": "Long",
-    "prevResult": "11:45 觸發 → 收市前未到 Stop／Target（收市計 -0.6R）",
-    "yClose": 73.83,
-    "yChgPct": 6.52,
-    "yClosePos": 0.47,
-    "yVolRatio": 1.31,
-    "price": 73.18,
-    "gapPct": -0.88,
-    "rvol": 0.42,
-    "verdict": "skip",
-    "side": null,
-    "reason": "今日盤前 73.18（−0.9%）、RVOL 0.42，冇新消息。",
-    "levels": "昨日高 75.87、昨日低 72.00"
-   },
-   {
-    "sym": "HUT",
-    "prevSide": "Long",
-    "prevResult": "09:35 觸發 → 收市前未到 Stop／Target（收市計 0.71R）",
-    "yClose": 64.92,
-    "yChgPct": 15.21,
-    "yClosePos": 0.66,
-    "yVolRatio": 1.18,
-    "price": 64.5,
-    "gapPct": -0.65,
-    "rvol": 1.89,
-    "verdict": "watch",
-    "side": null,
-    "reason": "今日盤前 64.50（−0.7%）、RVOL 1.89，啱啱未夠 2。開市成交夠兼升穿昨日高 67.15 先考慮。",
-    "levels": "昨日高 67.15、昨日收 64.92"
-   },
-   {
-    "sym": "RBRK",
-    "prevSide": "Short",
-    "prevResult": "未觸發（入場價冇到）",
-    "yClose": 100.85,
-    "yChgPct": -13.6,
-    "yClosePos": 0.46,
-    "yVolRatio": 4.86,
-    "price": 99.05,
-    "gapPct": -1.78,
-    "rvol": 0.34,
-    "verdict": "skip",
-    "side": null,
-    "reason": "今日盤前 99.05（−1.8%）、RVOL 0.34；昨日冇觸發。",
-    "levels": "昨日低 98.00、昨日高 104.23"
-   }
-  ]
- },
- "picks": [
-  {
-   "sym": "RKT",
-   "price": 15.95,
-   "prevClose": 15.07,
-   "gapPct": 5.77,
-   "pmVolume": 929371,
-   "pmVolPct": 2.49,
-   "avgVolume": 37262170,
-   "rvol": 23.72,
-   "spread": 0.03,
-   "spreadPct": 0.19,
-   "atr": 0.61,
-   "atrPct": 4.05,
-   "mktCapB": 45.24,
-   "floatM": 1880,
-   "rsQqq": 6.28,
-   "rsSpy": 5.68,
-   "ema9": 15.98,
-   "ema9Pct": -0.23,
-   "ema9Step": "5m",
-   "ema9Daily": 14.5,
-   "dailyTrend": "up",
-   "news": [
-    {
-     "title": "Rocket Companies (RKT) Stock Looks Fully Valued Even With Excess Returns",
-     "source": "Yahoo Finance（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc0twMEJ2NlJQdFgzeXhrVHVINVFEZDRsVEZRUnZJZmg4a3pPZERhTGlXRWVpNWE0VW1wRFBEVXhTZWJsZW9VVXdZTVNYczNfSHBQeW5raUhKN0VQdTJlcjMtWl9RaGp6UUE3Y2FJZW5NU251d1ZpbURuUHlMUl8zQms2cFZncVNYX2ZQaU80NjQ3aUhEU1lyVEZYbjNJdw?oc=5",
-     "time": "2026-12-02T04:27"
-    },
-    {
-     "title": "Rocket Companies (RKT) Following S&P 500 Inclusion Still Looks Fully Valued",
-     "source": "Yahoo Finance（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZGxpTFpzUFpWbmh5c240YzdmcTl4MmpYQWZ1Q042eHBEbWtKN1UwZzhXVldKNmxDUXFXVmduUno4blJBcUx5cDdSbG9LNUhrVFl1eTI5MlBFMnltaF9ZblpVMEhYYkE1YzN1ejdPZ190SEd1ZVJMVXhZRGdBQnpUdHdwUWNETloxWlFzVDlNa3psU1FVTjRCb2RKRmJFZw?oc=5",
-     "time": "2026-12-02T03:10"
-    },
-    {
-     "title": "Rocket Companies to Join S&P 500",
-     "source": "fiscal.ai（Alpaca）",
-     "url": "https://www.prnewswire.com/news-releases/rocket-companies-set-to-join-sp-500-302954599.html",
-     "time": "2026-12-01T23:01"
-    },
-    {
-     "title": "Rocket Companies shares climb on upcoming S&P 500 inclusion",
-     "source": "Finviz",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/rocket-companies-shares-climb-upcoming-230634404.html",
-     "time": ""
-    }
-   ],
-   "name": "Rocket Companies",
-   "grade": "B",
-   "beginner": "中等",
-   "direction": "Long",
-   "score": 72,
-   "levels": {
-    "pmh": 16.19,
-    "pml": 15.79,
-    "pdh": 15.12,
-    "pdl": 14.32,
-    "pdc": 15.07,
-    "other": [
-     {
-      "label": "20 日高",
-      "price": 15.4
-     },
-     {
-      "label": "20 日線",
-      "price": 14.29
-     },
-     {
-      "label": "50 日線",
-      "price": 12.71
-     }
+  "fewPicksReason": "合格嘅 5 隻都寫咗。MDB、NWL 盤前成交未夠 10 萬股；OKTA 已經反彈到盤前高；MRVL、BE、HUT RVOL 未夠 2。唔會為咗湊數降低標準。",
+  "longFocus": {
+    "summary": "日線升勢嘅做多股得 RKT（加入 S&P 500，RVOL 23.7、差價 0.06%），係今日最乾淨嘅做多。GTLB 業績好但已升 27%；UMAC 只係 C 級。全部都係突破計劃：09:35 後升穿盤前高先入，QQQ 要喺 VWAP 上面（今日大市偏淡，未必齊），11:30 前未觸發就放棄。",
+    "items": [
+      {
+        "sym": "RKT",
+        "trend": "up",
+        "setups": "Flat Top（16.19）→ EMA 9 回調 → Bull Flag → 30 分鐘 ORB",
+        "note": "ATR 細（0.61），入場要準"
+      },
+      {
+        "sym": "GTLB",
+        "trend": "mixed",
+        "setups": "Flat Top（62.66）→ EMA 9 回調 → Bull Flag → 30 分鐘 ORB",
+        "note": "已升 27%，提防開市回吐"
+      },
+      {
+        "sym": "UMAC",
+        "trend": "mixed",
+        "setups": "Flat Top（11.75）→ 30 分鐘 ORB",
+        "note": "C 級，盤口薄"
+      }
     ]
-   },
-   "why": "宣布會加入 S&P 500，盤前升約 5.8%（IBKR 即時 15.95）；盤前成交約 93 萬股，RVOL 23.7。日線升勢（20 日線高過 50 日線），差價只係 0.06%，流動性好。",
-   "catalyst": "Rocket Companies 將會加入 S&P 500（PR Newswire 新聞稿，昨日盤後公布）。",
-   "technical": "日線升勢：收市 15.07 高過 20 日線 14.29，20 日線高過 50 日線 12.71。今日跳空到 20 日高 15.40 之上；盤前高 16.19、低 15.79，窄幅整固。",
-   "setup": "Flat Top：盤前高 16.19 下面窄幅整固，09:35 後升穿先入；未到就睇 5 分鐘 EMA 9 回調",
-   "pillars": {
-    "bigPicture": "IBKR 即時（08:10）：QQQ −0.66%、SPY 0.0%、IWM −0.06%、SMH −2.3%、VIX 19.27。半導體網絡股業績後急跌（MRVL −6%、CRDO −10%，ALAB 跟跌），軟件股分化（GTLB 大升、MDB／OKTA 跌）。08:15 ADP 就業、10:30 原油庫存，都係低影響。 RKT 屬按揭／金融股，同半導體關係細。",
-    "fundamentals": "加入 S&P 500 會帶來指數基金被動買盤，係清楚嘅短期消息；唔係業績改變。",
-    "technical": "升穿 16.19 上面冇近期阻力；下面 15.79（盤前低）同 15.40（20 日高）係支持。",
-    "tape": "盤前成交約 110 萬股（IBKR），買 15.92 × 550／賣 15.95 × 200，盤口深。",
-    "intuition": "信心中等。消息清楚、流動性好，但 ATR 只係 0.61，升幅空間有限，入場要準。"
-   },
-   "trade": {
-    "side": "Long",
-    "trigger": "09:35 後升穿盤前高 16.19，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
-    "entry": 16.2,
-    "stop": 15.9,
-    "target1": 16.8,
-    "target2": 17.1,
-    "rr": 2
-   },
-   "plan": {
-    "long": "升穿 16.19 用 Buy Stop 16.20 入，Stop 15.90（0.5 ATR），T1 16.80、T2 17.10；+1R（16.50）將 Stop 移返入場價。11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
-    "short": "唔做沽空：消息好、日線升勢。",
-    "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。開市跌穿 15.79（盤前低）就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 18 次、贏 2 次、約 −11.5R。"
-   },
-   "risks": [
-    "大市偏弱（QQQ −0.7%），A+ 過濾可能唔齊",
-    "指數納入嘅買盤通常集中喺生效日收市，今日未必有延續",
-    "盤前價喺 5 分鐘 EMA 9 下面少少（−0.2%）",
-    "IBKR 即時差價 0.19%（略高過 0.1%）"
-   ],
-   "lists": [
-    "IBKR 升幅掃描",
-    "StockAnalysis 盤前升幅榜"
-   ],
-   "ibkr": {
-    "at": "2026-12-02T13:11:45.559Z",
-    "atET": "08:11",
-    "status": "REALTIME",
-    "last": 15.950000000000001,
-    "ts": "2026-12-02T13:09:10.000Z",
-    "halted": false,
-    "bid": 15.92,
-    "ask": 15.95,
-    "bidSize": 550,
-    "askSize": 200,
-    "volume": 1095118.275742,
-    "chgPct": 5.84,
-    "spread": 0.03,
-    "spreadPct": 0.188,
-    "gapNow": 5.84
-   },
-   "spreadFrom": "IBKR"
   },
-  {
-   "sym": "GTLB",
-   "price": 60.6,
-   "prevClose": 47.57,
-   "gapPct": 26.97,
-   "pmVolume": 313960,
-   "pmVolPct": 10.67,
-   "avgVolume": 2943098,
-   "rvol": 42.45,
-   "spread": 0.2,
-   "spreadPct": 0.33,
-   "atr": 2.25,
-   "atrPct": 4.73,
-   "mktCapB": 10.08,
-   "floatM": 144.72,
-   "rsQqq": 27.48,
-   "rsSpy": 26.88,
-   "ema9": 60.18,
-   "ema9Pct": 0.36,
-   "ema9Step": "5m",
-   "ema9Daily": 45.92,
-   "dailyTrend": "mixed",
-   "news": [
-    {
-     "title": "Robert W. Baird Issues Positive Forecast for GitLab (NASDAQ:GTLB) Stock Price",
-     "source": "MarketBeat（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeUFLTzdVOGJiRU5LU0hQWHF0OWk4Si1mVWdUWWVfQlRVVUF1NkFJV3lBN0V5WGo4ZEEyTVJOOTZZUUhxeGMxczd2RjlLZU0zSm9mVkpQQ0FHYjdHNFFhdjdycTJJUG1kSFFnaVF3emxHa3JWbFRhemYxZUNZUHR4UVpjUFdVemxSTzJ4RllHZzRnZHVkM0l5a3ZEWHVhNDNOejJNQjh1cWN2Q3ozTHBtWHNaZ0drbk04a1RQNlNCTjFYcndQS01zUFh2UlVHYkZBTFE?oc=5",
-     "time": "2026-12-02T13:08"
-    },
-    {
-     "title": "GitLab Q3: Solid Results (Upgrade)",
-     "source": "Seeking Alpha",
-     "url": "https://seekingalpha.com/article/4973790-gitlab-q3-solid-results-upgrade?source=feed_symbol_GTLB",
-     "time": "2026-12-02T12:45"
-    },
-    {
-     "title": "Biggest stock movers Wednesday: GTLB, CRDO, MRVL, and more",
-     "source": "Seeking Alpha（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQX1pRTlpqVWhFRWVnRFJQMkhWTWxmeWxRUW0wOE9HcHlMbUhCcmhnaVF5MGt5UXlpOTBlb0ozUGlNT0tXWHlEVTVYamFTUFRsVnF0SGt6SjBDZnJMZ1otcWNSQXQxUmp5dXVlUldGa1o4cGxxc2w1eXRxbC1BTEVpODE5V21zYTdWOUdwTzVJUnZWS2JnLWJN?oc=5",
-     "time": "2026-12-02T10:01"
-    },
-    {
-     "title": "GitLab Inc. 2027 Q3 - Results - Earnings Call Presentation",
-     "source": "Seeking Alpha",
-     "url": "https://seekingalpha.com/article/4973861-gitlab-inc-2027-q3-results-earnings-call-presentation?source=feed_symbol_GTLB",
-     "time": "2026-12-02T07:30"
-    }
-   ],
-   "name": "GitLab",
-   "grade": "B",
-   "beginner": "中等",
-   "direction": "Long",
-   "score": 70,
-   "levels": {
-    "pmh": 62.66,
-    "pml": 59.25,
-    "pdh": 47.83,
-    "pdl": 45.6,
-    "pdc": 47.57,
-    "other": [
-     {
-      "label": "20 日高",
-      "price": 53.58
-     },
-     {
-      "label": "50 日線",
-      "price": 50.2
-     },
-     {
-      "label": "20 日線",
-      "price": 46.73
-     }
+  "carryover": {
+    "fromDate": "2026-12-01",
+    "summary": "昨日 5 隻冇一隻今日盤前 RVOL ≥ 2，冇 again。BE（RVOL 1.41）同 HUT（RVOL 1.89）列 watch，其餘 skip。",
+    "items": [
+      {
+        "sym": "CBRS",
+        "prevSide": "Long",
+        "prevResult": "09:45 觸發 → 12:45 中 Stop（−1R）",
+        "yClose": 116.77,
+        "yChgPct": 17.29,
+        "yClosePos": 0.29,
+        "yVolRatio": 2.59,
+        "price": 113.36,
+        "gapPct": -2.92,
+        "rvol": 0.55,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 113.36（−2.9%）、RVOL 0.55，未夠 2；昨日中 Stop。",
+        "levels": "昨日低 112.21、昨日收 116.77"
+      },
+      {
+        "sym": "BE",
+        "prevSide": "Long",
+        "prevResult": "09:35 觸發 → 收市前未到 Stop／Target（收市計 0.95R）；成交價 215.79（跳過入場價）",
+        "yClose": 227.22,
+        "yChgPct": 18.09,
+        "yClosePos": 0.79,
+        "yVolRatio": 2.25,
+        "price": 218.25,
+        "gapPct": -3.95,
+        "rvol": 1.41,
+        "verdict": "watch",
+        "side": null,
+        "reason": "今日盤前 218.25（−4.0%）、RVOL 1.41，未夠 2。開市成交 ≥ 平時 2 倍兼企返昨日收市 227.22 上面先考慮。",
+        "levels": "昨日收 227.22、昨日低 208.68、昨日高 232.25"
+      },
+      {
+        "sym": "HOOD",
+        "prevSide": "Long",
+        "prevResult": "11:45 觸發 → 收市前未到 Stop／Target（收市計 -0.6R）",
+        "yClose": 73.83,
+        "yChgPct": 6.52,
+        "yClosePos": 0.47,
+        "yVolRatio": 1.31,
+        "price": 73.18,
+        "gapPct": -0.88,
+        "rvol": 0.42,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 73.18（−0.9%）、RVOL 0.42，冇新消息。",
+        "levels": "昨日高 75.87、昨日低 72.00"
+      },
+      {
+        "sym": "HUT",
+        "prevSide": "Long",
+        "prevResult": "09:35 觸發 → 收市前未到 Stop／Target（收市計 0.71R）",
+        "yClose": 64.92,
+        "yChgPct": 15.21,
+        "yClosePos": 0.66,
+        "yVolRatio": 1.18,
+        "price": 64.5,
+        "gapPct": -0.65,
+        "rvol": 1.89,
+        "verdict": "watch",
+        "side": null,
+        "reason": "今日盤前 64.50（−0.7%）、RVOL 1.89，啱啱未夠 2。開市成交夠兼升穿昨日高 67.15 先考慮。",
+        "levels": "昨日高 67.15、昨日收 64.92"
+      },
+      {
+        "sym": "RBRK",
+        "prevSide": "Short",
+        "prevResult": "未觸發（入場價冇到）",
+        "yClose": 100.85,
+        "yChgPct": -13.6,
+        "yClosePos": 0.46,
+        "yVolRatio": 4.86,
+        "price": 99.05,
+        "gapPct": -1.78,
+        "rvol": 0.34,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 99.05（−1.8%）、RVOL 0.34；昨日冇觸發。",
+        "levels": "昨日低 98.00、昨日高 104.23"
+      }
     ]
-   },
-   "why": "Q3 業績造好，盤前升約 27%（IBKR 即時 60.60）；盤前成交約 31 萬股，RVOL 42。Float 1.45 億。",
-   "catalyst": "GitLab Q3 FY2027 業績（Seeking Alpha：「GitLab Q3: Solid Results (Upgrade)」）；公司預計 Q4 收入 3.12–3.14 億美元；Baird 發表正面預測。",
-   "technical": "日線橫行：收市 47.57 高過 20 日線 46.73、低過 50 日線 50.20。今日跳空遠高過 20 日高 53.58；盤前 59.25–62.66 整固。",
-   "setup": "Flat Top：盤前高 62.66，09:35 後升穿先入；未到就睇 EMA 9 回調或者 Bull Flag",
-   "pillars": {
-    "bigPicture": "IBKR 即時（08:10）：QQQ −0.66%、SPY 0.0%、IWM −0.06%、SMH −2.3%、VIX 19.27。半導體網絡股業績後急跌（MRVL −6%、CRDO −10%，ALAB 跟跌），軟件股分化（GTLB 大升、MDB／OKTA 跌）。08:15 ADP 就業、10:30 原油庫存，都係低影響。 軟件股今日分化，GTLB 係少數業績後大升。",
-    "fundamentals": "業績好過市場預期，分析員上調評級。",
-    "technical": "跳空太大，上面冇日線阻力；下面 59.25（盤前低）係第一支持。注意 ATR 2.25 係跳空前計，今日實際波幅可能大好多。",
-    "tape": "盤前成交約 39 萬股（IBKR），買 60.35 × 41／賣 60.55 × 150。",
-    "intuition": "信心中等。消息好、成交大，但已經升 27%，開市可能先有獲利回吐。"
-   },
-   "trade": {
-    "side": "Long",
-    "trigger": "09:35 後升穿盤前高 62.66，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
-    "entry": 62.7,
-    "stop": 61.6,
-    "target1": 64.9,
-    "target2": 66,
-    "rr": 2
-   },
-   "plan": {
-    "long": "升穿 62.66 用 Buy Stop 62.70 入，Stop 61.60（0.5 ATR），T1 64.90、T2 66.00；+1R（63.80）將 Stop 移返入場價。11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
-    "short": "唔做沽空：業績好。",
-    "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。開市跌穿 59.25（盤前低）就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 18 次、贏 2 次、約 −11.5R。"
-   },
-   "risks": [
-    "已經跳空 27%，開市可能有獲利回吐",
-    "ATR 2.25 係跳空前計，Stop 1.10 對今日波幅可能太窄",
-    "差價 0.63%（高過 0.1%）：用限價單",
-    "大市偏弱",
-    "IBKR 即時差價 0.33%"
-   ],
-   "lists": [
-    "IBKR 升幅掃描",
-    "StockAnalysis 盤前升幅榜"
-   ],
-   "ibkr": {
-    "at": "2026-12-02T13:11:45.559Z",
-    "atET": "08:11",
-    "status": "REALTIME",
-    "last": 60.6,
-    "ts": "2026-12-02T13:04:10.000Z",
-    "halted": false,
-    "bid": 60.35,
-    "ask": 60.55,
-    "bidSize": 41,
-    "askSize": 150,
-    "volume": 391066.148921,
-    "chgPct": 27.39,
-    "spread": 0.2,
-    "spreadPct": 0.331,
-    "gapNow": 27.39
-   },
-   "spreadFrom": "IBKR"
   },
-  {
-   "sym": "UMAC",
-   "price": 11.635,
-   "prevClose": 10.98,
-   "gapPct": 5.19,
-   "pmVolume": 118157,
-   "pmVolPct": 3.59,
-   "avgVolume": 3295267,
-   "rvol": 3.84,
-   "spread": 0.1,
-   "spreadPct": 0.86,
-   "atr": 1.07,
-   "atrPct": 9.74,
-   "mktCapB": 0.61,
-   "floatM": 47.85,
-   "rsQqq": 5.7,
-   "rsSpy": 5.1,
-   "ema9": 11.57,
-   "ema9Pct": -0.18,
-   "ema9Step": "5m",
-   "ema9Daily": 10.09,
-   "dailyTrend": "mixed",
-   "news": [
+  "picks": [
     {
-     "title": "Unusual Machines to Present at RedChip's Mission Critical Conference",
-     "source": "fiscal.ai（Alpaca）",
-     "url": "https://www.newswire.com/news/redchip-s-mission-critical-conference-to-showcase-innovation-across-22912851",
-     "time": "2026-12-01T22:31"
+      "sym": "RKT",
+      "price": 15.95,
+      "prevClose": 15.07,
+      "gapPct": 5.77,
+      "pmVolume": 929371,
+      "pmVolPct": 2.49,
+      "avgVolume": 37262170,
+      "rvol": 23.72,
+      "spread": 0.03,
+      "spreadPct": 0.19,
+      "atr": 0.61,
+      "atrPct": 4.05,
+      "mktCapB": 45.24,
+      "floatM": 1880,
+      "rsQqq": 6.28,
+      "rsSpy": 5.68,
+      "ema9": 15.98,
+      "ema9Pct": -0.23,
+      "ema9Step": "5m",
+      "ema9Daily": 14.5,
+      "dailyTrend": "up",
+      "news": [
+        {
+          "title": "Rocket Companies (RKT) Stock Looks Fully Valued Even With Excess Returns",
+          "source": "Yahoo Finance（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc0twMEJ2NlJQdFgzeXhrVHVINVFEZDRsVEZRUnZJZmg4a3pPZERhTGlXRWVpNWE0VW1wRFBEVXhTZWJsZW9VVXdZTVNYczNfSHBQeW5raUhKN0VQdTJlcjMtWl9RaGp6UUE3Y2FJZW5NU251d1ZpbURuUHlMUl8zQms2cFZncVNYX2ZQaU80NjQ3aUhEU1lyVEZYbjNJdw?oc=5",
+          "time": "2026-12-02T04:27"
+        },
+        {
+          "title": "Rocket Companies (RKT) Following S&P 500 Inclusion Still Looks Fully Valued",
+          "source": "Yahoo Finance（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZGxpTFpzUFpWbmh5c240YzdmcTl4MmpYQWZ1Q042eHBEbWtKN1UwZzhXVldKNmxDUXFXVmduUno4blJBcUx5cDdSbG9LNUhrVFl1eTI5MlBFMnltaF9ZblpVMEhYYkE1YzN1ejdPZ190SEd1ZVJMVXhZRGdBQnpUdHdwUWNETloxWlFzVDlNa3psU1FVTjRCb2RKRmJFZw?oc=5",
+          "time": "2026-12-02T03:10"
+        },
+        {
+          "title": "Rocket Companies to Join S&P 500",
+          "source": "fiscal.ai（Alpaca）",
+          "url": "https://www.prnewswire.com/news-releases/rocket-companies-set-to-join-sp-500-302954599.html",
+          "time": "2026-12-01T23:01"
+        },
+        {
+          "title": "Rocket Companies shares climb on upcoming S&P 500 inclusion",
+          "source": "Finviz",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/rocket-companies-shares-climb-upcoming-230634404.html",
+          "time": ""
+        }
+      ],
+      "name": "Rocket Companies",
+      "grade": "B",
+      "beginner": "中等",
+      "direction": "Long",
+      "score": 72,
+      "levels": {
+        "pmh": 16.19,
+        "pml": 15.79,
+        "pdh": 15.12,
+        "pdl": 14.32,
+        "pdc": 15.07,
+        "other": [
+          {
+            "label": "20 日高",
+            "price": 15.4
+          },
+          {
+            "label": "20 日線",
+            "price": 14.29
+          },
+          {
+            "label": "50 日線",
+            "price": 12.71
+          }
+        ]
+      },
+      "why": "宣布會加入 S&P 500，盤前升約 5.8%（IBKR 即時 15.95）；盤前成交約 93 萬股，RVOL 23.7。日線升勢（20 日線高過 50 日線），差價只係 0.06%，流動性好。",
+      "catalyst": "Rocket Companies 將會加入 S&P 500（PR Newswire 新聞稿，昨日盤後公布）。",
+      "technical": "日線升勢：收市 15.07 高過 20 日線 14.29，20 日線高過 50 日線 12.71。今日跳空到 20 日高 15.40 之上；盤前高 16.19、低 15.79，窄幅整固。",
+      "setup": "Flat Top：盤前高 16.19 下面窄幅整固，09:35 後升穿先入；未到就睇 5 分鐘 EMA 9 回調",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:10）：QQQ −0.66%、SPY 0.0%、IWM −0.06%、SMH −2.3%、VIX 19.27。半導體網絡股業績後急跌（MRVL −6%、CRDO −10%，ALAB 跟跌），軟件股分化（GTLB 大升、MDB／OKTA 跌）。08:15 ADP 就業、10:30 原油庫存，都係低影響。 RKT 屬按揭／金融股，同半導體關係細。",
+        "fundamentals": "加入 S&P 500 會帶來指數基金被動買盤，係清楚嘅短期消息；唔係業績改變。",
+        "technical": "升穿 16.19 上面冇近期阻力；下面 15.79（盤前低）同 15.40（20 日高）係支持。",
+        "tape": "盤前成交約 110 萬股（IBKR），買 15.92 × 550／賣 15.95 × 200，盤口深。",
+        "intuition": "信心中等。消息清楚、流動性好，但 ATR 只係 0.61，升幅空間有限，入場要準。"
+      },
+      "trade": {
+        "side": "Long",
+        "trigger": "09:35 後升穿盤前高 16.19，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+        "entry": 16.2,
+        "stop": 15.9,
+        "target1": 16.8,
+        "target2": 17.1,
+        "rr": 2
+      },
+      "plan": {
+        "long": "升穿 16.19 用 Buy Stop 16.20 入，Stop 15.90（0.5 ATR），T1 16.80、T2 17.10；+1R（16.50）將 Stop 移返入場價。11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+        "short": "唔做沽空：消息好、日線升勢。",
+        "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。開市跌穿 15.79（盤前低）就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 18 次、贏 2 次、約 −11.5R。"
+      },
+      "risks": [
+        "大市偏弱（QQQ −0.7%），A+ 過濾可能唔齊",
+        "指數納入嘅買盤通常集中喺生效日收市，今日未必有延續",
+        "盤前價喺 5 分鐘 EMA 9 下面少少（−0.2%）",
+        "IBKR 即時差價 0.19%（略高過 0.1%）"
+      ],
+      "lists": [
+        "IBKR 升幅掃描",
+        "StockAnalysis 盤前升幅榜"
+      ],
+      "ibkr": {
+        "at": "2026-12-02T13:11:45.559Z",
+        "atET": "08:11",
+        "status": "REALTIME",
+        "last": 15.950000000000001,
+        "ts": "2026-12-02T13:09:10.000Z",
+        "halted": false,
+        "bid": 15.92,
+        "ask": 15.95,
+        "bidSize": 550,
+        "askSize": 200,
+        "volume": 1095118.275742,
+        "chgPct": 5.84,
+        "spread": 0.03,
+        "spreadPct": 0.188,
+        "gapNow": 5.84
+      },
+      "spreadFrom": "IBKR"
     },
     {
-     "title": "At $9.45 to $10.21 a share, the CEO of Unusual Machines (UMAC) bought stock in multiple trades.",
-     "source": "Stock Titan（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMlVEUVUzc0FiMHZoQmgtTDM0Ti0tT1lhWDY3TjBpVkpzT2N5eUhNWm5QeTVHejYxbktTQ00wdkF4OWFUVmhfUDlwWEhtMkJvSDgyZHNfVl9lOFZiRGkwU2FvUHBaamt4eVVzWE5SSF9pdmpvZHR1U2NNTVY3UHpjcGxHaTBCcWZmbkszVlNuM0ZEeW0tVFpUeFZnWG1TTllVZG0wbjItWi1oYkU3clNGS1R4LTY?oc=5",
-     "time": "2026-12-01T21:10"
+      "sym": "GTLB",
+      "price": 60.6,
+      "prevClose": 47.57,
+      "gapPct": 26.97,
+      "pmVolume": 313960,
+      "pmVolPct": 10.67,
+      "avgVolume": 2943098,
+      "rvol": 42.45,
+      "spread": 0.2,
+      "spreadPct": 0.33,
+      "atr": 2.25,
+      "atrPct": 4.73,
+      "mktCapB": 10.08,
+      "floatM": 144.72,
+      "rsQqq": 27.48,
+      "rsSpy": 26.88,
+      "ema9": 60.18,
+      "ema9Pct": 0.36,
+      "ema9Step": "5m",
+      "ema9Daily": 45.92,
+      "dailyTrend": "mixed",
+      "news": [
+        {
+          "title": "Robert W. Baird Issues Positive Forecast for GitLab (NASDAQ:GTLB) Stock Price",
+          "source": "MarketBeat（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeUFLTzdVOGJiRU5LU0hQWHF0OWk4Si1mVWdUWWVfQlRVVUF1NkFJV3lBN0V5WGo4ZEEyTVJOOTZZUUhxeGMxczd2RjlLZU0zSm9mVkpQQ0FHYjdHNFFhdjdycTJJUG1kSFFnaVF3emxHa3JWbFRhemYxZUNZUHR4UVpjUFdVemxSTzJ4RllHZzRnZHVkM0l5a3ZEWHVhNDNOejJNQjh1cWN2Q3ozTHBtWHNaZ0drbk04a1RQNlNCTjFYcndQS01zUFh2UlVHYkZBTFE?oc=5",
+          "time": "2026-12-02T13:08"
+        },
+        {
+          "title": "GitLab Q3: Solid Results (Upgrade)",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/article/4973790-gitlab-q3-solid-results-upgrade?source=feed_symbol_GTLB",
+          "time": "2026-12-02T12:45"
+        },
+        {
+          "title": "Biggest stock movers Wednesday: GTLB, CRDO, MRVL, and more",
+          "source": "Seeking Alpha（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQX1pRTlpqVWhFRWVnRFJQMkhWTWxmeWxRUW0wOE9HcHlMbUhCcmhnaVF5MGt5UXlpOTBlb0ozUGlNT0tXWHlEVTVYamFTUFRsVnF0SGt6SjBDZnJMZ1otcWNSQXQxUmp5dXVlUldGa1o4cGxxc2w1eXRxbC1BTEVpODE5V21zYTdWOUdwTzVJUnZWS2JnLWJN?oc=5",
+          "time": "2026-12-02T10:01"
+        },
+        {
+          "title": "GitLab Inc. 2027 Q3 - Results - Earnings Call Presentation",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/article/4973861-gitlab-inc-2027-q3-results-earnings-call-presentation?source=feed_symbol_GTLB",
+          "time": "2026-12-02T07:30"
+        }
+      ],
+      "name": "GitLab",
+      "grade": "B",
+      "beginner": "中等",
+      "direction": "Long",
+      "score": 70,
+      "levels": {
+        "pmh": 62.66,
+        "pml": 59.25,
+        "pdh": 47.83,
+        "pdl": 45.6,
+        "pdc": 47.57,
+        "other": [
+          {
+            "label": "20 日高",
+            "price": 53.58
+          },
+          {
+            "label": "50 日線",
+            "price": 50.2
+          },
+          {
+            "label": "20 日線",
+            "price": 46.73
+          }
+        ]
+      },
+      "why": "Q3 業績造好，盤前升約 27%（IBKR 即時 60.60）；盤前成交約 31 萬股，RVOL 42。Float 1.45 億。",
+      "catalyst": "GitLab Q3 FY2027 業績（Seeking Alpha：「GitLab Q3: Solid Results (Upgrade)」）；公司預計 Q4 收入 3.12–3.14 億美元；Baird 發表正面預測。",
+      "technical": "日線橫行：收市 47.57 高過 20 日線 46.73、低過 50 日線 50.20。今日跳空遠高過 20 日高 53.58；盤前 59.25–62.66 整固。",
+      "setup": "Flat Top：盤前高 62.66，09:35 後升穿先入；未到就睇 EMA 9 回調或者 Bull Flag",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:10）：QQQ −0.66%、SPY 0.0%、IWM −0.06%、SMH −2.3%、VIX 19.27。半導體網絡股業績後急跌（MRVL −6%、CRDO −10%，ALAB 跟跌），軟件股分化（GTLB 大升、MDB／OKTA 跌）。08:15 ADP 就業、10:30 原油庫存，都係低影響。 軟件股今日分化，GTLB 係少數業績後大升。",
+        "fundamentals": "業績好過市場預期，分析員上調評級。",
+        "technical": "跳空太大，上面冇日線阻力；下面 59.25（盤前低）係第一支持。注意 ATR 2.25 係跳空前計，今日實際波幅可能大好多。",
+        "tape": "盤前成交約 39 萬股（IBKR），買 60.35 × 41／賣 60.55 × 150。",
+        "intuition": "信心中等。消息好、成交大，但已經升 27%，開市可能先有獲利回吐。"
+      },
+      "trade": {
+        "side": "Long",
+        "trigger": "09:35 後升穿盤前高 62.66，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+        "entry": 62.7,
+        "stop": 61.6,
+        "target1": 64.9,
+        "target2": 66,
+        "rr": 2
+      },
+      "plan": {
+        "long": "升穿 62.66 用 Buy Stop 62.70 入，Stop 61.60（0.5 ATR），T1 64.90、T2 66.00；+1R（63.80）將 Stop 移返入場價。11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+        "short": "唔做沽空：業績好。",
+        "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。開市跌穿 59.25（盤前低）就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 18 次、贏 2 次、約 −11.5R。"
+      },
+      "risks": [
+        "已經跳空 27%，開市可能有獲利回吐",
+        "ATR 2.25 係跳空前計，Stop 1.10 對今日波幅可能太窄",
+        "差價 0.63%（高過 0.1%）：用限價單",
+        "大市偏弱",
+        "IBKR 即時差價 0.33%"
+      ],
+      "lists": [
+        "IBKR 升幅掃描",
+        "StockAnalysis 盤前升幅榜"
+      ],
+      "ibkr": {
+        "at": "2026-12-02T13:11:45.559Z",
+        "atET": "08:11",
+        "status": "REALTIME",
+        "last": 60.6,
+        "ts": "2026-12-02T13:04:10.000Z",
+        "halted": false,
+        "bid": 60.35,
+        "ask": 60.55,
+        "bidSize": 41,
+        "askSize": 150,
+        "volume": 391066.148921,
+        "chgPct": 27.39,
+        "spread": 0.2,
+        "spreadPct": 0.331,
+        "gapNow": 27.39
+      },
+      "spreadFrom": "IBKR"
     },
     {
-     "title": "Why Unusual Machines (NYSEAMERICAN:UMAC) Rose on the FT Wilshire 5000 as Drone Stocks Rebounded",
-     "source": "kalkine.com（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcDV5a0FMTjgya0o4dWdxVmtCd3hBR1NId2pyd2JvWXhyM19RWDBlRWhkU3RZdVpoMDVlaUxPdjIwU3NsVTBWVFFXUTVqNEZ1aUhkdUNUY2J2S0dza05HZF9TTml6ZXRNMmpFWUhsbXhTQmRzLWlhSXZLWWhfYkNPRXN0NDl4cUYzeGI1eGR4QXhXVHBveDAxT2lieXlXQnRmeGpSMVBuNFl3cHpVcEFpcXpmVmJiUzlDUmstT3RNNXJyX3hfSkEwYQ?oc=5",
-     "time": "2026-12-01T11:40"
+      "sym": "UMAC",
+      "price": 11.635,
+      "prevClose": 10.98,
+      "gapPct": 5.19,
+      "pmVolume": 118157,
+      "pmVolPct": 3.59,
+      "avgVolume": 3295267,
+      "rvol": 3.84,
+      "spread": 0.1,
+      "spreadPct": 0.86,
+      "atr": 1.07,
+      "atrPct": 9.74,
+      "mktCapB": 0.61,
+      "floatM": 47.85,
+      "rsQqq": 5.7,
+      "rsSpy": 5.1,
+      "ema9": 11.57,
+      "ema9Pct": -0.18,
+      "ema9Step": "5m",
+      "ema9Daily": 10.09,
+      "dailyTrend": "mixed",
+      "news": [
+        {
+          "title": "Unusual Machines to Present at RedChip's Mission Critical Conference",
+          "source": "fiscal.ai（Alpaca）",
+          "url": "https://www.newswire.com/news/redchip-s-mission-critical-conference-to-showcase-innovation-across-22912851",
+          "time": "2026-12-01T22:31"
+        },
+        {
+          "title": "At $9.45 to $10.21 a share, the CEO of Unusual Machines (UMAC) bought stock in multiple trades.",
+          "source": "Stock Titan（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMlVEUVUzc0FiMHZoQmgtTDM0Ti0tT1lhWDY3TjBpVkpzT2N5eUhNWm5QeTVHejYxbktTQ00wdkF4OWFUVmhfUDlwWEhtMkJvSDgyZHNfVl9lOFZiRGkwU2FvUHBaamt4eVVzWE5SSF9pdmpvZHR1U2NNTVY3UHpjcGxHaTBCcWZmbkszVlNuM0ZEeW0tVFpUeFZnWG1TTllVZG0wbjItWi1oYkU3clNGS1R4LTY?oc=5",
+          "time": "2026-12-01T21:10"
+        },
+        {
+          "title": "Why Unusual Machines (NYSEAMERICAN:UMAC) Rose on the FT Wilshire 5000 as Drone Stocks Rebounded",
+          "source": "kalkine.com（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcDV5a0FMTjgya0o4dWdxVmtCd3hBR1NId2pyd2JvWXhyM19RWDBlRWhkU3RZdVpoMDVlaUxPdjIwU3NsVTBWVFFXUTVqNEZ1aUhkdUNUY2J2S0dza05HZF9TTml6ZXRNMmpFWUhsbXhTQmRzLWlhSXZLWWhfYkNPRXN0NDl4cUYzeGI1eGR4QXhXVHBveDAxT2lieXlXQnRmeGpSMVBuNFl3cHpVcEFpcXpmVmJiUzlDUmstT3RNNXJyX3hfSkEwYQ?oc=5",
+          "time": "2026-12-01T11:40"
+        },
+        {
+          "title": "UMAC Stock Rises Overnight: Unusual Machines CEO Buys 100,000 Shares Ahead Of Investor Day",
+          "source": "Finviz",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/umac-stock-rises-overnight-unusual-055430035.html",
+          "time": ""
+        }
+      ],
+      "name": "Unusual Machines",
+      "grade": "C",
+      "beginner": "高風險",
+      "direction": "Long",
+      "score": 55,
+      "levels": {
+        "pmh": 11.75,
+        "pml": 11.25,
+        "pdh": 11.07,
+        "pdl": 10.12,
+        "pdc": 10.98,
+        "other": [
+          {
+            "label": "20 日線",
+            "price": 10.96
+          },
+          {
+            "label": "20 日高",
+            "price": 15.13
+          },
+          {
+            "label": "50 日線",
+            "price": 16.26
+          }
+        ]
+      },
+      "why": "CEO 喺 9.45–10.21 美元買入約 10 萬股，加上投資者日前夕，盤前升約 6%（IBKR 即時 11.635）；RVOL 3.8，盤前成交約 12 萬股（啱啱過 10 萬）。Float 4,785 萬、Short Float 21.5%。",
+      "catalyst": "CEO 公開市場買入約 10 萬股（Stock Titan、Yahoo Finance）；公司將出席 RedChip 會議同舉行投資者日。",
+      "technical": "日線橫行：收市 10.98 同 20 日線 10.96 差唔多，50 日線 16.26 遠高過現價。盤前 11.25–11.75 窄幅。",
+      "setup": "Flat Top：盤前高 11.75，09:35 後升穿先入；細價股要等差價收窄",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:10）：QQQ −0.66%、SPY 0.0%、IWM −0.06%、SMH −2.3%、VIX 19.27。半導體網絡股業績後急跌（MRVL −6%、CRDO −10%，ALAB 跟跌），軟件股分化（GTLB 大升、MDB／OKTA 跌）。08:15 ADP 就業、10:30 原油庫存，都係低影響。 UMAC 係無人機細價股，同大市關係細。",
+        "fundamentals": "內部人買入係正面訊號，但唔係業績或者訂單消息。",
+        "technical": "升穿 11.75 上面要到 15.13（20 日高）先有明顯阻力；下面 11.25（盤前低）同 10.96（20 日線）係支持。",
+        "tape": "盤前成交約 12 萬股（IBKR），買 11.52 × 1／賣 11.62 × 1，盤口好薄。",
+        "intuition": "信心偏低：消息力度一般、盤口薄、Short Float 高，只係 C 級。"
+      },
+      "trade": {
+        "side": "Long",
+        "trigger": "09:35 後升穿盤前高 11.75，差價收窄到 0.3% 以下，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 之上，入場前 QQQ 喺 VWAP 上面",
+        "entry": 11.8,
+        "stop": 11.27,
+        "target1": 12.86,
+        "target2": 13.39,
+        "rr": 2
+      },
+      "plan": {
+        "long": "升穿 11.75 用 Buy Stop 11.80 入，Stop 11.27（0.5 ATR），T1 12.86、T2 13.39；+1R（12.33）將 Stop 移返入場價。11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+        "short": "唔做沽空。",
+        "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。差價仍然 > 0.5% 就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 18 次、贏 2 次、約 −11.5R。"
+      },
+      "risks": [
+        "盤口好薄（IBKR 買賣各得 1 手），差價約 0.5–0.9%",
+        "盤前成交只係約 12 萬股",
+        "ATR 9.7%、Short Float 21.5%：波動大",
+        "消息唔係業績或者訂單",
+        "盤前價喺 5 分鐘 EMA 9 下面少少（−0.2%）"
+      ],
+      "lists": [
+        "IBKR 升幅掃描"
+      ],
+      "ibkr": {
+        "at": "2026-12-02T13:11:45.559Z",
+        "atET": "08:11",
+        "status": "REALTIME",
+        "last": 11.635,
+        "ts": "2026-12-02T13:04:38.000Z",
+        "halted": false,
+        "bid": 11.52,
+        "ask": 11.62,
+        "bidSize": 1,
+        "askSize": 1,
+        "volume": 124222.999122,
+        "chgPct": 5.97,
+        "spread": 0.1,
+        "spreadPct": 0.864,
+        "gapNow": 5.97
+      },
+      "spreadFrom": "IBKR"
     },
     {
-     "title": "UMAC Stock Rises Overnight: Unusual Machines CEO Buys 100,000 Shares Ahead Of Investor Day",
-     "source": "Finviz",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/umac-stock-rises-overnight-unusual-055430035.html",
-     "time": ""
+      "sym": "CRDO",
+      "price": 104.8,
+      "prevClose": 117.02,
+      "gapPct": -9.59,
+      "pmVolume": 495509,
+      "pmVolPct": 5.66,
+      "avgVolume": 8761133,
+      "rvol": 3.08,
+      "spread": 0.23,
+      "spreadPct": 0.22,
+      "atr": 14.28,
+      "atrPct": 12.2,
+      "mktCapB": 19.7,
+      "floatM": 169.38,
+      "rsQqq": -9.08,
+      "rsSpy": -9.68,
+      "ema9": 105.43,
+      "ema9Pct": 0.35,
+      "ema9Step": "5m",
+      "ema9Daily": 117.14,
+      "dailyTrend": "down",
+      "news": [
+        {
+          "title": "Credo signals Q3 revenue $645M-$655M as it targets >85% FY27 growth and $1B OmniConnect run rate in FY28",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/CRDO/news?source=feed_symbol_CRDO",
+          "time": "2026-12-02T02:02"
+        },
+        {
+          "title": "Credo Technology Group Holding Ltd (CRDO) Q2 2027 Earnings Call Transcript",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/article/4973784-credo-technology-group-holding-ltd-crdo-q2-2027-earnings-call-transcript?source=feed_symbol_CRDO",
+          "time": "2026-12-02T02:01"
+        },
+        {
+          "title": "Credo Technology Group Holding Ltd Reports Fiscal Q2 2027 Financial Results and Provides Q3 Revenue Guidance",
+          "source": "fiscal.ai（Alpaca）",
+          "url": "https://www.marketscreener.com/news/crdo-credo-technology-group-holding-ltd-expects-q3-revenue-range-645-0m-655-0m-ce7851dfd08bff20",
+          "time": "2026-12-01T23:02"
+        },
+        {
+          "title": "Earnings Snapshot: Credo posts Q2 beat on 101.5% Y/Y revenue surge, issues upbeat Q3 outlook",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/CRDO/news?source=feed_symbol_CRDO",
+          "time": "2026-12-01T22:01"
+        }
+      ],
+      "name": "Credo Technology",
+      "grade": "B",
+      "beginner": "高風險",
+      "direction": "Short",
+      "score": 66,
+      "levels": {
+        "pmh": 106.14,
+        "pml": 102.85,
+        "pdh": 127.5,
+        "pdl": 115.77,
+        "pdc": 117.02,
+        "other": [
+          {
+            "label": "20 日線",
+            "price": 123.48
+          },
+          {
+            "label": "20 日低",
+            "price": 93.28
+          },
+          {
+            "label": "50 日線",
+            "price": 161.3
+          }
+        ]
+      },
+      "why": "Q2 業績大幅增長，但下季指引令市場失望，盤前跌約 10%（IBKR 即時 104.80）；盤前成交約 50 萬股，RVOL 3.1。日線跌勢，差價 0.28%。",
+      "catalyst": "Credo 公布 Q2 FY2027 業績，收入按年升 101.5%，但 Q3 收入指引 6.45–6.55 億美元；Seeking Alpha 報道「weak outlook overshadows strong Q2 results」。",
+      "technical": "日線跌勢：收市 117.02 低過 20 日線 123.48，20 日線又低過 50 日線 161.30。今日跳空跌穿昨日低 115.77；盤前 102.85–106.14。",
+      "setup": "開市推動（沽空）：09:35 後跌穿盤前低 102.85 先沽；反彈到 VWAP 失敗都可以考慮",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:10）：QQQ −0.66%、SPY 0.0%、IWM −0.06%、SMH −2.3%、VIX 19.27。半導體網絡股業績後急跌（MRVL −6%、CRDO −10%，ALAB 跟跌），軟件股分化（GTLB 大升、MDB／OKTA 跌）。08:15 ADP 就業、10:30 原油庫存，都係低影響。 半導體網絡股一齊跌，CRDO 跌幅最大之一，同大市方向一致。",
+        "fundamentals": "業績好但指引令人失望（市場預期更高）。",
+        "technical": "跌穿 102.85 下面到 20 日低 93.28 先有支持；上面 106.14（盤前高）同 115.77（昨日低）係阻力。",
+        "tape": "盤前成交約 56 萬股（IBKR），買 104.56 × 25／賣 104.79 × 28。",
+        "intuition": "信心中等：同大市同板塊方向一致，但 ATR 12% 波幅大。"
+      },
+      "trade": {
+        "side": "Short",
+        "trigger": "09:35 後跌穿盤前低 102.85，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 下面，入場前 QQQ 喺 VWAP 下面",
+        "entry": 102.75,
+        "stop": 109.9,
+        "target1": 88.45,
+        "target2": 81.3,
+        "rr": 2
+      },
+      "plan": {
+        "long": "唔做多。",
+        "short": "跌穿 102.85 用 Sell Stop 102.75 沽，Stop 109.90（0.5 ATR），T1 88.45、T2 81.30；去到 93.28（20 日低）附近留意反彈，−1R（95.60）將 Stop 移返入場價。11:30 前未觸發就放棄。呢個係跌穿計劃：價格要先跌穿入場價先入場。",
+        "noTrade": "09:30–09:35 唔入場；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 上面就唔沽；11:30 前未觸發就放棄。開市企返 106.14（盤前高）上面就唔沽。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 18 次、贏 2 次、約 −11.5R。"
+      },
+      "risks": [
+        "ATR 12%：每股風險約 7.15，股數要細",
+        "93.28（20 日低）喺 T1 前面，可能有支持",
+        "差價 0.28%（高過 0.1%）：用限價單",
+        "盤前價喺 5 分鐘 EMA 9 上面 0.35%，要等跌返 EMA 9 下面先有跌穿",
+        "IBKR 即時差價 0.22%"
+      ],
+      "lists": [
+        "IBKR 跌幅掃描",
+        "StockAnalysis 盤前跌幅榜"
+      ],
+      "ibkr": {
+        "at": "2026-12-02T13:11:45.559Z",
+        "atET": "08:11",
+        "status": "REALTIME",
+        "last": 104.8,
+        "ts": "2026-12-02T13:09:05.000Z",
+        "halted": false,
+        "bid": 104.56,
+        "ask": 104.79,
+        "bidSize": 25,
+        "askSize": 28,
+        "volume": 558792.177543,
+        "chgPct": -10.44,
+        "spread": 0.23,
+        "spreadPct": 0.22,
+        "gapNow": -10.44
+      },
+      "spreadFrom": "IBKR"
+    },
+    {
+      "sym": "ALAB",
+      "price": 203.9,
+      "prevClose": 226.33,
+      "gapPct": -9.64,
+      "pmVolume": 210337,
+      "pmVolPct": 3.57,
+      "avgVolume": 5884137,
+      "rvol": 2.36,
+      "spread": 0.65,
+      "spreadPct": 0.32,
+      "atr": 24.1,
+      "atrPct": 10.65,
+      "mktCapB": 35.66,
+      "floatM": 143.81,
+      "rsQqq": -9.13,
+      "rsSpy": -9.73,
+      "ema9": 203.68,
+      "ema9Pct": 0.41,
+      "ema9Step": "5m",
+      "ema9Daily": 211.56,
+      "dailyTrend": "mixed",
+      "news": [
+        {
+          "title": "Astera Labs (NASDAQ:ALAB) Shares Up 3.2% - Should You Buy?",
+          "source": "MarketBeat（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV2tORm96YVVESFFVUURHTFM1ODJxYktuM2dGU214UWlXMXQzX3FXNkE4Zlp0T0ZmSzVlbDFUdGYzRDc3MzN6TmNITzRoVGNfSmpSdGJWR2RYZzZlQmlnb1MzaFBiUnAxVzhKSTZVaEpkSngwMF82cGFEZEM3d1pmMUg1TFpTaHlXbHhjR1o3cjd1azBpTlE2SGFNMjlBY2M5UWVCR1B0LUZqOWJrS3hwTw?oc=5",
+          "time": "2026-12-01T22:23"
+        },
+        {
+          "title": "S&P 500 Inclusion Chatter and a 154% Revenue Jump Lift Astera Labs (NASDAQ:ALAB) 4% Pre-Market",
+          "source": "kalkine.ca（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVWs4T3hpUmpiNGhoamMwbGVyeWVyUEpobUlWeUdOLUZnYm9jUVRLZTZTdTVLa0wwblhQZXQ3aVdnSE9wSnNHN1hadS1kR2FvNTUwUlZwdndZUzZJWWJBRnI2OHlyRHh4NWtsVDdfbW9NNVN5SnhqVkZ0WFBEeFpRcHd4U3FjX2hUQ2lEeDFuSEpZb3pKNmlCc25PQ0duZXdyNWNieTRCdUNha0pBWHN5bXcwZy1ZSURHWjEwdkpwck8?oc=5",
+          "time": "2026-12-01T14:59"
+        },
+        {
+          "title": "Astera Labs (NASDAQ:ALAB) Rises 4% Pre-Market on S&P 500 Inclusion Speculation and a 154% Revenue Surge",
+          "source": "kalkine.com（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUV9jbWV4TmdOYWFrcF9WSUhVazdBT0diMTR4S2FUZko5aUtDeldNcDlZeUdfSGx3MDBfd2s5YTFEUnNKQTJkOE9OaVExdmpIeFVYRld5WnplWHJiSFJXazJfUk1xVWhLNUVkeDNWQTVyVXRrU2cybGk0Nll6UWxHSXdySXRuakExNkpiaVhERWJWMDhSdUg5LUt3VWhELXZYRE4xLXNxOGp3OVduSDFuektzOFRkNmk4M2VMVUs0WjliTXNQT2Foa2w5ak5GZw?oc=5",
+          "time": "2026-12-01T14:53"
+        },
+        {
+          "title": "Astera Labs (ALAB) Stock: Price, IPO & Growth Outlook Guide",
+          "source": "VT Markets（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdmkwQXE4WFFselItcVI5djN6aUlzb1VjM09MSlJNWGo4UGgzNWVUd1NFY0Z1VnljMnZTQVhsUEdUMWU4Y2lmbGRCNVQtNGN6Y3Z0YWNmYnJ3eUU0Vkkwd2FGak1YTlhEdlhtcUt3NXhJWUU1R2tXZjRyOTRkVG1lU2tRaXlwaExpYkh6OXEyN1FNZGJUWVNiay1PRQ?oc=5",
+          "time": "2026-11-30T19:44"
+        }
+      ],
+      "name": "Astera Labs",
+      "grade": "C",
+      "beginner": "高風險",
+      "direction": "Short",
+      "score": 55,
+      "levels": {
+        "pmh": 205.99,
+        "pml": 198.31,
+        "pdh": 232.45,
+        "pdl": 218.25,
+        "pdc": 226.33,
+        "other": [
+          {
+            "label": "20 日線",
+            "price": 210.97
+          },
+          {
+            "label": "20 日低",
+            "price": 167.14
+          },
+          {
+            "label": "50 日線",
+            "price": 276.01
+          }
+        ]
+      },
+      "why": "跟 CRDO、MRVL 呢類 AI 網絡晶片股一齊跌，盤前跌約 10%（IBKR 即時 203.90）；RVOL 2.36，盤前成交約 21 萬股。報告搵唔到 ALAB 自己今日嘅消息。",
+      "catalyst": "冇自己嘅消息：板塊跟跌（CRDO 指引令人失望、MRVL 業績後跌）。",
+      "technical": "日線橫行：收市 226.33 高過 20 日線 210.97、低過 50 日線 276.01。今日跳空跌穿 20 日線；盤前 198.31–205.99。",
+      "setup": "開市推動（沽空）：09:35 後跌穿盤前低 198.31 先沽",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:10）：QQQ −0.66%、SPY 0.0%、IWM −0.06%、SMH −2.3%、VIX 19.27。半導體網絡股業績後急跌（MRVL −6%、CRDO −10%，ALAB 跟跌），軟件股分化（GTLB 大升、MDB／OKTA 跌）。08:15 ADP 就業、10:30 原油庫存，都係低影響。 同板塊方向一致。",
+        "fundamentals": "冇自己嘅消息，係板塊情緒帶動；呢類「跟跌」比有自己消息嘅股易反彈。",
+        "technical": "跌穿 198.31 下面到 20 日低 167.14 先有明顯支持；上面 205.99（盤前高）同 210.97（20 日線）係阻力。",
+        "tape": "盤前成交約 23 萬股（IBKR），買 203.60 × 300／賣 204.25 × 20，差價約 0.3%。",
+        "intuition": "信心偏低：冇自己消息、RVOL 啱啱過 2，只係 C 級。"
+      },
+      "trade": {
+        "side": "Short",
+        "trigger": "09:35 後跌穿盤前低 198.31，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 下面，入場前 QQQ 喺 VWAP 下面",
+        "entry": 198.2,
+        "stop": 210.3,
+        "target1": 174,
+        "target2": 161.9,
+        "rr": 2
+      },
+      "plan": {
+        "long": "唔做多。",
+        "short": "跌穿 198.31 用 Sell Stop 198.20 沽，Stop 210.30（0.5 ATR），T1 174.00、T2 161.90；−1R（186.10）將 Stop 移返入場價。11:30 前未觸發就放棄。呢個係跌穿計劃：價格要先跌穿入場價先入場。",
+        "noTrade": "09:30–09:35 唔入場；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 上面就唔沽；11:30 前未觸發就放棄。開市企返 205.99（盤前高）上面就唔沽。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 18 次、贏 2 次、約 −11.5R。"
+      },
+      "risks": [
+        "冇自己嘅消息，板塊一反彈就會急升",
+        "RVOL 2.36，啱啱過標準",
+        "ATR 10.7%：每股風險約 12.10，股數要細",
+        "差價 0.68%（Alpaca）／約 0.3%（IBKR）：用限價單",
+        "盤前價喺 5 分鐘 EMA 9 上面 0.4%，要等跌返 EMA 9 下面先有跌穿"
+      ],
+      "lists": [
+        "IBKR 跌幅掃描"
+      ],
+      "ibkr": {
+        "at": "2026-12-02T13:11:45.559Z",
+        "atET": "08:11",
+        "status": "REALTIME",
+        "last": 203.9,
+        "ts": "2026-12-02T13:07:54.000Z",
+        "halted": false,
+        "bid": 203.6,
+        "ask": 204.25,
+        "bidSize": 300,
+        "askSize": 20,
+        "volume": 230493.446925,
+        "chgPct": -9.91,
+        "spread": 0.65,
+        "spreadPct": 0.319,
+        "gapNow": -9.91
+      },
+      "spreadFrom": "IBKR"
     }
-   ],
-   "name": "Unusual Machines",
-   "grade": "C",
-   "beginner": "高風險",
-   "direction": "Long",
-   "score": 55,
-   "levels": {
-    "pmh": 11.75,
-    "pml": 11.25,
-    "pdh": 11.07,
-    "pdl": 10.12,
-    "pdc": 10.98,
-    "other": [
-     {
-      "label": "20 日線",
-      "price": 10.96
-     },
-     {
-      "label": "20 日高",
-      "price": 15.13
-     },
-     {
-      "label": "50 日線",
-      "price": 16.26
-     }
-    ]
-   },
-   "why": "CEO 喺 9.45–10.21 美元買入約 10 萬股，加上投資者日前夕，盤前升約 6%（IBKR 即時 11.635）；RVOL 3.8，盤前成交約 12 萬股（啱啱過 10 萬）。Float 4,785 萬、Short Float 21.5%。",
-   "catalyst": "CEO 公開市場買入約 10 萬股（Stock Titan、Yahoo Finance）；公司將出席 RedChip 會議同舉行投資者日。",
-   "technical": "日線橫行：收市 10.98 同 20 日線 10.96 差唔多，50 日線 16.26 遠高過現價。盤前 11.25–11.75 窄幅。",
-   "setup": "Flat Top：盤前高 11.75，09:35 後升穿先入；細價股要等差價收窄",
-   "pillars": {
-    "bigPicture": "IBKR 即時（08:10）：QQQ −0.66%、SPY 0.0%、IWM −0.06%、SMH −2.3%、VIX 19.27。半導體網絡股業績後急跌（MRVL −6%、CRDO −10%，ALAB 跟跌），軟件股分化（GTLB 大升、MDB／OKTA 跌）。08:15 ADP 就業、10:30 原油庫存，都係低影響。 UMAC 係無人機細價股，同大市關係細。",
-    "fundamentals": "內部人買入係正面訊號，但唔係業績或者訂單消息。",
-    "technical": "升穿 11.75 上面要到 15.13（20 日高）先有明顯阻力；下面 11.25（盤前低）同 10.96（20 日線）係支持。",
-    "tape": "盤前成交約 12 萬股（IBKR），買 11.52 × 1／賣 11.62 × 1，盤口好薄。",
-    "intuition": "信心偏低：消息力度一般、盤口薄、Short Float 高，只係 C 級。"
-   },
-   "trade": {
-    "side": "Long",
-    "trigger": "09:35 後升穿盤前高 11.75，差價收窄到 0.3% 以下，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 之上，入場前 QQQ 喺 VWAP 上面",
-    "entry": 11.8,
-    "stop": 11.27,
-    "target1": 12.86,
-    "target2": 13.39,
-    "rr": 2
-   },
-   "plan": {
-    "long": "升穿 11.75 用 Buy Stop 11.80 入，Stop 11.27（0.5 ATR），T1 12.86、T2 13.39；+1R（12.33）將 Stop 移返入場價。11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
-    "short": "唔做沽空。",
-    "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。差價仍然 > 0.5% 就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 18 次、贏 2 次、約 −11.5R。"
-   },
-   "risks": [
-    "盤口好薄（IBKR 買賣各得 1 手），差價約 0.5–0.9%",
-    "盤前成交只係約 12 萬股",
-    "ATR 9.7%、Short Float 21.5%：波動大",
-    "消息唔係業績或者訂單",
-    "盤前價喺 5 分鐘 EMA 9 下面少少（−0.2%）"
-   ],
-   "lists": [
-    "IBKR 升幅掃描"
-   ],
-   "ibkr": {
-    "at": "2026-12-02T13:11:45.559Z",
-    "atET": "08:11",
-    "status": "REALTIME",
-    "last": 11.635,
-    "ts": "2026-12-02T13:04:38.000Z",
-    "halted": false,
-    "bid": 11.52,
-    "ask": 11.62,
-    "bidSize": 1,
-    "askSize": 1,
-    "volume": 124222.999122,
-    "chgPct": 5.97,
-    "spread": 0.1,
-    "spreadPct": 0.864,
-    "gapNow": 5.97
-   },
-   "spreadFrom": "IBKR"
-  },
-  {
-   "sym": "CRDO",
-   "price": 104.8,
-   "prevClose": 117.02,
-   "gapPct": -9.59,
-   "pmVolume": 495509,
-   "pmVolPct": 5.66,
-   "avgVolume": 8761133,
-   "rvol": 3.08,
-   "spread": 0.23,
-   "spreadPct": 0.22,
-   "atr": 14.28,
-   "atrPct": 12.2,
-   "mktCapB": 19.7,
-   "floatM": 169.38,
-   "rsQqq": -9.08,
-   "rsSpy": -9.68,
-   "ema9": 105.43,
-   "ema9Pct": 0.35,
-   "ema9Step": "5m",
-   "ema9Daily": 117.14,
-   "dailyTrend": "down",
-   "news": [
+  ],
+  "watch": [
     {
-     "title": "Credo signals Q3 revenue $645M-$655M as it targets >85% FY27 growth and $1B OmniConnect run rate in FY28",
-     "source": "Seeking Alpha",
-     "url": "https://seekingalpha.com/symbol/CRDO/news?source=feed_symbol_CRDO",
-     "time": "2026-12-02T02:02"
+      "sym": "MDB",
+      "why": "Q3 業績後跌 12%（Alpaca 295.00），RVOL 20，但盤前成交約 9 萬股、差價 0.84%；開市成交夠、跌穿 292.58 先考慮沽空。"
     },
     {
-     "title": "Credo Technology Group Holding Ltd (CRDO) Q2 2027 Earnings Call Transcript",
-     "source": "Seeking Alpha",
-     "url": "https://seekingalpha.com/article/4973784-credo-technology-group-holding-ltd-crdo-q2-2027-earnings-call-transcript?source=feed_symbol_CRDO",
-     "time": "2026-12-02T02:01"
+      "sym": "OKTA",
+      "why": "指引疲弱跌 3.6%，但盤前已經由 186.60 反彈到 198.95；唔係理想沽空。"
     },
     {
-     "title": "Credo Technology Group Holding Ltd Reports Fiscal Q2 2027 Financial Results and Provides Q3 Revenue Guidance",
-     "source": "fiscal.ai（Alpaca）",
-     "url": "https://www.marketscreener.com/news/crdo-credo-technology-group-holding-ltd-expects-q3-revenue-range-645-0m-655-0m-ce7851dfd08bff20",
-     "time": "2026-12-01T23:02"
+      "sym": "NWL",
+      "why": "RBC 上調評級，升 6.8%、日線升勢，但盤前成交約 7 萬股、差價 0.8%。"
     },
     {
-     "title": "Earnings Snapshot: Credo posts Q2 beat on 101.5% Y/Y revenue surge, issues upbeat Q3 outlook",
-     "source": "Seeking Alpha",
-     "url": "https://seekingalpha.com/symbol/CRDO/news?source=feed_symbol_CRDO",
-     "time": "2026-12-01T22:01"
+      "sym": "MRVL",
+      "why": "業績後跌 5.9%、評級下調，RVOL 1.99 啱啱未夠 2。"
     }
-   ],
-   "name": "Credo Technology",
-   "grade": "B",
-   "beginner": "高風險",
-   "direction": "Short",
-   "score": 66,
-   "levels": {
-    "pmh": 106.14,
-    "pml": 102.85,
-    "pdh": 127.5,
-    "pdl": 115.77,
-    "pdc": 117.02,
-    "other": [
-     {
-      "label": "20 日線",
-      "price": 123.48
-     },
-     {
-      "label": "20 日低",
-      "price": 93.28
-     },
-     {
-      "label": "50 日線",
-      "price": 161.3
-     }
-    ]
-   },
-   "why": "Q2 業績大幅增長，但下季指引令市場失望，盤前跌約 10%（IBKR 即時 104.80）；盤前成交約 50 萬股，RVOL 3.1。日線跌勢，差價 0.28%。",
-   "catalyst": "Credo 公布 Q2 FY2027 業績，收入按年升 101.5%，但 Q3 收入指引 6.45–6.55 億美元；Seeking Alpha 報道「weak outlook overshadows strong Q2 results」。",
-   "technical": "日線跌勢：收市 117.02 低過 20 日線 123.48，20 日線又低過 50 日線 161.30。今日跳空跌穿昨日低 115.77；盤前 102.85–106.14。",
-   "setup": "開市推動（沽空）：09:35 後跌穿盤前低 102.85 先沽；反彈到 VWAP 失敗都可以考慮",
-   "pillars": {
-    "bigPicture": "IBKR 即時（08:10）：QQQ −0.66%、SPY 0.0%、IWM −0.06%、SMH −2.3%、VIX 19.27。半導體網絡股業績後急跌（MRVL −6%、CRDO −10%，ALAB 跟跌），軟件股分化（GTLB 大升、MDB／OKTA 跌）。08:15 ADP 就業、10:30 原油庫存，都係低影響。 半導體網絡股一齊跌，CRDO 跌幅最大之一，同大市方向一致。",
-    "fundamentals": "業績好但指引令人失望（市場預期更高）。",
-    "technical": "跌穿 102.85 下面到 20 日低 93.28 先有支持；上面 106.14（盤前高）同 115.77（昨日低）係阻力。",
-    "tape": "盤前成交約 56 萬股（IBKR），買 104.56 × 25／賣 104.79 × 28。",
-    "intuition": "信心中等：同大市同板塊方向一致，但 ATR 12% 波幅大。"
-   },
-   "trade": {
-    "side": "Short",
-    "trigger": "09:35 後跌穿盤前低 102.85，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 下面，入場前 QQQ 喺 VWAP 下面",
-    "entry": 102.75,
-    "stop": 109.9,
-    "target1": 88.45,
-    "target2": 81.3,
-    "rr": 2
-   },
-   "plan": {
-    "long": "唔做多。",
-    "short": "跌穿 102.85 用 Sell Stop 102.75 沽，Stop 109.90（0.5 ATR），T1 88.45、T2 81.30；去到 93.28（20 日低）附近留意反彈，−1R（95.60）將 Stop 移返入場價。11:30 前未觸發就放棄。呢個係跌穿計劃：價格要先跌穿入場價先入場。",
-    "noTrade": "09:30–09:35 唔入場；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 上面就唔沽；11:30 前未觸發就放棄。開市企返 106.14（盤前高）上面就唔沽。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 18 次、贏 2 次、約 −11.5R。"
-   },
-   "risks": [
-    "ATR 12%：每股風險約 7.15，股數要細",
-    "93.28（20 日低）喺 T1 前面，可能有支持",
-    "差價 0.28%（高過 0.1%）：用限價單",
-    "盤前價喺 5 分鐘 EMA 9 上面 0.35%，要等跌返 EMA 9 下面先有跌穿",
-    "IBKR 即時差價 0.22%"
-   ],
-   "lists": [
-    "IBKR 跌幅掃描",
-    "StockAnalysis 盤前跌幅榜"
-   ],
-   "ibkr": {
-    "at": "2026-12-02T13:11:45.559Z",
-    "atET": "08:11",
-    "status": "REALTIME",
-    "last": 104.8,
-    "ts": "2026-12-02T13:09:05.000Z",
-    "halted": false,
-    "bid": 104.56,
-    "ask": 104.79,
-    "bidSize": 25,
-    "askSize": 28,
-    "volume": 558792.177543,
-    "chgPct": -10.44,
-    "spread": 0.23,
-    "spreadPct": 0.22,
-    "gapNow": -10.44
-   },
-   "spreadFrom": "IBKR"
-  },
-  {
-   "sym": "ALAB",
-   "price": 203.9,
-   "prevClose": 226.33,
-   "gapPct": -9.64,
-   "pmVolume": 210337,
-   "pmVolPct": 3.57,
-   "avgVolume": 5884137,
-   "rvol": 2.36,
-   "spread": 0.65,
-   "spreadPct": 0.32,
-   "atr": 24.1,
-   "atrPct": 10.65,
-   "mktCapB": 35.66,
-   "floatM": 143.81,
-   "rsQqq": -9.13,
-   "rsSpy": -9.73,
-   "ema9": 203.68,
-   "ema9Pct": 0.41,
-   "ema9Step": "5m",
-   "ema9Daily": 211.56,
-   "dailyTrend": "mixed",
-   "news": [
+  ],
+  "avoid": [
     {
-     "title": "Astera Labs (NASDAQ:ALAB) Shares Up 3.2% - Should You Buy?",
-     "source": "MarketBeat（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV2tORm96YVVESFFVUURHTFM1ODJxYktuM2dGU214UWlXMXQzX3FXNkE4Zlp0T0ZmSzVlbDFUdGYzRDc3MzN6TmNITzRoVGNfSmpSdGJWR2RYZzZlQmlnb1MzaFBiUnAxVzhKSTZVaEpkSngwMF82cGFEZEM3d1pmMUg1TFpTaHlXbHhjR1o3cjd1azBpTlE2SGFNMjlBY2M5UWVCR1B0LUZqOWJrS3hwTw?oc=5",
-     "time": "2026-12-01T22:23"
-    },
-    {
-     "title": "S&P 500 Inclusion Chatter and a 154% Revenue Jump Lift Astera Labs (NASDAQ:ALAB) 4% Pre-Market",
-     "source": "kalkine.ca（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVWs4T3hpUmpiNGhoamMwbGVyeWVyUEpobUlWeUdOLUZnYm9jUVRLZTZTdTVLa0wwblhQZXQ3aVdnSE9wSnNHN1hadS1kR2FvNTUwUlZwdndZUzZJWWJBRnI2OHlyRHh4NWtsVDdfbW9NNVN5SnhqVkZ0WFBEeFpRcHd4U3FjX2hUQ2lEeDFuSEpZb3pKNmlCc25PQ0duZXdyNWNieTRCdUNha0pBWHN5bXcwZy1ZSURHWjEwdkpwck8?oc=5",
-     "time": "2026-12-01T14:59"
-    },
-    {
-     "title": "Astera Labs (NASDAQ:ALAB) Rises 4% Pre-Market on S&P 500 Inclusion Speculation and a 154% Revenue Surge",
-     "source": "kalkine.com（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUV9jbWV4TmdOYWFrcF9WSUhVazdBT0diMTR4S2FUZko5aUtDeldNcDlZeUdfSGx3MDBfd2s5YTFEUnNKQTJkOE9OaVExdmpIeFVYRld5WnplWHJiSFJXazJfUk1xVWhLNUVkeDNWQTVyVXRrU2cybGk0Nll6UWxHSXdySXRuakExNkpiaVhERWJWMDhSdUg5LUt3VWhELXZYRE4xLXNxOGp3OVduSDFuektzOFRkNmk4M2VMVUs0WjliTXNQT2Foa2w5ak5GZw?oc=5",
-     "time": "2026-12-01T14:53"
-    },
-    {
-     "title": "Astera Labs (ALAB) Stock: Price, IPO & Growth Outlook Guide",
-     "source": "VT Markets（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdmkwQXE4WFFselItcVI5djN6aUlzb1VjM09MSlJNWGo4UGgzNWVUd1NFY0Z1VnljMnZTQVhsUEdUMWU4Y2lmbGRCNVQtNGN6Y3Z0YWNmYnJ3eUU0Vkkwd2FGak1YTlhEdlhtcUt3NXhJWUU1R2tXZjRyOTRkVG1lU2tRaXlwaExpYkh6OXEyN1FNZGJUWVNiay1PRQ?oc=5",
-     "time": "2026-11-30T19:44"
+      "sym": "TWG",
+      "why": "細價股升 286%，冇 Float 數據、日線跌勢，屬炒作。"
     }
-   ],
-   "name": "Astera Labs",
-   "grade": "C",
-   "beginner": "高風險",
-   "direction": "Short",
-   "score": 55,
-   "levels": {
-    "pmh": 205.99,
-    "pml": 198.31,
-    "pdh": 232.45,
-    "pdl": 218.25,
-    "pdc": 226.33,
-    "other": [
-     {
-      "label": "20 日線",
-      "price": 210.97
-     },
-     {
-      "label": "20 日低",
-      "price": 167.14
-     },
-     {
-      "label": "50 日線",
-      "price": 276.01
-     }
-    ]
-   },
-   "why": "跟 CRDO、MRVL 呢類 AI 網絡晶片股一齊跌，盤前跌約 10%（IBKR 即時 203.90）；RVOL 2.36，盤前成交約 21 萬股。報告搵唔到 ALAB 自己今日嘅消息。",
-   "catalyst": "冇自己嘅消息：板塊跟跌（CRDO 指引令人失望、MRVL 業績後跌）。",
-   "technical": "日線橫行：收市 226.33 高過 20 日線 210.97、低過 50 日線 276.01。今日跳空跌穿 20 日線；盤前 198.31–205.99。",
-   "setup": "開市推動（沽空）：09:35 後跌穿盤前低 198.31 先沽",
-   "pillars": {
-    "bigPicture": "IBKR 即時（08:10）：QQQ −0.66%、SPY 0.0%、IWM −0.06%、SMH −2.3%、VIX 19.27。半導體網絡股業績後急跌（MRVL −6%、CRDO −10%，ALAB 跟跌），軟件股分化（GTLB 大升、MDB／OKTA 跌）。08:15 ADP 就業、10:30 原油庫存，都係低影響。 同板塊方向一致。",
-    "fundamentals": "冇自己嘅消息，係板塊情緒帶動；呢類「跟跌」比有自己消息嘅股易反彈。",
-    "technical": "跌穿 198.31 下面到 20 日低 167.14 先有明顯支持；上面 205.99（盤前高）同 210.97（20 日線）係阻力。",
-    "tape": "盤前成交約 23 萬股（IBKR），買 203.60 × 300／賣 204.25 × 20，差價約 0.3%。",
-    "intuition": "信心偏低：冇自己消息、RVOL 啱啱過 2，只係 C 級。"
-   },
-   "trade": {
-    "side": "Short",
-    "trigger": "09:35 後跌穿盤前低 198.31，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 下面，入場前 QQQ 喺 VWAP 下面",
-    "entry": 198.2,
-    "stop": 210.3,
-    "target1": 174,
-    "target2": 161.9,
-    "rr": 2
-   },
-   "plan": {
-    "long": "唔做多。",
-    "short": "跌穿 198.31 用 Sell Stop 198.20 沽，Stop 210.30（0.5 ATR），T1 174.00、T2 161.90；−1R（186.10）將 Stop 移返入場價。11:30 前未觸發就放棄。呢個係跌穿計劃：價格要先跌穿入場價先入場。",
-    "noTrade": "09:30–09:35 唔入場；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 上面就唔沽；11:30 前未觸發就放棄。開市企返 205.99（盤前高）上面就唔沽。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 18 次、贏 2 次、約 −11.5R。"
-   },
-   "risks": [
-    "冇自己嘅消息，板塊一反彈就會急升",
-    "RVOL 2.36，啱啱過標準",
-    "ATR 10.7%：每股風險約 12.10，股數要細",
-    "差價 0.68%（Alpaca）／約 0.3%（IBKR）：用限價單",
-    "盤前價喺 5 分鐘 EMA 9 上面 0.4%，要等跌返 EMA 9 下面先有跌穿"
-   ],
-   "lists": [
-    "IBKR 跌幅掃描"
-   ],
-   "ibkr": {
-    "at": "2026-12-02T13:11:45.559Z",
-    "atET": "08:11",
-    "status": "REALTIME",
-    "last": 203.9,
-    "ts": "2026-12-02T13:07:54.000Z",
-    "halted": false,
-    "bid": 203.6,
-    "ask": 204.25,
-    "bidSize": 300,
-    "askSize": 20,
-    "volume": 230493.446925,
-    "chgPct": -9.91,
-    "spread": 0.65,
-    "spreadPct": 0.319,
-    "gapNow": -9.91
-   },
-   "spreadFrom": "IBKR"
+  ],
+  "news": [
+    {
+      "title": "Rocket Companies (RKT) Stock Looks Fully Valued Even With Excess Returns",
+      "source": "Yahoo Finance（Google News）",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc0twMEJ2NlJQdFgzeXhrVHVINVFEZDRsVEZRUnZJZmg4a3pPZERhTGlXRWVpNWE0VW1wRFBEVXhTZWJsZW9VVXdZTVNYczNfSHBQeW5raUhKN0VQdTJlcjMtWl9RaGp6UUE3Y2FJZW5NU251d1ZpbURuUHlMUl8zQms2cFZncVNYX2ZQaU80NjQ3aUhEU1lyVEZYbjNJdw?oc=5",
+      "time": "2026-12-02T04:27"
+    },
+    {
+      "title": "Robert W. Baird Issues Positive Forecast for GitLab (NASDAQ:GTLB) Stock Price",
+      "source": "MarketBeat（Google News）",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeUFLTzdVOGJiRU5LU0hQWHF0OWk4Si1mVWdUWWVfQlRVVUF1NkFJV3lBN0V5WGo4ZEEyTVJOOTZZUUhxeGMxczd2RjlLZU0zSm9mVkpQQ0FHYjdHNFFhdjdycTJJUG1kSFFnaVF3emxHa3JWbFRhemYxZUNZUHR4UVpjUFdVemxSTzJ4RllHZzRnZHVkM0l5a3ZEWHVhNDNOejJNQjh1cWN2Q3ozTHBtWHNaZ0drbk04a1RQNlNCTjFYcndQS01zUFh2UlVHYkZBTFE?oc=5",
+      "time": "2026-12-02T13:08"
+    },
+    {
+      "title": "Credo signals Q3 revenue $645M-$655M as it targets >85% FY27 growth and $1B OmniConnect run rate in FY28",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/symbol/CRDO/news?source=feed_symbol_CRDO",
+      "time": "2026-12-02T02:02"
+    }
+  ],
+  "lesson": "指數納入（例如 RKT）嘅買盤通常集中喺生效日收市；當日 Day Trade 要靠開市成交確認，唔好假設會一直升。",
+  "disclaimer": "Day Trade 風險極高，可能損失全部本金。報告由 AI 整理；落單前請自行核對價位，並按自己嘅風險上限計股數。",
+  "preopen": {
+    "at": "2026-12-02T13:58:31.927Z",
+    "atET": "08:58",
+    "source": "IBKR",
+    "market": [
+      {
+        "sym": "QQQ",
+        "last": 667.85,
+        "chgPct": -0.32,
+        "status": "REALTIME"
+      },
+      {
+        "sym": "SPY",
+        "last": 740.73,
+        "chgPct": 0.23,
+        "status": "REALTIME"
+      },
+      {
+        "sym": "IWM",
+        "last": 275.91,
+        "chgPct": 0.14,
+        "status": "REALTIME"
+      }
+    ],
+    "items": [
+      {
+        "sym": "RKT",
+        "side": "Long",
+        "entry": 16.2,
+        "stop": 15.9,
+        "target1": 16.8,
+        "last": 16.1,
+        "bid": 16.06,
+        "ask": 16.13,
+        "spreadPct": 0.435,
+        "gapNow": 6.83,
+        "gapReport": 5.77,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 0.16,
+        "status": "waiting",
+        "reason": "未到入場價 16.2（差 0.16 ATR）：按計劃等觸發；買賣差價 0.435% 偏闊",
+        "note": ""
+      },
+      {
+        "sym": "GTLB",
+        "side": "Long",
+        "entry": 62.7,
+        "stop": 61.6,
+        "target1": 64.9,
+        "last": 59.47,
+        "bid": 59.39,
+        "ask": 59.55,
+        "spreadPct": 0.269,
+        "gapNow": 25.02,
+        "gapReport": 26.97,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 1.44,
+        "status": "broken",
+        "reason": "盤前已經跌穿 Stop 61.6：今日計劃作廢；買賣差價 0.269% 偏闊",
+        "note": "程式標「作廢」係因為現價 59.47 低過 Stop 61.60，但呢個係突破計劃，未升穿 62.66 根本未入場，Stop 未生效。計劃仍然有效：要先升返穿 62.66 先入；不過離入場價差約 1.4 ATR，今日觸發機會細。跌穿 59.25（盤前低）就按 noTrade 唔做。"
+      },
+      {
+        "sym": "UMAC",
+        "side": "Long",
+        "entry": 11.8,
+        "stop": 11.27,
+        "target1": 12.86,
+        "last": 11.75,
+        "bid": 11.72,
+        "ask": 11.76,
+        "spreadPct": 0.341,
+        "gapNow": 7.01,
+        "gapReport": 5.19,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 0.05,
+        "status": "waiting",
+        "reason": "未到入場價 11.8（差 0.05 ATR）：按計劃等觸發；買賣差價 0.341% 偏闊",
+        "note": ""
+      },
+      {
+        "sym": "CRDO",
+        "side": "Short",
+        "entry": 102.75,
+        "stop": 109.9,
+        "target1": 88.45,
+        "last": 106.4,
+        "bid": 106.25,
+        "ask": 106.86,
+        "spreadPct": 0.572,
+        "gapNow": -9.08,
+        "gapReport": -9.59,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 0.26,
+        "status": "waiting",
+        "reason": "未到入場價 102.75（差 0.26 ATR）：按計劃等觸發；買賣差價 0.572% 偏闊",
+        "note": ""
+      },
+      {
+        "sym": "ALAB",
+        "side": "Short",
+        "entry": 198.2,
+        "stop": 210.3,
+        "target1": 174,
+        "last": 206.5,
+        "bid": 206.06,
+        "ask": 207.1,
+        "spreadPct": 0.503,
+        "gapNow": -8.76,
+        "gapReport": -9.64,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 0.34,
+        "status": "waiting",
+        "reason": "未到入場價 198.2（差 0.34 ATR）：按計劃等觸發；買賣差價 0.503% 偏闊",
+        "note": ""
+      }
+    ],
+    "summary": "4 隻仲等觸發：Long 專區最好係 RKT（16.10，差 0.16 ATR），UMAC（11.75）只差 0.05 ATR 但係 C 級；GTLB 盤前回落到 59.47，程式標作廢只係因為低過 Stop，突破計劃其實未入場，不過離 62.66 好遠（約 1.4 ATR），跌穿 59.25 就唔做。沽空 CRDO（106.40）同 ALAB（206.50）盤前反彈，分別差 0.26 同 0.34 ATR。QQQ 即時 −0.32%（IBKR REALTIME），A+ 過濾要開市先確認。",
+    "newMovers": []
   }
- ],
- "watch": [
-  {
-   "sym": "MDB",
-   "why": "Q3 業績後跌 12%（Alpaca 295.00），RVOL 20，但盤前成交約 9 萬股、差價 0.84%；開市成交夠、跌穿 292.58 先考慮沽空。"
-  },
-  {
-   "sym": "OKTA",
-   "why": "指引疲弱跌 3.6%，但盤前已經由 186.60 反彈到 198.95；唔係理想沽空。"
-  },
-  {
-   "sym": "NWL",
-   "why": "RBC 上調評級，升 6.8%、日線升勢，但盤前成交約 7 萬股、差價 0.8%。"
-  },
-  {
-   "sym": "MRVL",
-   "why": "業績後跌 5.9%、評級下調，RVOL 1.99 啱啱未夠 2。"
-  }
- ],
- "avoid": [
-  {
-   "sym": "TWG",
-   "why": "細價股升 286%，冇 Float 數據、日線跌勢，屬炒作。"
-  }
- ],
- "news": [
-  {
-   "title": "Rocket Companies (RKT) Stock Looks Fully Valued Even With Excess Returns",
-   "source": "Yahoo Finance（Google News）",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc0twMEJ2NlJQdFgzeXhrVHVINVFEZDRsVEZRUnZJZmg4a3pPZERhTGlXRWVpNWE0VW1wRFBEVXhTZWJsZW9VVXdZTVNYczNfSHBQeW5raUhKN0VQdTJlcjMtWl9RaGp6UUE3Y2FJZW5NU251d1ZpbURuUHlMUl8zQms2cFZncVNYX2ZQaU80NjQ3aUhEU1lyVEZYbjNJdw?oc=5",
-   "time": "2026-12-02T04:27"
-  },
-  {
-   "title": "Robert W. Baird Issues Positive Forecast for GitLab (NASDAQ:GTLB) Stock Price",
-   "source": "MarketBeat（Google News）",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeUFLTzdVOGJiRU5LU0hQWHF0OWk4Si1mVWdUWWVfQlRVVUF1NkFJV3lBN0V5WGo4ZEEyTVJOOTZZUUhxeGMxczd2RjlLZU0zSm9mVkpQQ0FHYjdHNFFhdjdycTJJUG1kSFFnaVF3emxHa3JWbFRhemYxZUNZUHR4UVpjUFdVemxSTzJ4RllHZzRnZHVkM0l5a3ZEWHVhNDNOejJNQjh1cWN2Q3ozTHBtWHNaZ0drbk04a1RQNlNCTjFYcndQS01zUFh2UlVHYkZBTFE?oc=5",
-   "time": "2026-12-02T13:08"
-  },
-  {
-   "title": "Credo signals Q3 revenue $645M-$655M as it targets >85% FY27 growth and $1B OmniConnect run rate in FY28",
-   "source": "Seeking Alpha",
-   "url": "https://seekingalpha.com/symbol/CRDO/news?source=feed_symbol_CRDO",
-   "time": "2026-12-02T02:02"
-  }
- ],
- "lesson": "指數納入（例如 RKT）嘅買盤通常集中喺生效日收市；當日 Day Trade 要靠開市成交確認，唔好假設會一直升。",
- "disclaimer": "Day Trade 風險極高，可能損失全部本金。報告由 AI 整理；落單前請自行核對價位，並按自己嘅風險上限計股數。"
 }
