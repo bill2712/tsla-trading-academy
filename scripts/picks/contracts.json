@@ -345,5 +345,40 @@
   "id": 483492393,
   "type": "STK",
   "name": "Marvell Technology"
+ },
+ "NTSK": {
+  "id": 815043077,
+  "type": "STK",
+  "name": "Netskope"
+ },
+ "NET": {
+  "id": 382633646,
+  "type": "STK",
+  "name": "Cloudflare"
+ },
+ "FTNT": {
+  "id": 70236214,
+  "type": "STK",
+  "name": "Fortinet"
+ },
+ "QBTS": {
+  "id": 578031277,
+  "type": "STK",
+  "name": "D-Wave Quantum"
+ },
+ "CRM": {
+  "id": 29624264,
+  "type": "STK",
+  "name": "Salesforce"
+ },
+ "IONQ": {
+  "id": 517593749,
+  "type": "STK",
+  "name": "IonQ"
+ },
+ "QNT": {
+  "id": 889331157,
+  "type": "STK",
+  "name": "Quantinuum"
  }
 }

@@ -1294,5 +1294,66 @@
     ],
     "summary": "4 隻仲等觸發：Long 專區最好係 RKT（16.10，差 0.16 ATR），UMAC（11.75）只差 0.05 ATR 但係 C 級；GTLB 盤前回落到 59.47，程式標作廢只係因為低過 Stop，突破計劃其實未入場，不過離 62.66 好遠（約 1.4 ATR），跌穿 59.25 就唔做。沽空 CRDO（106.40）同 ALAB（206.50）盤前反彈，分別差 0.26 同 0.34 ATR。QQQ 即時 −0.32%（IBKR REALTIME），A+ 過濾要開市先確認。",
     "newMovers": []
+  },
+  "review": {
+    "writtenAt": "2026-12-03T13:09:28.363Z",
+    "summary": "主計劃 2 隻觸發：UMAC 09:35 觸發（跳過入場價，成交約 12.03），14:50 到 Target 1（約 +1.09R）；ALAB 沽空 10:15 觸發，14:35 中 Stop（−1R）。RKT、GTLB 開市後向下，做多冇觸發；CRDO 開市後反彈，沽空冇觸發。合計約 +0.09R。後備 ORB（只作記錄）：CRDO 09:35 觸發、09:50 中 Stop（−1R），RKT、GTLB 冇觸發。由 10/29 起累計 19 次、贏 2 次、約 −12.5R。",
+    "items": [
+      {
+        "sym": "RKT",
+        "open": 16.03,
+        "high": 16.03,
+        "low": 15.55,
+        "close": 15.58,
+        "chgFromOpenPct": -2.84,
+        "hitPmh": false,
+        "verdict": "未觸發（入場價冇到）｜後備 5 分鐘 ORB：入 16.04／Stop 15.74／目標 16.65 → 冇觸發",
+        "note": ""
+      },
+      {
+        "sym": "GTLB",
+        "open": 58.51,
+        "high": 58.52,
+        "low": 49.29,
+        "close": 53.69,
+        "chgFromOpenPct": -8.24,
+        "hitPmh": false,
+        "verdict": "未觸發（入場價冇到）｜後備 5 分鐘 ORB：入 58.53／Stop 57.41／目標 60.78 → 冇觸發",
+        "note": ""
+      },
+      {
+        "sym": "UMAC",
+        "open": 12.05,
+        "high": 12.88,
+        "low": 11.72,
+        "close": 12.73,
+        "chgFromOpenPct": 5.64,
+        "hitPmh": true,
+        "verdict": "09:35 觸發 → 14:50 到 Target 1（+1.09R）；成交價 12.03（跳過入場價）",
+        "note": ""
+      },
+      {
+        "sym": "CRDO",
+        "open": 109.16,
+        "high": 115.13,
+        "low": 105.13,
+        "close": 113.01,
+        "chgFromOpenPct": 3.53,
+        "hitPmh": true,
+        "verdict": "未觸發（入場價冇到）｜後備 5 分鐘 ORB：入 108.14／Stop 112.93／目標 98.56 → 09:35 觸發，09:50 中 Stop（−1R）",
+        "note": ""
+      },
+      {
+        "sym": "ALAB",
+        "open": 205.18,
+        "high": 214.74,
+        "low": 194.02,
+        "close": 207.53,
+        "chgFromOpenPct": 1.15,
+        "hitPmh": true,
+        "verdict": "10:15 觸發 → 14:35 中 Stop（−1R）",
+        "note": ""
+      }
+    ]
   }
 }

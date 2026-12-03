@@ -1,6 +1,67 @@
 {
- "updated": "2026-12-02T13:58:40.885Z",
+ "updated": "2026-12-03T13:15:30.301Z",
  "days": [
+  {
+   "date": "2026-12-03",
+   "version": 3,
+   "status": "premarket",
+   "bias": "偏淡",
+   "headline": "大型科技公司呼籲轉用後量子加密：網絡安全、量子股急升，加密貨幣股急跌，大市偏淡（QQQ −0.9%、VIX 21.9）。Long 專區 5 隻，NTSK 係唯一日線升勢股；沽空 C",
+   "n": 7,
+   "top": [
+    {
+     "sym": "NTSK",
+     "gapPct": 14.83,
+     "rvol": 8.64,
+     "beginner": "中等",
+     "grade": "B"
+    },
+    {
+     "sym": "PANW",
+     "gapPct": 10.58,
+     "rvol": 7.29,
+     "beginner": "中等",
+     "grade": "B"
+    },
+    {
+     "sym": "NET",
+     "gapPct": 11.11,
+     "rvol": 14.15,
+     "beginner": "中等",
+     "grade": "B"
+    },
+    {
+     "sym": "FTNT",
+     "gapPct": 7.19,
+     "rvol": 12.6,
+     "beginner": "中等",
+     "grade": "C"
+    },
+    {
+     "sym": "QBTS",
+     "gapPct": 11.19,
+     "rvol": 11.91,
+     "beginner": "高風險",
+     "grade": "C"
+    },
+    {
+     "sym": "CRM",
+     "gapPct": -9.07,
+     "rvol": 18.04,
+     "beginner": "中等",
+     "grade": "B"
+    },
+    {
+     "sym": "MSTR",
+     "gapPct": -18.42,
+     "rvol": 14.86,
+     "beginner": "高風險",
+     "grade": "C"
+    }
+   ],
+   "reviewed": false,
+   "again": []
+  },
   {
    "date": "2026-12-02",
    "version": 3,
@@ -45,7 +106,7 @@
      "grade": "C"
     }
    ],
-   "reviewed": false,
+   "reviewed": true,
    "preopen": "08:58",
    "again": []
   },

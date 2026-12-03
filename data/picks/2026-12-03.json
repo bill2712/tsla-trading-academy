@@ -1,0 +1,1589 @@
+{
+  "version": 3,
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T13:15:16Z",
+  "status": "premarket",
+  "dataQuality": "full",
+  "scanTime": "08:10",
+  "rules": {
+    "gapAbs": 3,
+    "rvol": 2,
+    "pmVolume": 200000,
+    "pmVolumeEarly": 100000,
+    "floatM": 30,
+    "atrPct": 2,
+    "spreadPct": 0.1
+  },
+  "sources": [
+    {
+      "name": "Alpaca SIP（K 線、RVOL、ATR、EMA 9、日線趨勢）",
+      "ok": true,
+      "note": "數據截至美東約 07:50"
+    },
+    {
+      "name": "IBKR 掃描器（升跌幅、短線成交）",
+      "ok": true,
+      "note": "美東 08:10"
+    },
+    {
+      "name": "IBKR 即時報價（指數同 7 隻候選股）",
+      "ok": true,
+      "note": "REALTIME，美東 08:11"
+    },
+    {
+      "name": "IBKR 15 分鐘 K 線（Long 專區）",
+      "ok": false,
+      "note": "今日冇攞；RVOL 用 Alpaca 同時段計"
+    },
+    {
+      "name": "新聞：Alpaca/Benzinga、Seeking Alpha、Google News、MarketWatch、Investing.com、SEC EDGAR",
+      "ok": true
+    },
+    {
+      "name": "Finviz",
+      "ok": true
+    },
+    {
+      "name": "ForexFactory + Nasdaq 經濟日曆",
+      "ok": true,
+      "note": "Nasdaq 日期錯開一日，已用正確日期"
+    },
+    {
+      "name": "收集器補跑 SNOW、FIVE（新聞提到但唔喺池）",
+      "ok": true
+    },
+    {
+      "name": "Yahoo（後備）",
+      "ok": false,
+      "note": "HTTP 429；有 Alpaca，唔需要"
+    },
+    {
+      "name": "TradingCalc（Market Profile + R:R 核對）",
+      "ok": false,
+      "note": "今日冇做；R:R 人手計"
+    },
+    {
+      "name": "trader-news／trader-analyst／trader-pelosi",
+      "ok": false,
+      "note": "skill 未裝，今日冇跑"
+    },
+    {
+      "name": "CNBC／TradeThatSwing 網上搜尋",
+      "ok": false,
+      "note": "今日冇做"
+    },
+    {
+      "name": "IBKR 即時報價同盤前 K 線",
+      "ok": true,
+      "note": "7 隻 pick，美東 08:15"
+    }
+  ],
+  "headline": "大型科技公司呼籲轉用後量子加密：網絡安全、量子股急升，加密貨幣股急跌，大市偏淡（QQQ −0.9%、VIX 21.9）。Long 專區 5 隻，NTSK 係唯一日線升勢股；沽空 CRM、MSTR。",
+  "market": {
+    "bias": "偏淡",
+    "summary": "IBKR 即時（08:10）：QQQ −0.86%、SPY −0.95%、IWM −0.68%、SMH −0.97%、VIX 21.86（+18.9%）。大型科技公司聯合呼籲轉用後量子加密，網絡安全股同量子股盤前急升；比特幣急跌，加密貨幣股（MSTR、COIN、HOOD）大跌；Salesforce 業績後跌約 9%。10:00 ISM 服務業 PMI（中影響）。",
+    "base": {
+      "spy": -0.95,
+      "qqq": -0.86
+    },
+    "indices": [
+      {
+        "sym": "QQQ",
+        "last": 660.56,
+        "chgPct": -0.86,
+        "note": "IBKR 即時 08:11"
+      },
+      {
+        "sym": "SPY",
+        "last": 731.86,
+        "chgPct": -0.95,
+        "note": "IBKR 即時"
+      },
+      {
+        "sym": "IWM",
+        "last": 275.09,
+        "chgPct": -0.68,
+        "note": "IBKR 即時"
+      },
+      {
+        "sym": "SMH",
+        "last": 451,
+        "chgPct": -0.97,
+        "note": "IBKR 即時"
+      },
+      {
+        "sym": "VIX",
+        "last": 21.86,
+        "chgPct": 18.93,
+        "note": "IBKR"
+      }
+    ],
+    "events": [
+      {
+        "time": "08:30 ET",
+        "name": "首次申領失業救濟金",
+        "impact": "低",
+        "note": "預期 19.2 萬，前值 18.9 萬"
+      },
+      {
+        "time": "10:00 ET",
+        "name": "ISM 服務業 PMI",
+        "impact": "中",
+        "note": "預期 54.6，前值 54.5"
+      }
+    ],
+    "earnings": [
+      {
+        "sym": "CRM",
+        "when": "昨日盤後",
+        "note": "上調指引但股價跌約 9%"
+      },
+      {
+        "sym": "SNOW",
+        "when": "昨日盤後",
+        "note": "盤前升後回落"
+      },
+      {
+        "sym": "HRL",
+        "when": "今日盤前",
+        "note": "收入同盈利遜預期"
+      },
+      {
+        "sym": "KR",
+        "when": "今日盤前",
+        "note": "Nasdaq 日曆"
+      },
+      {
+        "sym": "DG",
+        "when": "今日盤前",
+        "note": "Nasdaq 日曆"
+      }
+    ]
+  },
+  "scan": [
+    {
+      "sym": "NTSK",
+      "price": 32.52,
+      "gapPct": 14.83,
+      "rvol": 8.64,
+      "pmVolume": 267931,
+      "avgVolume": 6969831,
+      "floatM": 250.12,
+      "atrPct": 7.52,
+      "spreadPct": 0.76,
+      "rsQqq": 16.23,
+      "ema9Pct": -0.01,
+      "trend": "up",
+      "catalyst": "後量子加密呼籲、目標價上調",
+      "verdict": "pick",
+      "note": "日線升勢；RVOL 8.6、差價 0.74%"
+    },
+    {
+      "sym": "PANW",
+      "price": 447.4,
+      "gapPct": 10.58,
+      "rvol": 7.29,
+      "pmVolume": 631799,
+      "avgVolume": 8398288,
+      "floatM": 813.19,
+      "atrPct": 5.67,
+      "spreadPct": 0.16,
+      "rsQqq": 11.98,
+      "ema9Pct": 0.58,
+      "trend": "mixed",
+      "catalyst": "後量子加密呼籲",
+      "verdict": "pick",
+      "note": "RVOL 7.3、盤前成交最大、差價 0.20%"
+    },
+    {
+      "sym": "NET",
+      "price": 366.63,
+      "gapPct": 11.11,
+      "rvol": 14.15,
+      "pmVolume": 363318,
+      "avgVolume": 4345316,
+      "floatM": 319.57,
+      "atrPct": 6.44,
+      "spreadPct": 0.19,
+      "rsQqq": 12.51,
+      "ema9Pct": -0.1,
+      "trend": "mixed",
+      "catalyst": "後量子加密聯合呼籲",
+      "verdict": "pick",
+      "note": "RVOL 14.2；消息主角之一"
+    },
+    {
+      "sym": "FTNT",
+      "price": 158.47,
+      "gapPct": 7.19,
+      "rvol": 12.6,
+      "pmVolume": 194242,
+      "avgVolume": 5207701,
+      "floatM": 608.34,
+      "atrPct": 4.46,
+      "spreadPct": 1.03,
+      "rsQqq": 8.59,
+      "ema9Pct": 0.3,
+      "trend": "mixed",
+      "catalyst": "後量子加密呼籲（跟風）",
+      "verdict": "pick",
+      "note": "C 級：IBKR 差價約 1%"
+    },
+    {
+      "sym": "QBTS",
+      "price": 10.43,
+      "gapPct": 11.19,
+      "rvol": 11.91,
+      "pmVolume": 3588955,
+      "avgVolume": 18663124,
+      "floatM": 366.65,
+      "atrPct": 9.28,
+      "spreadPct": 1.35,
+      "rsQqq": 12.59,
+      "ema9Pct": 0.63,
+      "trend": "mixed",
+      "catalyst": "量子題材",
+      "verdict": "pick",
+      "note": "C 級：純題材"
+    },
+    {
+      "sym": "CRM",
+      "price": 174.93,
+      "gapPct": -9.07,
+      "rvol": 18.04,
+      "pmVolume": 485710,
+      "avgVolume": 7724740,
+      "floatM": 797.05,
+      "atrPct": 4.25,
+      "spreadPct": 0.31,
+      "rsQqq": -7.67,
+      "ema9Pct": -0.17,
+      "trend": "down",
+      "catalyst": "Q3 業績後下跌、shelf registration",
+      "verdict": "pick",
+      "note": "日線跌勢；RVOL 18、差價 0.17%"
+    },
+    {
+      "sym": "MSTR",
+      "price": 68.5,
+      "gapPct": -18.42,
+      "rvol": 14.86,
+      "pmVolume": 12561366,
+      "avgVolume": 23034364,
+      "floatM": 401.61,
+      "atrPct": 9.48,
+      "spreadPct": 0.07,
+      "rsQqq": -17.02,
+      "ema9Pct": -1.08,
+      "trend": "down",
+      "catalyst": "比特幣急跌",
+      "verdict": "pick",
+      "note": "C 級：已跌 17%"
+    },
+    {
+      "sym": "CRWD",
+      "price": 259.65,
+      "gapPct": 8.53,
+      "rvol": 3.63,
+      "pmVolume": 710997,
+      "avgVolume": 12315325,
+      "floatM": 998.1,
+      "atrPct": 6.44,
+      "spreadPct": 0.34,
+      "rsQqq": 9.93,
+      "ema9Pct": 0.32,
+      "trend": "mixed",
+      "catalyst": "後量子加密呼籲",
+      "verdict": "watch",
+      "note": "RVOL 3.6 偏低；CEO 同董事賣股申報"
+    },
+    {
+      "sym": "SNOW",
+      "price": 312,
+      "gapPct": 4.44,
+      "rvol": 13.81,
+      "pmVolume": 246272,
+      "avgVolume": 5146049,
+      "floatM": 342.25,
+      "atrPct": 5.39,
+      "spreadPct": 0.13,
+      "rsQqq": 5.7,
+      "ema9Pct": -0.38,
+      "trend": "mixed",
+      "catalyst": "Q3 業績、上調產品收入指引",
+      "verdict": "watch",
+      "note": "盤前由 327 回落到 312，跳空收窄到 4.4%"
+    },
+    {
+      "sym": "IONQ",
+      "price": 31.26,
+      "gapPct": 8.58,
+      "rvol": 7.61,
+      "pmVolume": 7008159,
+      "avgVolume": 24519265,
+      "floatM": 425.94,
+      "atrPct": 9.14,
+      "spreadPct": 0.06,
+      "rsQqq": 9.98,
+      "ema9Pct": -0.34,
+      "trend": "mixed",
+      "catalyst": "量子題材、同 C-DAC 簽 MoU",
+      "verdict": "watch",
+      "note": "價喺 5 分鐘 EMA 9 下面"
+    },
+    {
+      "sym": "QNT",
+      "price": 49.65,
+      "gapPct": 12.87,
+      "rvol": 23.71,
+      "pmVolume": 549675,
+      "avgVolume": 2970066,
+      "floatM": 41.63,
+      "atrPct": 8.48,
+      "spreadPct": 0.6,
+      "rsQqq": 14.27,
+      "ema9Pct": 0.92,
+      "trend": "mixed",
+      "catalyst": "量子題材、容錯量子突破報道",
+      "verdict": "watch",
+      "note": "Float 4,163 萬、差價 0.60%"
+    },
+    {
+      "sym": "RGTI",
+      "price": 11.21,
+      "gapPct": 8.2,
+      "rvol": 12.53,
+      "pmVolume": 3928695,
+      "avgVolume": 19882587,
+      "floatM": 335.75,
+      "atrPct": 8.69,
+      "spreadPct": 0.27,
+      "rsQqq": 9.6,
+      "ema9Pct": -0.54,
+      "trend": "mixed",
+      "catalyst": "量子題材",
+      "verdict": "watch",
+      "note": "價喺 5 分鐘 EMA 9 下面、跟風"
+    },
+    {
+      "sym": "OKTA",
+      "price": 226.84,
+      "gapPct": 7.84,
+      "rvol": 4.87,
+      "pmVolume": 112083,
+      "avgVolume": 3908422,
+      "floatM": 166.27,
+      "atrPct": 7.44,
+      "spreadPct": 0.44,
+      "rsQqq": 9.24,
+      "ema9Pct": 0.07,
+      "trend": "mixed",
+      "catalyst": "業績後反彈 + 網絡安全題材",
+      "verdict": "watch",
+      "note": "盤前成交約 11 萬股、差價 0.44%"
+    },
+    {
+      "sym": "COIN",
+      "price": 91.99,
+      "gapPct": -14.9,
+      "rvol": 13.23,
+      "pmVolume": 2991985,
+      "avgVolume": 8725902,
+      "floatM": 216.68,
+      "atrPct": 6.76,
+      "spreadPct": 0.33,
+      "rsQqq": -13.5,
+      "ema9Pct": -0.42,
+      "trend": "down",
+      "catalyst": "比特幣急跌",
+      "verdict": "watch",
+      "note": "日線跌勢；沽空已有 2 隻"
+    },
+    {
+      "sym": "HOOD",
+      "price": 67.45,
+      "gapPct": -10.57,
+      "rvol": 7.12,
+      "pmVolume": 2634288,
+      "avgVolume": 19556026,
+      "floatM": 763.63,
+      "atrPct": 6.46,
+      "spreadPct": 0.07,
+      "rsQqq": -9.17,
+      "ema9Pct": -0.65,
+      "trend": "mixed",
+      "catalyst": "比特幣急跌",
+      "verdict": "watch",
+      "note": "差價 0.07%；沽空已有 2 隻"
+    },
+    {
+      "sym": "RMBS",
+      "price": 87.78,
+      "gapPct": 12.09,
+      "rvol": 28.86,
+      "pmVolume": 150821,
+      "avgVolume": 1375691,
+      "floatM": 106.09,
+      "atrPct": 7.7,
+      "spreadPct": 1.13,
+      "rsQqq": 13.49,
+      "ema9Pct": 0.27,
+      "trend": "mixed",
+      "catalyst": "目標價上調",
+      "verdict": "avoid",
+      "note": "差價 1.13%、盤前成交約 15 萬股"
+    },
+    {
+      "sym": "S",
+      "price": 27.8,
+      "gapPct": 8.47,
+      "rvol": 10.33,
+      "pmVolume": 340280,
+      "avgVolume": 10453418,
+      "floatM": 325.01,
+      "atrPct": 5.77,
+      "spreadPct": 1.63,
+      "rsQqq": 9.87,
+      "ema9Pct": 0.95,
+      "trend": "mixed",
+      "catalyst": "網絡安全題材",
+      "verdict": "avoid",
+      "note": "差價 1.63%；有業績前瞻文章，業績日期未核實"
+    },
+    {
+      "sym": "LSCC",
+      "price": 134,
+      "gapPct": 9.91,
+      "rvol": 43.44,
+      "pmVolume": 141299,
+      "avgVolume": 2667768,
+      "floatM": 141.04,
+      "atrPct": 7.77,
+      "spreadPct": 0.71,
+      "rsQqq": 11.31,
+      "ema9Pct": -0.52,
+      "trend": "mixed",
+      "catalyst": "不明（新聞寫「Without Company News」）",
+      "verdict": "avoid",
+      "note": "冇公司消息、差價 0.71%"
+    },
+    {
+      "sym": "AI",
+      "price": 8.8,
+      "gapPct": -19.78,
+      "rvol": 20.55,
+      "pmVolume": 211397,
+      "avgVolume": 4152617,
+      "floatM": 143.28,
+      "atrPct": 6.29,
+      "spreadPct": 1.03,
+      "rsQqq": -18.38,
+      "ema9Pct": -0.02,
+      "trend": "mixed",
+      "catalyst": "撤回 FY2027 收入指引",
+      "verdict": "avoid",
+      "note": "差價 1.03%、細價"
+    },
+    {
+      "sym": "LAES",
+      "price": 4.38,
+      "gapPct": 45.51,
+      "rvol": 10.29,
+      "pmVolume": 40156252,
+      "avgVolume": 18467271,
+      "floatM": 215.91,
+      "atrPct": 9.97,
+      "spreadPct": 0.23,
+      "rsQqq": 46.91,
+      "ema9Pct": 4.33,
+      "trend": "mixed",
+      "catalyst": "量子題材",
+      "verdict": "avoid",
+      "note": "股價 4.38（低過 5 美元），細價股炒作"
+    }
+  ],
+  "fewPicksReason": "7 隻合格都寫咗。其中 4 隻網絡安全股同一題材，實際上係同一個賭注；COIN、HOOD 合格但沽空最多 2 隻，所以放 watch。",
+  "longFocus": {
+    "summary": "日線升勢嘅做多股得 NTSK（RVOL 8.6，但差價 0.74%）。PANW、NET 流動性較好但日線橫行；FTNT、QBTS 只係 C 級。5 隻全部係同一個「後量子加密」題材，高度相關：同時觸發揀最強一隻就夠。今日大市偏淡、VIX 急升，A+ 過濾（QQQ 喺 VWAP 上面）未必齊；全部都係突破計劃，09:35 後升穿盤前高先入，11:30 前未觸發就放棄。",
+    "items": [
+      {
+        "sym": "NTSK",
+        "trend": "up",
+        "setups": "Flat Top（33.80）→ EMA 9 回調 → Bull Flag → 30 分鐘 ORB",
+        "note": "差價闊，用限價單"
+      },
+      {
+        "sym": "PANW",
+        "trend": "mixed",
+        "setups": "Flat Top（448.88）→ EMA 9 回調 → Bull Flag → 30 分鐘 ORB",
+        "note": "流動性最好"
+      },
+      {
+        "sym": "NET",
+        "trend": "mixed",
+        "setups": "Flat Top（372.34）→ EMA 9 回調 → Bull Flag → 30 分鐘 ORB",
+        "note": "消息主角"
+      },
+      {
+        "sym": "FTNT",
+        "trend": "mixed",
+        "setups": "Flat Top（159.30）→ 30 分鐘 ORB",
+        "note": "C 級，盤口闊"
+      },
+      {
+        "sym": "QBTS",
+        "trend": "mixed",
+        "setups": "Flat Top（10.55）→ 30 分鐘 ORB",
+        "note": "C 級，純題材"
+      }
+    ]
+  },
+  "carryover": {
+    "fromDate": "2026-12-02",
+    "summary": "昨日 5 隻冇 again。UMAC RVOL 2.48 但盤前成交薄，列 watch；其餘 RVOL 未夠 2，skip。",
+    "items": [
+      {
+        "sym": "RKT",
+        "prevSide": "Long",
+        "prevResult": "未觸發（入場價冇到）",
+        "yClose": 15.58,
+        "yChgPct": 3.38,
+        "yClosePos": 0.06,
+        "yVolRatio": 3.17,
+        "price": 15.27,
+        "gapPct": -1.99,
+        "rvol": 1.07,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 15.27（−2.0%）、RVOL 1.07，未夠 2；昨日冇觸發。",
+        "levels": "昨日低 15.55、昨日高 16.03"
+      },
+      {
+        "sym": "GTLB",
+        "prevSide": "Long",
+        "prevResult": "未觸發（入場價冇到）",
+        "yClose": 53.71,
+        "yChgPct": 12.91,
+        "yClosePos": 0.48,
+        "yVolRatio": 6.83,
+        "price": 52.92,
+        "gapPct": -1.47,
+        "rvol": 0.61,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 52.92（−1.5%）、RVOL 0.61；昨日冇觸發。",
+        "levels": "昨日收 53.71、昨日低 49.29、昨日高 58.52"
+      },
+      {
+        "sym": "UMAC",
+        "prevSide": "Long",
+        "prevResult": "09:35 觸發 → 14:50 到 Target 1（+1.09R）；成交價 12.03（跳過入場價）",
+        "yClose": 12.75,
+        "yChgPct": 16.12,
+        "yClosePos": 0.89,
+        "yVolRatio": 1.56,
+        "price": 12.22,
+        "gapPct": -4.16,
+        "rvol": 2.48,
+        "verdict": "watch",
+        "side": null,
+        "reason": "今日盤前 12.22（−4.2%）、RVOL 2.48，但盤前成交只係約 10 萬股、冇差價數據，未過正常選股。開市成交 ≥ 平時 2 倍兼企返昨日收 12.75 上面先考慮。",
+        "levels": "昨日收 12.75、昨日高 12.88、昨日低 11.72"
+      },
+      {
+        "sym": "CRDO",
+        "prevSide": "Short",
+        "prevResult": "未觸發（入場價冇到）",
+        "yClose": 113.02,
+        "yChgPct": -3.42,
+        "yClosePos": 0.79,
+        "yVolRatio": 2.19,
+        "price": 110.5,
+        "gapPct": -2.23,
+        "rvol": 1.4,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 110.50（−2.2%）、RVOL 1.4，未夠 2；昨日冇觸發。",
+        "levels": "昨日低 105.13、昨日收 113.02"
+      },
+      {
+        "sym": "ALAB",
+        "prevSide": "Short",
+        "prevResult": "10:15 觸發 → 14:35 中 Stop（−1R）",
+        "yClose": 207.54,
+        "yChgPct": -8.3,
+        "yClosePos": 0.65,
+        "yVolRatio": 1.66,
+        "price": 203.06,
+        "gapPct": -2.16,
+        "rvol": 1.45,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 203.06（−2.2%）、RVOL 1.45，未夠 2；昨日中 Stop。",
+        "levels": "昨日低 194.02、昨日收 207.54"
+      }
+    ]
+  },
+  "picks": [
+    {
+      "sym": "NTSK",
+      "price": 32.87,
+      "prevClose": 28.32,
+      "gapPct": 14.83,
+      "pmVolume": 267931,
+      "pmVolPct": 3.84,
+      "avgVolume": 6969831,
+      "rvol": 8.64,
+      "spread": 0.25,
+      "spreadPct": 0.76,
+      "atr": 2.13,
+      "atrPct": 7.52,
+      "mktCapB": 13.48,
+      "floatM": 250.12,
+      "rsQqq": 16.23,
+      "rsSpy": 16.11,
+      "ema9": 32.52,
+      "ema9Pct": -0.01,
+      "ema9Step": "5m",
+      "ema9Daily": 26.69,
+      "dailyTrend": "up",
+      "news": [
+        {
+          "title": "Netskope (NASDAQ:NTSK) Stock Gets Price Target Bump from Rosenblatt Securities",
+          "source": "MarketBeat（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQmI5NFU3eWdiTE5tWldPNVJMb1VPMDJmTHpwZG1mdGRid08zQ2ZCQmUyWDdvb1AtWHRVVkFFWVdHUXkwWUZ4cWtFZ2M1MzdVZ0FsVHBCdnp4RlhLeUduMGV0eUo2QTRCMVZhZUxUMlhPajF4X3JXVGx0RE1mbXNwZVNDa2RBYVl6d0FSdWpueHRvM212X3JWSGNrQ3NIQ2tRWjRhOFpucXF6RlNaSXRTaUh1dTBZSk50dWRPZEFKaDlReFF5QmhYaVpiZXl6dm9HQk5Xbw?oc=5",
+          "time": "2026-12-03T13:09"
+        },
+        {
+          "title": "Netskope (NTSK) Shares Jumped, What Is Behind The Latest Attention?",
+          "source": "Yahoo Finance（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVXNQUjhTLVRkUmUxaVNLTUwzR0xnSkE2cmYtR1VQd3VoYy1rbExJbjhNNHMxeXZ5dmlTMEx5aXlQcHFZMkZKQl85S0JaUnZpZTVpRVJ5aTkwUlZJQ3FCQlVGc2FlTjBYSUQydnpKRHQwWm1MdVg2MkZvQ2M0VWFoYkFQdjdQSTd5dVJsU0JKN1NIMjBkcDFPYU5PSkNieVZL?oc=5",
+          "time": "2026-12-03T12:13"
+        },
+        {
+          "title": "Cybersecurity, quantum stocks climb as tech firms urge encryption upgrades",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/NTSK/news?source=feed_symbol_NTSK",
+          "time": "2026-12-03T11:41"
+        },
+        {
+          "title": "Netskope: Take Profits Here After A Sharp Rally (Downgrade)",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/article/4974304-netskope-take-profits-here-after-a-sharp-rally-downgrade?source=feed_symbol_NTSK",
+          "time": "2026-12-03T11:30"
+        }
+      ],
+      "name": "Netskope",
+      "grade": "B",
+      "beginner": "中等",
+      "direction": "Long",
+      "score": 70,
+      "levels": {
+        "pmh": 33.8,
+        "pml": 32.02,
+        "pdh": 28.72,
+        "pdl": 26.72,
+        "pdc": 28.32,
+        "other": [
+          {
+            "label": "20 日高",
+            "price": 29.3
+          },
+          {
+            "label": "20 日線",
+            "price": 24.1
+          },
+          {
+            "label": "50 日線",
+            "price": 22.07
+          }
+        ]
+      },
+      "why": "大型科技公司聯合呼籲轉用後量子加密，網絡安全股集體急升；NTSK 盤前升約 16%（IBKR 即時 32.87），RVOL 8.6，盤前成交約 35 萬股（IBKR）。日線升勢，Rosenblatt 上調目標價。",
+      "catalyst": "大型科技公司聯合呼籲轉用後量子加密（MarketWatch「Cybersecurity stocks jump and bitcoin slumps after Big Tech warns of encryption dangers」）；Rosenblatt 上調 NTSK 目標價。同時 Seeking Alpha 有篇降級文章（「Take Profits Here After A Sharp Rally」）。",
+      "technical": "日線升勢：收市 28.32 高過 20 日線 24.10，20 日線高過 50 日線 22.07。今日跳空到 20 日高 29.30 之上；盤前高 33.80、低 32.02，而家貼住 5 分鐘 EMA 9。",
+      "setup": "Flat Top：盤前高 33.80，09:35 後升穿先入；未到就睇 5 分鐘 EMA 9 回調",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:10）：QQQ −0.86%、SPY −0.95%、IWM −0.68%、SMH −0.97%、VIX 21.86（+18.9%）。大型科技公司聯合呼籲轉用後量子加密，網絡安全股同量子股盤前急升；比特幣急跌，加密貨幣股（MSTR、COIN、HOOD）大跌；Salesforce 業績後跌約 9%。10:00 ISM 服務業 PMI（中影響）。 NTSK 屬今日最強題材（網絡安全），但大市偏淡。",
+        "fundamentals": "消息係行業性（加密標準轉換帶來需求預期），唔係公司業績；分析員有人升目標價、有人建議獲利。",
+        "technical": "升穿 33.80 上面冇日線阻力；下面 32.02（盤前低）同 29.30（20 日高）係支持。",
+        "tape": "盤前成交約 35 萬股（IBKR），買 32.75 × 200／賣 33.00 × 100，差價約 0.76%。",
+        "intuition": "信心中等：今日唯一日線升勢嘅做多股，但差價闊、已經升 16%。"
+      },
+      "trade": {
+        "side": "Long",
+        "trigger": "09:35 後升穿盤前高 33.80，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+        "entry": 33.85,
+        "stop": 32.8,
+        "target1": 35.95,
+        "target2": 37,
+        "rr": 2
+      },
+      "plan": {
+        "long": "升穿 33.80 用 Buy Stop 33.85 入，Stop 32.80（0.5 ATR），T1 35.95、T2 37.00；+1R（34.90）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+        "short": "唔做沽空：今日題材向好。",
+        "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。開市跌穿 32.02（盤前低）就唔做；差價仍然 > 0.5% 就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 19 次、贏 2 次、約 −12.5R。"
+      },
+      "risks": [
+        "差價 0.74%（Alpaca）／約 0.76%（IBKR）：用限價單",
+        "已經升約 16%，開市可能獲利回吐",
+        "大市偏淡（QQQ −0.9%、VIX +19%），A+ 過濾可能唔齊",
+        "同 PANW、NET、FTNT、NTSK 屬同一題材，高度相關，唔好同時做幾隻"
+      ],
+      "lists": [
+        "IBKR 升幅掃描",
+        "Long 專區草稿"
+      ],
+      "ibkr": {
+        "at": "2026-12-03T13:15:16.293Z",
+        "atET": "08:15",
+        "status": "REALTIME",
+        "last": 32.87,
+        "ts": "2026-12-03T13:11:30.000Z",
+        "halted": false,
+        "bid": 32.75,
+        "ask": 33,
+        "bidSize": 200,
+        "askSize": 100,
+        "volume": 345809.343627,
+        "chgPct": 16.07,
+        "spread": 0.25,
+        "spreadPct": 0.76,
+        "gapNow": 16.07
+      },
+      "spreadFrom": "IBKR"
+    },
+    {
+      "sym": "PANW",
+      "price": 448.02,
+      "prevClose": 404.58,
+      "gapPct": 10.58,
+      "pmVolume": 631799,
+      "pmVolPct": 7.52,
+      "avgVolume": 8398288,
+      "rvol": 7.29,
+      "spread": 0.72,
+      "spreadPct": 0.16,
+      "atr": 22.93,
+      "atrPct": 5.67,
+      "mktCapB": 368.22,
+      "floatM": 813.19,
+      "rsQqq": 11.98,
+      "rsSpy": 11.86,
+      "ema9": 444.82,
+      "ema9Pct": 0.58,
+      "ema9Step": "5m",
+      "ema9Daily": 375.23,
+      "dailyTrend": "mixed",
+      "news": [
+        {
+          "title": "Cybersecurity, quantum stocks climb as tech firms urge encryption upgrades",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/PANW/news?source=feed_symbol_PANW",
+          "time": "2026-12-03T11:41"
+        },
+        {
+          "title": "Palo Alto Networks(PANW.US) Director Sells US$38.23 Million in Common Stock",
+          "source": "Moomoo（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVWhMZFBlWmdWeWlVbGwzakhZNVM0WXpkUFBLXzloMzZlNm05SkMtREFaZ1czbW8wS1ZycE9mWTVDNmZIMW5oYmEtb2JsSXM0YmlLUEhzc3EwamZGM1VjaThEZWhxM0VoQk03bElIaWl4ZjVyQy1CcldnbjJSQmpnMFFHZDVPcTR3YzhFcHZwdUExMHQxaE4yNnBFcGN1Mm00OFJB?oc=5",
+          "time": "2026-12-03T00:59"
+        },
+        {
+          "title": "PANW 261204 265.00P (PANW261204P265000) Stock Options Chain | Quotes & News",
+          "source": "Moomoo（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pNGVrY1JRcExTaXNvbFdKbkN0SkpYMVVpQnpHeHhFYlhyblllSVRUVjYyY0w4YUFQUV95Z3JOdlZldzdlLWJDWHVSdVlwN2dFaVlBcWxxbWI2VlJBSmp5RA?oc=5",
+          "time": "2026-12-02T19:59"
+        },
+        {
+          "title": "Sell Palo Alto Networks: Take Profits And Avoid Even The Slightest Risk Concerns",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/article/4974025-sell-palo-alto-networks-take-profits-and-avoid-even-the-slightest-risk-concerns?source=feed_symbol_PANW",
+          "time": "2026-12-02T16:00"
+        }
+      ],
+      "name": "Palo Alto Networks",
+      "grade": "B",
+      "beginner": "中等",
+      "direction": "Long",
+      "score": 70,
+      "levels": {
+        "pmh": 448.88,
+        "pml": 412.04,
+        "pdh": 407.05,
+        "pdl": 386.45,
+        "pdc": 404.58,
+        "other": [
+          {
+            "label": "20 日高",
+            "price": 411.85
+          },
+          {
+            "label": "50 日線",
+            "price": 367.94
+          },
+          {
+            "label": "20 日線",
+            "price": 345.95
+          }
+        ]
+      },
+      "why": "網絡安全股因後量子加密呼籲急升，PANW 盤前升約 10.7%（IBKR 即時 448.02），RVOL 7.3，盤前成交約 72 萬股（IBKR），差價 0.20%。",
+      "catalyst": "大型科技公司聯合呼籲轉用後量子加密（MarketWatch「Cybersecurity stocks jump and bitcoin slumps after Big Tech warns of encryption dangers」）；另外有董事出售約 3,823 萬美元股票嘅申報。",
+      "technical": "日線橫行：收市 404.58 高過 20 日線 345.95 同 50 日線 367.94，但 20 日線仲低過 50 日線。今日跳空遠高過 20 日高 411.85；盤前 412.04–448.88，而家貼近盤前高。",
+      "setup": "Flat Top：盤前高 448.88，09:35 後升穿先入；未到就睇 EMA 9 回調或者 Bull Flag",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:10）：QQQ −0.86%、SPY −0.95%、IWM −0.68%、SMH −0.97%、VIX 21.86（+18.9%）。大型科技公司聯合呼籲轉用後量子加密，網絡安全股同量子股盤前急升；比特幣急跌，加密貨幣股（MSTR、COIN、HOOD）大跌；Salesforce 業績後跌約 9%。10:00 ISM 服務業 PMI（中影響）。 PANW 係網絡安全龍頭，今日題材核心。",
+        "fundamentals": "行業消息，唔係公司業績；董事賣股係負面細節。",
+        "technical": "升穿 448.88 上面冇日線阻力；下面 412.04（盤前低）同 411.85（20 日高）係支持，但距離好遠。",
+        "tape": "盤前成交約 72 萬股（IBKR），買 447.25 × 2／賣 447.97 × 140。",
+        "intuition": "信心中等：題材股之中流動性最好，但升幅已經大。"
+      },
+      "trade": {
+        "side": "Long",
+        "trigger": "09:35 後升穿盤前高 448.88，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+        "entry": 449,
+        "stop": 437.5,
+        "target1": 472,
+        "target2": 483.5,
+        "rr": 2
+      },
+      "plan": {
+        "long": "升穿 448.88 用 Buy Stop 449.00 入，Stop 437.50（0.5 ATR），T1 472.00、T2 483.50；+1R（460.50）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+        "short": "唔做沽空：今日題材向好。",
+        "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。開市跌穿 VWAP 兼守唔住 440 就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 19 次、贏 2 次、約 −12.5R。"
+      },
+      "risks": [
+        "已經升約 10.7%，開市可能回吐",
+        "大市偏淡，A+ 過濾可能唔齊",
+        "差價 0.20%（Alpaca）／0.16%（IBKR）：用限價單",
+        "董事出售股票申報",
+        "同 NET、FTNT、NTSK 屬同一題材，高度相關，唔好同時做幾隻"
+      ],
+      "lists": [
+        "IBKR 升幅掃描",
+        "StockAnalysis 盤前升幅榜"
+      ],
+      "ibkr": {
+        "at": "2026-12-03T13:15:16.293Z",
+        "atET": "08:15",
+        "status": "REALTIME",
+        "last": 448.02,
+        "ts": "2026-12-03T13:11:19.000Z",
+        "halted": false,
+        "bid": 447.25,
+        "ask": 447.97,
+        "bidSize": 2,
+        "askSize": 140,
+        "volume": 721618.621853,
+        "chgPct": 10.74,
+        "spread": 0.72,
+        "spreadPct": 0.161,
+        "gapNow": 10.74
+      },
+      "spreadFrom": "IBKR"
+    },
+    {
+      "sym": "NET",
+      "price": 370.5,
+      "prevClose": 329.98,
+      "gapPct": 11.11,
+      "pmVolume": 363318,
+      "pmVolPct": 8.36,
+      "avgVolume": 4345316,
+      "rvol": 14.15,
+      "spread": 0.7,
+      "spreadPct": 0.19,
+      "atr": 21.24,
+      "atrPct": 6.44,
+      "mktCapB": 131.67,
+      "floatM": 319.57,
+      "rsQqq": 12.51,
+      "rsSpy": 12.39,
+      "ema9": 367.01,
+      "ema9Pct": -0.1,
+      "ema9Step": "5m",
+      "ema9Daily": 310.86,
+      "dailyTrend": "mixed",
+      "news": [
+        {
+          "title": "Cybersecurity, quantum stocks climb as tech firms urge encryption upgrades",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/NET/news?source=feed_symbol_NET",
+          "time": "2026-12-03T11:41"
+        },
+        {
+          "title": "Cloudflare and Major Tech Companies Issue Joint Call for Post-Quantum Cryptography Migration",
+          "source": "fiscal.ai（Alpaca）",
+          "url": "https://www.morningstar.com/news/marketwatch/20261203129/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger",
+          "time": "2026-12-03T11:31"
+        },
+        {
+          "title": "Anthropic, Big Tech support U.S. post-quantum cryptography guidance",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/NET/news?source=feed_symbol_NET",
+          "time": "2026-12-03T04:55"
+        },
+        {
+          "title": "Cloudflare: My 2027 Cybersecurity Pick (Rating Upgrade)",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/article/4973975-cloudflare-my-2027-cybersecurity-pick-rating-upgrade?source=feed_symbol_NET",
+          "time": "2026-12-02T14:26"
+        }
+      ],
+      "name": "Cloudflare",
+      "grade": "B",
+      "beginner": "中等",
+      "direction": "Long",
+      "score": 68,
+      "levels": {
+        "pmh": 372.34,
+        "pml": 342.95,
+        "pdh": 332.48,
+        "pdl": 320.7,
+        "pdc": 329.98,
+        "other": [
+          {
+            "label": "20 日高",
+            "price": 338.07
+          },
+          {
+            "label": "50 日線",
+            "price": 315.46
+          },
+          {
+            "label": "20 日線",
+            "price": 296.47
+          }
+        ]
+      },
+      "why": "Cloudflare 係後量子加密聯合呼籲嘅公司之一，盤前升約 12.3%（IBKR 即時 370.50），RVOL 14.2，盤前成交約 40 萬股（IBKR）。",
+      "catalyst": "Cloudflare 同其他大型科技公司聯合呼籲轉用後量子加密（Benzinga「Cloudflare and Major Tech Companies Issue Joint Call…」）；Anthropic 等公司支持美國後量子加密指引。",
+      "technical": "日線橫行：收市 329.98 高過 20 日線 296.47 同 50 日線 315.46，但 20 日線低過 50 日線。今日跳空遠高過 20 日高 338.07；盤前 342.95–372.34。",
+      "setup": "Flat Top：盤前高 372.34，09:35 後升穿先入；未到就睇 EMA 9 回調",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:10）：QQQ −0.86%、SPY −0.95%、IWM −0.68%、SMH −0.97%、VIX 21.86（+18.9%）。大型科技公司聯合呼籲轉用後量子加密，網絡安全股同量子股盤前急升；比特幣急跌，加密貨幣股（MSTR、COIN、HOOD）大跌；Salesforce 業績後跌約 9%。10:00 ISM 服務業 PMI（中影響）。 NET 係今日消息嘅直接主角之一。",
+        "fundamentals": "消息直接關於公司（聯合呼籲），但唔係業績；屬題材推動。",
+        "technical": "升穿 372.34 上面冇日線阻力；下面 342.95（盤前低）同 338.07（20 日高）係支持。",
+        "tape": "盤前成交約 40 萬股（IBKR），買 369.30 × 40／賣 370.00 × 1，賣盤薄。",
+        "intuition": "信心中等：消息最直接，但已經升 12%，而家貼近盤前高。"
+      },
+      "trade": {
+        "side": "Long",
+        "trigger": "09:35 後升穿盤前高 372.34，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+        "entry": 372.45,
+        "stop": 361.85,
+        "target1": 393.65,
+        "target2": 404.25,
+        "rr": 2
+      },
+      "plan": {
+        "long": "升穿 372.34 用 Buy Stop 372.45 入，Stop 361.85（0.5 ATR），T1 393.65、T2 404.25；+1R（383.05）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+        "short": "唔做沽空：今日題材向好。",
+        "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。開市跌穿 VWAP 兼守唔住 360 就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 19 次、贏 2 次、約 −12.5R。"
+      },
+      "risks": [
+        "已經升約 12%，開市可能回吐",
+        "差價 0.40%（Alpaca）／0.19%（IBKR）：用限價單",
+        "大市偏淡",
+        "同 PANW、FTNT、NTSK 屬同一題材，高度相關，唔好同時做幾隻"
+      ],
+      "lists": [
+        "IBKR 升幅掃描"
+      ],
+      "ibkr": {
+        "at": "2026-12-03T13:15:16.293Z",
+        "atET": "08:15",
+        "status": "REALTIME",
+        "last": 370.5,
+        "ts": "2026-12-03T13:10:27.000Z",
+        "halted": false,
+        "bid": 369.3,
+        "ask": 370,
+        "bidSize": 40,
+        "askSize": 1,
+        "volume": 399150.96583,
+        "chgPct": 12.28,
+        "spread": 0.7,
+        "spreadPct": 0.189,
+        "gapNow": 12.28
+      },
+      "spreadFrom": "IBKR"
+    },
+    {
+      "sym": "FTNT",
+      "price": 159.09,
+      "prevClose": 147.84,
+      "gapPct": 7.19,
+      "pmVolume": 194242,
+      "pmVolPct": 3.73,
+      "avgVolume": 5207701,
+      "rvol": 12.6,
+      "spread": 1.64,
+      "spreadPct": 1.03,
+      "atr": 6.59,
+      "atrPct": 4.46,
+      "mktCapB": 117,
+      "floatM": 608.34,
+      "rsQqq": 8.59,
+      "rsSpy": 8.47,
+      "ema9": 158,
+      "ema9Pct": 0.3,
+      "ema9Step": "5m",
+      "ema9Daily": 139.14,
+      "dailyTrend": "mixed",
+      "news": [
+        {
+          "title": "Fortinet Shares Rise Following Cybersecurity Encryption Warning",
+          "source": "fiscal.ai（Alpaca）",
+          "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70296074-markt-usa-sorgen-um-cybersicherheit-und-nvidia-verunsicherung-duerften-belasten-015.htm",
+          "time": "2026-12-03T12:31"
+        },
+        {
+          "title": "Cybersecurity, quantum stocks climb as tech firms urge encryption upgrades",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/FTNT/news?source=feed_symbol_FTNT",
+          "time": "2026-12-03T11:41"
+        },
+        {
+          "title": "Fortinet, Inc. (FTNT) Stock Forecasts",
+          "source": "Yahoo! Finance Canada（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUFFTUTY2NmhhLUNDT28yRHp0YXNkRXEwYlNXelR4emtYSkxaV0F5NUlRY212UUswd0twMUcySTE3VDVLWm1PZTJVMndaRHRNSjdURDdrU1FoT0RhakJkVHhXaDZ5bG5vMF9pWXR4OEMzUDBqcHJ0NURSbkRPSmtQNEs5bHIxV0llOU5GSmlTenUybTg?oc=5",
+          "time": "2026-12-02T22:42"
+        },
+        {
+          "title": "Fortinet (NASDAQ:FTNT) Stock Price Up 1.6% - Still a Buy?",
+          "source": "MarketBeat（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVWVBbTl6VWNPbDVfcHFvS3Jtd29oS2Job1V4dldnTzE0U29oZUs3Y2pFc2diYkZNZEZJdWE3MHpPdzZaUVhNMkgzWkJTaGpHYk9rajhnckpXWFJwWlA0MEpUcGs5U1FFaFFvU3Q5R0QwQVpFbmJVeWVEcGdhWkw5MFF2eGFmUlc0UmJIOGhqZ2tiNll5Z08ySkdUcVlWbkgzLUxTZzFhclBkX0ZYOURN?oc=5",
+          "time": "2026-12-02T22:29"
+        }
+      ],
+      "name": "Fortinet",
+      "grade": "C",
+      "beginner": "中等",
+      "direction": "Long",
+      "score": 60,
+      "levels": {
+        "pmh": 158.98,
+        "pml": 149,
+        "pdh": 148.65,
+        "pdl": 141.96,
+        "pdc": 147.84,
+        "other": [
+          {
+            "label": "50 日線",
+            "price": 156.87
+          },
+          {
+            "label": "20 日高",
+            "price": 148.65
+          },
+          {
+            "label": "20 日線",
+            "price": 130.65
+          }
+        ]
+      },
+      "why": "Fortinet 跟網絡安全股升約 7.6%（IBKR 即時 159.09），RVOL 12.6，但盤前成交只係約 22 萬股，IBKR 即時差價約 1%。",
+      "catalyst": "行業消息：大型科技公司聯合呼籲轉用後量子加密（MarketWatch「Cybersecurity stocks jump and bitcoin slumps after Big Tech warns of encryption dangers」）；Benzinga「Fortinet Shares Rise Following Cybersecurity Encryption Warning」。",
+      "technical": "日線橫行：收市 147.84 高過 20 日線 130.65、低過 50 日線 156.87。今日跳空到 50 日線同 20 日高 148.65 之上；IBKR 即時 159.09 已經略高過 Alpaca 盤前高 158.98。",
+      "setup": "Flat Top：盤前高約 159.1，09:35 後升穿 159.30 先入",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:10）：QQQ −0.86%、SPY −0.95%、IWM −0.68%、SMH −0.97%、VIX 21.86（+18.9%）。大型科技公司聯合呼籲轉用後量子加密，網絡安全股同量子股盤前急升；比特幣急跌，加密貨幣股（MSTR、COIN、HOOD）大跌；Salesforce 業績後跌約 9%。10:00 ISM 服務業 PMI（中影響）。 FTNT 係跟風股。",
+        "fundamentals": "行業消息，公司冇自己新消息。",
+        "technical": "升穿 159.30 上面冇近期日線阻力；下面 156.87（50 日線）同 149.00（盤前低）係支持。",
+        "tape": "盤前成交約 22 萬股（IBKR），買 158.18 × 160／賣 159.82 × 9，差價約 1%。",
+        "intuition": "信心偏低：跟風股、盤口闊，只係 C 級。"
+      },
+      "trade": {
+        "side": "Long",
+        "trigger": "09:35 後升穿 159.30（盤前高之上），首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+        "entry": 159.3,
+        "stop": 156,
+        "target1": 165.9,
+        "target2": 169.2,
+        "rr": 2
+      },
+      "plan": {
+        "long": "升穿 159.30 用 Buy Stop 159.30 入，Stop 156.00（0.5 ATR），T1 165.90、T2 169.20；+1R（162.60）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+        "short": "唔做沽空：今日題材向好。",
+        "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。開市跌返 156.87（50 日線）下面就唔做；差價仍然 > 0.5% 就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 19 次、贏 2 次、約 −12.5R。"
+      },
+      "risks": [
+        "IBKR 即時差價約 1%：一定用限價單",
+        "跟風股，冇自己消息",
+        "50 日線 156.87 貼近 Stop",
+        "同 PANW、NET、NTSK 屬同一題材，高度相關，唔好同時做幾隻"
+      ],
+      "lists": [
+        "IBKR 升幅掃描"
+      ],
+      "ibkr": {
+        "at": "2026-12-03T13:15:16.293Z",
+        "atET": "08:15",
+        "status": "REALTIME",
+        "last": 159.09,
+        "ts": "2026-12-03T13:10:24.000Z",
+        "halted": false,
+        "bid": 158.18,
+        "ask": 159.82,
+        "bidSize": 160,
+        "askSize": 9,
+        "volume": 224540.696727,
+        "chgPct": 7.61,
+        "spread": 1.64,
+        "spreadPct": 1.031,
+        "gapNow": 7.61
+      },
+      "spreadFrom": "IBKR"
+    },
+    {
+      "sym": "QBTS",
+      "price": 10.37,
+      "prevClose": 9.38,
+      "gapPct": 11.19,
+      "pmVolume": 3588955,
+      "pmVolPct": 19.23,
+      "avgVolume": 18663124,
+      "rvol": 11.91,
+      "spread": 0.14,
+      "spreadPct": 1.35,
+      "atr": 0.87,
+      "atrPct": 9.28,
+      "mktCapB": 3.95,
+      "floatM": 366.65,
+      "rsQqq": 12.59,
+      "rsSpy": 12.47,
+      "ema9": 10.37,
+      "ema9Pct": 0.63,
+      "ema9Step": "5m",
+      "ema9Daily": 8.26,
+      "dailyTrend": "mixed",
+      "news": [
+        {
+          "title": "Cybersecurity, quantum stocks climb as tech firms urge encryption upgrades",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/QBTS/news?source=feed_symbol_QBTS",
+          "time": "2026-12-03T11:41"
+        },
+        {
+          "title": "QBTS gains as quantum stocks rebound and investors revisit D-Wave’s recent growth update",
+          "source": "Quiver Quantitative（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONzFpMGpDZlVmMzhFWWhfdElSVmFEeFlGLVV3NWxZa2xTTWM5ZzhxWkQ4UE82TDJlcE9QZjgzY3AwWjNKOGFDWXlEOFprMzhBUmxmN3JxVG5qbUVZWVFsS2wzNGVfVkVINk5BenRLVFo2Y0dqeFE4ZXc3T2FNM3dnMVJ4VFBNTUg2QjJTSm1SZDBSeGNFRWFYSmpTQWNHaVpsaV82QkFaaDU4UnE1cWpIMlIxWVdMbFcwRjVFU2o5aHZ0QzRqN2lIVw?oc=5",
+          "time": "2026-12-02T21:21"
+        },
+        {
+          "title": "D-Wave Quantum Inc. (QBTS) latest stock news and headlines",
+          "source": "Yahoo Finance Australia（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zUEJzeUFxTE5QbWxyaGNPZS1vZFprc2dMQ1NDdlJBMDcyalFUVk5zRHhiT3RQSTlyMmVDdmZ0UUtSUnVxM0Z3dW0wQXlPLWFHY21vVmVTX2s?oc=5",
+          "time": "2026-12-02T17:44"
+        },
+        {
+          "title": "Most shorted stocks on Wall Street",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/QBTS/news?source=feed_symbol_QBTS",
+          "time": "2026-12-02T15:00"
+        }
+      ],
+      "name": "D-Wave Quantum",
+      "grade": "C",
+      "beginner": "高風險",
+      "direction": "Long",
+      "score": 58,
+      "levels": {
+        "pmh": 10.55,
+        "pml": 9.46,
+        "pdh": 9.48,
+        "pdl": 8.47,
+        "pdc": 9.38,
+        "other": [
+          {
+            "label": "50 日線",
+            "price": 11.72
+          },
+          {
+            "label": "20 日高",
+            "price": 11.79
+          },
+          {
+            "label": "20 日線",
+            "price": 8.77
+          }
+        ]
+      },
+      "why": "量子股跟後量子加密題材升，QBTS 盤前升約 10.6%（IBKR 即時 10.37），RVOL 11.9，盤前成交約 425 萬股（IBKR）。",
+      "catalyst": "行業消息：Benzinga「Cybersecurity, quantum stocks climb as tech firms urge encryption upgrades」；公司冇自己新消息。",
+      "technical": "日線橫行：收市 9.38 高過 20 日線 8.77、低過 50 日線 11.72。盤前 9.46–10.55；上面 11.72（50 日線）同 11.79（20 日高）係阻力。",
+      "setup": "Flat Top：盤前高 10.55，09:35 後升穿先入",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:10）：QQQ −0.86%、SPY −0.95%、IWM −0.68%、SMH −0.97%、VIX 21.86（+18.9%）。大型科技公司聯合呼籲轉用後量子加密，網絡安全股同量子股盤前急升；比特幣急跌，加密貨幣股（MSTR、COIN、HOOD）大跌；Salesforce 業績後跌約 9%。10:00 ISM 服務業 PMI（中影響）。 量子股係今日第二個強勢題材。",
+        "fundamentals": "題材炒作，公司冇新消息。",
+        "technical": "升穿 10.55 之後，11.72（50 日線）同 11.79（20 日高）喺 T1 同 T2 之間，可能有阻力。",
+        "tape": "盤前成交約 425 萬股（IBKR），買 10.33 × 1100／賣 10.47 × 662；IBKR 即時差價約 1.3%，比 Alpaca（0.29%）闊。",
+        "intuition": "信心偏低：純題材、波動大，只係 C 級。"
+      },
+      "trade": {
+        "side": "Long",
+        "trigger": "09:35 後升穿盤前高 10.55，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+        "entry": 10.58,
+        "stop": 10.14,
+        "target1": 11.46,
+        "target2": 11.9,
+        "rr": 2
+      },
+      "plan": {
+        "long": "升穿 10.55 用 Buy Stop 10.58 入，Stop 10.14（0.5 ATR），T1 11.46、T2 11.90（11.72 附近可能有阻力）；+1R（11.02）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+        "short": "唔做沽空：今日題材向好。",
+        "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。開市跌穿 VWAP 或者差價仍然 > 0.5% 就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 19 次、贏 2 次、約 −12.5R。"
+      },
+      "risks": [
+        "冇自己消息，題材炒作",
+        "ATR 9.3%：波動大",
+        "50 日線 11.72 喺 T1 同 T2 之間",
+        "IBKR 即時差價約 1.3%：用限價單"
+      ],
+      "lists": [
+        "IBKR 升幅掃描",
+        "IBKR 10 分鐘成交掃描"
+      ],
+      "ibkr": {
+        "at": "2026-12-03T13:15:16.293Z",
+        "atET": "08:15",
+        "status": "REALTIME",
+        "last": 10.370000000000001,
+        "ts": "2026-12-03T13:11:28.000Z",
+        "halted": false,
+        "bid": 10.33,
+        "ask": 10.47,
+        "bidSize": 1100,
+        "askSize": 662,
+        "volume": 4254842.755566,
+        "chgPct": 10.55,
+        "spread": 0.14,
+        "spreadPct": 1.346,
+        "gapNow": 10.55
+      },
+      "spreadFrom": "IBKR"
+    },
+    {
+      "sym": "CRM",
+      "price": 175.77,
+      "prevClose": 192.37,
+      "gapPct": -9.07,
+      "pmVolume": 485710,
+      "pmVolPct": 6.29,
+      "avgVolume": 7724740,
+      "rvol": 18.04,
+      "spread": 0.55,
+      "spreadPct": 0.31,
+      "atr": 8.17,
+      "atrPct": 4.25,
+      "mktCapB": 144.21,
+      "floatM": 797.05,
+      "rsQqq": -7.67,
+      "rsSpy": -7.79,
+      "ema9": 175.22,
+      "ema9Pct": -0.17,
+      "ema9Step": "5m",
+      "ema9Daily": 195.04,
+      "dailyTrend": "down",
+      "news": [
+        {
+          "title": "Sam Altman Showed Up on Salesforce’s Earnings Call. CRM Stock Still Sank 10%",
+          "source": "24/7 Wall St.（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbnVpQ0RMZEZINmh5ZXNQY2NFZTZ3VzY1WUdOZWRTWnVob1JDQVJfVmw4aFFtakVkbnBfbzRCWDJ2T2RRVTNVYWJfRGp4cjFDYnVmN3psOVMycnl0MW9ZUGtjUFRJN29IZlZhcVRpU1ZhYUJIRm0wT1prMDZOaTlib3RfQTh6eWVhNE93QkhJX0Vjd3pfNUFoYV9wNEEteENwX3FaTS1GUEFhMWYzX2lLNDRyM2o3OEhp?oc=5",
+          "time": "2026-12-03T12:57"
+        },
+        {
+          "title": "Let Me Show You The Real Salesforce (Rating Upgrade)",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/article/4974397-let-me-show-you-the-real-salesforce-rating-upgrade?source=feed_symbol_CRM",
+          "time": "2026-12-03T12:16"
+        },
+        {
+          "title": "Analysts Adjust Price Targets for Salesforce Following Q3 Earnings",
+          "source": "fiscal.ai（Alpaca）",
+          "url": "https://www.marketscreener.com/news/bernstein-adjusts-price-target-on-salesforce-to-174-from-195-ce7851ddda8ff42d",
+          "time": "2026-12-03T11:32"
+        },
+        {
+          "title": "Salesforce shares fall after earnings, company files shelf registration",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/CRM/news?source=feed_symbol_CRM",
+          "time": "2026-12-03T11:25"
+        }
+      ],
+      "name": "Salesforce",
+      "grade": "B",
+      "beginner": "中等",
+      "direction": "Short",
+      "score": 68,
+      "levels": {
+        "pmh": 176.49,
+        "pml": 170.8,
+        "pdh": 196.57,
+        "pdl": 191,
+        "pdc": 192.37,
+        "other": [
+          {
+            "label": "20 日低",
+            "price": 179.92
+          },
+          {
+            "label": "20 日線",
+            "price": 203.16
+          },
+          {
+            "label": "50 日線",
+            "price": 222.46
+          }
+        ]
+      },
+      "why": "Salesforce Q3 業績後跌約 8.6%（IBKR 即時 175.77），RVOL 18，盤前成交約 54 萬股（IBKR），差價 0.17%。日線跌勢。",
+      "catalyst": "Salesforce Q3 業績：上調全年收入指引到 462.5–464 億美元，但股價仍然跌；公司同時提交 shelf registration（Seeking Alpha、MarketWatch「Why Salesforce’s stock is falling hard in the wake of earnings」）。",
+      "technical": "日線跌勢：收市 192.37 低過 20 日線 203.16，20 日線低過 50 日線 222.46。今日跳空跌穿 20 日低 179.92；盤前 170.80–176.49。",
+      "setup": "開市推動（沽空）：09:35 後跌穿盤前低 170.80 先沽；反彈到 VWAP 失敗都可以考慮",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:10）：QQQ −0.86%、SPY −0.95%、IWM −0.68%、SMH −0.97%、VIX 21.86（+18.9%）。大型科技公司聯合呼籲轉用後量子加密，網絡安全股同量子股盤前急升；比特幣急跌，加密貨幣股（MSTR、COIN、HOOD）大跌；Salesforce 業績後跌約 9%。10:00 ISM 服務業 PMI（中影響）。 軟件股今日分化（網絡安全升、CRM 跌），CRM 同大市方向一致。",
+        "fundamentals": "業績後市場反應負面；shelf registration（可能增發）係額外壓力。",
+        "technical": "跌穿 170.80 下面冇近期日線支持；上面 176.49（盤前高）同 179.92（20 日低）係阻力。",
+        "tape": "盤前成交約 54 萬股（IBKR），買 175.45 × 100／賣 176.00 × 10。",
+        "intuition": "信心中等：日線跌勢、同大市同向；但盤前已經由低位反彈，未跌穿就唔好預先沽。"
+      },
+      "trade": {
+        "side": "Short",
+        "trigger": "09:35 後跌穿盤前低 170.80，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 下面，入場前 QQQ 喺 VWAP 下面",
+        "entry": 170.7,
+        "stop": 174.8,
+        "target1": 162.5,
+        "target2": 158.4,
+        "rr": 2
+      },
+      "plan": {
+        "long": "唔做多。",
+        "short": "跌穿 170.80 用 Sell Stop 170.70 沽，Stop 174.80（0.5 ATR），T1 162.50、T2 158.40；−1R（166.60）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係跌穿計劃：價格要先跌穿入場價先入場。",
+        "noTrade": "09:30–09:35 唔入場；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 上面就唔沽；11:30 前未觸發就放棄。開市企返 176.49（盤前高）上面就唔沽。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 19 次、贏 2 次、約 −12.5R。"
+      },
+      "risks": [
+        "盤前已由 170.80 反彈到 175.77，離入場價約 0.6 ATR",
+        "差價 0.17%（Alpaca）／0.31%（IBKR）：用限價單",
+        "大型股跌 9% 後可能有承接"
+      ],
+      "lists": [
+        "IBKR 跌幅掃描",
+        "StockAnalysis 盤前跌幅榜"
+      ],
+      "ibkr": {
+        "at": "2026-12-03T13:15:16.293Z",
+        "atET": "08:15",
+        "status": "REALTIME",
+        "last": 175.77,
+        "ts": "2026-12-03T13:11:40.000Z",
+        "halted": false,
+        "bid": 175.45,
+        "ask": 176,
+        "bidSize": 100,
+        "askSize": 10,
+        "volume": 537054.926879,
+        "chgPct": -8.63,
+        "spread": 0.55,
+        "spreadPct": 0.313,
+        "gapNow": -8.63
+      },
+      "spreadFrom": "IBKR"
+    },
+    {
+      "sym": "MSTR",
+      "price": 69.96,
+      "prevClose": 83.97,
+      "gapPct": -18.42,
+      "pmVolume": 12561366,
+      "pmVolPct": 54.53,
+      "avgVolume": 23034364,
+      "rvol": 14.86,
+      "spread": 0.05,
+      "spreadPct": 0.07,
+      "atr": 7.96,
+      "atrPct": 9.48,
+      "mktCapB": 29.44,
+      "floatM": 401.61,
+      "rsQqq": -17.02,
+      "rsSpy": -17.14,
+      "ema9": 69.25,
+      "ema9Pct": -1.08,
+      "ema9Step": "5m",
+      "ema9Daily": 85.96,
+      "dailyTrend": "down",
+      "news": [
+        {
+          "title": "MSTR Stock Crashes 16% as Bitcoin Plunge Exposes Strategy",
+          "source": "Coinpedia（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcjlMOWd1bVp2MFNieHh3S1g5TWpKaFFLdnE2aTlvM2psa3M0NC15aUtJVkVSOUVPdmZsVExuWFJuVjRWbS12RVlhWWNINzFYQThacmp0NEc2OVZXMGxmeEFtcHhzZDNDSUZHdjhTY0tOTVk0cDBjbUN0YW1UTjQ5MmVjMVJhTVBvV3lxc9IBkgFBVV95cUxNYXFDUDFCbkZyOWRjNGxUVkJmSy02ejFiTmM3ZlYyT19wWmJhbDNtQTZmSWhud3hjX2V2ZkRMb01CV1JlcVpUUXlVeWZLVktQaG16SndNdVROcXlxVkMtS2JzTmlWdmN6MGdWcnhETjZCclNtcFJFZF9aMG1MYm41TkJaZmZOM0QzS0I1TU8yTkQzUQ?oc=5",
+          "time": "2026-12-03T12:30"
+        },
+        {
+          "title": "Crypto stocks tumble as bitcoin selloff deepens amid AI-driven encryption fears",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/MSTR/news?source=feed_symbol_MSTR",
+          "time": "2026-12-03T12:16"
+        },
+        {
+          "title": "Why Is Strategy Stock Sinking Thursday? - Strategy (NASDAQ:MSTR)",
+          "source": "Benzinga（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPck9BeFZmY2tlT0NtbmluSDBXbWxwZ1dkbzZfNTJWYldhZktKUi1kZnNnX1B5REktMktZemFKRUZhQ0xUTkhZX0tJWGc4dElOaHRqQXhibUJ3VHJ5R3lrQ2ZnaERSZ2Q1by0weE40Ym5zYUFHV09RRmZGVkJ2VS1TWTEzM2N3TGRNRDh0NGhFNmplbktNMnozeFpTTlZqSTY5QldTa3E1aGxTVmZEZnhWXzREWmNqMi0yTFFMNDRmUHZyMjFrajcw?oc=5",
+          "time": "2026-12-03T11:31"
+        },
+        {
+          "title": "Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning",
+          "source": "Barron's（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMWhUbzFkbVRjZUNLZTNWRTV3Z051ZXJxMzQtVWlBZXVZeF94UGpjTEM5Zmc4QVJ1eU9ENVgxSnZCckZsRndLVzZpcW9MSEhobkMwVlY1UWZzTFpSeThIN3EwR3VNbkFuWmNkb2ZwQXF2Tjg5SzlSQU1mUVhZY2xNUmlEdVlUWVJyVW5QSkdn?oc=5",
+          "time": "2026-12-03T11:23"
+        }
+      ],
+      "name": "Strategy",
+      "grade": "C",
+      "beginner": "高風險",
+      "direction": "Short",
+      "score": 58,
+      "levels": {
+        "pmh": 82.57,
+        "pml": 68.02,
+        "pdh": 86.36,
+        "pdl": 82.76,
+        "pdc": 83.97,
+        "other": [
+          {
+            "label": "20 日低",
+            "price": 70.37
+          },
+          {
+            "label": "20 日線",
+            "price": 101.1
+          },
+          {
+            "label": "50 日線",
+            "price": 130.06
+          }
+        ]
+      },
+      "why": "比特幣因加密警告急跌，MSTR 盤前跌約 16.7%（IBKR 即時 69.96），RVOL 14.9，盤前成交約 1,393 萬股（IBKR），差價 0.16%。日線跌勢。",
+      "catalyst": "大型科技公司就破解加密發出警告，加密貨幣總市值跌穿 2 萬億美元（Investing.com）；MSTR 持有大量比特幣（Benzinga「MSTR Stock Crashes 16% as Bitcoin Plunge Exposes Strategy」）。",
+      "technical": "日線跌勢：收市 83.97 低過 20 日線 101.10，20 日線低過 50 日線 130.06。今日跳空跌穿 20 日低 70.37；盤前 68.02–82.57。",
+      "setup": "開市推動（沽空）：09:35 後跌穿盤前低 68.02 先沽",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:10）：QQQ −0.86%、SPY −0.95%、IWM −0.68%、SMH −0.97%、VIX 21.86（+18.9%）。大型科技公司聯合呼籲轉用後量子加密，網絡安全股同量子股盤前急升；比特幣急跌，加密貨幣股（MSTR、COIN、HOOD）大跌；Salesforce 業績後跌約 9%。10:00 ISM 服務業 PMI（中影響）。 加密貨幣股係今日最弱一組。",
+        "fundamentals": "MSTR 股價基本上跟比特幣；今日係行業性加密恐慌，唔係公司業績。",
+        "technical": "跌穿 68.02 下面冇近期日線支持；上面 70.37（20 日低）同 82.57（盤前高）係阻力。",
+        "tape": "盤前成交約 1,393 萬股（IBKR），買 69.90 × 100／賣 69.95 × 20，盤口深。",
+        "intuition": "信心偏低：已經跌 17%，比特幣一反彈就會急升，只係 C 級。"
+      },
+      "trade": {
+        "side": "Short",
+        "trigger": "09:35 後跌穿盤前低 68.02，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 下面，入場前 QQQ 喺 VWAP 下面",
+        "entry": 67.92,
+        "stop": 71.9,
+        "target1": 59.96,
+        "target2": 55.98,
+        "rr": 2
+      },
+      "plan": {
+        "long": "唔做多。",
+        "short": "跌穿 68.02 用 Sell Stop 67.92 沽，Stop 71.90（0.5 ATR），T1 59.96、T2 55.98；−1R（63.94）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係跌穿計劃：價格要先跌穿入場價先入場。",
+        "noTrade": "09:30–09:35 唔入場；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 上面就唔沽；11:30 前未觸發就放棄。開市企返 70.37（20 日低）上面就唔沽；比特幣開市前反彈就唔沽。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 19 次、贏 2 次、約 −12.5R。"
+      },
+      "risks": [
+        "已經跌約 17%，比特幣反彈會急升（Short squeeze）",
+        "ATR 9.5%：每股風險約 3.98，股數要細",
+        "20 日低 70.37 可能變成假跌穿",
+        "比特幣 24 小時交易，開市前走勢可以大變"
+      ],
+      "lists": [
+        "IBKR 跌幅掃描",
+        "IBKR 10 分鐘成交掃描"
+      ],
+      "ibkr": {
+        "at": "2026-12-03T13:15:16.293Z",
+        "atET": "08:15",
+        "status": "REALTIME",
+        "last": 69.96000000000001,
+        "ts": "2026-12-03T13:11:40.000Z",
+        "halted": false,
+        "bid": 69.9,
+        "ask": 69.95,
+        "bidSize": 100,
+        "askSize": 20,
+        "volume": 13931167.918472,
+        "chgPct": -16.68,
+        "spread": 0.05,
+        "spreadPct": 0.072,
+        "gapNow": -16.68
+      },
+      "spreadFrom": "IBKR"
+    }
+  ],
+  "watch": [
+    {
+      "sym": "CRWD",
+      "why": "跟網絡安全股升 8.5%，但 RVOL 3.6 較低，仲有 CEO 同董事賣股申報。"
+    },
+    {
+      "sym": "SNOW",
+      "why": "Q3 業績上調產品收入指引，盤前曾去到 327，而家回落到 312（跳空 4.4%）；開市企返 VWAP 同 313（5 分鐘 EMA 9）先睇。"
+    },
+    {
+      "sym": "IONQ",
+      "why": "量子題材升 8.6%、盤前成交 700 萬股、差價 0.06%，但價喺 5 分鐘 EMA 9 下面；升穿 32.20（盤前高）先考慮。"
+    },
+    {
+      "sym": "QNT",
+      "why": "量子股升 12.9%、RVOL 23.7，但 Float 只係 4,163 萬、差價 0.60%。"
+    },
+    {
+      "sym": "COIN",
+      "why": "比特幣急跌，跌 14.9%、日線跌勢；沽空已經揀咗 2 隻，跌穿 90.15（盤前低）可以留意。"
+    },
+    {
+      "sym": "HOOD",
+      "why": "跟加密貨幣股跌 10.6%、差價 0.07%；沽空已經揀咗 2 隻。"
+    },
+    {
+      "sym": "UMAC",
+      "why": "昨日候選股：RVOL 2.48 但盤前成交薄，企返 12.75 先考慮。"
+    }
+  ],
+  "avoid": [
+    {
+      "sym": "LSCC",
+      "why": "升 9.9% 但冇公司消息，差價 0.71%。"
+    },
+    {
+      "sym": "RMBS",
+      "why": "差價 1.13%、盤前成交約 15 萬股。"
+    },
+    {
+      "sym": "LAES",
+      "why": "股價低過 5 美元，量子題材細價股炒作。"
+    }
+  ],
+  "news": [
+    {
+      "title": "Cybersecurity stocks jump and bitcoin slumps after Big Tech warns of encryption dangers",
+      "url": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories",
+      "time": "2026-12-03T12:56",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Swiss financial regulator urges action on quantum-safe encryption",
+      "url": "https://www.investing.com/news/stock-market-news/swiss-financial-regulator-urges-action-on-quantumsafe-encryption-5064280",
+      "time": "2026-12-03T12:48",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Crypto market value falls below $2 trillion after big tech encryption warning",
+      "url": "https://www.investing.com/news/stock-market-news/crypto-prices-sink-as-us-tech-companies-sound-quantumsecurity-alarm-5063609",
+      "time": "2026-12-03T12:42",
+      "source": "Investing.com"
+    }
+  ],
+  "lesson": "行業消息（例如今日嘅後量子加密呼籲）會令同一題材幾隻股一齊郁。佢哋高度相關，同時觸發就揀最強一隻；做幾隻唔係分散風險，而係將同一個風險放大。",
+  "disclaimer": "Day Trade 風險極高，可能損失全部本金。報告由 AI 整理；落單前請自行核對價位，並按自己嘅風險上限計股數。"
+}
