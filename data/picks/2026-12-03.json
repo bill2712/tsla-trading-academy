@@ -1774,5 +1774,88 @@
         "note": "盤前 +7.8%（IBKR 11.80），成交約 4 萬股，未分析"
       }
     ]
+  },
+  "review": {
+    "writtenAt": "2026-12-04T13:09:12.983Z",
+    "summary": "主計劃 5 隻觸發：NTSK 09:35 觸發、09:45 到 Target 1（+2R）；PANW 09:35 觸發（跳過入場價，成交約 455.38），10:35 到 Target 1（約 +0.93R）；NET 收市計約 +0.13R；QBTS 10:20 觸發，收市計約 +0.17R；CRM 沽空 09:35 觸發、11:00 中 Stop（−1R）。FTNT 一開市已經高過入場價 3.07（> 0.3 ATR），按規則唔追；MSTR 冇觸發。合計約 +2.23R。注意：NTSK 開市 31.51，低過盤前低 32.02，按 noTrade 規則本來唔做，唔計 NTSK 就約 +0.23R；開市前更新話 NET 唔做，但 NET 開市 367.57 已經企返 360 之上，條件其實冇中。後備 ORB（只作記錄）：FTNT 09:35 觸發、收市計約 −0.12R；MSTR 09:40 觸發即中 Stop（−1R）。由 10/29 起累計 21 次、贏 2 次、約 −13.6R。",
+    "items": [
+      {
+        "sym": "NTSK",
+        "open": 31.51,
+        "high": 37.25,
+        "low": 31.51,
+        "close": 37.03,
+        "chgFromOpenPct": 17.52,
+        "hitPmh": true,
+        "verdict": "09:35 觸發 → 09:45 到 Target 1（+2R）",
+        "note": ""
+      },
+      {
+        "sym": "PANW",
+        "open": 446.24,
+        "high": 474.29,
+        "low": 444.91,
+        "close": 461.97,
+        "chgFromOpenPct": 3.52,
+        "hitPmh": true,
+        "verdict": "09:35 觸發 → 10:35 到 Target 1（+0.93R）；成交價 455.38（跳過入場價）",
+        "note": ""
+      },
+      {
+        "sym": "NET",
+        "open": 367.57,
+        "high": 389,
+        "low": 363.09,
+        "close": 373.79,
+        "chgFromOpenPct": 1.69,
+        "hitPmh": true,
+        "verdict": "09:35 觸發 → 收市前未到 Stop／Target（收市計 0.13R）",
+        "note": ""
+      },
+      {
+        "sym": "FTNT",
+        "open": 159.03,
+        "high": 170.31,
+        "low": 157.76,
+        "close": 164.46,
+        "chgFromOpenPct": 3.42,
+        "hitPmh": true,
+        "verdict": "09:35 一開已經穿入場價 3.07（> 0.3 ATR），按規則唔追｜後備 5 分鐘 ORB：入 164.87／Stop 161.58／目標 171.46 → 09:35 觸發，收市計 -0.12R",
+        "note": ""
+      },
+      {
+        "sym": "QBTS",
+        "open": 9.94,
+        "high": 10.92,
+        "low": 9.8,
+        "close": 10.66,
+        "chgFromOpenPct": 7.19,
+        "hitPmh": true,
+        "verdict": "10:20 觸發 → 收市前未到 Stop／Target（收市計 0.17R）",
+        "note": ""
+      },
+      {
+        "sym": "CRM",
+        "open": 172.44,
+        "high": 183,
+        "low": 167.88,
+        "close": 182.91,
+        "chgFromOpenPct": 6.07,
+        "hitPmh": true,
+        "verdict": "09:35 觸發 → 11:00 中 Stop（−1R）",
+        "note": ""
+      },
+      {
+        "sym": "MSTR",
+        "open": 73.29,
+        "high": 75.4,
+        "low": 69.31,
+        "close": 70.93,
+        "chgFromOpenPct": -3.22,
+        "hitPmh": false,
+        "verdict": "未觸發（入場價冇到）｜後備 5 分鐘 ORB：入 71.19／Stop 73.84／目標 65.89 → 09:40 觸發，09:40 中 Stop（−1R）",
+        "note": ""
+      }
+    ]
   }
 }

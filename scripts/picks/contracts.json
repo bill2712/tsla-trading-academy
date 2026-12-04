@@ -380,5 +380,30 @@
   "id": 889331157,
   "type": "STK",
   "name": "Quantinuum"
+ },
+ "S": {
+  "id": 499640681,
+  "type": "STK",
+  "name": "SentinelOne"
+ },
+ "ORCL": {
+  "id": 272800,
+  "type": "STK",
+  "name": "Oracle"
+ },
+ "ARM": {
+  "id": 653400472,
+  "type": "STK",
+  "name": "Arm Holdings"
+ },
+ "PATH": {
+  "id": 483311199,
+  "type": "STK",
+  "name": "UiPath"
+ },
+ "DOCU": {
+  "id": 316073742,
+  "type": "STK",
+  "name": "Docusign"
  }
 }

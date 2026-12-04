@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-03T13:58:32.950Z",
+ "updated": "2026-12-04T13:13:11.745Z",
  "days": [
+  {
+   "date": "2026-12-04",
+   "version": 3,
+   "status": "premarket",
+   "bias": "偏淡",
+   "headline": "OpenAI 收入報道拖低 AI 股（QQQ −1.65%、SMH −4.2%），今日 08:30 公布非農就業。Long 專區只有 S（業績，日線橫行），冇日線升勢做多股；沽空 ",
+   "n": 4,
+   "top": [
+    {
+     "sym": "S",
+     "gapPct": 10.12,
+     "rvol": 7.94,
+     "beginner": "中等",
+     "grade": "B"
+    },
+    {
+     "sym": "ORCL",
+     "gapPct": -5.77,
+     "rvol": 3.91,
+     "beginner": "中等",
+     "grade": "B"
+    },
+    {
+     "sym": "ARM",
+     "gapPct": -8.38,
+     "rvol": 2.34,
+     "beginner": "高風險",
+     "grade": "C"
+    },
+    {
+     "sym": "PATH",
+     "gapPct": -11.39,
+     "rvol": 15.63,
+     "beginner": "高風險",
+     "grade": "C"
+    }
+   ],
+   "reviewed": false,
+   "again": []
+  },
   {
    "date": "2026-12-03",
    "version": 3,
@@ -59,7 +99,7 @@
      "grade": "C"
     }
    ],
-   "reviewed": false,
+   "reviewed": true,
    "preopen": "08:58",
    "again": []
   },
