@@ -1070,5 +1070,131 @@
     }
   ],
   "lesson": "經濟數據日（例如今日 08:30 非農）開市頭幾分鐘波動特別大；等 09:35 之後價格企穩，先按計劃入場，唔好估數據方向搶先入。",
-  "disclaimer": "Day Trade 風險極高，可能損失全部本金。報告由 AI 整理；落單前請自行核對價位，並按自己嘅風險上限計股數。"
+  "disclaimer": "Day Trade 風險極高，可能損失全部本金。報告由 AI 整理；落單前請自行核對價位，並按自己嘅風險上限計股數。",
+  "preopen": {
+    "at": "2026-12-04T13:58:03.431Z",
+    "atET": "08:58",
+    "source": "IBKR",
+    "market": [
+      {
+        "sym": "QQQ",
+        "last": 663.2,
+        "chgPct": -1.33,
+        "status": "REALTIME"
+      },
+      {
+        "sym": "SPY",
+        "last": 737.36,
+        "chgPct": -0.25,
+        "status": "REALTIME"
+      },
+      {
+        "sym": "IWM",
+        "last": 277.25,
+        "chgPct": 0.2,
+        "status": "REALTIME"
+      }
+    ],
+    "items": [
+      {
+        "sym": "S",
+        "side": "Long",
+        "entry": 30.52,
+        "stop": 29.77,
+        "target1": 32.02,
+        "last": 28.95,
+        "bid": 28.88,
+        "ask": 28.94,
+        "spreadPct": 0.208,
+        "gapNow": 8.92,
+        "gapReport": 10.12,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 1.05,
+        "status": "broken",
+        "reason": "盤前已經跌穿 Stop 29.77：今日計劃作廢；買賣差價 0.208% 偏闊",
+        "note": "「作廢」係程式按 Stop 計：計劃未觸發（未升穿 30.52）。不過而家 28.95 已經低過盤前低 29.06，離入場價約 1.05 ATR；開市仲喺 29.06 下面就按 noTrade 規則唔做。"
+      },
+      {
+        "sym": "ORCL",
+        "side": "Short",
+        "entry": 100,
+        "stop": 103.6,
+        "target1": 92.8,
+        "last": 101.69,
+        "bid": 101.62,
+        "ask": 101.68,
+        "spreadPct": 0.059,
+        "gapNow": -5.57,
+        "gapReport": -5.77,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 0.24,
+        "status": "waiting",
+        "reason": "未到入場價 100（差 0.24 ATR）：按計劃等觸發",
+        "note": ""
+      },
+      {
+        "sym": "ARM",
+        "side": "Short",
+        "entry": 163.1,
+        "stop": 170.9,
+        "target1": 147.5,
+        "last": 166.29,
+        "bid": 166.21,
+        "ask": 166.59,
+        "spreadPct": 0.228,
+        "gapNow": -7.43,
+        "gapReport": -8.38,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 0.2,
+        "status": "waiting",
+        "reason": "未到入場價 163.1（差 0.2 ATR）：按計劃等觸發；買賣差價 0.228% 偏闊",
+        "note": ""
+      },
+      {
+        "sym": "PATH",
+        "side": "Short",
+        "entry": 9.9,
+        "stop": 10.24,
+        "target1": 9.22,
+        "last": 10.35,
+        "bid": 10.3,
+        "ask": 10.37,
+        "spreadPct": 0.677,
+        "gapNow": -9.29,
+        "gapReport": -11.39,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 0.67,
+        "status": "broken",
+        "reason": "盤前已經升穿 Stop 10.24：今日計劃作廢；買賣差價 0.677% 偏闊",
+        "note": "「作廢」係程式按 Stop 計：沽空計劃未觸發（未跌穿 9.90）。而家 10.35 仲未企上 10.40（盤前高），計劃仍可用，但離入場價約 0.67 ATR，差價約 0.68%。"
+      }
+    ],
+    "summary": "IBKR 即時（08:58）：QQQ −1.33%、IWM +0.2%。Long 專區唯一嘅 S 盤前跌到 28.95，低過盤前低 29.06，開市仲喺下面就唔做（程式標「作廢」只因為低過 Stop，計劃其實未觸發）。沽空 ARM（差 0.2 ATR）同 ORCL（差 0.24 ATR）仲等觸發；PATH 反彈到 10.35，未企上 10.40 仲可以等，但離入場價 0.67 ATR。",
+    "newMovers": [
+      {
+        "sym": "TTD",
+        "note": "盤前 +15.4%（IBKR 17.05），成交約 145 萬股，未分析"
+      },
+      {
+        "sym": "DOCU",
+        "note": "盤前 +8.6%（IBKR 83.30），成交約 10 萬股；報告 watch 股，升穿 83.50 先考慮"
+      },
+      {
+        "sym": "RPD",
+        "note": "盤前升幅榜新出現，未分析"
+      }
+    ]
+  }
 }
