@@ -1196,5 +1196,55 @@
         "note": "盤前升幅榜新出現，未分析"
       }
     ]
+  },
+  "review": {
+    "writtenAt": "2026-12-07T13:08:56.139Z",
+    "summary": "主計劃 2 隻觸發：ORCL 沽空 09:35 觸發，最低 96.66 未到 T1，收市計約 +0.7R；ARM 沽空 09:35 觸發（跳過入場價，成交約 161.85），收市計約 +0.06R。S 開市 29.21，首 5 分鐘已經高過入場價 0.68（> 0.3 ATR），按規則唔追，之後升到 32.30；PATH 開市 10.70 已經企上 10.40，按 noTrade 唔沽，亦冇跌穿入場價。合計約 +0.76R。後備 ORB（只作記錄）：S 09:35 觸發即中 Stop（−1R）；PATH 09:40 觸發、09:50 中 Stop（−1R）。由 10/29 起累計 23 次、贏 2 次、約 −15.6R。",
+    "items": [
+      {
+        "sym": "S",
+        "open": 29.21,
+        "high": 32.3,
+        "low": 28.65,
+        "close": 31.89,
+        "chgFromOpenPct": 9.17,
+        "hitPmh": true,
+        "verdict": "09:35 一開已經穿入場價 0.68（> 0.3 ATR），按規則唔追｜後備 5 分鐘 ORB：入 31.8／Stop 31.05／目標 33.3 → 09:35 觸發，09:35 中 Stop（−1R）",
+        "note": ""
+      },
+      {
+        "sym": "ORCL",
+        "open": 101.48,
+        "high": 102.5,
+        "low": 96.66,
+        "close": 97.48,
+        "chgFromOpenPct": -3.94,
+        "hitPmh": false,
+        "verdict": "09:35 觸發 → 收市前未到 Stop／Target（收市計 0.7R）",
+        "note": ""
+      },
+      {
+        "sym": "ARM",
+        "open": 164.77,
+        "high": 165.36,
+        "low": 159.62,
+        "close": 161.29,
+        "chgFromOpenPct": -2.11,
+        "hitPmh": false,
+        "verdict": "09:35 觸發 → 收市前未到 Stop／Target（收市計 0.06R）；成交價 161.85（跳過入場價）",
+        "note": ""
+      },
+      {
+        "sym": "PATH",
+        "open": 10.7,
+        "high": 11.27,
+        "low": 10.04,
+        "close": 10.44,
+        "chgFromOpenPct": -2.48,
+        "hitPmh": true,
+        "verdict": "未觸發（入場價冇到）｜後備 5 分鐘 ORB：入 10.51／Stop 10.85／目標 9.84 → 09:40 觸發，09:50 中 Stop（−1R）",
+        "note": ""
+      }
+    ]
   }
 }

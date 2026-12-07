@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-04T13:58:13.765Z",
+ "updated": "2026-12-07T13:11:53.654Z",
  "days": [
+  {
+   "date": "2026-12-07",
+   "version": 3,
+   "status": "premarket",
+   "bias": "偏淡",
+   "headline": "Tesla 結束同 SpaceX 合併談判，盤前跌約 9%；半導體再跌（SMH −3.4%）。Long 專區 2 隻，RBLX（BofA 升評級）係唯一日線升勢股；MOD 有收購傳",
+   "n": 3,
+   "top": [
+    {
+     "sym": "RBLX",
+     "gapPct": 5.59,
+     "rvol": 7.89,
+     "beginner": "中等",
+     "grade": "B"
+    },
+    {
+     "sym": "MOD",
+     "gapPct": 47.8,
+     "rvol": 52.98,
+     "beginner": "高風險",
+     "grade": "C"
+    },
+    {
+     "sym": "TSLA",
+     "gapPct": -8.99,
+     "rvol": 5.74,
+     "beginner": "中等",
+     "grade": "B"
+    }
+   ],
+   "reviewed": false,
+   "again": []
+  },
   {
    "date": "2026-12-04",
    "version": 3,
@@ -38,7 +71,7 @@
      "grade": "C"
     }
    ],
-   "reviewed": false,
+   "reviewed": true,
    "preopen": "08:58",
    "again": []
   },
