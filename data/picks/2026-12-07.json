@@ -1,823 +1,928 @@
 {
- "version": 3,
- "date": "2026-12-07",
- "generatedAt": "2026-12-07T13:11:49Z",
- "status": "premarket",
- "dataQuality": "partial",
- "scanTime": "08:10",
- "rules": {
-  "gapAbs": 3,
-  "rvol": 2,
-  "pmVolume": 200000,
-  "pmVolumeEarly": 100000,
-  "floatM": 30,
-  "atrPct": 2,
-  "spreadPct": 0.1
- },
- "sources": [
-  {
-   "name": "Alpaca SIP（K 線、RVOL、ATR、EMA 9、日線趨勢）",
-   "ok": true,
-   "note": "數據截至美東約 07:50"
+  "version": 3,
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T13:11:49Z",
+  "status": "premarket",
+  "dataQuality": "partial",
+  "scanTime": "08:10",
+  "rules": {
+    "gapAbs": 3,
+    "rvol": 2,
+    "pmVolume": 200000,
+    "pmVolumeEarly": 100000,
+    "floatM": 30,
+    "atrPct": 2,
+    "spreadPct": 0.1
   },
-  {
-   "name": "IBKR 掃描器（升跌幅、短線成交）",
-   "ok": true,
-   "note": "美東 08:09"
-  },
-  {
-   "name": "IBKR 即時報價（指數同 3 隻候選股）",
-   "ok": true,
-   "note": "REALTIME，美東 08:10"
-  },
-  {
-   "name": "IBKR 15 分鐘 K 線（Long 專區）",
-   "ok": false,
-   "note": "今日冇攞；RVOL 用 Alpaca 同時段計"
-  },
-  {
-   "name": "新聞：Alpaca/Benzinga、Seeking Alpha、Google News、MarketWatch、Investing.com、SEC EDGAR",
-   "ok": true
-  },
-  {
-   "name": "Finviz",
-   "ok": true
-  },
-  {
-   "name": "ForexFactory 經濟日曆",
-   "ok": false,
-   "note": "今日攞唔到"
-  },
-  {
-   "name": "Yahoo（後備）",
-   "ok": false,
-   "note": "HTTP 429；有 Alpaca，唔需要"
-  },
-  {
-   "name": "TradingCalc（Market Profile + R:R 核對）",
-   "ok": false,
-   "note": "今日冇做；R:R 人手計"
-  },
-  {
-   "name": "trader-news／trader-analyst／trader-pelosi",
-   "ok": false,
-   "note": "skill 未裝，今日冇跑"
-  },
-  {
-   "name": "CNBC／TradeThatSwing 網上搜尋",
-   "ok": false,
-   "note": "今日冇做"
-  },
-  {
-   "name": "IBKR 即時報價同盤前 K 線",
-   "ok": true,
-   "note": "3 隻 pick，美東 08:11"
-  }
- ],
- "headline": "Tesla 結束同 SpaceX 合併談判，盤前跌約 9%；半導體再跌（SMH −3.4%）。Long 專區 2 隻，RBLX（BofA 升評級）係唯一日線升勢股；MOD 有收購傳聞（C 級）；沽空 TSLA。",
- "market": {
-  "bias": "偏淡",
-  "summary": "IBKR 即時（08:10）：QQQ −0.98%、SPY −0.35%、IWM −0.21%、SMH −3.36%、VIX 22.65（+4.5%）。Tesla 宣布同 SpaceX 結束合併談判，盤前跌約 9%；Nvidia 延遲遞交季報（10-Q），半導體股再跌；比特幣早前錄得有紀錄以來最大兩日跌幅。今日經濟日曆攞唔到。",
-  "base": {
-   "spy": -0.35,
-   "qqq": -0.98
-  },
-  "indices": [
-   {
-    "sym": "QQQ",
-    "last": 648,
-    "chgPct": -0.98,
-    "note": "IBKR 即時 08:10"
-   },
-   {
-    "sym": "SPY",
-    "last": 725.52,
-    "chgPct": -0.35,
-    "note": "IBKR 即時"
-   },
-   {
-    "sym": "IWM",
-    "last": 275.21,
-    "chgPct": -0.21,
-    "note": "IBKR 即時"
-   },
-   {
-    "sym": "SMH",
-    "last": 426,
-    "chgPct": -3.36,
-    "note": "IBKR 即時"
-   },
-   {
-    "sym": "VIX",
-    "last": 22.65,
-    "chgPct": 4.52,
-    "note": "IBKR"
-   }
+  "sources": [
+    {
+      "name": "Alpaca SIP（K 線、RVOL、ATR、EMA 9、日線趨勢）",
+      "ok": true,
+      "note": "數據截至美東約 07:50"
+    },
+    {
+      "name": "IBKR 掃描器（升跌幅、短線成交）",
+      "ok": true,
+      "note": "美東 08:09"
+    },
+    {
+      "name": "IBKR 即時報價（指數同 3 隻候選股）",
+      "ok": true,
+      "note": "REALTIME，美東 08:10"
+    },
+    {
+      "name": "IBKR 15 分鐘 K 線（Long 專區）",
+      "ok": false,
+      "note": "今日冇攞；RVOL 用 Alpaca 同時段計"
+    },
+    {
+      "name": "新聞：Alpaca/Benzinga、Seeking Alpha、Google News、MarketWatch、Investing.com、SEC EDGAR",
+      "ok": true
+    },
+    {
+      "name": "Finviz",
+      "ok": true
+    },
+    {
+      "name": "ForexFactory 經濟日曆",
+      "ok": false,
+      "note": "今日攞唔到"
+    },
+    {
+      "name": "Yahoo（後備）",
+      "ok": false,
+      "note": "HTTP 429；有 Alpaca，唔需要"
+    },
+    {
+      "name": "TradingCalc（Market Profile + R:R 核對）",
+      "ok": false,
+      "note": "今日冇做；R:R 人手計"
+    },
+    {
+      "name": "trader-news／trader-analyst／trader-pelosi",
+      "ok": false,
+      "note": "skill 未裝，今日冇跑"
+    },
+    {
+      "name": "CNBC／TradeThatSwing 網上搜尋",
+      "ok": false,
+      "note": "今日冇做"
+    },
+    {
+      "name": "IBKR 即時報價同盤前 K 線",
+      "ok": true,
+      "note": "3 隻 pick，美東 08:11"
+    }
   ],
-  "events": [],
-  "earnings": []
- },
- "scan": [
-  {
-   "sym": "RBLX",
-   "price": 63.08,
-   "gapPct": 5.59,
-   "rvol": 7.89,
-   "pmVolume": 246620,
-   "avgVolume": 9140315,
-   "floatM": 634.93,
-   "atrPct": 5.89,
-   "spreadPct": 0.08,
-   "rsQqq": 6.44,
-   "ema9Pct": -0.64,
-   "trend": "up",
-   "catalyst": "BofA 升評級到 Buy",
-   "verdict": "pick",
-   "note": "日線升勢；RVOL 7.9、突破 20 日高"
+  "headline": "Tesla 結束同 SpaceX 合併談判，盤前跌約 9%；半導體再跌（SMH −3.4%）。Long 專區 2 隻，RBLX（BofA 升評級）係唯一日線升勢股；MOD 有收購傳聞（C 級）；沽空 TSLA。",
+  "market": {
+    "bias": "偏淡",
+    "summary": "IBKR 即時（08:10）：QQQ −0.98%、SPY −0.35%、IWM −0.21%、SMH −3.36%、VIX 22.65（+4.5%）。Tesla 宣布同 SpaceX 結束合併談判，盤前跌約 9%；Nvidia 延遲遞交季報（10-Q），半導體股再跌；比特幣早前錄得有紀錄以來最大兩日跌幅。今日經濟日曆攞唔到。",
+    "base": {
+      "spy": -0.35,
+      "qqq": -0.98
+    },
+    "indices": [
+      {
+        "sym": "QQQ",
+        "last": 648,
+        "chgPct": -0.98,
+        "note": "IBKR 即時 08:10"
+      },
+      {
+        "sym": "SPY",
+        "last": 725.52,
+        "chgPct": -0.35,
+        "note": "IBKR 即時"
+      },
+      {
+        "sym": "IWM",
+        "last": 275.21,
+        "chgPct": -0.21,
+        "note": "IBKR 即時"
+      },
+      {
+        "sym": "SMH",
+        "last": 426,
+        "chgPct": -3.36,
+        "note": "IBKR 即時"
+      },
+      {
+        "sym": "VIX",
+        "last": 22.65,
+        "chgPct": 4.52,
+        "note": "IBKR"
+      }
+    ],
+    "events": [],
+    "earnings": []
   },
-  {
-   "sym": "MOD",
-   "price": 210.75,
-   "gapPct": 47.8,
-   "rvol": 52.98,
-   "pmVolume": 414921,
-   "avgVolume": 2366780,
-   "floatM": 51.98,
-   "atrPct": 6.94,
-   "spreadPct": 0.3,
-   "rsQqq": 48.65,
-   "ema9Pct": -1.01,
-   "trend": "mixed",
-   "catalyst": "三星洽購傳聞",
-   "verdict": "pick",
-   "note": "C 級：傳聞未確認、離盤前高 1.4 ATR"
-  },
-  {
-   "sym": "TSLA",
-   "price": 373.73,
-   "gapPct": -8.99,
-   "rvol": 5.74,
-   "pmVolume": 4444540,
-   "avgVolume": 32269705,
-   "floatM": 2820,
-   "atrPct": 4.67,
-   "spreadPct": 0.06,
-   "rsQqq": -8.14,
-   "ema9Pct": -1.17,
-   "trend": "up",
-   "catalyst": "結束同 SpaceX 合併談判",
-   "verdict": "pick",
-   "note": "RVOL 5.7、盤前成交 537 萬股"
-  },
-  {
-   "sym": "SHOP",
-   "price": 147.1,
-   "gapPct": 3.83,
-   "rvol": 2.99,
-   "pmVolume": 75235,
-   "avgVolume": 6945269,
-   "floatM": 1200,
-   "atrPct": 5.85,
-   "spreadPct": 1.13,
-   "rsQqq": 4.68,
-   "ema9Pct": -0.85,
-   "trend": "mixed",
-   "catalyst": "黑五／網購節數據強",
-   "verdict": "watch",
-   "note": "盤前成交約 7.5 萬股、差價 1.13%"
-  },
-  {
-   "sym": "LNG",
-   "price": 337.35,
-   "gapPct": 3.92,
-   "rvol": 45.95,
-   "pmVolume": 25229,
-   "avgVolume": 1873292,
-   "floatM": 202.96,
-   "atrPct": 2.24,
-   "spreadPct": 0.33,
-   "rsQqq": 4.77,
-   "ema9Pct": 0.13,
-   "trend": "up",
-   "catalyst": "將加入 S&P 500",
-   "verdict": "watch",
-   "note": "盤前成交約 2.5 萬股"
-  },
-  {
-   "sym": "S",
-   "price": 32.32,
-   "gapPct": 1.35,
-   "rvol": 2.23,
-   "pmVolume": 265345,
-   "avgVolume": 12964207,
-   "floatM": 325.01,
-   "atrPct": 5.64,
-   "spreadPct": 4.39,
-   "rsQqq": 2.2,
-   "ema9Pct": 0.05,
-   "trend": "up",
-   "catalyst": "昨日業績後升",
-   "verdict": "skip",
-   "note": "Gap 1.4%（< 3%）；昨日候選股"
-  },
-  {
-   "sym": "NVDA",
-   "price": 131.42,
-   "gapPct": -5.32,
-   "rvol": 1.05,
-   "pmVolume": 11760151,
-   "avgVolume": 382026683,
-   "floatM": 23190,
-   "atrPct": 9.38,
-   "spreadPct": 0.02,
-   "rsQqq": -4.47,
-   "ema9Pct": -0.2,
-   "trend": "down",
-   "catalyst": "延遲遞交 10-Q",
-   "verdict": "skip",
-   "note": "RVOL 1.05 未夠 2"
-  },
-  {
-   "sym": "MU",
-   "price": 684.77,
-   "gapPct": -5.82,
-   "rvol": 0.66,
-   "pmVolume": 956255,
-   "avgVolume": 36706866,
-   "floatM": 1280,
-   "atrPct": 9.29,
-   "spreadPct": 0.08,
-   "rsQqq": -4.97,
-   "ema9Pct": -0.63,
-   "trend": "mixed",
-   "catalyst": "半導體跟跌",
-   "verdict": "skip",
-   "note": "RVOL 0.7 未夠 2"
-  },
-  {
-   "sym": "IONQ",
-   "price": 32.64,
-   "gapPct": 5.32,
-   "rvol": 1.27,
-   "pmVolume": 2159354,
-   "avgVolume": 29731858,
-   "floatM": 425.94,
-   "atrPct": 9.87,
-   "spreadPct": 0.09,
-   "rsQqq": 6.17,
-   "ema9Pct": -0.21,
-   "trend": "mixed",
-   "catalyst": "量子股",
-   "verdict": "skip",
-   "note": "RVOL 1.3 未夠 2"
-  },
-  {
-   "sym": "SPCX",
-   "price": 132.24,
-   "gapPct": 0.17,
-   "rvol": 3.32,
-   "pmVolume": 8131025,
-   "avgVolume": 94595171,
-   "floatM": 4290,
-   "atrPct": 6.11,
-   "spreadPct": 0.08,
-   "rsQqq": 1.02,
-   "ema9Pct": -0.22,
-   "trend": "down",
-   "catalyst": "Tesla 合併取消",
-   "verdict": "skip",
-   "note": "Gap 0.2%（< 3%）"
-  },
-  {
-   "sym": "SXTC",
-   "price": 5.57,
-   "gapPct": 59.14,
-   "rvol": 17.62,
-   "pmVolume": 6328950,
-   "avgVolume": 1424068,
-   "floatM": null,
-   "atrPct": 13.14,
-   "spreadPct": 0.62,
-   "rsQqq": 59.99,
-   "ema9Pct": 14.89,
-   "trend": "mixed",
-   "catalyst": "不明",
-   "verdict": "avoid",
-   "note": "細價股、冇 Float 數據，升 59% 屬炒作"
-  }
- ],
- "focus": "TSLA 今日值得留意：結束同 SpaceX 合併談判後盤前跌約 8.6%（IBKR 375.21），盤前成交約 537 萬股、RVOL 5.7。計劃係沽空：09:35 後跌穿盤前低 361.69 先沽（Entry 361.50／Stop 371.10／T1 342.30）。日線仲係升勢，盤前已經由低位反彈；開市企返 382.28（50 日線）就唔沽。唔建議撈底做多。",
- "fewPicksReason": "只有 3 隻合格。半導體同 AI 股（NVDA、MU、AMD、CRWV）雖然大跌，但 RVOL 全部未夠 2；SHOP、LNG 盤前成交太少；S Gap 未夠 3%。唔會為咗湊數降低標準。",
- "longFocus": {
-  "summary": "做多合格 2 隻：RBLX（BofA 升評級，日線升勢、突破 20 日高，離盤前高約 0.35 ATR）係首選；MOD 係收購傳聞（C 級），離盤前高約 1.4 ATR，觸發機會細。大市偏淡（QQQ −1%），A+ 過濾（QQQ 喺 VWAP 上面）未必齊，唔齊就唔做。09:35 後升穿盤前高先入，11:30 前未觸發就放棄。",
-  "items": [
-   {
-    "sym": "RBLX",
-    "trend": "up",
-    "setups": "Flat Top（64.53）→ EMA 9 回調 → Bull Flag → 30 分鐘 ORB",
-    "note": "而家喺 5 分鐘 EMA 9 下面少少"
-   },
-   {
-    "sym": "MOD",
-    "trend": "mixed",
-    "setups": "Flat Top（225.45）→ 30 分鐘 ORB",
-    "note": "C 級，收購傳聞未確認"
-   }
-  ]
- },
- "carryover": {
-  "fromDate": "2026-12-04",
-  "summary": "上一份報告係 12/4（星期五）。4 隻冇 again：S 有 RVOL 2.23 但 Gap 未夠 3%，列 watch；ORCL、ARM、PATH RVOL 未夠 1，skip。",
-  "items": [
-   {
-    "sym": "S",
-    "prevSide": "Long",
-    "prevResult": "09:35 一開已經穿入場價 0.68（> 0.3 ATR），按規則唔追",
-    "yClose": 31.89,
-    "yChgPct": 19.98,
-    "yClosePos": 0.89,
-    "yVolRatio": 3.69,
-    "price": 32.32,
-    "gapPct": 1.35,
-    "rvol": 2.23,
-    "verdict": "watch",
-    "side": null,
-    "reason": "今日盤前 32.32（+1.4%）、RVOL 2.23，但 Gap 未夠 3%，Alpaca 差價 4.39%（盤前報價闊），未過正常選股。開市成交夠兼升穿昨日高 32.30 後企穩先考慮，唔好一開市追。",
-    "levels": "昨日高 32.30、昨日收 31.89"
-   },
-   {
-    "sym": "ORCL",
-    "prevSide": "Short",
-    "prevResult": "09:35 觸發 → 收市前未到 Stop／Target（收市計 0.7R）",
-    "yClose": 97.52,
-    "yChgPct": -9.44,
-    "yClosePos": 0.15,
-    "yVolRatio": 1.87,
-    "price": 95.11,
-    "gapPct": -2.47,
-    "rvol": 0.93,
-    "verdict": "skip",
-    "side": null,
-    "reason": "今日盤前 95.11（−2.5%）、RVOL 0.93，未夠 2。",
-    "levels": "昨日低 96.66、昨日收 97.52"
-   },
-   {
-    "sym": "ARM",
-    "prevSide": "Short",
-    "prevResult": "09:35 觸發 → 收市前未到 Stop／Target（收市計 0.06R）；成交價 161.85（跳過入場價）",
-    "yClose": 161.39,
-    "yChgPct": -10.15,
-    "yClosePos": 0.31,
-    "yVolRatio": 1.36,
-    "price": 155.8,
-    "gapPct": -3.46,
-    "rvol": 0.3,
-    "verdict": "skip",
-    "side": null,
-    "reason": "今日盤前 155.80（−3.5%）、RVOL 0.3，未夠 2。",
-    "levels": "昨日低 159.62、昨日收 161.39"
-   },
-   {
-    "sym": "PATH",
-    "prevSide": "Short",
-    "prevResult": "未觸發（入場價冇到）",
-    "yClose": 10.44,
-    "yChgPct": -8.5,
-    "yClosePos": 0.33,
-    "yVolRatio": 2.9,
-    "price": 10.43,
-    "gapPct": -0.1,
-    "rvol": 0.31,
-    "verdict": "skip",
-    "side": null,
-    "reason": "今日盤前 10.43（−0.1%）、RVOL 0.31；昨日冇觸發。",
-    "levels": "昨日低 10.04、昨日收 10.44"
-   }
-  ]
- },
- "picks": [
-  {
-   "sym": "RBLX",
-   "price": 63.32,
-   "prevClose": 59.74,
-   "gapPct": 5.59,
-   "pmVolume": 246620,
-   "pmVolPct": 2.7,
-   "avgVolume": 9140315,
-   "rvol": 7.89,
-   "spread": 0.05,
-   "spreadPct": 0.08,
-   "atr": 3.52,
-   "atrPct": 5.89,
-   "mktCapB": 45.19,
-   "floatM": 634.93,
-   "rsQqq": 6.44,
-   "rsSpy": 5.85,
-   "ema9": 63.48,
-   "ema9Pct": -0.64,
-   "ema9Step": "5m",
-   "ema9Daily": 56.13,
-   "dailyTrend": "up",
-   "news": [
+  "scan": [
     {
-     "title": "BofA and Morgan Stanley Update Roblox Ratings and Price Targets",
-     "source": "fiscal.ai（Alpaca）",
-     "url": "https://www.marketscreener.com/news/bofa-upgrades-roblox-to-buy-from-neutral-ce7851d3da89f32c",
-     "time": "2026-12-07T12:33"
+      "sym": "RBLX",
+      "price": 63.08,
+      "gapPct": 5.59,
+      "rvol": 7.89,
+      "pmVolume": 246620,
+      "avgVolume": 9140315,
+      "floatM": 634.93,
+      "atrPct": 5.89,
+      "spreadPct": 0.08,
+      "rsQqq": 6.44,
+      "ema9Pct": -0.64,
+      "trend": "up",
+      "catalyst": "BofA 升評級到 Buy",
+      "verdict": "pick",
+      "note": "日線升勢；RVOL 7.9、突破 20 日高"
     },
     {
-     "title": "BofA Securities Upgrades Roblox Corp. (RBLX) to Buy",
-     "source": "StreetInsider（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV1ladlc2U21kTDNwaHk4WHlJTThHMFY2UU9XckRzTkFocmpqRmxCRl9FS2hNU2JWY0lOeU82WUZhUVN0TUdpOWFNYWVIa3c0em5idnZqelJZV2l4dGJIQjM0Um9VZk1aZC1QNmFudlJuTHl2eDZFOXN4ZFVlRGd1M0NhRVl2MVNBVk5DZ3c3V1lMVldrR3BiSFZGVjR2NlZPY3U1aVJFbWtHSkpQdG9aNnNPYUdlRE0?oc=5",
-     "time": "2026-12-07T11:05"
+      "sym": "MOD",
+      "price": 210.75,
+      "gapPct": 47.8,
+      "rvol": 52.98,
+      "pmVolume": 414921,
+      "avgVolume": 2366780,
+      "floatM": 51.98,
+      "atrPct": 6.94,
+      "spreadPct": 0.3,
+      "rsQqq": 48.65,
+      "ema9Pct": -1.01,
+      "trend": "mixed",
+      "catalyst": "三星洽購傳聞",
+      "verdict": "pick",
+      "note": "C 級：傳聞未確認、離盤前高 1.4 ATR"
     },
     {
-     "title": "Roblox Corporation (RBLX) Stock Chart",
-     "source": "Stock Titan（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1JUWZod1NPN3p6SW50M0kyUHluLUJXVVBuS29UUUpkWm5QbE9leE91cXhMSVFST25JXzZiVjVEZDVBUGtWRS16ZzJaREpQNTNa?oc=5",
-     "time": "2026-12-07T06:40"
+      "sym": "TSLA",
+      "price": 373.73,
+      "gapPct": -8.99,
+      "rvol": 5.74,
+      "pmVolume": 4444540,
+      "avgVolume": 32269705,
+      "floatM": 2820,
+      "atrPct": 4.67,
+      "spreadPct": 0.06,
+      "rsQqq": -8.14,
+      "ema9Pct": -1.17,
+      "trend": "up",
+      "catalyst": "結束同 SpaceX 合併談判",
+      "verdict": "pick",
+      "note": "RVOL 5.7、盤前成交 537 萬股"
     },
     {
-     "title": "Security Campaign Targets Roblox Users via Malicious Chrome Extensions",
-     "source": "fiscal.ai（Alpaca）",
-     "url": "https://malwaretips.com/threads/hackers-use-1-075-youtube-videos-to-spread-malicious-chrome-extensions-targeting-roblox-players.149204/",
-     "time": "2026-12-06T02:01"
+      "sym": "SHOP",
+      "price": 147.1,
+      "gapPct": 3.83,
+      "rvol": 2.99,
+      "pmVolume": 75235,
+      "avgVolume": 6945269,
+      "floatM": 1200,
+      "atrPct": 5.85,
+      "spreadPct": 1.13,
+      "rsQqq": 4.68,
+      "ema9Pct": -0.85,
+      "trend": "mixed",
+      "catalyst": "黑五／網購節數據強",
+      "verdict": "watch",
+      "note": "盤前成交約 7.5 萬股、差價 1.13%"
+    },
+    {
+      "sym": "LNG",
+      "price": 337.35,
+      "gapPct": 3.92,
+      "rvol": 45.95,
+      "pmVolume": 25229,
+      "avgVolume": 1873292,
+      "floatM": 202.96,
+      "atrPct": 2.24,
+      "spreadPct": 0.33,
+      "rsQqq": 4.77,
+      "ema9Pct": 0.13,
+      "trend": "up",
+      "catalyst": "將加入 S&P 500",
+      "verdict": "watch",
+      "note": "盤前成交約 2.5 萬股"
+    },
+    {
+      "sym": "S",
+      "price": 32.32,
+      "gapPct": 1.35,
+      "rvol": 2.23,
+      "pmVolume": 265345,
+      "avgVolume": 12964207,
+      "floatM": 325.01,
+      "atrPct": 5.64,
+      "spreadPct": 4.39,
+      "rsQqq": 2.2,
+      "ema9Pct": 0.05,
+      "trend": "up",
+      "catalyst": "昨日業績後升",
+      "verdict": "skip",
+      "note": "Gap 1.4%（< 3%）；昨日候選股"
+    },
+    {
+      "sym": "NVDA",
+      "price": 131.42,
+      "gapPct": -5.32,
+      "rvol": 1.05,
+      "pmVolume": 11760151,
+      "avgVolume": 382026683,
+      "floatM": 23190,
+      "atrPct": 9.38,
+      "spreadPct": 0.02,
+      "rsQqq": -4.47,
+      "ema9Pct": -0.2,
+      "trend": "down",
+      "catalyst": "延遲遞交 10-Q",
+      "verdict": "skip",
+      "note": "RVOL 1.05 未夠 2"
+    },
+    {
+      "sym": "MU",
+      "price": 684.77,
+      "gapPct": -5.82,
+      "rvol": 0.66,
+      "pmVolume": 956255,
+      "avgVolume": 36706866,
+      "floatM": 1280,
+      "atrPct": 9.29,
+      "spreadPct": 0.08,
+      "rsQqq": -4.97,
+      "ema9Pct": -0.63,
+      "trend": "mixed",
+      "catalyst": "半導體跟跌",
+      "verdict": "skip",
+      "note": "RVOL 0.7 未夠 2"
+    },
+    {
+      "sym": "IONQ",
+      "price": 32.64,
+      "gapPct": 5.32,
+      "rvol": 1.27,
+      "pmVolume": 2159354,
+      "avgVolume": 29731858,
+      "floatM": 425.94,
+      "atrPct": 9.87,
+      "spreadPct": 0.09,
+      "rsQqq": 6.17,
+      "ema9Pct": -0.21,
+      "trend": "mixed",
+      "catalyst": "量子股",
+      "verdict": "skip",
+      "note": "RVOL 1.3 未夠 2"
+    },
+    {
+      "sym": "SPCX",
+      "price": 132.24,
+      "gapPct": 0.17,
+      "rvol": 3.32,
+      "pmVolume": 8131025,
+      "avgVolume": 94595171,
+      "floatM": 4290,
+      "atrPct": 6.11,
+      "spreadPct": 0.08,
+      "rsQqq": 1.02,
+      "ema9Pct": -0.22,
+      "trend": "down",
+      "catalyst": "Tesla 合併取消",
+      "verdict": "skip",
+      "note": "Gap 0.2%（< 3%）"
+    },
+    {
+      "sym": "SXTC",
+      "price": 5.57,
+      "gapPct": 59.14,
+      "rvol": 17.62,
+      "pmVolume": 6328950,
+      "avgVolume": 1424068,
+      "floatM": null,
+      "atrPct": 13.14,
+      "spreadPct": 0.62,
+      "rsQqq": 59.99,
+      "ema9Pct": 14.89,
+      "trend": "mixed",
+      "catalyst": "不明",
+      "verdict": "avoid",
+      "note": "細價股、冇 Float 數據，升 59% 屬炒作"
     }
-   ],
-   "name": "Roblox",
-   "grade": "B",
-   "beginner": "中等",
-   "direction": "Long",
-   "score": 70,
-   "levels": {
-    "pmh": 64.53,
-    "pml": 60.17,
-    "pdh": 59.91,
-    "pdl": 57.03,
-    "pdc": 59.74,
-    "other": [
-     {
-      "label": "20 日高",
-      "price": 59.91
-     },
-     {
-      "label": "20 日線",
-      "price": 52.21
-     },
-     {
-      "label": "50 日線",
-      "price": 49.72
-     }
+  ],
+  "focus": "TSLA 今日值得留意：結束同 SpaceX 合併談判後盤前跌約 8.6%（IBKR 375.21），盤前成交約 537 萬股、RVOL 5.7。計劃係沽空：09:35 後跌穿盤前低 361.69 先沽（Entry 361.50／Stop 371.10／T1 342.30）。日線仲係升勢，盤前已經由低位反彈；開市企返 382.28（50 日線）就唔沽。唔建議撈底做多。",
+  "fewPicksReason": "只有 3 隻合格。半導體同 AI 股（NVDA、MU、AMD、CRWV）雖然大跌，但 RVOL 全部未夠 2；SHOP、LNG 盤前成交太少；S Gap 未夠 3%。唔會為咗湊數降低標準。",
+  "longFocus": {
+    "summary": "做多合格 2 隻：RBLX（BofA 升評級，日線升勢、突破 20 日高，離盤前高約 0.35 ATR）係首選；MOD 係收購傳聞（C 級），離盤前高約 1.4 ATR，觸發機會細。大市偏淡（QQQ −1%），A+ 過濾（QQQ 喺 VWAP 上面）未必齊，唔齊就唔做。09:35 後升穿盤前高先入，11:30 前未觸發就放棄。",
+    "items": [
+      {
+        "sym": "RBLX",
+        "trend": "up",
+        "setups": "Flat Top（64.53）→ EMA 9 回調 → Bull Flag → 30 分鐘 ORB",
+        "note": "而家喺 5 分鐘 EMA 9 下面少少"
+      },
+      {
+        "sym": "MOD",
+        "trend": "mixed",
+        "setups": "Flat Top（225.45）→ 30 分鐘 ORB",
+        "note": "C 級，收購傳聞未確認"
+      }
     ]
-   },
-   "why": "BofA 將 Roblox 評級升到 Buy（理由係 AI 遊戲開發工具），盤前升約 6%（IBKR 即時 63.32），RVOL 7.9，盤前成交約 35 萬股（IBKR）。日線升勢。",
-   "catalyst": "BofA Securities 升 RBLX 評級到 Buy；Morgan Stanley 同時更新評級同目標價（Benzinga）。",
-   "technical": "日線升勢：收市 59.74 高過 20 日線 52.21，20 日線高過 50 日線 49.72。今日跳空到 20 日高 59.91 之上；盤前 60.17–64.53，而家喺 5 分鐘 EMA 9 下面少少（−0.6%）。",
-   "setup": "Flat Top：盤前高 64.53，09:35 後升穿先入；未到就等企返 5 分鐘 EMA 9 之後嘅回調",
-   "pillars": {
-    "bigPicture": "IBKR 即時（08:10）：QQQ −0.98%、SPY −0.35%、IWM −0.21%、SMH −3.36%、VIX 22.65（+4.5%）。Tesla 宣布同 SpaceX 結束合併談判，盤前跌約 9%；Nvidia 延遲遞交季報（10-Q），半導體股再跌；比特幣早前錄得有紀錄以來最大兩日跌幅。今日經濟日曆攞唔到。 RBLX 有自己嘅好消息，同 TSLA、半導體嘅跌勢無關，但大市偏淡。",
-    "fundamentals": "分析員升評級，唔係業績；屬中等力度嘅消息。",
-    "technical": "升穿 64.53 上面冇近期日線阻力；下面 60.17（盤前低）同 59.91（20 日高）係支持。",
-    "tape": "盤前成交約 35 萬股（IBKR），買 63.27 × 11／賣 63.32 × 100，差價約 0.08%。",
-    "intuition": "信心中等：日線升勢兼突破 20 日高，但係評級消息，大市 A+ 過濾未必齊。"
-   },
-   "trade": {
-    "side": "Long",
-    "trigger": "09:35 後升穿盤前高 64.53，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
-    "entry": 64.6,
-    "stop": 62.85,
-    "target1": 68.1,
-    "target2": 69.85,
-    "rr": 2
-   },
-   "plan": {
-    "long": "升穿 64.53 用 Buy Stop 64.60 入，Stop 62.85（0.5 ATR），T1 68.10、T2 69.85；+1R（66.35）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
-    "short": "唔做沽空：日線升勢、評級上調。",
-    "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。開市跌穿 VWAP 兼守唔住 62 就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 23 次、贏 2 次、約 −15.6R。"
-   },
-   "risks": [
-    "大市偏淡（QQQ −1%），A+ 過濾可能唔齊",
-    "評級消息力度有限，開市可能回吐",
-    "盤前價喺 5 分鐘 EMA 9 下面（−0.6%），離盤前高約 0.35 ATR",
-    "差價 0.27%（Alpaca）／約 0.08%（IBKR）：用限價單"
-   ],
-   "lists": [
-    "IBKR 升幅掃描",
-    "Long 專區草稿"
-   ],
-   "ibkr": {
-    "at": "2026-12-07T13:11:49.311Z",
-    "atET": "08:11",
-    "status": "REALTIME",
-    "last": 63.32,
-    "ts": "2026-12-07T13:10:39.000Z",
-    "halted": false,
-    "bid": 63.27,
-    "ask": 63.32,
-    "bidSize": 11,
-    "askSize": 100,
-    "volume": 352530.682905,
-    "chgPct": 5.99,
-    "spread": 0.05,
-    "spreadPct": 0.079,
-    "gapNow": 5.99
-   },
-   "spreadFrom": "IBKR"
   },
-  {
-   "sym": "MOD",
-   "price": 211.91,
-   "prevClose": 142.59,
-   "gapPct": 47.8,
-   "pmVolume": 414921,
-   "pmVolPct": 17.53,
-   "avgVolume": 2366780,
-   "rvol": 52.98,
-   "spread": 0.63,
-   "spreadPct": 0.3,
-   "atr": 9.89,
-   "atrPct": 6.94,
-   "mktCapB": 11.25,
-   "floatM": 51.98,
-   "rsQqq": 48.65,
-   "rsSpy": 48.06,
-   "ema9": 212.9,
-   "ema9Pct": -1.01,
-   "ema9Step": "5m",
-   "ema9Daily": 140.49,
-   "dailyTrend": "mixed",
-   "news": [
+  "carryover": {
+    "fromDate": "2026-12-04",
+    "summary": "上一份報告係 12/4（星期五）。4 隻冇 again：S 有 RVOL 2.23 但 Gap 未夠 3%，列 watch；ORCL、ARM、PATH RVOL 未夠 1，skip。",
+    "items": [
+      {
+        "sym": "S",
+        "prevSide": "Long",
+        "prevResult": "09:35 一開已經穿入場價 0.68（> 0.3 ATR），按規則唔追",
+        "yClose": 31.89,
+        "yChgPct": 19.98,
+        "yClosePos": 0.89,
+        "yVolRatio": 3.69,
+        "price": 32.32,
+        "gapPct": 1.35,
+        "rvol": 2.23,
+        "verdict": "watch",
+        "side": null,
+        "reason": "今日盤前 32.32（+1.4%）、RVOL 2.23，但 Gap 未夠 3%，Alpaca 差價 4.39%（盤前報價闊），未過正常選股。開市成交夠兼升穿昨日高 32.30 後企穩先考慮，唔好一開市追。",
+        "levels": "昨日高 32.30、昨日收 31.89"
+      },
+      {
+        "sym": "ORCL",
+        "prevSide": "Short",
+        "prevResult": "09:35 觸發 → 收市前未到 Stop／Target（收市計 0.7R）",
+        "yClose": 97.52,
+        "yChgPct": -9.44,
+        "yClosePos": 0.15,
+        "yVolRatio": 1.87,
+        "price": 95.11,
+        "gapPct": -2.47,
+        "rvol": 0.93,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 95.11（−2.5%）、RVOL 0.93，未夠 2。",
+        "levels": "昨日低 96.66、昨日收 97.52"
+      },
+      {
+        "sym": "ARM",
+        "prevSide": "Short",
+        "prevResult": "09:35 觸發 → 收市前未到 Stop／Target（收市計 0.06R）；成交價 161.85（跳過入場價）",
+        "yClose": 161.39,
+        "yChgPct": -10.15,
+        "yClosePos": 0.31,
+        "yVolRatio": 1.36,
+        "price": 155.8,
+        "gapPct": -3.46,
+        "rvol": 0.3,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 155.80（−3.5%）、RVOL 0.3，未夠 2。",
+        "levels": "昨日低 159.62、昨日收 161.39"
+      },
+      {
+        "sym": "PATH",
+        "prevSide": "Short",
+        "prevResult": "未觸發（入場價冇到）",
+        "yClose": 10.44,
+        "yChgPct": -8.5,
+        "yClosePos": 0.33,
+        "yVolRatio": 2.9,
+        "price": 10.43,
+        "gapPct": -0.1,
+        "rvol": 0.31,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 10.43（−0.1%）、RVOL 0.31；昨日冇觸發。",
+        "levels": "昨日低 10.04、昨日收 10.44"
+      }
+    ]
+  },
+  "picks": [
     {
-     "title": "Stock Market Today: Dow, S&P 500 Futures Mixed After Trump Calls for a 'Giant' Fed Rate Cut — MOD, RGTI, TOL in Focus",
-     "source": "TradingView（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQcG45WndsSkpRMzZueVZ3Zllhc0d3SnJISlVkai0yU2pFeVl6WkwxME9RYTFWOEo3ZzFzY1pLSEdNS3hCTWhKY25TMURaWnBoMk14WjFXUE9hTHlJYl9WQkJaaEk2ZGpvQzdGY1JKZWFYdkFDQVpieHRrRERBSGctUTFvMHQ0Tm1Sd0ZTX2NEZHVCTm1vWnpUWndXVmVoblpyR2QyLUo5TEVQUlB3THRaYUFyOVN4d1JYZmVnVWctUkxmSlNzd3EtMWgxRGM5cFV0a1JKaU5SaUN2cWtmVXAyRFVlTnhoYkEzS2E2eVBwNzBaNGItOTk3X1JIOEE?oc=5",
-     "time": "2026-12-07T10:06"
+      "sym": "RBLX",
+      "price": 63.32,
+      "prevClose": 59.74,
+      "gapPct": 5.59,
+      "pmVolume": 246620,
+      "pmVolPct": 2.7,
+      "avgVolume": 9140315,
+      "rvol": 7.89,
+      "spread": 0.05,
+      "spreadPct": 0.08,
+      "atr": 3.52,
+      "atrPct": 5.89,
+      "mktCapB": 45.19,
+      "floatM": 634.93,
+      "rsQqq": 6.44,
+      "rsSpy": 5.85,
+      "ema9": 63.48,
+      "ema9Pct": -0.64,
+      "ema9Step": "5m",
+      "ema9Daily": 56.13,
+      "dailyTrend": "up",
+      "news": [
+        {
+          "title": "BofA and Morgan Stanley Update Roblox Ratings and Price Targets",
+          "source": "fiscal.ai（Alpaca）",
+          "url": "https://www.marketscreener.com/news/bofa-upgrades-roblox-to-buy-from-neutral-ce7851d3da89f32c",
+          "time": "2026-12-07T12:33"
+        },
+        {
+          "title": "BofA Securities Upgrades Roblox Corp. (RBLX) to Buy",
+          "source": "StreetInsider（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV1ladlc2U21kTDNwaHk4WHlJTThHMFY2UU9XckRzTkFocmpqRmxCRl9FS2hNU2JWY0lOeU82WUZhUVN0TUdpOWFNYWVIa3c0em5idnZqelJZV2l4dGJIQjM0Um9VZk1aZC1QNmFudlJuTHl2eDZFOXN4ZFVlRGd1M0NhRVl2MVNBVk5DZ3c3V1lMVldrR3BiSFZGVjR2NlZPY3U1aVJFbWtHSkpQdG9aNnNPYUdlRE0?oc=5",
+          "time": "2026-12-07T11:05"
+        },
+        {
+          "title": "Roblox Corporation (RBLX) Stock Chart",
+          "source": "Stock Titan（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1JUWZod1NPN3p6SW50M0kyUHluLUJXVVBuS29UUUpkWm5QbE9leE91cXhMSVFST25JXzZiVjVEZDVBUGtWRS16ZzJaREpQNTNa?oc=5",
+          "time": "2026-12-07T06:40"
+        },
+        {
+          "title": "Security Campaign Targets Roblox Users via Malicious Chrome Extensions",
+          "source": "fiscal.ai（Alpaca）",
+          "url": "https://malwaretips.com/threads/hackers-use-1-075-youtube-videos-to-spread-malicious-chrome-extensions-targeting-roblox-players.149204/",
+          "time": "2026-12-06T02:01"
+        }
+      ],
+      "name": "Roblox",
+      "grade": "B",
+      "beginner": "中等",
+      "direction": "Long",
+      "score": 70,
+      "levels": {
+        "pmh": 64.53,
+        "pml": 60.17,
+        "pdh": 59.91,
+        "pdl": 57.03,
+        "pdc": 59.74,
+        "other": [
+          {
+            "label": "20 日高",
+            "price": 59.91
+          },
+          {
+            "label": "20 日線",
+            "price": 52.21
+          },
+          {
+            "label": "50 日線",
+            "price": 49.72
+          }
+        ]
+      },
+      "why": "BofA 將 Roblox 評級升到 Buy（理由係 AI 遊戲開發工具），盤前升約 6%（IBKR 即時 63.32），RVOL 7.9，盤前成交約 35 萬股（IBKR）。日線升勢。",
+      "catalyst": "BofA Securities 升 RBLX 評級到 Buy；Morgan Stanley 同時更新評級同目標價（Benzinga）。",
+      "technical": "日線升勢：收市 59.74 高過 20 日線 52.21，20 日線高過 50 日線 49.72。今日跳空到 20 日高 59.91 之上；盤前 60.17–64.53，而家喺 5 分鐘 EMA 9 下面少少（−0.6%）。",
+      "setup": "Flat Top：盤前高 64.53，09:35 後升穿先入；未到就等企返 5 分鐘 EMA 9 之後嘅回調",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:10）：QQQ −0.98%、SPY −0.35%、IWM −0.21%、SMH −3.36%、VIX 22.65（+4.5%）。Tesla 宣布同 SpaceX 結束合併談判，盤前跌約 9%；Nvidia 延遲遞交季報（10-Q），半導體股再跌；比特幣早前錄得有紀錄以來最大兩日跌幅。今日經濟日曆攞唔到。 RBLX 有自己嘅好消息，同 TSLA、半導體嘅跌勢無關，但大市偏淡。",
+        "fundamentals": "分析員升評級，唔係業績；屬中等力度嘅消息。",
+        "technical": "升穿 64.53 上面冇近期日線阻力；下面 60.17（盤前低）同 59.91（20 日高）係支持。",
+        "tape": "盤前成交約 35 萬股（IBKR），買 63.27 × 11／賣 63.32 × 100，差價約 0.08%。",
+        "intuition": "信心中等：日線升勢兼突破 20 日高，但係評級消息，大市 A+ 過濾未必齊。"
+      },
+      "trade": {
+        "side": "Long",
+        "trigger": "09:35 後升穿盤前高 64.53，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+        "entry": 64.6,
+        "stop": 62.85,
+        "target1": 68.1,
+        "target2": 69.85,
+        "rr": 2
+      },
+      "plan": {
+        "long": "升穿 64.53 用 Buy Stop 64.60 入，Stop 62.85（0.5 ATR），T1 68.10、T2 69.85；+1R（66.35）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+        "short": "唔做沽空：日線升勢、評級上調。",
+        "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。開市跌穿 VWAP 兼守唔住 62 就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 23 次、贏 2 次、約 −15.6R。"
+      },
+      "risks": [
+        "大市偏淡（QQQ −1%），A+ 過濾可能唔齊",
+        "評級消息力度有限，開市可能回吐",
+        "盤前價喺 5 分鐘 EMA 9 下面（−0.6%），離盤前高約 0.35 ATR",
+        "差價 0.27%（Alpaca）／約 0.08%（IBKR）：用限價單"
+      ],
+      "lists": [
+        "IBKR 升幅掃描",
+        "Long 專區草稿"
+      ],
+      "ibkr": {
+        "at": "2026-12-07T13:11:49.311Z",
+        "atET": "08:11",
+        "status": "REALTIME",
+        "last": 63.32,
+        "ts": "2026-12-07T13:10:39.000Z",
+        "halted": false,
+        "bid": 63.27,
+        "ask": 63.32,
+        "bidSize": 11,
+        "askSize": 100,
+        "volume": 352530.682905,
+        "chgPct": 5.99,
+        "spread": 0.05,
+        "spreadPct": 0.079,
+        "gapNow": 5.99
+      },
+      "spreadFrom": "IBKR"
     },
     {
-     "title": "Modexus Solutions (MOD) Stock Chart",
-     "source": "Stock Titan（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvS3o0aEhJeHpKdW1Cb295dlpnN3U3ZVNSWER3NjVaemIycDRJbFFNeTFna2FFNVJqWEFUM1hmdzlnaV9fVXRySk5EWkx4NW8?oc=5",
-     "time": "2026-12-07T02:00"
+      "sym": "MOD",
+      "price": 211.91,
+      "prevClose": 142.59,
+      "gapPct": 47.8,
+      "pmVolume": 414921,
+      "pmVolPct": 17.53,
+      "avgVolume": 2366780,
+      "rvol": 52.98,
+      "spread": 0.63,
+      "spreadPct": 0.3,
+      "atr": 9.89,
+      "atrPct": 6.94,
+      "mktCapB": 11.25,
+      "floatM": 51.98,
+      "rsQqq": 48.65,
+      "rsSpy": 48.06,
+      "ema9": 212.9,
+      "ema9Pct": -1.01,
+      "ema9Step": "5m",
+      "ema9Daily": 140.49,
+      "dailyTrend": "mixed",
+      "news": [
+        {
+          "title": "Stock Market Today: Dow, S&P 500 Futures Mixed After Trump Calls for a 'Giant' Fed Rate Cut — MOD, RGTI, TOL in Focus",
+          "source": "TradingView（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQcG45WndsSkpRMzZueVZ3Zllhc0d3SnJISlVkai0yU2pFeVl6WkwxME9RYTFWOEo3ZzFzY1pLSEdNS3hCTWhKY25TMURaWnBoMk14WjFXUE9hTHlJYl9WQkJaaEk2ZGpvQzdGY1JKZWFYdkFDQVpieHRrRERBSGctUTFvMHQ0Tm1Sd0ZTX2NEZHVCTm1vWnpUWndXVmVoblpyR2QyLUo5TEVQUlB3THRaYUFyOVN4d1JYZmVnVWctUkxmSlNzd3EtMWgxRGM5cFV0a1JKaU5SaUN2cWtmVXAyRFVlTnhoYkEzS2E2eVBwNzBaNGItOTk3X1JIOEE?oc=5",
+          "time": "2026-12-07T10:06"
+        },
+        {
+          "title": "Modexus Solutions (MOD) Stock Chart",
+          "source": "Stock Titan（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvS3o0aEhJeHpKdW1Cb295dlpnN3U3ZVNSWER3NjVaemIycDRJbFFNeTFna2FFNVJqWEFUM1hmdzlnaV9fVXRySk5EWkx4NW8?oc=5",
+          "time": "2026-12-07T02:00"
+        },
+        {
+          "title": "Key deals this week: HSY, TRGP, SSNLF and more",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/MOD/news?source=feed_symbol_MOD",
+          "time": "2026-12-05T20:15"
+        },
+        {
+          "title": "Key deals this week: HSY, TRGP, SSNLF and more (MOD:NYSE)",
+          "source": "Seeking Alpha（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUThnVGJWZW4tM3hmdGRmcWs1WHliY3A3dUV4VU1vVm0tdGI3OGZpbEdPWVZoTy1FVTJKQk0zVlFXM1lrbVdDckhqZ2ZCeWJmMWpyaTlROVVOaWxrOWp6R09la2Zobkg5NEZVeGt0M3ppcTdPN1ZHc0V3LU5vSE85bUlWc0E1UHN1?oc=5",
+          "time": "2026-12-05T20:15"
+        }
+      ],
+      "name": "Modexus Solutions",
+      "grade": "C",
+      "beginner": "高風險",
+      "direction": "Long",
+      "score": 58,
+      "levels": {
+        "pmh": 225.45,
+        "pml": 200,
+        "pdh": 145,
+        "pdl": 137.38,
+        "pdc": 142.59,
+        "other": [
+          {
+            "label": "20 日高",
+            "price": 150.72
+          },
+          {
+            "label": "50 日線",
+            "price": 145.09
+          },
+          {
+            "label": "20 日線",
+            "price": 128.98
+          }
+        ]
+      },
+      "why": "有報道指三星洽購 Modexus（作價約 150 億美元），盤前升約 48.6%（IBKR 即時 211.91），RVOL 53，盤前成交約 54 萬股（IBKR）。Float 約 5,200 萬。",
+      "catalyst": "收購傳聞：Finviz「Modexus shares surge on report of Samsung in talks to buy it」「…jump 53% in overnight trading on reported $15 billion Samsung deal」。公司未確認，SEC 冇相關文件。",
+      "technical": "日線橫行：收市 142.59 低過 50 日線 145.09、高過 20 日線 128.98。今日跳空遠高過 20 日高 150.72；盤前 200.00–225.45，而家喺 5 分鐘 EMA 9 下面（−1%）。",
+      "setup": "Flat Top：盤前高 225.45，09:35 後升穿先入；未到就唔做",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:10）：QQQ −0.98%、SPY −0.35%、IWM −0.21%、SMH −3.36%、VIX 22.65（+4.5%）。Tesla 宣布同 SpaceX 結束合併談判，盤前跌約 9%；Nvidia 延遲遞交季報（10-Q），半導體股再跌；比特幣早前錄得有紀錄以來最大兩日跌幅。今日經濟日曆攞唔到。 MOD 嘅升幅同大市無關，係收購傳聞。",
+        "fundamentals": "收購傳聞，未經公司確認；如果傳聞被否認會急跌。收購股通常會貼住市場估計嘅收購價窄幅上落。",
+        "technical": "升穿 225.45 上面冇日線阻力；下面 200（整數位、盤前低）係支持。ATR 9.89 係跳空前計，今日實際波幅可能大好多。",
+        "tape": "盤前成交約 54 萬股（IBKR），買 211.29 × 10／賣 211.92 × 25，盤口薄、差價約 0.3%。",
+        "intuition": "信心偏低：傳聞未確認，離盤前高約 1.4 ATR，只係 C 級。"
+      },
+      "trade": {
+        "side": "Long",
+        "trigger": "09:35 後升穿盤前高 225.45，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+        "entry": 225.6,
+        "stop": 220.65,
+        "target1": 235.5,
+        "target2": 240.45,
+        "rr": 2
+      },
+      "plan": {
+        "long": "升穿 225.45 用 Buy Stop 225.60 入，Stop 220.65（0.5 ATR），T1 235.50、T2 240.45；+1R（230.55）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+        "short": "唔做沽空：收購傳聞股唔適合沽。",
+        "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。開市跌穿 200（盤前低）就唔做；公司否認傳聞就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 23 次、贏 2 次、約 −15.6R。"
+      },
+      "risks": [
+        "收購傳聞未經確認，被否認會急跌",
+        "ATR 係跳空前計，Stop 4.95 對今日波幅可能太窄",
+        "離盤前高約 1.4 ATR，今日觸發機會細",
+        "差價 0.40%（Alpaca）／約 0.3%（IBKR）：用限價單"
+      ],
+      "lists": [
+        "IBKR 升幅掃描"
+      ],
+      "ibkr": {
+        "at": "2026-12-07T13:11:49.311Z",
+        "atET": "08:11",
+        "status": "REALTIME",
+        "last": 211.91,
+        "ts": "2026-12-07T13:09:08.000Z",
+        "halted": false,
+        "bid": 211.29,
+        "ask": 211.92,
+        "bidSize": 10,
+        "askSize": 25,
+        "volume": 543657.583799,
+        "chgPct": 48.61,
+        "spread": 0.63,
+        "spreadPct": 0.298,
+        "gapNow": 48.61
+      },
+      "spreadFrom": "IBKR"
     },
     {
-     "title": "Key deals this week: HSY, TRGP, SSNLF and more",
-     "source": "Seeking Alpha",
-     "url": "https://seekingalpha.com/symbol/MOD/news?source=feed_symbol_MOD",
-     "time": "2026-12-05T20:15"
-    },
-    {
-     "title": "Key deals this week: HSY, TRGP, SSNLF and more (MOD:NYSE)",
-     "source": "Seeking Alpha（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUThnVGJWZW4tM3hmdGRmcWs1WHliY3A3dUV4VU1vVm0tdGI3OGZpbEdPWVZoTy1FVTJKQk0zVlFXM1lrbVdDckhqZ2ZCeWJmMWpyaTlROVVOaWxrOWp6R09la2Zobkg5NEZVeGt0M3ppcTdPN1ZHc0V3LU5vSE85bUlWc0E1UHN1?oc=5",
-     "time": "2026-12-05T20:15"
+      "sym": "TSLA",
+      "price": 375.21,
+      "prevClose": 410.65,
+      "gapPct": -8.99,
+      "pmVolume": 4444540,
+      "pmVolPct": 13.77,
+      "avgVolume": 32269705,
+      "rvol": 5.74,
+      "spread": 0.24,
+      "spreadPct": 0.06,
+      "atr": 19.18,
+      "atrPct": 4.67,
+      "mktCapB": 1482.71,
+      "floatM": 2820,
+      "rsQqq": -8.14,
+      "rsSpy": -8.73,
+      "ema9": 378.16,
+      "ema9Pct": -1.17,
+      "ema9Step": "5m",
+      "ema9Daily": 407.28,
+      "dailyTrend": "up",
+      "news": [
+        {
+          "title": "Counting cars: Tesla's auto business may be back in focus now",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/TSLA/news?source=feed_symbol_TSLA",
+          "time": "2026-12-07T12:38"
+        },
+        {
+          "title": "Tesla slides after officially ending talks with SpaceX over a merger",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/TSLA/news?source=feed_symbol_TSLA",
+          "time": "2026-12-07T11:56"
+        },
+        {
+          "title": "Jefferies Adjusts Price Target on Tesla to $435 From $375",
+          "source": "fiscal.ai（Alpaca）",
+          "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-tesla-to-435-from-375-ce7851d3db8af026",
+          "time": "2026-12-07T11:32"
+        },
+        {
+          "title": "Tesla and GM battery supplier LG Energy Solution halts global production after cyberattack",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/TSLA/news?source=feed_symbol_TSLA",
+          "time": "2026-12-07T06:06"
+        }
+      ],
+      "name": "Tesla",
+      "grade": "B",
+      "beginner": "中等",
+      "direction": "Short",
+      "score": 66,
+      "levels": {
+        "pmh": 411.48,
+        "pml": 361.69,
+        "pdh": 424.57,
+        "pdl": 408.35,
+        "pdc": 410.65,
+        "other": [
+          {
+            "label": "50 日線",
+            "price": 382.28
+          },
+          {
+            "label": "20 日線",
+            "price": 390.34
+          },
+          {
+            "label": "20 日低",
+            "price": 344.33
+          }
+        ]
+      },
+      "why": "Tesla 正式結束同 SpaceX 嘅合併談判，盤前跌約 8.6%（IBKR 即時 375.21），RVOL 5.7，盤前成交約 537 萬股（IBKR），差價 0.13%。",
+      "catalyst": "Tesla 同 SpaceX 因估值談唔埋，結束合併談判（MarketWatch、Benzinga「Tesla slides after officially ending talks with SpaceX over a merger」）；Jefferies 反而將目標價由 375 升到 435。",
+      "technical": "日線升勢：收市 410.65 高過 20 日線 390.34，20 日線高過 50 日線 382.28。但今日跳空跌穿 20 日線同 50 日線；盤前 361.69–411.48，而家喺 5 分鐘 EMA 9 下面（−1.2%）。",
+      "setup": "開市推動（沽空）：09:35 後跌穿盤前低 361.69 先沽；反彈到 VWAP 失敗都可以考慮",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:10）：QQQ −0.98%、SPY −0.35%、IWM −0.21%、SMH −3.36%、VIX 22.65（+4.5%）。Tesla 宣布同 SpaceX 結束合併談判，盤前跌約 9%；Nvidia 延遲遞交季報（10-Q），半導體股再跌；比特幣早前錄得有紀錄以來最大兩日跌幅。今日經濟日曆攞唔到。 TSLA 係今日拖低大市嘅主因之一。",
+        "fundamentals": "合併取消係公司自己嘅消息，市場之前有炒合併；分析員意見分歧（Jefferies 升目標價）。",
+        "technical": "跌穿 361.69 下面到 344.33（20 日低）先有明顯支持；上面 382.28（50 日線）同 390.34（20 日線）係阻力。",
+        "tape": "盤前成交約 537 萬股（IBKR），買 375.10 × 4／賣 375.34 × 45，流動性好。",
+        "intuition": "信心中等：消息清楚、成交大，但日線仲係升勢，盤前已經由低位反彈約 0.7 ATR。"
+      },
+      "trade": {
+        "side": "Short",
+        "trigger": "09:35 後跌穿盤前低 361.69，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 下面，入場前 QQQ 喺 VWAP 下面",
+        "entry": 361.5,
+        "stop": 371.1,
+        "target1": 342.3,
+        "target2": 332.7,
+        "rr": 2
+      },
+      "plan": {
+        "long": "唔做多：雖然日線升勢，但今日係消息性跳空下跌。",
+        "short": "跌穿 361.69 用 Sell Stop 361.50 沽，Stop 371.10（0.5 ATR），T1 342.30、T2 332.70；344.33（20 日低）附近留意反彈，−1R（351.90）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係跌穿計劃：價格要先跌穿入場價先入場。",
+        "noTrade": "09:30–09:35 唔入場；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 上面就唔沽；11:30 前未觸發就放棄。開市企返 382.28（50 日線）上面就唔沽。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 23 次、贏 2 次、約 −15.6R。"
+      },
+      "risks": [
+        "日線仲係升勢，跌幅大咗可能有承接",
+        "盤前已由 361.69 反彈到 375.21，離入場價約 0.7 ATR",
+        "344.33（20 日低）就喺 T1 附近，可能有支持",
+        "差價 0.13%：用限價單"
+      ],
+      "lists": [
+        "IBKR 跌幅掃描",
+        "StockAnalysis 盤前跌幅榜"
+      ],
+      "ibkr": {
+        "at": "2026-12-07T13:11:49.311Z",
+        "atET": "08:11",
+        "status": "REALTIME",
+        "last": 375.21,
+        "ts": "2026-12-07T13:10:36.000Z",
+        "halted": false,
+        "bid": 375.1,
+        "ask": 375.34,
+        "bidSize": 4,
+        "askSize": 45,
+        "volume": 5367796.963628,
+        "chgPct": -8.63,
+        "spread": 0.24,
+        "spreadPct": 0.064,
+        "gapNow": -8.63
+      },
+      "spreadFrom": "IBKR"
     }
-   ],
-   "name": "Modexus Solutions",
-   "grade": "C",
-   "beginner": "高風險",
-   "direction": "Long",
-   "score": 58,
-   "levels": {
-    "pmh": 225.45,
-    "pml": 200,
-    "pdh": 145,
-    "pdl": 137.38,
-    "pdc": 142.59,
-    "other": [
-     {
-      "label": "20 日高",
-      "price": 150.72
-     },
-     {
-      "label": "50 日線",
-      "price": 145.09
-     },
-     {
-      "label": "20 日線",
-      "price": 128.98
-     }
-    ]
-   },
-   "why": "有報道指三星洽購 Modexus（作價約 150 億美元），盤前升約 48.6%（IBKR 即時 211.91），RVOL 53，盤前成交約 54 萬股（IBKR）。Float 約 5,200 萬。",
-   "catalyst": "收購傳聞：Finviz「Modexus shares surge on report of Samsung in talks to buy it」「…jump 53% in overnight trading on reported $15 billion Samsung deal」。公司未確認，SEC 冇相關文件。",
-   "technical": "日線橫行：收市 142.59 低過 50 日線 145.09、高過 20 日線 128.98。今日跳空遠高過 20 日高 150.72；盤前 200.00–225.45，而家喺 5 分鐘 EMA 9 下面（−1%）。",
-   "setup": "Flat Top：盤前高 225.45，09:35 後升穿先入；未到就唔做",
-   "pillars": {
-    "bigPicture": "IBKR 即時（08:10）：QQQ −0.98%、SPY −0.35%、IWM −0.21%、SMH −3.36%、VIX 22.65（+4.5%）。Tesla 宣布同 SpaceX 結束合併談判，盤前跌約 9%；Nvidia 延遲遞交季報（10-Q），半導體股再跌；比特幣早前錄得有紀錄以來最大兩日跌幅。今日經濟日曆攞唔到。 MOD 嘅升幅同大市無關，係收購傳聞。",
-    "fundamentals": "收購傳聞，未經公司確認；如果傳聞被否認會急跌。收購股通常會貼住市場估計嘅收購價窄幅上落。",
-    "technical": "升穿 225.45 上面冇日線阻力；下面 200（整數位、盤前低）係支持。ATR 9.89 係跳空前計，今日實際波幅可能大好多。",
-    "tape": "盤前成交約 54 萬股（IBKR），買 211.29 × 10／賣 211.92 × 25，盤口薄、差價約 0.3%。",
-    "intuition": "信心偏低：傳聞未確認，離盤前高約 1.4 ATR，只係 C 級。"
-   },
-   "trade": {
-    "side": "Long",
-    "trigger": "09:35 後升穿盤前高 225.45，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
-    "entry": 225.6,
-    "stop": 220.65,
-    "target1": 235.5,
-    "target2": 240.45,
-    "rr": 2
-   },
-   "plan": {
-    "long": "升穿 225.45 用 Buy Stop 225.60 入，Stop 220.65（0.5 ATR），T1 235.50、T2 240.45；+1R（230.55）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
-    "short": "唔做沽空：收購傳聞股唔適合沽。",
-    "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。開市跌穿 200（盤前低）就唔做；公司否認傳聞就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 23 次、贏 2 次、約 −15.6R。"
-   },
-   "risks": [
-    "收購傳聞未經確認，被否認會急跌",
-    "ATR 係跳空前計，Stop 4.95 對今日波幅可能太窄",
-    "離盤前高約 1.4 ATR，今日觸發機會細",
-    "差價 0.40%（Alpaca）／約 0.3%（IBKR）：用限價單"
-   ],
-   "lists": [
-    "IBKR 升幅掃描"
-   ],
-   "ibkr": {
-    "at": "2026-12-07T13:11:49.311Z",
-    "atET": "08:11",
-    "status": "REALTIME",
-    "last": 211.91,
-    "ts": "2026-12-07T13:09:08.000Z",
-    "halted": false,
-    "bid": 211.29,
-    "ask": 211.92,
-    "bidSize": 10,
-    "askSize": 25,
-    "volume": 543657.583799,
-    "chgPct": 48.61,
-    "spread": 0.63,
-    "spreadPct": 0.298,
-    "gapNow": 48.61
-   },
-   "spreadFrom": "IBKR"
-  },
-  {
-   "sym": "TSLA",
-   "price": 375.21,
-   "prevClose": 410.65,
-   "gapPct": -8.99,
-   "pmVolume": 4444540,
-   "pmVolPct": 13.77,
-   "avgVolume": 32269705,
-   "rvol": 5.74,
-   "spread": 0.24,
-   "spreadPct": 0.06,
-   "atr": 19.18,
-   "atrPct": 4.67,
-   "mktCapB": 1482.71,
-   "floatM": 2820,
-   "rsQqq": -8.14,
-   "rsSpy": -8.73,
-   "ema9": 378.16,
-   "ema9Pct": -1.17,
-   "ema9Step": "5m",
-   "ema9Daily": 407.28,
-   "dailyTrend": "up",
-   "news": [
+  ],
+  "watch": [
     {
-     "title": "Counting cars: Tesla's auto business may be back in focus now",
-     "source": "Seeking Alpha",
-     "url": "https://seekingalpha.com/symbol/TSLA/news?source=feed_symbol_TSLA",
-     "time": "2026-12-07T12:38"
+      "sym": "S",
+      "why": "昨日候選股：RVOL 2.23，但 Gap 1.4%；開市升穿 32.30 後企穩先考慮。"
     },
     {
-     "title": "Tesla slides after officially ending talks with SpaceX over a merger",
-     "source": "Seeking Alpha",
-     "url": "https://seekingalpha.com/symbol/TSLA/news?source=feed_symbol_TSLA",
-     "time": "2026-12-07T11:56"
+      "sym": "SHOP",
+      "why": "BofA 指黑五表現強，升 3.8%，但盤前成交約 7.5 萬股、差價 1.13%。"
     },
     {
-     "title": "Jefferies Adjusts Price Target on Tesla to $435 From $375",
-     "source": "fiscal.ai（Alpaca）",
-     "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-tesla-to-435-from-375-ce7851d3db8af026",
-     "time": "2026-12-07T11:32"
+      "sym": "LNG",
+      "why": "將加入 S&P 500，升 3.9%、日線升勢，但盤前成交約 2.5 萬股。"
     },
     {
-     "title": "Tesla and GM battery supplier LG Energy Solution halts global production after cyberattack",
-     "source": "Seeking Alpha",
-     "url": "https://seekingalpha.com/symbol/TSLA/news?source=feed_symbol_TSLA",
-     "time": "2026-12-07T06:06"
+      "sym": "NVDA",
+      "why": "延遲遞交 10-Q、跌 5.3%，但 RVOL 1.05。"
     }
-   ],
-   "name": "Tesla",
-   "grade": "B",
-   "beginner": "中等",
-   "direction": "Short",
-   "score": 66,
-   "levels": {
-    "pmh": 411.48,
-    "pml": 361.69,
-    "pdh": 424.57,
-    "pdl": 408.35,
-    "pdc": 410.65,
-    "other": [
-     {
-      "label": "50 日線",
-      "price": 382.28
-     },
-     {
-      "label": "20 日線",
-      "price": 390.34
-     },
-     {
-      "label": "20 日低",
-      "price": 344.33
-     }
+  ],
+  "avoid": [
+    {
+      "sym": "SXTC",
+      "why": "細價股升 59%，冇 Float 數據，屬炒作。"
+    }
+  ],
+  "news": [
+    {
+      "title": "Stock futures lower as Tesla drops 8% after ending SpaceX acquisition talks",
+      "url": "https://seekingalpha.com/news/4679875-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "time": "2026-12-07T13:05",
+      "source": "Seeking Alpha 快訊"
+    },
+    {
+      "title": "Tesla, SpaceX end merger talks over valuation deadlock",
+      "url": "https://www.investing.com/news/stock-market-news/tesla-spacex-end-merger-talks-5070553",
+      "time": "2026-12-07T13:00",
+      "source": "Investing.com"
+    }
+  ],
+  "lesson": "收購傳聞股（例如 MOD）嘅升幅通常好快停喺市場估計嘅收購價附近；傳聞未確認前，一句否認就可以令佢跌返大半。做呢類股要用細注、嚴守 Stop。",
+  "disclaimer": "Day Trade 風險極高，可能損失全部本金。報告由 AI 整理；落單前請自行核對價位，並按自己嘅風險上限計股數。",
+  "preopen": {
+    "at": "2026-12-07T13:58:14.462Z",
+    "atET": "08:58",
+    "source": "IBKR",
+    "market": [
+      {
+        "sym": "QQQ",
+        "last": 646.76,
+        "chgPct": -1.17,
+        "status": "REALTIME"
+      },
+      {
+        "sym": "SPY",
+        "last": 724.78,
+        "chgPct": -0.45,
+        "status": "REALTIME"
+      },
+      {
+        "sym": "IWM",
+        "last": 275.02,
+        "chgPct": -0.28,
+        "status": "REALTIME"
+      }
+    ],
+    "items": [
+      {
+        "sym": "RBLX",
+        "side": "Long",
+        "entry": 64.6,
+        "stop": 62.85,
+        "target1": 68.1,
+        "last": 64,
+        "bid": 63.61,
+        "ask": 63.98,
+        "spreadPct": 0.58,
+        "gapNow": 7.13,
+        "gapReport": 5.59,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 0.17,
+        "status": "waiting",
+        "reason": "未到入場價 64.6（差 0.17 ATR）：按計劃等觸發；買賣差價 0.58% 偏闊",
+        "note": ""
+      },
+      {
+        "sym": "MOD",
+        "side": "Long",
+        "entry": 225.6,
+        "stop": 220.65,
+        "target1": 235.5,
+        "last": 210,
+        "bid": 209.2,
+        "ask": 211,
+        "spreadPct": 0.857,
+        "gapNow": 47.28,
+        "gapReport": 47.8,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 1.58,
+        "status": "broken",
+        "reason": "盤前已經跌穿 Stop 220.65：今日計劃作廢；買賣差價 0.857% 偏闊",
+        "note": "「作廢」係程式按 Stop 計：計劃未觸發（未升穿 225.60）。而家 210.00 仲喺 200 之上，計劃仍可用，但離入場價約 1.6 ATR，IBKR 差價約 0.86%，今日觸發機會細。"
+      },
+      {
+        "sym": "TSLA",
+        "side": "Short",
+        "entry": 361.5,
+        "stop": 371.1,
+        "target1": 342.3,
+        "last": 372.94,
+        "bid": 372.83,
+        "ask": 373,
+        "spreadPct": 0.046,
+        "gapNow": -9.18,
+        "gapReport": -8.99,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 0.6,
+        "status": "broken",
+        "reason": "盤前已經升穿 Stop 371.1：今日計劃作廢",
+        "note": "「作廢」係程式按 Stop 計：沽空計劃未觸發（未跌穿 361.50）。而家 372.94 仲喺 382.28（50 日線）下面，計劃仍可用，離入場價約 0.6 ATR。"
+      }
+    ],
+    "summary": "IBKR 即時（08:58）：QQQ −1.17%。Long 專區首選 RBLX 升到 64.00，離入場價 64.60 只差 0.17 ATR，但 IBKR 差價擴闊到 0.58%，要用限價單、A+ 過濾唔齊就唔做；MOD 離入場價約 1.6 ATR。TSLA 沽空差約 0.6 ATR。MOD 同 TSLA 程式標「作廢」只因為價格喺 Stop 外面，兩隻都未觸發，計劃仍可用。",
+    "newMovers": [
+      {
+        "sym": "EMBC",
+        "note": "盤前升幅榜新出現，未分析"
+      },
+      {
+        "sym": "CON",
+        "note": "盤前升幅榜新出現，未分析"
+      },
+      {
+        "sym": "ATEN",
+        "note": "盤前升幅榜，未分析"
+      }
     ]
-   },
-   "why": "Tesla 正式結束同 SpaceX 嘅合併談判，盤前跌約 8.6%（IBKR 即時 375.21），RVOL 5.7，盤前成交約 537 萬股（IBKR），差價 0.13%。",
-   "catalyst": "Tesla 同 SpaceX 因估值談唔埋，結束合併談判（MarketWatch、Benzinga「Tesla slides after officially ending talks with SpaceX over a merger」）；Jefferies 反而將目標價由 375 升到 435。",
-   "technical": "日線升勢：收市 410.65 高過 20 日線 390.34，20 日線高過 50 日線 382.28。但今日跳空跌穿 20 日線同 50 日線；盤前 361.69–411.48，而家喺 5 分鐘 EMA 9 下面（−1.2%）。",
-   "setup": "開市推動（沽空）：09:35 後跌穿盤前低 361.69 先沽；反彈到 VWAP 失敗都可以考慮",
-   "pillars": {
-    "bigPicture": "IBKR 即時（08:10）：QQQ −0.98%、SPY −0.35%、IWM −0.21%、SMH −3.36%、VIX 22.65（+4.5%）。Tesla 宣布同 SpaceX 結束合併談判，盤前跌約 9%；Nvidia 延遲遞交季報（10-Q），半導體股再跌；比特幣早前錄得有紀錄以來最大兩日跌幅。今日經濟日曆攞唔到。 TSLA 係今日拖低大市嘅主因之一。",
-    "fundamentals": "合併取消係公司自己嘅消息，市場之前有炒合併；分析員意見分歧（Jefferies 升目標價）。",
-    "technical": "跌穿 361.69 下面到 344.33（20 日低）先有明顯支持；上面 382.28（50 日線）同 390.34（20 日線）係阻力。",
-    "tape": "盤前成交約 537 萬股（IBKR），買 375.10 × 4／賣 375.34 × 45，流動性好。",
-    "intuition": "信心中等：消息清楚、成交大，但日線仲係升勢，盤前已經由低位反彈約 0.7 ATR。"
-   },
-   "trade": {
-    "side": "Short",
-    "trigger": "09:35 後跌穿盤前低 361.69，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 下面，入場前 QQQ 喺 VWAP 下面",
-    "entry": 361.5,
-    "stop": 371.1,
-    "target1": 342.3,
-    "target2": 332.7,
-    "rr": 2
-   },
-   "plan": {
-    "long": "唔做多：雖然日線升勢，但今日係消息性跳空下跌。",
-    "short": "跌穿 361.69 用 Sell Stop 361.50 沽，Stop 371.10（0.5 ATR），T1 342.30、T2 332.70；344.33（20 日低）附近留意反彈，−1R（351.90）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係跌穿計劃：價格要先跌穿入場價先入場。",
-    "noTrade": "09:30–09:35 唔入場；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 上面就唔沽；11:30 前未觸發就放棄。開市企返 382.28（50 日線）上面就唔沽。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 23 次、贏 2 次、約 −15.6R。"
-   },
-   "risks": [
-    "日線仲係升勢，跌幅大咗可能有承接",
-    "盤前已由 361.69 反彈到 375.21，離入場價約 0.7 ATR",
-    "344.33（20 日低）就喺 T1 附近，可能有支持",
-    "差價 0.13%：用限價單"
-   ],
-   "lists": [
-    "IBKR 跌幅掃描",
-    "StockAnalysis 盤前跌幅榜"
-   ],
-   "ibkr": {
-    "at": "2026-12-07T13:11:49.311Z",
-    "atET": "08:11",
-    "status": "REALTIME",
-    "last": 375.21,
-    "ts": "2026-12-07T13:10:36.000Z",
-    "halted": false,
-    "bid": 375.1,
-    "ask": 375.34,
-    "bidSize": 4,
-    "askSize": 45,
-    "volume": 5367796.963628,
-    "chgPct": -8.63,
-    "spread": 0.24,
-    "spreadPct": 0.064,
-    "gapNow": -8.63
-   },
-   "spreadFrom": "IBKR"
   }
- ],
- "watch": [
-  {
-   "sym": "S",
-   "why": "昨日候選股：RVOL 2.23，但 Gap 1.4%；開市升穿 32.30 後企穩先考慮。"
-  },
-  {
-   "sym": "SHOP",
-   "why": "BofA 指黑五表現強，升 3.8%，但盤前成交約 7.5 萬股、差價 1.13%。"
-  },
-  {
-   "sym": "LNG",
-   "why": "將加入 S&P 500，升 3.9%、日線升勢，但盤前成交約 2.5 萬股。"
-  },
-  {
-   "sym": "NVDA",
-   "why": "延遲遞交 10-Q、跌 5.3%，但 RVOL 1.05。"
-  }
- ],
- "avoid": [
-  {
-   "sym": "SXTC",
-   "why": "細價股升 59%，冇 Float 數據，屬炒作。"
-  }
- ],
- "news": [
-  {
-   "title": "Stock futures lower as Tesla drops 8% after ending SpaceX acquisition talks",
-   "url": "https://seekingalpha.com/news/4679875-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "time": "2026-12-07T13:05",
-   "source": "Seeking Alpha 快訊"
-  },
-  {
-   "title": "Tesla, SpaceX end merger talks over valuation deadlock",
-   "url": "https://www.investing.com/news/stock-market-news/tesla-spacex-end-merger-talks-5070553",
-   "time": "2026-12-07T13:00",
-   "source": "Investing.com"
-  }
- ],
- "lesson": "收購傳聞股（例如 MOD）嘅升幅通常好快停喺市場估計嘅收購價附近；傳聞未確認前，一句否認就可以令佢跌返大半。做呢類股要用細注、嚴守 Stop。",
- "disclaimer": "Day Trade 風險極高，可能損失全部本金。報告由 AI 整理；落單前請自行核對價位，並按自己嘅風險上限計股數。"
 }
