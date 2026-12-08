@@ -1,0 +1,1080 @@
+{
+ "version": 3,
+ "date": "2026-12-08",
+ "generatedAt": "2026-12-08T13:13:13Z",
+ "status": "premarket",
+ "dataQuality": "partial",
+ "scanTime": "08:15",
+ "rules": {
+  "gapAbs": 3,
+  "rvol": 2,
+  "pmVolume": 200000,
+  "pmVolumeEarly": 100000,
+  "floatM": 30,
+  "atrPct": 2,
+  "spreadPct": 0.1
+ },
+ "sources": [
+  {
+   "name": "Alpaca SIP（K 線、RVOL、ATR、EMA 9、日線趨勢）",
+   "ok": true,
+   "note": "數據截至美東約 07:50"
+  },
+  {
+   "name": "IBKR 掃描器（升跌幅、短線成交）",
+   "ok": true,
+   "note": "美東 08:12"
+  },
+  {
+   "name": "IBKR 即時報價（指數同 4 隻候選股）",
+   "ok": true,
+   "note": "REALTIME（VIX 係延遲報價），美東 08:15"
+  },
+  {
+   "name": "IBKR 15 分鐘 K 線（Long 專區）",
+   "ok": false,
+   "note": "今日冇攞；RVOL 用 Alpaca 同時段計"
+  },
+  {
+   "name": "新聞：Alpaca/Benzinga、Seeking Alpha、Google News、MarketWatch、Investing.com、SEC EDGAR",
+   "ok": true
+  },
+  {
+   "name": "Finviz",
+   "ok": true
+  },
+  {
+   "name": "Nasdaq 經濟日曆",
+   "ok": true,
+   "note": "日期錯開一日，用 12/9 嘅結果"
+  },
+  {
+   "name": "Yahoo（後備）",
+   "ok": false,
+   "note": "HTTP 429；有 Alpaca，唔需要"
+  },
+  {
+   "name": "TradingCalc（Market Profile + R:R 核對）",
+   "ok": false,
+   "note": "今日冇做；R:R 人手計"
+  },
+  {
+   "name": "trader-news／trader-analyst／trader-pelosi",
+   "ok": false,
+   "note": "skill 未裝，今日冇跑"
+  },
+  {
+   "name": "CNBC／TradeThatSwing 網上搜尋",
+   "ok": false,
+   "note": "今日冇做"
+  },
+  {
+   "name": "IBKR 即時報價同盤前 K 線",
+   "ok": true,
+   "note": "4 隻 pick，美東 08:13"
+  }
+ ],
+ "headline": "期指反彈，聯儲局議息會議今日開始。Long 專區 2 隻：SAIL（業績，日線升勢，C 級）同 BKV（撤回集資，日線跌勢）；沽空 COGT（FDA 延後）同 TOL（業績差），兩隻都係 C 級。",
+ "market": {
+  "bias": "中性偏好",
+  "summary": "IBKR 即時（08:15）：QQQ +0.67%、SPY +0.40%、IWM +0.20%、SMH +1.58%、VIX 22.16（−4.7%，IBKR 延遲報價）。期指反彈，聯儲局兩日議息會議今日開始（明日公布）；Toll Brothers 業績差兼指引弱，拖累建築股。今日經濟數據（Nasdaq 日曆）：08:30 貿易差額、修訂生產力同單位勞工成本，13:01 10 年期國債拍賣，都屬低影響。指數日線仍然係跌勢（收市低過 20 日線）。",
+  "base": {
+   "spy": 0.4,
+   "qqq": 0.67
+  },
+  "indices": [
+   {
+    "sym": "QQQ",
+    "last": 648.49,
+    "chgPct": 0.67,
+    "note": "IBKR 即時 08:15"
+   },
+   {
+    "sym": "SPY",
+    "last": 724,
+    "chgPct": 0.4,
+    "note": "IBKR 即時"
+   },
+   {
+    "sym": "IWM",
+    "last": 271.97,
+    "chgPct": 0.2,
+    "note": "IBKR 即時"
+   },
+   {
+    "sym": "SMH",
+    "last": 430,
+    "chgPct": 1.58,
+    "note": "IBKR 即時"
+   },
+   {
+    "sym": "VIX",
+    "last": 22.16,
+    "chgPct": -4.73,
+    "note": "IBKR 延遲報價"
+   }
+  ],
+  "events": [
+   {
+    "time": "08:30 ET",
+    "name": "貿易差額、修訂生產力、單位勞工成本",
+    "impact": "低",
+    "note": "貿易差額預期 −1,193 億美元；生產力預期 4.5%"
+   },
+   {
+    "time": "13:01 ET",
+    "name": "10 年期國債拍賣",
+    "impact": "低",
+    "note": "影響債息"
+   },
+   {
+    "time": "全日",
+    "name": "聯儲局兩日議息會議開始",
+    "impact": "高",
+    "note": "明日（12/9）公布議息結果（Seeking Alpha「Futures rebound as two-day Fed meeting begins」）"
+   }
+  ],
+  "earnings": [
+   {
+    "sym": "SAIL",
+    "when": "今日盤前",
+    "note": "同預期一致、ARR 加快；今日 pick"
+   },
+   {
+    "sym": "TOL",
+    "when": "昨日盤後",
+    "note": "業績差、指引弱，盤前跌約 6%；今日 pick"
+   },
+   {
+    "sym": "OLLI",
+    "when": "今日盤前",
+    "note": "EPS beat 但盤前跌約 7%"
+   },
+   {
+    "sym": "SUNB",
+    "when": "今日盤前",
+    "note": "beat 兼上調指引"
+   },
+   {
+    "sym": "ASO",
+    "when": "今日盤前",
+    "note": "EPS 差過預期"
+   },
+   {
+    "sym": "AZO",
+    "when": "今日盤前",
+    "note": ""
+   },
+   {
+    "sym": "GME",
+    "when": "今日盤前",
+    "note": ""
+   }
+  ]
+ },
+ "scan": [
+  {
+   "sym": "SAIL",
+   "price": 24.1,
+   "gapPct": 2.25,
+   "rvol": 11.58,
+   "pmVolume": 340636,
+   "avgVolume": 5801676,
+   "floatM": 75.34,
+   "atrPct": 8.02,
+   "spreadPct": 1.54,
+   "rsQqq": 1.51,
+   "ema9Pct": -0.99,
+   "trend": "up",
+   "catalyst": "業績同預期一致、ARR 增長加快",
+   "verdict": "pick",
+   "note": "C 級：日線升勢；RVOL 11.6，但離盤前高約 1.1 ATR"
+  },
+  {
+   "sym": "BKV",
+   "price": 13.17,
+   "gapPct": 15.12,
+   "rvol": 47.08,
+   "pmVolume": 134663,
+   "avgVolume": 1884632,
+   "floatM": 31.66,
+   "atrPct": 9.62,
+   "spreadPct": 3.47,
+   "rsQqq": 14.38,
+   "ema9Pct": -0.68,
+   "trend": "down",
+   "catalyst": "撤回 4.75 億美元集資",
+   "verdict": "pick",
+   "note": "RVOL 47、Float 約 3,200 萬；日線跌勢"
+  },
+  {
+   "sym": "COGT",
+   "price": 26.6,
+   "gapPct": -30.86,
+   "rvol": 58.35,
+   "pmVolume": 587232,
+   "avgVolume": 3120055,
+   "floatM": 156.25,
+   "atrPct": 5.69,
+   "spreadPct": 2.29,
+   "rsQqq": -31.6,
+   "ema9Pct": -1.39,
+   "trend": "up",
+   "catalyst": "FDA 要求 REMS、PDUFA 延後",
+   "verdict": "pick",
+   "note": "C 級：RVOL 58；延後唔係拒絕，反彈風險大"
+  },
+  {
+   "sym": "TOL",
+   "price": 135.9,
+   "gapPct": -6.04,
+   "rvol": 41.38,
+   "pmVolume": 61198,
+   "avgVolume": 926132,
+   "floatM": 91.36,
+   "atrPct": 3.01,
+   "spreadPct": 0.74,
+   "rsQqq": -6.78,
+   "ema9Pct": 1.64,
+   "trend": "mixed",
+   "catalyst": "業績差、指引弱",
+   "verdict": "pick",
+   "note": "C 級：RVOL 41，但盤前成交約 8.5 萬股、離入場價 1.4 ATR"
+  },
+  {
+   "sym": "OLLI",
+   "price": 85.99,
+   "gapPct": -7.07,
+   "rvol": 45.27,
+   "pmVolume": 175906,
+   "avgVolume": 1475899,
+   "floatM": 59.19,
+   "atrPct": 4.68,
+   "spreadPct": 0.26,
+   "rsQqq": -7.81,
+   "ema9Pct": 0.36,
+   "trend": "mixed",
+   "catalyst": "第三季業績 beat，股價跌 7%",
+   "verdict": "watch",
+   "note": "RVOL 45、差價 0.26%，但業績 beat 點解跌未核實"
+  },
+  {
+   "sym": "SUNB",
+   "price": 82.83,
+   "gapPct": 2.72,
+   "rvol": 4.69,
+   "pmVolume": 21150,
+   "avgVolume": 3167749,
+   "floatM": 408.03,
+   "atrPct": 3.84,
+   "spreadPct": 1.2,
+   "rsQqq": 1.98,
+   "ema9Pct": 0.29,
+   "trend": "up",
+   "catalyst": "業績 beat、上調指引",
+   "verdict": "watch",
+   "note": "盤前成交約 2.3 萬股（IBKR）、差價 1.2%"
+  },
+  {
+   "sym": "LYFT",
+   "price": 16.2,
+   "gapPct": -2.11,
+   "rvol": 11.25,
+   "pmVolume": 80672,
+   "avgVolume": 10257037,
+   "floatM": 360,
+   "atrPct": 5.14,
+   "spreadPct": 0.87,
+   "rsQqq": -2.85,
+   "ema9Pct": -0.05,
+   "trend": "mixed",
+   "catalyst": "MoffettNathanson 降評級到 Sell",
+   "verdict": "watch",
+   "note": "RVOL 11，但 Gap 只有 −2%～−3.7%"
+  },
+  {
+   "sym": "USNA",
+   "price": 18.4,
+   "gapPct": 21.45,
+   "rvol": 312.58,
+   "pmVolume": 65330,
+   "avgVolume": 208750,
+   "floatM": null,
+   "atrPct": 4.62,
+   "spreadPct": 1.89,
+   "rsQqq": 20.71,
+   "ema9Pct": 0.42,
+   "trend": "mixed",
+   "catalyst": "不明",
+   "verdict": "avoid",
+   "note": "升 21% 但搵唔到消息，差價 1.89%、冇市值數據"
+  },
+  {
+   "sym": "LTH",
+   "price": 47.14,
+   "gapPct": -4.65,
+   "rvol": 11.05,
+   "pmVolume": 13553,
+   "avgVolume": 2830263,
+   "floatM": 187.86,
+   "atrPct": 3.11,
+   "spreadPct": 0.32,
+   "rsQqq": -5.39,
+   "ema9Pct": -0.29,
+   "trend": "up",
+   "catalyst": "配售 850 萬股",
+   "verdict": "avoid",
+   "note": "盤前成交約 1.4 萬股；配股價 47.85 會壓住股價"
+  },
+  {
+   "sym": "ASO",
+   "price": 62.03,
+   "gapPct": 0,
+   "rvol": 4.32,
+   "pmVolume": 7126,
+   "avgVolume": 1552613,
+   "floatM": 60.7,
+   "atrPct": 4.5,
+   "spreadPct": 4,
+   "rsQqq": -0.74,
+   "ema9Pct": -1.26,
+   "trend": "mixed",
+   "catalyst": "業績 EPS 差過預期",
+   "verdict": "skip",
+   "note": "差價 4%，盤前報價唔可靠"
+  },
+  {
+   "sym": "RBLX",
+   "price": 64.1,
+   "gapPct": -0.62,
+   "rvol": 0.17,
+   "pmVolume": 7391,
+   "avgVolume": 9966356,
+   "floatM": 634.93,
+   "atrPct": 5.8,
+   "spreadPct": 0.67,
+   "rsQqq": -1.36,
+   "ema9Pct": -0.23,
+   "trend": "up",
+   "catalyst": "—",
+   "verdict": "skip",
+   "note": "RVOL 0.17 未夠 2；昨日候選股"
+  },
+  {
+   "sym": "MOD",
+   "price": 197.76,
+   "gapPct": 4.6,
+   "rvol": 0.53,
+   "pmVolume": 27985,
+   "avgVolume": 2694774,
+   "floatM": 51.98,
+   "atrPct": 7.49,
+   "spreadPct": 0.76,
+   "rsQqq": 3.86,
+   "ema9Pct": 0.16,
+   "trend": "mixed",
+   "catalyst": "三星洽購傳聞",
+   "verdict": "skip",
+   "note": "RVOL 0.53 未夠 2；昨日候選股"
+  },
+  {
+   "sym": "TSLA",
+   "price": 362.45,
+   "gapPct": -1.54,
+   "rvol": 0.7,
+   "pmVolume": 818424,
+   "avgVolume": 34118038,
+   "floatM": 2820,
+   "atrPct": 5.95,
+   "spreadPct": 0.05,
+   "rsQqq": -2.28,
+   "ema9Pct": -0.01,
+   "trend": "mixed",
+   "catalyst": "合併取消後續",
+   "verdict": "skip",
+   "note": "RVOL 0.7 未夠 2；昨日候選股"
+  },
+  {
+   "sym": "NVDA",
+   "price": 132.58,
+   "gapPct": 1.31,
+   "rvol": 0.39,
+   "pmVolume": 4194286,
+   "avgVolume": 389524284,
+   "floatM": 23190,
+   "atrPct": 10.18,
+   "spreadPct": 0.04,
+   "rsQqq": 0.57,
+   "ema9Pct": -0.29,
+   "trend": "down",
+   "catalyst": "—",
+   "verdict": "skip",
+   "note": "RVOL 0.39 未夠 2"
+  },
+  {
+   "sym": "CRE",
+   "price": 3.49,
+   "gapPct": 47.26,
+   "rvol": 12732.67,
+   "pmVolume": 11879583,
+   "avgVolume": 87219,
+   "floatM": null,
+   "atrPct": 6.75,
+   "spreadPct": 0.29,
+   "rsQqq": 46.52,
+   "ema9Pct": -3.48,
+   "trend": "down",
+   "catalyst": "不明",
+   "verdict": "avoid",
+   "note": "細價股（3.49）、冇 Float 數據，升 47% 屬炒作"
+  },
+  {
+   "sym": "FRSX",
+   "price": 4.97,
+   "gapPct": 35.79,
+   "rvol": 1636.21,
+   "pmVolume": 4152702,
+   "avgVolume": 5317,
+   "floatM": null,
+   "atrPct": 17.49,
+   "spreadPct": 0.6,
+   "rsQqq": 35.05,
+   "ema9Pct": 7.44,
+   "trend": "down",
+   "catalyst": "不明",
+   "verdict": "avoid",
+   "note": "細價股（4.97）、冇 Float 數據"
+  }
+ ],
+ "fewPicksReason": "只有 4 隻合格。好多升跌幅大嘅股係細價股或者冇 Float 數據（CRE、FRSX、IMUX）；OLLI 跌幅原因未核實；SUNB、LTH 盤前成交太少；昨日 3 隻同大型科技股 RVOL 全部未夠 2。唔會為咗湊數降低標準。",
+ "longFocus": {
+  "summary": "做多合格 2 隻：SAIL 係唯一日線升勢股（業績同預期一致、ARR 加快），但盤前衝高後回落，離盤前高約 1.1 ATR，C 級；BKV 撤回集資、RVOL 47，但日線跌勢、盤前差價闊。大市反彈但指數日線仍然跌勢，A+ 過濾（QQQ 喺 VWAP 上面）唔齊就唔做。09:35 後升穿盤前高先入，11:30 前未觸發就放棄。",
+  "items": [
+   {
+    "sym": "SAIL",
+    "trend": "up",
+    "setups": "Flat Top（26.45）→ EMA 9 回調 → Bull Flag → 30 分鐘 ORB",
+    "note": "C 級，盤前高位有沽壓"
+   },
+   {
+    "sym": "BKV",
+    "trend": "down",
+    "setups": "Flat Top（14.21）→ EMA 9 回調 → 30 分鐘 ORB",
+    "note": "日線跌勢，差價闊要用限價單"
+   }
+  ]
+ },
+ "carryover": {
+  "fromDate": "2026-12-07",
+  "summary": "上一份報告係 12/7（上一個交易日）。3 隻全部 skip：RBLX、MOD、TSLA 今日盤前 RVOL 都未夠 1。",
+  "items": [
+   {
+    "sym": "RBLX",
+    "prevSide": "Long",
+    "prevResult": "09:35 一開已經穿入場價 1.83（> 0.3 ATR），按規則唔追",
+    "yClose": 64.5,
+    "yChgPct": 7.97,
+    "yClosePos": 0.51,
+    "yVolRatio": 2.69,
+    "price": 64.1,
+    "gapPct": -0.62,
+    "rvol": 0.17,
+    "verdict": "skip",
+    "side": null,
+    "reason": "今日盤前 64.10（−0.6%）、RVOL 0.17，未夠 2。昨日開市已經穿入場價唔追，之後全日回落。",
+    "levels": "昨日高 67.25、昨日低 61.66、昨日收 64.50"
+   },
+   {
+    "sym": "MOD",
+    "prevSide": "Long",
+    "prevResult": "未觸發（入場價冇到）",
+    "yClose": 189.06,
+    "yChgPct": 32.59,
+    "yClosePos": 0.03,
+    "yVolRatio": 4.03,
+    "price": 197.76,
+    "gapPct": 4.6,
+    "rvol": 0.53,
+    "verdict": "skip",
+    "side": null,
+    "reason": "今日盤前 197.76（+4.6%）、RVOL 0.53，未夠 2；收購傳聞仍然未確認，昨日由 209.51 跌到收市 189.06（收喺低位）。",
+    "levels": "昨日高 209.51、昨日收 189.06、盤前高 198.78"
+   },
+   {
+    "sym": "TSLA",
+    "prevSide": "Short",
+    "prevResult": "09:35 觸發 → 收市前未到 Stop／Target（收市計 -0.69R）；成交價 361.42（跳過入場價）",
+    "yClose": 368.12,
+    "yChgPct": -10.36,
+    "yClosePos": 0.75,
+    "yVolRatio": 2.29,
+    "price": 362.45,
+    "gapPct": -1.54,
+    "rvol": 0.7,
+    "verdict": "skip",
+    "side": null,
+    "reason": "今日盤前 362.45（−1.5%）、RVOL 0.7，未夠 2。昨日沽空觸發，收市計約 −0.69R。",
+    "levels": "盤前低 360.31、昨日低 357.70、昨日高 371.60"
+   }
+  ]
+ },
+ "picks": [
+  {
+   "sym": "SAIL",
+   "price": 24.45,
+   "prevClose": 23.57,
+   "gapPct": 2.25,
+   "pmVolume": 340636,
+   "pmVolPct": 5.87,
+   "avgVolume": 5801676,
+   "rvol": 11.58,
+   "spread": 0.38,
+   "spreadPct": 1.54,
+   "atr": 1.89,
+   "atrPct": 8.02,
+   "mktCapB": 14.22,
+   "floatM": 75.34,
+   "rsQqq": 1.51,
+   "rsSpy": 1.8,
+   "ema9": 24.34,
+   "ema9Pct": -0.99,
+   "ema9Step": "5m",
+   "ema9Daily": 24.09,
+   "dailyTrend": "up",
+   "news": [
+    {
+     "title": "SailPoint Issues Fiscal 2027 Financial Guidance and Reports Fiscal Q3 Results",
+     "source": "fiscal.ai（Alpaca）",
+     "url": "https://www.marketscreener.com/news/sail-sailpoint-expects-fiscal-q4-revenue-range-350-5m-to-354-5m-vs-factset-est-of-352-8m-ce7850dad88fff21",
+     "time": "2026-12-08T12:33"
+    },
+    {
+     "title": "(SAIL) SailPoint Expects Fiscal Q4 Adjusted EPS Range $0.10 to $0.11, vs. FactSet Est of $0.11",
+     "source": "marketscreener.com（Google News）",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNmJTb0g2bDA2Ri1QTGdOa3dibHhESExPU1BUVlhlY3B4SVUyQ25ZcGRscWRJbUhWOVVrRGMxT0RjdDdYczRkWHNsS2g2Q1RHb2h1RlE1OTZqbjFxWVNQdWFFYjlTd2lQeUNsWkpUQ2pwTFdFalpRdEZsQWd1Znh3eWNoUE9iT3pzMFFIUTBTR25EbU92eU9zeFBRZGhuVmF0cXNfVVllWWlCQ2M1NDdWZHZIOWRlUVVlc2c1dGdrVHNtSUlYSTRESFVidUpKdklheWRxU0VGOA?oc=5",
+     "time": "2026-12-08T12:18"
+    },
+    {
+     "title": "SailPoint Non-GAAP EPS of $0.08 in-line, revenue of $328.5M in-line",
+     "source": "Seeking Alpha",
+     "url": "https://seekingalpha.com/symbol/SAIL/news?source=feed_symbol_SAIL",
+     "time": "2026-12-08T12:08"
+    },
+    {
+     "title": "SAIL: SaaS ARR accelerated to 37% growth as AI-driven ARR topped $120M",
+     "source": "TradingView（Google News）",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZk54RVZyenc4MjMtSHRpT3RLUDBkNjNzWktYanNDeEFCdjRfNTU5aDJjN0prOS1LSVh2MVVuZnBvN21SZElQVFR5Z0JTQl9XTmpsc0cwcWNIY0pvMjd1bkR0ZzZRTldweWI5Q29jSDVIYnZRWTgyVVNIQWlVcnJ0TTFrXzMxN3M0dDBqbEVxdGxmdDJ4ckRzV0JnSU11Xzk3azcxOGhTcmVnNFFzSE1fSnhGZnpMS2VpbFBBczlDUGo1Wm5NUTlmU2J3ZElhWmp5S3liRDAzdkdsVDdzbTNpNmZpS2Q?oc=5",
+     "time": "2026-12-08T12:05"
+    }
+   ],
+   "name": "SailPoint",
+   "grade": "C",
+   "beginner": "中等",
+   "direction": "Long",
+   "score": 58,
+   "levels": {
+    "pmh": 26.45,
+    "pml": 23.15,
+    "pdh": 27.35,
+    "pdl": 23.33,
+    "pdc": 23.57,
+    "other": [
+     {
+      "label": "昨日高",
+      "price": 27.35
+     },
+     {
+      "label": "20 日高",
+      "price": 27.86
+     },
+     {
+      "label": "20 日線",
+      "price": 22.38
+     }
+    ]
+   },
+   "why": "SailPoint 盤前公布第三季業績（EPS 0.08、收入 3.285 億美元，同預期一致），SaaS ARR 增長加快到 37%。盤前曾經衝上 26.45，之後回落；IBKR 即時 24.45（+3.7%），RVOL 11.6，盤前成交約 40 萬股（IBKR）。日線升勢。",
+   "catalyst": "業績同預期一致，SaaS ARR 增長加快到 37%、AI 相關 ARR 超過 1.2 億美元；第四季 EPS 指引 0.10–0.11（FactSet 預期 0.11）（Seeking Alpha、TradingView、marketscreener）。",
+   "technical": "日線升勢：收市 23.57 高過 20 日線 22.38，20 日線高過 50 日線 21.05。盤前 23.15–26.45，衝高後回落，而家喺 5 分鐘 EMA 9 下面（−1%）。上面 27.35（昨日高）、27.86（20 日高）係阻力。",
+   "setup": "Flat Top：盤前高 26.45，09:35 後升穿先入；未到就等企返 5 分鐘 EMA 9 之後嘅回調",
+   "pillars": {
+    "bigPicture": "IBKR 即時（08:15）：QQQ +0.67%、SPY +0.40%、IWM +0.20%、SMH +1.58%、VIX 22.16（−4.7%，IBKR 延遲報價）。期指反彈，聯儲局兩日議息會議今日開始（明日公布）；Toll Brothers 業績差兼指引弱，拖累建築股。今日經濟數據（Nasdaq 日曆）：08:30 貿易差額、修訂生產力同單位勞工成本，13:01 10 年期國債拍賣，都屬低影響。指數日線仍然係跌勢（收市低過 20 日線）。 SAIL 有自己嘅業績消息。",
+    "fundamentals": "業績大致同預期一致，亮點係 ARR 增長加快；指引冇明顯驚喜，所以盤前衝高後回落。",
+    "technical": "升穿 26.45 之後，27.35（昨日高）就喺 T1 28.40 之前，可能有阻力；下面 23.15（盤前低）係支持。",
+    "tape": "盤前成交約 40 萬股（IBKR），買 24.52 × 20／賣 24.90 × 333，盤前差價約 1.5%，開市後要再睇。",
+    "intuition": "信心偏低：業績冇驚喜、盤前高位已經被賣，離入場價約 1.1 ATR，只係 C 級。"
+   },
+   "trade": {
+    "side": "Long",
+    "trigger": "09:35 後升穿盤前高 26.45，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+    "entry": 26.5,
+    "stop": 25.55,
+    "target1": 28.4,
+    "target2": 29.35,
+    "rr": 2
+   },
+   "plan": {
+    "long": "升穿 26.45 用 Buy Stop 26.50 入，Stop 25.55（0.5 ATR），T1 28.40、T2 29.35；27.35（昨日高）附近留意阻力，+1R（27.45）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+    "short": "唔做沽空：日線升勢、業績冇壞消息。",
+    "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。開市跌穿 23.15（盤前低）就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 23 次、贏 2 次、約 −15.6R。"
+   },
+   "risks": [
+    "盤前已經由 26.45 回落，表示高位有沽壓",
+    "離入場價約 1.1 ATR，今日觸發機會細",
+    "27.35（昨日高）喺 T1 之前，可能有阻力",
+    "盤前差價闊（IBKR 約 1.5%、Alpaca 0.41%）：用限價單"
+   ],
+   "lists": [
+    "IBKR 升幅掃描",
+    "業績股",
+    "Long 專區草稿"
+   ],
+   "ibkr": {
+    "at": "2026-12-08T13:13:13.680Z",
+    "atET": "08:13",
+    "status": "REALTIME",
+    "last": 24.45,
+    "ts": "2026-12-08T13:06:48.000Z",
+    "halted": false,
+    "bid": 24.52,
+    "ask": 24.9,
+    "bidSize": 20,
+    "askSize": 333,
+    "volume": 404376.619872,
+    "chgPct": 3.73,
+    "spread": 0.38,
+    "spreadPct": 1.538,
+    "gapNow": 3.73
+   },
+   "spreadFrom": "IBKR"
+  },
+  {
+   "sym": "BKV",
+   "price": 13.19,
+   "prevClose": 11.44,
+   "gapPct": 15.12,
+   "pmVolume": 134663,
+   "pmVolPct": 7.15,
+   "avgVolume": 1884632,
+   "rvol": 47.08,
+   "spread": 0.46,
+   "spreadPct": 3.47,
+   "atr": 1.1,
+   "atrPct": 9.62,
+   "mktCapB": 1.43,
+   "floatM": 31.66,
+   "rsQqq": 14.38,
+   "rsSpy": 14.67,
+   "ema9": 13.26,
+   "ema9Pct": -0.68,
+   "ema9Step": "5m",
+   "ema9Daily": 16.82,
+   "dailyTrend": "down",
+   "news": [
+    {
+     "title": "Why is BKV stock surging today?",
+     "source": "Investing.com（Google News）",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRVB4WXM1bGp1SnpnVzN0QlgxeHlXRU9fdXNGYUl6LV9BX1RLWTNzZU55SExaVlpFWWVGUUF5cC1oTWRpdXFLYk1QbDFsUXNZRHlMOHdpRWpRMjk1bmtiYWJlWk1CZ1dyTE5Nb2RkeTYwRWdJYk13VkxIVGV6RXpkY3FJa3pXMVBBekd2QU5DQzhXSXduWGtJ?oc=5",
+     "time": "2026-12-08T13:03"
+    },
+    {
+     "title": "Why Is BKV Corp Stock Soaring Today? - BKV (NYSE:BKV)",
+     "source": "Benzinga（Google News）",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOS283UW1TOHY3QVZ5dzdlQm53QjIxTU5ZcVFrSWM5VXJNa0hDdlVOVS00bm5oTjQxNUZIdWxwMDNjbGgzTjlCU0NpR0hRNmVnMWluU29LQWNmNEpXRnRFdFRUMEhfWjd6R3RXVWQtTXdZRlFDRnFkU3NyYXdrRlNRWVo3QjNIZWswMVljX2s2eU9qNm42UmdXRlhWVGt1NS1ZWTZwVUdtNXRQWm5PUkJJZENMY3F1RDRUcVRXa0ZocVp1dms5TWRwWFRFQjB0SDZiZDkwbTJCek1QOVdEbjFj?oc=5",
+     "time": "2026-12-08T11:33"
+    },
+    {
+     "title": "BKV shares rise as company withdraws proposed $475M stock offering",
+     "source": "Seeking Alpha",
+     "url": "https://seekingalpha.com/symbol/BKV/news?source=feed_symbol_BKV",
+     "time": "2026-12-08T06:41"
+    },
+    {
+     "title": "BKV Corporation: All Is Not What It Seems To Be",
+     "source": "Seeking Alpha",
+     "url": "https://seekingalpha.com/article/4975644-bkv-all-is-not-what-it-seems-to-be?source=feed_symbol_BKV",
+     "time": "2026-12-08T05:09"
+    }
+   ],
+   "name": "BKV Corporation",
+   "grade": "B",
+   "beginner": "高風險",
+   "direction": "Long",
+   "score": 62,
+   "levels": {
+    "pmh": 14.21,
+    "pml": 12.57,
+    "pdh": 15.59,
+    "pdl": 11.43,
+    "pdc": 11.44,
+    "other": [
+     {
+      "label": "昨日高",
+      "price": 15.59
+     },
+     {
+      "label": "20 日線",
+      "price": 18
+     },
+     {
+      "label": "20 日低",
+      "price": 11.43
+     }
+    ]
+   },
+   "why": "BKV 撤回 4.75 億美元新股發行，盤前升約 15%（IBKR 即時 13.19），RVOL 47，盤前成交約 22 萬股（IBKR）。Float 約 3,200 萬。",
+   "catalyst": "BKV 撤回早前宣布嘅 4.75 億美元股票發行（Reuters、Seeking Alpha「BKV shares rise as company withdraws proposed $475M stock offering」）。",
+   "technical": "日線跌勢：昨日由 15.59 跌到收市 11.44（收喺全日最低、20 日低），20 日線 18.00 低過 50 日線 20.18。今日反彈；盤前 12.57–14.21，而家喺 5 分鐘 EMA 9 下面少少（−0.7%）。",
+   "setup": "開市推動：09:35 後升穿盤前高 14.21 先入；未到就等企返 5 分鐘 EMA 9 之後嘅回調",
+   "pillars": {
+    "bigPicture": "IBKR 即時（08:15）：QQQ +0.67%、SPY +0.40%、IWM +0.20%、SMH +1.58%、VIX 22.16（−4.7%，IBKR 延遲報價）。期指反彈，聯儲局兩日議息會議今日開始（明日公布）；Toll Brothers 業績差兼指引弱，拖累建築股。今日經濟數據（Nasdaq 日曆）：08:30 貿易差額、修訂生產力同單位勞工成本，13:01 10 年期國債拍賣，都屬低影響。指數日線仍然係跌勢（收市低過 20 日線）。 BKV 嘅升幅同大市無關，係撤回集資。",
+    "fundamentals": "撤回集資等於冇咗攤薄壓力，係昨日急跌嘅反轉消息；但公司點解撤回（市況差定係唔再需要錢）未有詳細解釋。",
+    "technical": "升穿 14.21 上面，15.59（昨日高）係第一個阻力，大約喺 T1 15.35 附近；下面 12.57（盤前低）係支持。日線仲係跌勢。",
+    "tape": "盤前成交約 22 萬股（IBKR），買 13.04 × 57／賣 13.50 × 186，盤前差價約 3.5%（Alpaca 0.08%），開市後要再睇。",
+    "intuition": "信心中等：消息清楚、RVOL 好高、Float 細，但日線跌勢，離入場價約 1 ATR。"
+   },
+   "trade": {
+    "side": "Long",
+    "trigger": "09:35 後升穿盤前高 14.21，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+    "entry": 14.25,
+    "stop": 13.7,
+    "target1": 15.35,
+    "target2": 15.9,
+    "rr": 2
+   },
+   "plan": {
+    "long": "升穿 14.21 用 Buy Stop 14.25 入，Stop 13.70（0.5 ATR），T1 15.35、T2 15.90；15.59（昨日高）附近留意阻力，+1R（14.80）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+    "short": "唔做沽空：撤回集資係好消息。",
+    "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。開市跌穿 12.57（盤前低）就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 23 次、贏 2 次、約 −15.6R。"
+   },
+   "risks": [
+    "日線跌勢，反彈可能只係補跌",
+    "盤前 IBKR 差價約 3.5%：一定要用限價單",
+    "15.59（昨日高）喺 T1 附近，可能有阻力",
+    "ATR 1.10 係昨日急跌前後計，今日波幅可能更大"
+   ],
+   "lists": [
+    "IBKR 升幅掃描",
+    "Long 專區草稿"
+   ],
+   "ibkr": {
+    "at": "2026-12-08T13:13:13.680Z",
+    "atET": "08:13",
+    "status": "REALTIME",
+    "last": 13.19,
+    "ts": "2026-12-08T13:10:49.000Z",
+    "halted": false,
+    "bid": 13.04,
+    "ask": 13.5,
+    "bidSize": 57,
+    "askSize": 186,
+    "volume": 220334.263445,
+    "chgPct": 15.3,
+    "spread": 0.46,
+    "spreadPct": 3.466,
+    "gapNow": 15.3
+   },
+   "spreadFrom": "IBKR"
+  },
+  {
+   "sym": "COGT",
+   "price": 26.76,
+   "prevClose": 38.47,
+   "gapPct": -30.86,
+   "pmVolume": 587232,
+   "pmVolPct": 18.82,
+   "avgVolume": 3120055,
+   "rvol": 58.35,
+   "spread": 0.62,
+   "spreadPct": 2.29,
+   "atr": 2.19,
+   "atrPct": 5.69,
+   "mktCapB": 4.68,
+   "floatM": 156.25,
+   "rsQqq": -31.6,
+   "rsSpy": -31.31,
+   "ema9": 26.98,
+   "ema9Pct": -1.39,
+   "ema9Step": "5m",
+   "ema9Daily": 37.05,
+   "dailyTrend": "up",
+   "news": [
+    {
+     "title": "Cogent Biosciences Expects PDUFA Date Delay Following FDA Request for REMS",
+     "source": "fiscal.ai（Alpaca）",
+     "url": "https://endpoints.news/cogents-mast-cell-drug-bezuclastinib-will-need-rems-shares-sink/",
+     "time": "2026-12-08T12:32"
+    },
+    {
+     "title": "Biggest stock movers Tuesday: COGT, TOL, and more",
+     "source": "Seeking Alpha（Google News）",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSTZJazd5czc4LU84WnRNVVhCM1lDcXdBZDBKcnE3WWRJQW9PRUxxN3V4b0taaXRDRGZtTzB6TUJxTTdDdEFvQk9vemtOcmREZHZRZmFtdHdEZTFobFdFSlY1bXBqU0Z3VjJEaW82LVFIcnZnXzVMeVNOa3NVVTkyazNNUHB4MEdkNW5TWg?oc=5",
+     "time": "2026-12-08T10:05"
+    },
+    {
+     "title": "Cogent drops 30% after hours on likely bezuclastinib PDUFA delay",
+     "source": "Seeking Alpha",
+     "url": "https://seekingalpha.com/symbol/COGT/news?source=feed_symbol_COGT",
+     "time": "2026-12-07T23:59"
+    },
+    {
+     "title": "Cogent Biosciences Announces FDA Update on Bezuclastinib NDA Review",
+     "source": "fiscal.ai（Alpaca）",
+     "url": "https://www.marketscreener.com/news/cogent-biosciences-expects-the-fda-to-extend-its-dec-30-2026-review-date-for-bezuclastinib-and-to-r-ce7851d3df8eff20",
+     "time": "2026-12-07T23:02"
+    }
+   ],
+   "name": "Cogent Biosciences",
+   "grade": "C",
+   "beginner": "高風險",
+   "direction": "Short",
+   "score": 56,
+   "levels": {
+    "pmh": 27.69,
+    "pml": 25,
+    "pdh": 39.94,
+    "pdl": 38.29,
+    "pdc": 38.47,
+    "other": [
+     {
+      "label": "20 日低",
+      "price": 26.36
+     },
+     {
+      "label": "50 日線",
+      "price": 31.57
+     },
+     {
+      "label": "20 日線",
+      "price": 32.81
+     }
+    ]
+   },
+   "why": "FDA 要求 Cogent 為 bezuclastinib 加 REMS（風險管理計劃），公司預期審批日期（PDUFA）會延後，盤前跌約 30%（IBKR 即時 26.76），RVOL 58，盤前成交約 77 萬股（IBKR）。",
+   "catalyst": "Cogent 公布 FDA 對 bezuclastinib 新藥申請嘅更新：要求 REMS，PDUFA 日期預計延後（fiscal.ai、Seeking Alpha「Cogent drops 30% after hours on likely bezuclastinib PDUFA delay」）。係延後，唔係拒絕。",
+   "technical": "日線升勢（跳空前）：收市 38.47 高過 20 日線 32.81 同 50 日線 31.57。今日跳空跌穿兩條線同 20 日低 26.36；盤前 25.00–27.69，而家喺 5 分鐘 EMA 9 下面（−1.4%）。",
+   "setup": "開市推動（沽空）：09:35 後跌穿盤前低 25.00 先沽；反彈到 VWAP 失敗都可以考慮",
+   "pillars": {
+    "bigPicture": "IBKR 即時（08:15）：QQQ +0.67%、SPY +0.40%、IWM +0.20%、SMH +1.58%、VIX 22.16（−4.7%，IBKR 延遲報價）。期指反彈，聯儲局兩日議息會議今日開始（明日公布）；Toll Brothers 業績差兼指引弱，拖累建築股。今日經濟數據（Nasdaq 日曆）：08:30 貿易差額、修訂生產力同單位勞工成本，13:01 10 年期國債拍賣，都屬低影響。指數日線仍然係跌勢（收市低過 20 日線）。 COGT 嘅跌幅係公司消息，同大市無關。",
+    "fundamentals": "FDA 只係要求 REMS、審批延後，唔係拒絕；跌 30% 之後可能有人撈底，生物科技股呢類消息反彈好常見。",
+    "technical": "跌穿 25.00 下面冇近期日線支持（已經跌穿 20 日低）；上面 27.69（盤前高）係阻力。ATR 2.19 係跳空前計。",
+    "tape": "盤前成交約 77 萬股（IBKR），買 26.75 × 1000／賣 27.37 × 5，盤前差價約 2.3%（Alpaca 1.09%）。",
+    "intuition": "信心偏低：消息係延後唔係拒絕，跌咗 30% 之後反彈風險大，只係 C 級。"
+   },
+   "trade": {
+    "side": "Short",
+    "trigger": "09:35 後跌穿盤前低 25.00，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 下面，入場前 QQQ 喺 VWAP 下面",
+    "entry": 24.9,
+    "stop": 26,
+    "target1": 22.7,
+    "target2": 21.6,
+    "rr": 2
+   },
+   "plan": {
+    "long": "唔做多：唔好撈底跌 30% 嘅生物科技股。",
+    "short": "跌穿 25.00 用 Sell Stop 24.90 沽，Stop 26.00（0.5 ATR），T1 22.70、T2 21.60；−1R（23.80）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係跌穿計劃：價格要先跌穿入場價先入場。",
+    "noTrade": "09:30–09:35 唔入場；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 上面就唔沽；11:30 前未觸發就放棄。開市企返 27.69（盤前高）上面就唔沽。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 23 次、贏 2 次、約 −15.6R。"
+   },
+   "risks": [
+    "FDA 係延後唔係拒絕，跌 30% 後可能有撈底盤",
+    "盤前 IBKR 差價約 2.3%：一定要用限價單",
+    "ATR 係跳空前計，Stop 1.10 對今日波幅可能太窄",
+    "生物科技股開市波幅極大，用細注"
+   ],
+   "lists": [
+    "IBKR 跌幅掃描",
+    "StockAnalysis 盤前跌幅榜"
+   ],
+   "ibkr": {
+    "at": "2026-12-08T13:13:13.680Z",
+    "atET": "08:13",
+    "status": "REALTIME",
+    "last": 26.76,
+    "ts": "2026-12-08T13:04:55.000Z",
+    "halted": false,
+    "bid": 26.75,
+    "ask": 27.37,
+    "bidSize": 1000,
+    "askSize": 5,
+    "volume": 768627.036065,
+    "chgPct": -30.44,
+    "spread": 0.62,
+    "spreadPct": 2.291,
+    "gapNow": -30.44
+   },
+   "spreadFrom": "IBKR"
+  },
+  {
+   "sym": "TOL",
+   "price": 135.9,
+   "prevClose": 144.64,
+   "gapPct": -6.04,
+   "pmVolume": 61198,
+   "pmVolPct": 6.61,
+   "avgVolume": 926132,
+   "rvol": 41.38,
+   "spread": 1,
+   "spreadPct": 0.74,
+   "atr": 4.36,
+   "atrPct": 3.01,
+   "mktCapB": 12.46,
+   "floatM": 91.36,
+   "rsQqq": -6.78,
+   "rsSpy": -6.49,
+   "ema9": 133.7,
+   "ema9Pct": 1.64,
+   "ema9Step": "5m",
+   "ema9Daily": 146.61,
+   "dailyTrend": "mixed",
+   "news": [
+    {
+     "title": "Biggest stock movers Tuesday: COGT, TOL, and more",
+     "source": "Seeking Alpha（Google News）",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSTZJazd5czc4LU84WnRNVVhCM1lDcXdBZDBKcnE3WWRJQW9PRUxxN3V4b0taaXRDRGZtTzB6TUJxTTdDdEFvQk9vemtOcmREZHZRZmFtdHdEZTFobFdFSlY1bXBqU0Z3VjJEaW82LVFIcnZnXzVMeVNOa3NVVTkyazNNUHB4MEdkNW5TWg?oc=5",
+     "time": "2026-12-08T10:05"
+    },
+    {
+     "title": "Toll Brothers Reports Fiscal 2026 Fourth Quarter Results",
+     "source": "fiscal.ai（Alpaca）",
+     "url": "https://www.globenewswire.com/news-release/2026/12/07/3416863/0/en/toll-brothers-reports-fy-2026-fourth-quarter-results.html",
+     "time": "2026-12-07T23:01"
+    },
+    {
+     "title": "Toll Brothers Inc (NYSE:TOL) Slides After Q4 Earnings Miss and Soft Fiscal 2027 Guidance",
+     "source": "ChartMill（Google News）",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVG55U193b3FyMjY5ME91QWozaHpiRC00Z1NmN2F2dnpvWW0taHBBczk0NF8xWGVnS2xRQjZSY1B5T0UxQndGSFV1Wmx4Zmt6NHNzQ0J1LWVPZ05PYjNpbFZfMjFOUkxaME1uOWJtYkQ0bmNUUm9FXy1xNzdFSEpTelVkZXJzZ1E1TFRBNUdpbDlRQW9LcTlPYUpwUTZYYWF4QWNfeDJEcEljLXl3ZE4xUlBvRFRFR3h6WlpUM19ud3Z0MUg0cW9xa3JpYXE2WDA2Y0E?oc=5",
+     "time": "2026-12-07T23:00"
+    },
+    {
+     "title": "Toll Brothers stock slides following disappointing guidance and Q4 earnings miss amid challenging backdrop",
+     "source": "Seeking Alpha",
+     "url": "https://seekingalpha.com/symbol/TOL/news?source=feed_symbol_TOL",
+     "time": "2026-12-07T21:57"
+    }
+   ],
+   "name": "Toll Brothers",
+   "grade": "C",
+   "beginner": "中等",
+   "direction": "Short",
+   "score": 55,
+   "levels": {
+    "pmh": 136,
+    "pml": 129.9,
+    "pdh": 147.38,
+    "pdl": 143.44,
+    "pdc": 144.64,
+    "other": [
+     {
+      "label": "20 日低",
+      "price": 141.44
+     },
+     {
+      "label": "20 日線",
+      "price": 147.89
+     },
+     {
+      "label": "50 日線",
+      "price": 142.81
+     }
+    ]
+   },
+   "why": "Toll Brothers 第四季業績差過預期、2027 財年指引偏弱，盤前跌約 6%（IBKR 即時 135.90），RVOL 41，盤前成交約 8.5 萬股（IBKR）。",
+   "catalyst": "第四季業績差過預期，2027 財年指引偏弱（ChartMill、Seeking Alpha、Yahoo Finance；MarketWatch「McMansion maker’s surprise earnings miss…」）。",
+   "technical": "日線橫行：收市 144.64 高過 50 日線 142.81、低過 20 日線 147.89。今日跳空跌穿 20 日低 141.44；盤前 129.90–136.00，而家貼近盤前高。",
+   "setup": "開市推動（沽空）：09:35 後跌穿盤前低 129.90 先沽；反彈到 VWAP 失敗都可以考慮",
+   "pillars": {
+    "bigPicture": "IBKR 即時（08:15）：QQQ +0.67%、SPY +0.40%、IWM +0.20%、SMH +1.58%、VIX 22.16（−4.7%，IBKR 延遲報價）。期指反彈，聯儲局兩日議息會議今日開始（明日公布）；Toll Brothers 業績差兼指引弱，拖累建築股。今日經濟數據（Nasdaq 日曆）：08:30 貿易差額、修訂生產力同單位勞工成本，13:01 10 年期國債拍賣，都屬低影響。指數日線仍然係跌勢（收市低過 20 日線）。 TOL 業績差拖累建築股，同大市反彈方向相反。",
+    "fundamentals": "業績差兼指引弱，係清楚嘅負面消息；高端買家都開始收手。",
+    "technical": "跌穿 129.90 下面冇近期日線支持；上面 136.00（盤前高）、141.44（20 日低）係阻力。而家價格貼近盤前高，即係盤前低位已經有承接。",
+    "tape": "盤前成交約 8.5 萬股（IBKR），買 135.00 × 10／賣 136.00 × 27，盤前差價約 0.7%（Alpaca 1.44%）。",
+    "intuition": "信心偏低：消息清楚，但盤前已由低位反彈到高位，離入場價約 1.4 ATR，盤前成交唔多。"
+   },
+   "trade": {
+    "side": "Short",
+    "trigger": "09:35 後跌穿盤前低 129.90，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 下面，入場前 QQQ 喺 VWAP 下面",
+    "entry": 129.8,
+    "stop": 132,
+    "target1": 125.4,
+    "target2": 123.2,
+    "rr": 2
+   },
+   "plan": {
+    "long": "唔做多：業績差兼指引弱。",
+    "short": "跌穿 129.90 用 Sell Stop 129.80 沽，Stop 132.00（0.5 ATR），T1 125.40、T2 123.20；−1R（127.60）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係跌穿計劃：價格要先跌穿入場價先入場。",
+    "noTrade": "09:30–09:35 唔入場；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 上面就唔沽；11:30 前未觸發就放棄。開市企返 136.00（盤前高）上面就唔沽。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 23 次、贏 2 次、約 −15.6R。"
+   },
+   "risks": [
+    "盤前已由低位反彈到高位，離入場價約 1.4 ATR，今日觸發機會細",
+    "盤前成交約 8.5 萬股，未夠 20 萬股標準",
+    "差價闊（IBKR 約 0.7%、Alpaca 1.44%）：用限價單",
+    "大市反彈，A+ 過濾（QQQ 喺 VWAP 下面）未必齊"
+   ],
+   "lists": [
+    "IBKR 跌幅掃描",
+    "業績股"
+   ],
+   "ibkr": {
+    "at": "2026-12-08T13:13:13.680Z",
+    "atET": "08:13",
+    "status": "REALTIME",
+    "last": 135.9,
+    "ts": "2026-12-08T13:01:51.000Z",
+    "halted": false,
+    "bid": 135,
+    "ask": 136,
+    "bidSize": 10,
+    "askSize": 27,
+    "volume": 85150.680273,
+    "chgPct": -6.04,
+    "spread": 1,
+    "spreadPct": 0.738,
+    "gapNow": -6.04
+   },
+   "spreadFrom": "IBKR"
+  }
+ ],
+ "watch": [
+  {
+   "sym": "OLLI",
+   "why": "業績 beat 但盤前跌 7%、RVOL 45；跌幅原因未核實，開市跌穿 81.04（盤前低）先再睇。"
+  },
+  {
+   "sym": "SUNB",
+   "why": "業績 beat、上調指引、日線升勢，但盤前成交約 2.3 萬股；開市成交夠兼升穿 85.37（盤前高）先考慮。"
+  },
+  {
+   "sym": "LYFT",
+   "why": "被降評級到 Sell，RVOL 11，但跌幅只有約 3%。"
+  }
+ ],
+ "avoid": [
+  {
+   "sym": "USNA",
+   "why": "升 21% 但搵唔到消息，差價 1.89%。"
+  },
+  {
+   "sym": "LTH",
+   "why": "配售 850 萬股（每股 47.85），盤前成交極少。"
+  },
+  {
+   "sym": "CRE",
+   "why": "細價股升 47%，冇 Float 數據，屬炒作。"
+  }
+ ],
+ "news": [
+  {
+   "title": "‘McMansion’ maker’s surprise earnings miss signals even million-dollar home buyers are pulling back",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/mcmansion-makers-surprise-earnings-miss-signals-even-million-dollar-home-buyers-are-pulling-back-89609908?mod=mw_rss_topstories",
+   "time": "2026-12-08T13:06"
+  },
+  {
+   "title": "Futures rebound as two-day Fed meeting begins",
+   "source": "Seeking Alpha 快訊",
+   "url": "https://seekingalpha.com/news/4680236-sp-500-dow-jones-nasdaq-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "time": "2026-12-08T12:54"
+  }
+ ],
+ "lesson": "公司撤回集資（例如 BKV）通常會令股價反彈，因為冇咗攤薄壓力；但如果撤回原因係「市況差、賣唔出」，反彈可能好快完。睇清楚公司點解釋先，同埋要等開市成交確認。",
+ "disclaimer": "Day Trade 風險極高，可能損失全部本金。報告由 AI 整理；落單前請自行核對價位，並按自己嘅風險上限計股數。"
+}

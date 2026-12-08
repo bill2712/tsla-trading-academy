@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-07T13:58:22.667Z",
+ "updated": "2026-12-08T13:13:20.287Z",
  "days": [
+  {
+   "date": "2026-12-08",
+   "version": 3,
+   "status": "premarket",
+   "bias": "中性偏好",
+   "headline": "期指反彈，聯儲局議息會議今日開始。Long 專區 2 隻：SAIL（業績，日線升勢，C 級）同 BKV（撤回集資，日線跌勢）；沽空 COGT（FDA 延後）同 TOL（業績差），兩",
+   "n": 4,
+   "top": [
+    {
+     "sym": "SAIL",
+     "gapPct": 2.25,
+     "rvol": 11.58,
+     "beginner": "中等",
+     "grade": "C"
+    },
+    {
+     "sym": "BKV",
+     "gapPct": 15.12,
+     "rvol": 47.08,
+     "beginner": "高風險",
+     "grade": "B"
+    },
+    {
+     "sym": "COGT",
+     "gapPct": -30.86,
+     "rvol": 58.35,
+     "beginner": "高風險",
+     "grade": "C"
+    },
+    {
+     "sym": "TOL",
+     "gapPct": -6.04,
+     "rvol": 41.38,
+     "beginner": "中等",
+     "grade": "C"
+    }
+   ],
+   "reviewed": false,
+   "again": []
+  },
   {
    "date": "2026-12-07",
    "version": 3,
@@ -31,7 +71,7 @@
      "grade": "B"
     }
    ],
-   "reviewed": false,
+   "reviewed": true,
    "preopen": "08:58",
    "again": []
   },

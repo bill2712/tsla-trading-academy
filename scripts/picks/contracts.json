@@ -420,5 +420,40 @@
   "id": 4728003,
   "type": "STK",
   "name": "Cheniere Energy"
+ },
+ "SAIL": {
+  "id": 760966616,
+  "type": "STK",
+  "name": "SailPoint"
+ },
+ "BKV": {
+  "id": 731109568,
+  "type": "STK",
+  "name": "BKV Corporation"
+ },
+ "COGT": {
+  "id": 454156939,
+  "type": "STK",
+  "name": "Cogent Biosciences"
+ },
+ "TOL": {
+  "id": 12915,
+  "type": "STK",
+  "name": "Toll Brothers"
+ },
+ "OLLI": {
+  "id": 199975711,
+  "type": "STK",
+  "name": "Ollie's Bargain Outlet"
+ },
+ "SUNB": {
+  "id": 858494169,
+  "type": "STK",
+  "name": "Sunbelt Rentals"
+ },
+ "LYFT": {
+  "id": 359130923,
+  "type": "STK",
+  "name": "Lyft"
  }
 }
