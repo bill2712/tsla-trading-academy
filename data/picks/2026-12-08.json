@@ -1078,5 +1078,123 @@
     }
   ],
   "lesson": "公司撤回集資（例如 BKV）通常會令股價反彈，因為冇咗攤薄壓力；但如果撤回原因係「市況差、賣唔出」，反彈可能好快完。睇清楚公司點解釋先，同埋要等開市成交確認。",
-  "disclaimer": "Day Trade 風險極高，可能損失全部本金。報告由 AI 整理；落單前請自行核對價位，並按自己嘅風險上限計股數。"
+  "disclaimer": "Day Trade 風險極高，可能損失全部本金。報告由 AI 整理；落單前請自行核對價位，並按自己嘅風險上限計股數。",
+  "preopen": {
+    "at": "2026-12-08T13:58:01.529Z",
+    "atET": "08:58",
+    "source": "IBKR",
+    "market": [
+      {
+        "sym": "QQQ",
+        "last": 646.28,
+        "chgPct": 0.33,
+        "status": "REALTIME"
+      },
+      {
+        "sym": "SPY",
+        "last": 722.51,
+        "chgPct": 0.19,
+        "status": "REALTIME"
+      },
+      {
+        "sym": "IWM",
+        "last": 271.86,
+        "chgPct": 0.15,
+        "status": "REALTIME"
+      }
+    ],
+    "items": [
+      {
+        "sym": "SAIL",
+        "side": "Long",
+        "entry": 26.5,
+        "stop": 25.55,
+        "target1": 28.4,
+        "last": 24.84,
+        "bid": 24.6,
+        "ask": 25.1,
+        "spreadPct": 2.012,
+        "gapNow": 5.39,
+        "gapReport": 2.25,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 0.88,
+        "status": "broken",
+        "reason": "盤前已經跌穿 Stop 25.55：今日計劃作廢；買賣差價 2.012% 偏闊",
+        "note": "程式按 Stop 計，計劃未觸發：Long 計劃要先升穿 26.50 先入場，而家 24.84（+5.4%，比 08:15 高），離入場價約 0.88 ATR，仲可以等；盤前差價約 2%，用限價單。"
+      },
+      {
+        "sym": "BKV",
+        "side": "Long",
+        "entry": 14.25,
+        "stop": 13.7,
+        "target1": 15.35,
+        "last": 13.15,
+        "bid": 13.15,
+        "ask": 13.5,
+        "spreadPct": 2.627,
+        "gapNow": 14.95,
+        "gapReport": 15.12,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 1,
+        "status": "broken",
+        "reason": "盤前已經跌穿 Stop 13.7：今日計劃作廢；買賣差價 2.627% 偏闊",
+        "note": "程式按 Stop 計，計劃未觸發：要先升穿 14.25 先入場，而家 13.15，離入場價約 1 ATR，仲可以等；盤前差價約 2.6%，一定要用限價單。"
+      },
+      {
+        "sym": "COGT",
+        "side": "Short",
+        "entry": 24.9,
+        "stop": 26,
+        "target1": 22.7,
+        "last": 27.2,
+        "bid": 26.5,
+        "ask": 27.12,
+        "spreadPct": 2.313,
+        "gapNow": -29.3,
+        "gapReport": -30.86,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 1.05,
+        "status": "broken",
+        "reason": "盤前已經升穿 Stop 26：今日計劃作廢；買賣差價 2.313% 偏闊",
+        "note": "程式按 Stop 計，計劃未觸發：沽空要先跌穿 24.90 先入場，而家 27.20（由低位反彈），離入場價約 1.05 ATR；開市企返 27.69（盤前高）上面就唔沽。"
+      },
+      {
+        "sym": "TOL",
+        "side": "Short",
+        "entry": 129.8,
+        "stop": 132,
+        "target1": 125.4,
+        "last": 135,
+        "bid": 134.45,
+        "ask": 135.79,
+        "spreadPct": 0.992,
+        "gapNow": -6.66,
+        "gapReport": -6.04,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 1.19,
+        "status": "broken",
+        "reason": "盤前已經升穿 Stop 132：今日計劃作廢；買賣差價 0.992% 偏闊",
+        "note": "程式按 Stop 計，計劃未觸發：沽空要先跌穿 129.80 先入場，而家 135.00，離入場價約 1.2 ATR，觸發機會細；開市企返 136.00 上面就唔沽。"
+      }
+    ],
+    "summary": "4 隻都未觸發，仲係等緊：程式顯示「作廢」係因為按 Stop 計，但突破／跌穿計劃未觸發，唔係真係作廢。Long 專區最接近係 SAIL（離入場價 26.50 約 0.88 ATR），BKV 約 1 ATR；沽空 COGT、TOL 離入場價 1–1.2 ATR。冇一隻已過入場價。QQQ 即時 +0.33%（IBKR REALTIME），4 隻盤前差價都闊，用限價單。",
+    "newMovers": [
+      {
+        "sym": "OCUL",
+        "note": "IBKR 升幅掃描：6.20（+7.6%），盤前成交約 13.6 萬股；未查消息，只係提示，唔係候選股。"
+      }
+    ]
+  }
 }
