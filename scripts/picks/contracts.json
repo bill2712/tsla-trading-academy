@@ -455,5 +455,40 @@
   "id": 359130923,
   "type": "STK",
   "name": "Lyft"
+ },
+ "NAVN": {
+  "id": 827263725,
+  "type": "STK",
+  "name": "Navan"
+ },
+ "CHWY": {
+  "id": 370766146,
+  "type": "STK",
+  "name": "Chewy"
+ },
+ "AVAV": {
+  "id": 42464367,
+  "type": "STK",
+  "name": "AeroVironment"
+ },
+ "SNPS": {
+  "id": 274499,
+  "type": "STK",
+  "name": "Synopsys"
+ },
+ "LULU": {
+  "id": 45157951,
+  "type": "STK",
+  "name": "Lululemon"
+ },
+ "GME": {
+  "id": 36285627,
+  "type": "STK",
+  "name": "GameStop"
+ },
+ "ATEN": {
+  "id": 146405187,
+  "type": "STK",
+  "name": "A10 Networks"
  }
 }

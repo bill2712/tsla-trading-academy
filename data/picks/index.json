@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-08T13:58:11.671Z",
+ "updated": "2026-12-09T13:12:17.716Z",
  "days": [
+  {
+   "date": "2026-12-09",
+   "version": 3,
+   "status": "premarket",
+   "bias": "中性偏淡",
+   "headline": "今日議息日，期指輕微偏軟。Long 專區 4 隻：NAVN（業績強、創新高）係唯一日線升勢股，CHWY（業績 beat、RVOL 172）、AVAV（上調指引）；SNPS C 級。",
+   "n": 6,
+   "top": [
+    {
+     "sym": "NAVN",
+     "gapPct": 12.24,
+     "rvol": 43.05,
+     "beginner": "中等",
+     "grade": "B"
+    },
+    {
+     "sym": "CHWY",
+     "gapPct": 10.6,
+     "rvol": 171.68,
+     "beginner": "中等",
+     "grade": "B"
+    },
+    {
+     "sym": "AVAV",
+     "gapPct": 14.14,
+     "rvol": 18.92,
+     "beginner": "中等",
+     "grade": "B"
+    },
+    {
+     "sym": "SNPS",
+     "gapPct": 4.19,
+     "rvol": 33.16,
+     "beginner": "中等",
+     "grade": "C"
+    },
+    {
+     "sym": "LULU",
+     "gapPct": -7.06,
+     "rvol": 28.19,
+     "beginner": "中等",
+     "grade": "C"
+    },
+    {
+     "sym": "LYFT",
+     "gapPct": -3.7,
+     "rvol": 13.22,
+     "beginner": "中等",
+     "grade": "B"
+    }
+   ],
+   "reviewed": false,
+   "again": []
+  },
   {
    "date": "2026-12-08",
    "version": 3,
@@ -38,7 +92,7 @@
      "grade": "C"
     }
    ],
-   "reviewed": false,
+   "reviewed": true,
    "preopen": "08:58",
    "again": []
   },

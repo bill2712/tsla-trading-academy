@@ -1,0 +1,1374 @@
+{
+  "version": 3,
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T13:12:07Z",
+  "status": "premarket",
+  "dataQuality": "partial",
+  "scanTime": "08:12",
+  "rules": {
+    "gapAbs": 3,
+    "rvol": 2,
+    "pmVolume": 200000,
+    "pmVolumeEarly": 100000,
+    "floatM": 30,
+    "atrPct": 2,
+    "spreadPct": 0.1
+  },
+  "sources": [
+    {
+      "name": "Alpaca SIP（K 線、RVOL、ATR、EMA 9、日線趨勢）",
+      "ok": true,
+      "note": "數據截至美東約 07:55"
+    },
+    {
+      "name": "IBKR 掃描器（升跌幅、短線成交）",
+      "ok": true,
+      "note": "美東 08:10"
+    },
+    {
+      "name": "IBKR 即時報價（指數同 6 隻候選股）",
+      "ok": true,
+      "note": "REALTIME（VIX 係延遲報價），美東 08:12"
+    },
+    {
+      "name": "IBKR 15 分鐘 K 線（Long 專區）",
+      "ok": false,
+      "note": "今日冇攞；RVOL 用 Alpaca 同時段計"
+    },
+    {
+      "name": "新聞：Alpaca/Benzinga、Seeking Alpha、Google News、MarketWatch、Investing.com、SEC EDGAR",
+      "ok": true
+    },
+    {
+      "name": "Finviz",
+      "ok": true
+    },
+    {
+      "name": "經濟日曆（ForexFactory／Nasdaq）",
+      "ok": false,
+      "note": "今日攞唔到；議息日資料來自新聞"
+    },
+    {
+      "name": "Yahoo（後備）",
+      "ok": false,
+      "note": "HTTP 429；有 Alpaca，唔需要"
+    },
+    {
+      "name": "TradingCalc（Market Profile + R:R 核對）",
+      "ok": false,
+      "note": "今日冇做；R:R 人手計"
+    },
+    {
+      "name": "trader-news／trader-analyst／trader-pelosi",
+      "ok": false,
+      "note": "skill 未裝，今日冇跑"
+    },
+    {
+      "name": "CNBC／TradeThatSwing 網上搜尋",
+      "ok": false,
+      "note": "今日冇做"
+    },
+    {
+      "name": "IBKR 即時報價同盤前 K 線",
+      "ok": true,
+      "note": "6 隻 pick，美東 08:12"
+    }
+  ],
+  "headline": "今日議息日，期指輕微偏軟。Long 專區 4 隻：NAVN（業績強、創新高）係唯一日線升勢股，CHWY（業績 beat、RVOL 172）、AVAV（上調指引）；SNPS C 級。沽空 LULU（下調指引）、LYFT（降評級）。",
+  "market": {
+    "bias": "中性偏淡",
+    "summary": "IBKR 即時（08:12）：QQQ −0.36%、SPY −0.18%、IWM −0.15%、SMH −0.24%、VIX 22.26（+2.0%，IBKR 延遲報價）。今日係聯儲局議息結果公布日（通常美東 14:00），期指輕微偏軟（Benzinga「Futures Fall Ahead of Fed Rate Decision」）；指數日線仍然係跌勢。三星確認以 145 億美元收購 Modexus。今日經濟日曆攞唔到。",
+    "base": {
+      "spy": -0.18,
+      "qqq": -0.36
+    },
+    "indices": [
+      {
+        "sym": "QQQ",
+        "last": 647.41,
+        "chgPct": -0.36,
+        "note": "IBKR 即時 08:12"
+      },
+      {
+        "sym": "SPY",
+        "last": 723.07,
+        "chgPct": -0.18,
+        "note": "IBKR 即時"
+      },
+      {
+        "sym": "IWM",
+        "last": 270.09,
+        "chgPct": -0.15,
+        "note": "IBKR 即時"
+      },
+      {
+        "sym": "SMH",
+        "last": 421.88,
+        "chgPct": -0.24,
+        "note": "IBKR 即時"
+      },
+      {
+        "sym": "VIX",
+        "last": 22.26,
+        "chgPct": 1.97,
+        "note": "IBKR 延遲報價"
+      }
+    ],
+    "events": [
+      {
+        "time": "14:00 ET",
+        "name": "聯儲局議息結果",
+        "impact": "高",
+        "note": "通常美東 14:00 公布；經濟日曆今日攞唔到，按 Benzinga「Futures Fall Ahead of Fed Rate Decision」今日公布"
+      }
+    ],
+    "earnings": [
+      {
+        "sym": "CHWY",
+        "when": "今日盤前",
+        "note": "業績 beat、加回購；今日 pick"
+      },
+      {
+        "sym": "NAVN",
+        "when": "昨日盤後",
+        "note": "業績強、長線指引好；今日 pick"
+      },
+      {
+        "sym": "AVAV",
+        "when": "昨日盤後",
+        "note": "上調指引；今日 pick"
+      },
+      {
+        "sym": "SNPS",
+        "when": "昨日盤後",
+        "note": "第四季收入 26.12 億美元；今日 pick"
+      },
+      {
+        "sym": "LULU",
+        "when": "昨日盤後",
+        "note": "下調指引、退出鞋類；今日 pick"
+      },
+      {
+        "sym": "GME",
+        "when": "昨日盤後",
+        "note": "收入跌 9.1%"
+      }
+    ]
+  },
+  "scan": [
+    {
+      "sym": "NAVN",
+      "price": 32.27,
+      "gapPct": 12.24,
+      "rvol": 43.05,
+      "pmVolume": 120631,
+      "avgVolume": 2820246,
+      "floatM": 126.06,
+      "atrPct": 4.9,
+      "spreadPct": 1.51,
+      "rsQqq": 12.82,
+      "ema9Pct": 0.54,
+      "trend": "up",
+      "catalyst": "業績強、MS 升目標價",
+      "verdict": "pick",
+      "note": "日線升勢；RVOL 43、創 52 週新高"
+    },
+    {
+      "sym": "CHWY",
+      "price": 22.75,
+      "gapPct": 10.6,
+      "rvol": 171.68,
+      "pmVolume": 687905,
+      "avgVolume": 7223527,
+      "floatM": 221.83,
+      "atrPct": 3.84,
+      "spreadPct": 0.56,
+      "rsQqq": 11.18,
+      "ema9Pct": 1.57,
+      "trend": "mixed",
+      "catalyst": "業績 beat、加回購",
+      "verdict": "pick",
+      "note": "RVOL 172、盤前成交約 80 萬股"
+    },
+    {
+      "sym": "AVAV",
+      "price": 119.44,
+      "gapPct": 14.14,
+      "rvol": 18.92,
+      "pmVolume": 103496,
+      "avgVolume": 1236989,
+      "floatM": 38.1,
+      "atrPct": 6.57,
+      "spreadPct": 0.62,
+      "rsQqq": 14.72,
+      "ema9Pct": 0.09,
+      "trend": "mixed",
+      "catalyst": "上調指引、訂單創新高",
+      "verdict": "pick",
+      "note": "RVOL 19、Float 約 3,800 萬"
+    },
+    {
+      "sym": "SNPS",
+      "price": 437.4,
+      "gapPct": 4.19,
+      "rvol": 33.16,
+      "pmVolume": 75002,
+      "avgVolume": 1680497,
+      "floatM": 182.02,
+      "atrPct": 4.77,
+      "spreadPct": 0.46,
+      "rsQqq": 4.77,
+      "ema9Pct": 0.22,
+      "trend": "down",
+      "catalyst": "第四季業績",
+      "verdict": "pick",
+      "note": "C 級：日線跌勢、盤前成交約 9 萬股、離入場價 1 ATR"
+    },
+    {
+      "sym": "LULU",
+      "price": 89.33,
+      "gapPct": -7.06,
+      "rvol": 28.19,
+      "pmVolume": 267634,
+      "avgVolume": 3123692,
+      "floatM": 100.71,
+      "atrPct": 4.93,
+      "spreadPct": 0.26,
+      "rsQqq": -6.48,
+      "ema9Pct": 0.56,
+      "trend": "mixed",
+      "catalyst": "下調指引、退出鞋類",
+      "verdict": "pick",
+      "note": "C 級：RVOL 28，但盤前已由低位反彈"
+    },
+    {
+      "sym": "LYFT",
+      "price": 14.84,
+      "gapPct": -3.7,
+      "rvol": 13.22,
+      "pmVolume": 211292,
+      "avgVolume": 10801294,
+      "floatM": 360,
+      "atrPct": 6.04,
+      "spreadPct": 1.21,
+      "rsQqq": -3.12,
+      "ema9Pct": 0.2,
+      "trend": "mixed",
+      "catalyst": "第二間行降評級到 Sell",
+      "verdict": "pick",
+      "note": "RVOL 13、盤前成交約 30 萬股"
+    },
+    {
+      "sym": "GME",
+      "price": 24,
+      "gapPct": -5.55,
+      "rvol": 4.53,
+      "pmVolume": 170206,
+      "avgVolume": 6595233,
+      "floatM": 421.4,
+      "atrPct": 3.78,
+      "spreadPct": 0.58,
+      "rsQqq": -4.97,
+      "ema9Pct": 0.07,
+      "trend": "mixed",
+      "catalyst": "業績收入跌、賣晒比特幣",
+      "verdict": "watch",
+      "note": "RVOL 4.5，但 ATR 只有 0.96、Gap −5.6%"
+    },
+    {
+      "sym": "ATEN",
+      "price": 36.9,
+      "gapPct": -8.25,
+      "rvol": 17.45,
+      "pmVolume": 66735,
+      "avgVolume": 1633792,
+      "floatM": 68.8,
+      "atrPct": 5.59,
+      "spreadPct": 0.68,
+      "rsQqq": -7.67,
+      "ema9Pct": -0.56,
+      "trend": "up",
+      "catalyst": "以每股 35 配股 1 億美元",
+      "verdict": "watch",
+      "note": "盤前成交約 6.7 萬股；配股價 35 附近有支持"
+    },
+    {
+      "sym": "PLAB",
+      "price": 21.45,
+      "gapPct": -15.22,
+      "rvol": 47.56,
+      "pmVolume": 155618,
+      "avgVolume": 1039593,
+      "floatM": null,
+      "atrPct": 6.68,
+      "spreadPct": 1.35,
+      "rsQqq": -14.64,
+      "ema9Pct": -2.17,
+      "trend": "down",
+      "catalyst": "未核實",
+      "verdict": "watch",
+      "note": "跌 15%、RVOL 48，但搵唔到消息、冇市值數據"
+    },
+    {
+      "sym": "DNTH",
+      "price": 100,
+      "gapPct": 23.32,
+      "rvol": 15.66,
+      "pmVolume": 151548,
+      "avgVolume": 1078794,
+      "floatM": null,
+      "atrPct": 7.37,
+      "spreadPct": 2.02,
+      "rsQqq": 23.9,
+      "ema9Pct": 0.59,
+      "trend": "mixed",
+      "catalyst": "MMN 試驗數據正面",
+      "verdict": "watch",
+      "note": "差價 2%、冇市值數據"
+    },
+    {
+      "sym": "SAIL",
+      "price": 24.98,
+      "gapPct": -4.62,
+      "rvol": 2.45,
+      "pmVolume": 164198,
+      "avgVolume": 6882808,
+      "floatM": 75.34,
+      "atrPct": 7.79,
+      "spreadPct": 3.57,
+      "rsQqq": -4.04,
+      "ema9Pct": 1.47,
+      "trend": "up",
+      "catalyst": "大行升目標價",
+      "verdict": "watch",
+      "note": "RVOL 2.45 但差價 3.57%；昨日候選股"
+    },
+    {
+      "sym": "MOD",
+      "price": 253.7,
+      "gapPct": 24.02,
+      "rvol": 32.46,
+      "pmVolume": 1821547,
+      "avgVolume": 2962385,
+      "floatM": 51.98,
+      "atrPct": 7.44,
+      "spreadPct": 0.02,
+      "rsQqq": 24.6,
+      "ema9Pct": 0.07,
+      "trend": "mixed",
+      "catalyst": "三星以 145 億美元收購",
+      "verdict": "avoid",
+      "note": "收購已確認，盤前 252–254 窄幅，冇波幅"
+    },
+    {
+      "sym": "MBX",
+      "price": 64.56,
+      "gapPct": 31.78,
+      "rvol": 667.92,
+      "pmVolume": 422128,
+      "avgVolume": 568833,
+      "floatM": null,
+      "atrPct": 8.96,
+      "spreadPct": 3.52,
+      "rsQqq": 32.36,
+      "ema9Pct": -0.49,
+      "trend": "mixed",
+      "catalyst": "未核實",
+      "verdict": "avoid",
+      "note": "差價 3.5%、冇市值數據"
+    },
+    {
+      "sym": "KBR",
+      "price": 37,
+      "gapPct": -2.55,
+      "rvol": 13.16,
+      "pmVolume": 3987,
+      "avgVolume": 1691980,
+      "floatM": 124.16,
+      "atrPct": 3.45,
+      "spreadPct": 19.85,
+      "rsQqq": -1.97,
+      "ema9Pct": -1.41,
+      "trend": "mixed",
+      "catalyst": "—",
+      "verdict": "avoid",
+      "note": "差價 19.85%，盤前報價唔可靠"
+    },
+    {
+      "sym": "NET",
+      "price": 355.65,
+      "gapPct": -5.41,
+      "rvol": 1.21,
+      "pmVolume": 87382,
+      "avgVolume": 4239202,
+      "floatM": 319.57,
+      "atrPct": 6.66,
+      "spreadPct": 0.28,
+      "rsQqq": -4.83,
+      "ema9Pct": -0.12,
+      "trend": "up",
+      "catalyst": "—",
+      "verdict": "skip",
+      "note": "RVOL 1.21 未夠 2"
+    },
+    {
+      "sym": "MSFT",
+      "price": 464.07,
+      "gapPct": -2.69,
+      "rvol": 0.88,
+      "pmVolume": 297963,
+      "avgVolume": 27379388,
+      "floatM": 7310,
+      "atrPct": 3.38,
+      "spreadPct": 0.04,
+      "rsQqq": -2.11,
+      "ema9Pct": -0.04,
+      "trend": "down",
+      "catalyst": "—",
+      "verdict": "skip",
+      "note": "RVOL 0.88 未夠 2"
+    },
+    {
+      "sym": "NVDA",
+      "price": 131.66,
+      "gapPct": 1.39,
+      "rvol": 0.63,
+      "pmVolume": 5899171,
+      "avgVolume": 377924105,
+      "floatM": 23190,
+      "atrPct": 10.05,
+      "spreadPct": 0.06,
+      "rsQqq": 1.97,
+      "ema9Pct": 0.91,
+      "trend": "down",
+      "catalyst": "—",
+      "verdict": "skip",
+      "note": "RVOL 0.63 未夠 2"
+    }
+  ],
+  "longFocus": {
+    "summary": "做多合格 4 隻：NAVN 係唯一日線升勢股（業績強、創 52 週新高，離盤前高約 0.4 ATR）；CHWY（RVOL 172、成交最足）同 AVAV（上調指引）日線橫行；SNPS 日線跌勢、C 級。今日下晝 2 點議息，但頭 2 小時唔受直接影響；大市期指偏軟，A+ 過濾（QQQ 喺 VWAP 上面）唔齊就唔做。09:35 後升穿盤前高先入，11:30 前未觸發就放棄。",
+    "items": [
+      {
+        "sym": "NAVN",
+        "trend": "up",
+        "setups": "Flat Top（33.00）→ EMA 9 回調 → Bull Flag → 30 分鐘 ORB",
+        "note": "盤前差價闊，用限價單"
+      },
+      {
+        "sym": "CHWY",
+        "trend": "mixed",
+        "setups": "Flat Top（23.35／20 日高 23.37）→ EMA 9 回調 → Bull Flag → 30 分鐘 ORB",
+        "note": "開市前再核對盤前高"
+      },
+      {
+        "sym": "AVAV",
+        "trend": "mixed",
+        "setups": "Flat Top（122.00）→ EMA 9 回調 → 30 分鐘 ORB",
+        "note": "127.67 有阻力"
+      },
+      {
+        "sym": "SNPS",
+        "trend": "down",
+        "setups": "Flat Top（457.04）→ 30 分鐘 ORB",
+        "note": "C 級，離入場價約 1 ATR"
+      }
+    ]
+  },
+  "carryover": {
+    "fromDate": "2026-12-08",
+    "summary": "上一份報告係 12/8（上一個交易日）。冇 again：SAIL 有 RVOL 2.45 但差價闊，列 watch；BKV、COGT、TOL RVOL 未夠 1，skip。",
+    "items": [
+      {
+        "sym": "SAIL",
+        "prevSide": "Long",
+        "prevResult": "09:45 觸發 → 10:00 中 Stop（−1R）",
+        "yClose": 26.19,
+        "yChgPct": 11.12,
+        "yClosePos": 0.71,
+        "yVolRatio": 4.46,
+        "price": 24.98,
+        "gapPct": -4.62,
+        "rvol": 2.45,
+        "verdict": "watch",
+        "side": null,
+        "reason": "今日盤前 24.98（−4.6%）、RVOL 2.45、日線升勢，多間大行升目標價（Truist 32、RBC 30）；但 Alpaca 差價 3.57%，未過正常選股。開市企返 26.19（昨日收）上面、成交夠先考慮做多。",
+        "levels": "昨日收 26.19、昨日高 26.93、昨日低 24.40"
+      },
+      {
+        "sym": "BKV",
+        "prevSide": "Long",
+        "prevResult": "未觸發（入場價冇到）",
+        "yClose": 11.75,
+        "yChgPct": 2.71,
+        "yClosePos": 0.41,
+        "yVolRatio": 5.65,
+        "price": 11.63,
+        "gapPct": -1.02,
+        "rvol": 0.07,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 11.63（−1%）、RVOL 0.07，未夠 2；昨日全日跌 6.6% 未觸發。",
+        "levels": "昨日低 11.09、昨日收 11.75"
+      },
+      {
+        "sym": "COGT",
+        "prevSide": "Short",
+        "prevResult": "09:40 觸發 → 10:15 中 Stop（−1R）",
+        "yClose": 26.2,
+        "yChgPct": -31.89,
+        "yClosePos": 0.49,
+        "yVolRatio": 7.02,
+        "price": 26.25,
+        "gapPct": 0.19,
+        "rvol": 0.16,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 26.25（+0.2%）、RVOL 0.16，未夠 2；昨日沽空中 Stop。",
+        "levels": "昨日低 24.77、昨日高 27.69"
+      },
+      {
+        "sym": "TOL",
+        "prevSide": "Short",
+        "prevResult": "未觸發（入場價冇到）",
+        "yClose": 136.71,
+        "yChgPct": -5.48,
+        "yClosePos": 0.08,
+        "yVolRatio": 2.78,
+        "price": 139,
+        "gapPct": 1.68,
+        "rvol": 0.44,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 139.00（+1.7%）、RVOL 0.44，未夠 2。",
+        "levels": "昨日高 141.57、昨日收 136.71"
+      }
+    ]
+  },
+  "picks": [
+    {
+      "sym": "NAVN",
+      "price": 32.5,
+      "prevClose": 28.75,
+      "gapPct": 12.24,
+      "pmVolume": 120631,
+      "pmVolPct": 4.28,
+      "avgVolume": 2820246,
+      "rvol": 43.05,
+      "spread": 0.49,
+      "spreadPct": 1.51,
+      "atr": 1.41,
+      "atrPct": 4.9,
+      "mktCapB": 8.47,
+      "floatM": 126.06,
+      "rsQqq": 12.82,
+      "rsSpy": 12.57,
+      "ema9": 32.09,
+      "ema9Pct": 0.54,
+      "ema9Step": "5m",
+      "ema9Daily": 28.71,
+      "dailyTrend": "up",
+      "news": [
+        {
+          "title": "Morgan Stanley Raises Navan Price Target to $42",
+          "source": "fiscal.ai（Alpaca）",
+          "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-navan-to-42-from-38-maintains-overweight-rating-ce7850dbd989f327",
+          "time": "2026-12-09T12:33"
+        },
+        {
+          "title": "Navan: Growth Runway Strengthens After A Blowout Q3 (Rating Upgrade)",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/article/4976109-navan-growth-runway-strengthens-after-a-blowout-q3-upgrade?source=feed_symbol_NAVN",
+          "time": "2026-12-09T12:10"
+        },
+        {
+          "title": "Navan Stock Hits 52-Week High - Here's Why - Navan (NASDAQ:NAVN)",
+          "source": "Benzinga（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVUF2QUdMV2J6amM2WXlaNjc2TU5rbzJPNkI4cklvdkdYUDVrd0pYR0l6RWJzam45LTN0VG0zOUgtOWVYZkl2clhZanMxTWdFOGRabUhNRnBwaDhMa3lBZXVEbUtwQVZZbENyT2JiajRhcmZyNWRXc2xKeEViRHVGVnZWdl9XblR1ZWhLMjh6Y3ZiVDZDQkdLNG5jaTF0WEQ3T0FWWkNiWGZxN1ZpOV9oMVhfc2E4NXctVm5ZMjB2dklwVjRIYkE?oc=5",
+          "time": "2026-12-09T11:55"
+        },
+        {
+          "title": "Navan projects fiscal 2028 revenue growth in the mid-30s range while expanding non-GAAP operating margins",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/NAVN/news?source=feed_symbol_NAVN",
+          "time": "2026-12-09T00:46"
+        }
+      ],
+      "name": "Navan",
+      "grade": "B",
+      "beginner": "中等",
+      "direction": "Long",
+      "score": 68,
+      "levels": {
+        "pmh": 33,
+        "pml": 31.33,
+        "pdh": 29.45,
+        "pdl": 28.15,
+        "pdc": 28.75,
+        "other": [
+          {
+            "label": "20 日高",
+            "price": 30.53
+          },
+          {
+            "label": "昨日高",
+            "price": 29.45
+          },
+          {
+            "label": "20 日線",
+            "price": 27.04
+          }
+        ]
+      },
+      "why": "Navan 第三季業績強勁，預計 2028 財年收入增長約 30% 中段；Morgan Stanley 將目標價升到 42。盤前升約 13%（IBKR 即時 32.50），創 52 週新高，RVOL 43，盤前成交約 13 萬股（IBKR）。日線升勢。",
+      "catalyst": "第三季業績強勁、2028 財年收入增長指引約 30% 中段（Seeking Alpha）；Morgan Stanley 目標價升到 42（fiscal.ai）；Benzinga「Navan Stock Hits 52-Week High」。",
+      "technical": "日線升勢：收市 28.75 高過 20 日線 27.04，20 日線高過 50 日線 25.59。今日跳空高過 20 日高 30.53；盤前 31.33–33.00，而家喺 5 分鐘 EMA 9 上面少少（+0.5%）。",
+      "setup": "Flat Top：盤前高 33.00，09:35 後升穿先入；未到就等企返 5 分鐘 EMA 9 之後嘅回調",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:12）：QQQ −0.36%、SPY −0.18%、IWM −0.15%、SMH −0.24%、VIX 22.26（+2.0%，IBKR 延遲報價）。今日係聯儲局議息結果公布日（通常美東 14:00），期指輕微偏軟（Benzinga「Futures Fall Ahead of Fed Rate Decision」）；指數日線仍然係跌勢。三星確認以 145 億美元收購 Modexus。今日經濟日曆攞唔到。 NAVN 有自己嘅業績消息。",
+        "fundamentals": "業績同長線指引都好過預期，加上大行升目標價，屬強消息。",
+        "technical": "已經突破 20 日高，上面冇近期日線阻力；下面 31.33（盤前低）同 30.53（20 日高）係支持。",
+        "tape": "盤前成交約 13 萬股（IBKR），買 32.15 × 100／賣 32.64 × 1000，盤前差價約 1.5%（Alpaca 1.83%），開市後要再睇。",
+        "intuition": "信心中等：日線升勢、突破新高、消息強，但盤前成交唔算多、差價闊。"
+      },
+      "trade": {
+        "side": "Long",
+        "trigger": "09:35 後升穿盤前高 33.00，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+        "entry": 33.05,
+        "stop": 32.35,
+        "target1": 34.45,
+        "target2": 35.15,
+        "rr": 2
+      },
+      "plan": {
+        "long": "升穿 33.00 用 Buy Stop 33.05 入，Stop 32.35（0.5 ATR），T1 34.45、T2 35.15；+1R（33.75）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+        "short": "唔做沽空：日線升勢、業績強。",
+        "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。開市跌穿 31.33（盤前低）就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 24 次、贏 2 次、約 −16.6R。"
+      },
+      "risks": [
+        "盤前差價闊（IBKR 約 1.5%、Alpaca 1.83%）：用限價單",
+        "盤前成交約 13 萬股，未夠 20 萬股標準",
+        "下晝 2 點議息結果可能令大市急郁（但 11:30 前已經離場）",
+        "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
+      ],
+      "lists": [
+        "IBKR 升幅掃描",
+        "業績股",
+        "Long 專區草稿"
+      ],
+      "ibkr": {
+        "at": "2026-12-09T13:12:07.965Z",
+        "atET": "08:12",
+        "status": "REALTIME",
+        "last": 32.5,
+        "ts": "2026-12-09T13:09:57.000Z",
+        "halted": false,
+        "bid": 32.15,
+        "ask": 32.64,
+        "bidSize": 100,
+        "askSize": 1000,
+        "volume": 134209.329836,
+        "chgPct": 13.04,
+        "spread": 0.49,
+        "spreadPct": 1.513,
+        "gapNow": 13.04
+      },
+      "spreadFrom": "IBKR"
+    },
+    {
+      "sym": "CHWY",
+      "price": 23.23,
+      "prevClose": 20.57,
+      "gapPct": 10.6,
+      "pmVolume": 687905,
+      "pmVolPct": 9.52,
+      "avgVolume": 7223527,
+      "rvol": 171.68,
+      "spread": 0.13,
+      "spreadPct": 0.56,
+      "atr": 0.79,
+      "atrPct": 3.84,
+      "mktCapB": 9.31,
+      "floatM": 221.83,
+      "rsQqq": 11.18,
+      "rsSpy": 10.93,
+      "ema9": 22.4,
+      "ema9Pct": 1.57,
+      "ema9Step": "5m",
+      "ema9Daily": 20.3,
+      "dailyTrend": "mixed",
+      "news": [
+        {
+          "title": "Chewy rises after Q3 sales and adjusted earnings beat estimates",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/CHWY/news?source=feed_symbol_CHWY",
+          "time": "2026-12-09T12:46"
+        },
+        {
+          "title": "Chewy, Inc. Reports Q3 2026 Financial Results",
+          "source": "fiscal.ai（Alpaca）",
+          "url": "https://www.marketscreener.com/news/earnings-flash-chwy-chewy-inc-posts-q3-adjusted-eps-0-39-per-share-vs-factset-est-of-0-38-ce7850dbd98af723",
+          "time": "2026-12-09T12:33"
+        },
+        {
+          "title": "Chewy increases share repurchase authorization by $1.25B",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/CHWY/news?source=feed_symbol_CHWY",
+          "time": "2026-12-09T12:14"
+        },
+        {
+          "title": "Earnings Flash (CHWY) Chewy, Inc. Posts Q3 Adjusted EPS $0.39 per Share, vs. FactSet Est of $0.38",
+          "source": "marketscreener.com（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORkJrdlMtM1ZuZ1MtSWRqWjNvcTlyUWlQWmQ1dzk5X01zQXVvY3ZERmFtMG9vOUJ3dGVqRGRNVXYwMkdZaDFDTkx6Yk5UZzV0OGdiQUFvc2w1RGlLTTNYUnF2SUJOMUFIQmtUSkhnTFF4WnhMZHNrRFlsb3prcnloSmJialQ5cnJmUGxzdllyVTJubXkwU0E4Z0lqMUZ3V19IQmd4S0Ftempya3hVRlotZnV3S2kwbEZReWNNOGZYdlJpV2ZuV3FBOGJzVnNxdHNlQVkxRlFyc1JaZw?oc=5",
+          "time": "2026-12-09T12:12"
+        }
+      ],
+      "name": "Chewy",
+      "grade": "B",
+      "beginner": "中等",
+      "direction": "Long",
+      "score": 66,
+      "levels": {
+        "pmh": 22.92,
+        "pml": 19.5,
+        "pdh": 20.91,
+        "pdl": 20.18,
+        "pdc": 20.57,
+        "other": [
+          {
+            "label": "20 日高",
+            "price": 23.37
+          },
+          {
+            "label": "昨日高",
+            "price": 20.91
+          },
+          {
+            "label": "20 日線",
+            "price": 20.73
+          }
+        ]
+      },
+      "why": "Chewy 第三季收入同經調整 EPS 好過預期（0.39 對 FactSet 0.38），回購額度加 12.5 億美元。盤前升約 13%（IBKR 即時 23.23），RVOL 172，盤前成交約 80 萬股（IBKR）。",
+      "catalyst": "第三季業績 beat（Seeking Alpha「Chewy rises after Q3 sales and adjusted earnings beat estimates」）；增加 12.5 億美元回購授權。",
+      "technical": "日線橫行：收市 20.57 低過 20 日線 20.73、高過 50 日線 20.64。今日跳空高過昨日高 20.91，貼近 20 日高 23.37。IBKR 即時 23.23 已經高過 Alpaca 嘅盤前高 22.92（Alpaca 數據慢 15 分鐘），所以入場價改用 23.35。",
+      "setup": "Flat Top：盤前高（而家約 23.23）／20 日高 23.37，09:35 後升穿 23.35 先入",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:12）：QQQ −0.36%、SPY −0.18%、IWM −0.15%、SMH −0.24%、VIX 22.26（+2.0%，IBKR 延遲報價）。今日係聯儲局議息結果公布日（通常美東 14:00），期指輕微偏軟（Benzinga「Futures Fall Ahead of Fed Rate Decision」）；指數日線仍然係跌勢。三星確認以 145 億美元收購 Modexus。今日經濟日曆攞唔到。 CHWY 有自己嘅業績消息。",
+        "fundamentals": "收入同 EPS 都 beat，再加大回購，屬好消息。",
+        "technical": "23.37（20 日高）就喺入場價附近，升穿之後上面冇近期日線阻力；下面 22.40（5 分鐘 EMA 9 附近）同 20.91（昨日高）係支持。",
+        "tape": "盤前成交約 80 萬股（IBKR），買 23.17 × 66／賣 23.30 × 5，差價約 0.6%，流動性係今日幾隻入面最好。",
+        "intuition": "信心中等：RVOL 好高、成交足，但日線橫行，跳空 13% 後可能先回吐。"
+      },
+      "trade": {
+        "side": "Long",
+        "trigger": "09:35 後升穿 23.35（20 日高 23.37 附近），首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+        "entry": 23.35,
+        "stop": 22.95,
+        "target1": 24.15,
+        "target2": 24.55,
+        "rr": 2
+      },
+      "plan": {
+        "long": "升穿 23.35 用 Buy Stop 23.35 入，Stop 22.95（0.5 ATR），T1 24.15、T2 24.55；+1R（23.75）將 Stop 移返入場價。開市前要再核對盤前高。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+        "short": "唔做沽空：業績 beat 兼加回購。",
+        "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。開市跌穿 22.40 就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 24 次、贏 2 次、約 −16.6R。"
+      },
+      "risks": [
+        "入場價係按 IBKR 即時價定，開市前盤前高可能再變",
+        "23.37（20 日高）可能有阻力",
+        "差價約 0.6%：用限價單",
+        "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
+      ],
+      "lists": [
+        "IBKR 升幅掃描",
+        "業績股",
+        "Long 專區草稿"
+      ],
+      "ibkr": {
+        "at": "2026-12-09T13:12:07.965Z",
+        "atET": "08:12",
+        "status": "REALTIME",
+        "last": 23.23,
+        "ts": "2026-12-09T13:09:07.000Z",
+        "halted": false,
+        "bid": 23.17,
+        "ask": 23.3,
+        "bidSize": 66,
+        "askSize": 5,
+        "volume": 795940.912785,
+        "chgPct": 12.93,
+        "spread": 0.13,
+        "spreadPct": 0.56,
+        "gapNow": 12.93
+      },
+      "spreadFrom": "IBKR"
+    },
+    {
+      "sym": "AVAV",
+      "price": 119.22,
+      "prevClose": 104.64,
+      "gapPct": 14.14,
+      "pmVolume": 103496,
+      "pmVolPct": 8.37,
+      "avgVolume": 1236989,
+      "rvol": 18.92,
+      "spread": 0.74,
+      "spreadPct": 0.62,
+      "atr": 6.87,
+      "atrPct": 6.57,
+      "mktCapB": 6.1,
+      "floatM": 38.1,
+      "rsQqq": 14.72,
+      "rsSpy": 14.47,
+      "ema9": 119.34,
+      "ema9Pct": 0.09,
+      "ema9Step": "5m",
+      "ema9Daily": 102.23,
+      "dailyTrend": "mixed",
+      "news": [
+        {
+          "title": "Why Is AeroVironment Stock Soaring Wednesday? - AeroVironment (NASDAQ:AVAV)",
+          "source": "Benzinga（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVDFOcU5uRG5NRFJhUU8xaDhhbjlpd2xJdG96aFBjVGVpV0hpVDhPRkV1MFF0a3c2NzFCX3k2MFFyUGNOU29fSG9jXzdXVWdocmVKa1RKdmx6U0tReDQyOUQxY1FSSUpVckQ3R0NfdGtRSDVzdmRZdGxCSGpobUx0cmlNcGZNWkpCVW5IY0VaQnVIX2Zib2JpTUl2djNUR2pqSmFxNm4td0t2eUFjY2pMcERvaTJDU0t5Vktzc2hWaw?oc=5",
+          "time": "2026-12-09T10:39"
+        },
+        {
+          "title": "AeroVironment rallies as record backlog and revenue lift earnings outlook",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/AVAV/news?source=feed_symbol_AVAV",
+          "time": "2026-12-09T10:21"
+        },
+        {
+          "title": "Biggest stock movers Wednesday: AVAV, LULU, and more",
+          "source": "Seeking Alpha（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUl82OGt6MXplVDBxakxxUVJyWG5BRXViUzJPY3ZkdS1XOUxVMDFYU0hVM0ZUaVlYeGVxWGE4ZlJCNFAxeE8wVDNoZDJGWFpNOVBYLTFxSnp3QVRIQmNta0doYW9jZ0d3MUMxanc1clNTSG9zbVJ6cUxvamhhaEJWUHVtR2tNNThhQXU1WlpSTUc?oc=5",
+          "time": "2026-12-09T10:01"
+        },
+        {
+          "title": "AeroVironment raises FY2027 outlook to $2.175B-$2.275B revenue as funded backlog reaches $2B",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/AVAV/news?source=feed_symbol_AVAV",
+          "time": "2026-12-09T07:56"
+        }
+      ],
+      "name": "AeroVironment",
+      "grade": "B",
+      "beginner": "中等",
+      "direction": "Long",
+      "score": 64,
+      "levels": {
+        "pmh": 122,
+        "pml": 117.44,
+        "pdh": 105.65,
+        "pdl": 98.52,
+        "pdc": 104.64,
+        "other": [
+          {
+            "label": "20 日高",
+            "price": 127.67
+          },
+          {
+            "label": "50 日線",
+            "price": 117.94
+          },
+          {
+            "label": "20 日線",
+            "price": 103.75
+          }
+        ]
+      },
+      "why": "AeroVironment 上調 2027 財年收入指引到 21.75–22.75 億美元，已獲資金訂單達 20 億美元，盤前升約 14%（IBKR 即時 119.22），RVOL 19，盤前成交約 16 萬股（IBKR）。Float 約 3,800 萬。",
+      "catalyst": "上調 2027 財年收入指引、已獲資金訂單創新高（Seeking Alpha「AeroVironment rallies as record backlog and revenue lift earnings outlook」、Benzinga）。",
+      "technical": "日線橫行：收市 104.64 高過 20 日線 103.75、低過 50 日線 117.94。今日跳空企返 50 日線上面；盤前 117.44–122.00，而家貼近 5 分鐘 EMA 9。上面 127.67（20 日高）係阻力。",
+      "setup": "Flat Top：盤前高 122.00，09:35 後升穿先入；未到就等企返 5 分鐘 EMA 9 之後嘅回調",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:12）：QQQ −0.36%、SPY −0.18%、IWM −0.15%、SMH −0.24%、VIX 22.26（+2.0%，IBKR 延遲報價）。今日係聯儲局議息結果公布日（通常美東 14:00），期指輕微偏軟（Benzinga「Futures Fall Ahead of Fed Rate Decision」）；指數日線仍然係跌勢。三星確認以 145 億美元收購 Modexus。今日經濟日曆攞唔到。 AVAV 有自己嘅業績消息。",
+        "fundamentals": "上調指引兼訂單創新高，屬強消息。",
+        "technical": "升穿 122.00 之後，127.67（20 日高）喺 T1 129.00 之前，可能有阻力；下面 117.94（50 日線）同 117.44（盤前低）係支持。",
+        "tape": "盤前成交約 16 萬股（IBKR），買 119.76 × 163／賣 120.50 × 2，差價約 0.6%。",
+        "intuition": "信心中等：消息強、Float 細，但日線橫行，127.67 附近有阻力。"
+      },
+      "trade": {
+        "side": "Long",
+        "trigger": "09:35 後升穿盤前高 122.00，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+        "entry": 122.1,
+        "stop": 118.65,
+        "target1": 129,
+        "target2": 132.45,
+        "rr": 2
+      },
+      "plan": {
+        "long": "升穿 122.00 用 Buy Stop 122.10 入，Stop 118.65（0.5 ATR），T1 129.00、T2 132.45；127.67（20 日高）附近留意阻力，+1R（125.55）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+        "short": "唔做沽空：上調指引。",
+        "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。開市跌穿 117.44（盤前低）就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 24 次、贏 2 次、約 −16.6R。"
+      },
+      "risks": [
+        "127.67（20 日高）喺 T1 之前，可能有阻力",
+        "盤前成交約 16 萬股，未夠 20 萬股標準",
+        "差價約 0.6%（IBKR）／0.92%（Alpaca）：用限價單",
+        "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
+      ],
+      "lists": [
+        "IBKR 升幅掃描",
+        "業績股"
+      ],
+      "ibkr": {
+        "at": "2026-12-09T13:12:07.965Z",
+        "atET": "08:12",
+        "status": "REALTIME",
+        "last": 119.22,
+        "ts": "2026-12-09T13:06:57.000Z",
+        "halted": false,
+        "bid": 119.76,
+        "ask": 120.5,
+        "bidSize": 163,
+        "askSize": 2,
+        "volume": 161540.800803,
+        "chgPct": 13.93,
+        "spread": 0.74,
+        "spreadPct": 0.616,
+        "gapNow": 13.93
+      },
+      "spreadFrom": "IBKR"
+    },
+    {
+      "sym": "SNPS",
+      "price": 438,
+      "prevClose": 419.81,
+      "gapPct": 4.19,
+      "pmVolume": 75002,
+      "pmVolPct": 4.46,
+      "avgVolume": 1680497,
+      "rvol": 33.16,
+      "spread": 2,
+      "spreadPct": 0.46,
+      "atr": 20.03,
+      "atrPct": 4.77,
+      "mktCapB": 83.78,
+      "floatM": 182.02,
+      "rsQqq": 4.77,
+      "rsSpy": 4.52,
+      "ema9": 436.42,
+      "ema9Pct": 0.22,
+      "ema9Step": "5m",
+      "ema9Daily": 418.47,
+      "dailyTrend": "down",
+      "news": [
+        {
+          "title": "Synopsys: 1x PEG Ratio Makes This AI Software Winner A Clear 'Buy'",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/article/4976114-synopsys-1x-peg-ratio-makes-this-ai-software-winner-a-clear-buy?source=feed_symbol_SNPS",
+          "time": "2026-12-09T12:15"
+        },
+        {
+          "title": "Stock Market Today: Dow Jones, S&P 500 Futures Fall Ahead of Fed Rate Decision — MOD, SNPS, CASY in Focus",
+          "source": "TradingView（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNGM0SjYzUGFhTmxZNkNrbzVnNjZmRU1JcE0xNUZndXJCWnRXRlR5Mjk4U0VqSjdnaElvZkxQUWNHSFlCS253SjhzNzRRSUhURFZtRVY3X3JKNjJhNndCd2RxZWZsS0pUdl9BeExPYkhqUHlxQko5OV9nYjlycG9XNndobUk3TGJZelp4c0k1SmF3UENLNnBRa0g1czBRdmlYT1BjblVrMEhVdkFBN0pyOVRRMDZYbXdubmFJX2N0Mkx5dkVpZEJySUt1cTF3VWloWWNxMVBsS2J6YlctVHFENUVKclZKTmlXSGRFM3hDaw?oc=5",
+          "time": "2026-12-09T10:23"
+        },
+        {
+          "title": "Why Is Synopsys Stock Soaring Wednesday? - Synopsys (NASDAQ:SNPS)",
+          "source": "Benzinga（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaUVpMDQxM1lpYTd5SWo0VlA5cWZCQ0ZBQmk4STY5SFg3Y0FRNmpUYzFBa3ctMWsxOUh2MmNIUkREV1lMeWZ3UURRT1N5OHFvVC1sOEdfTU5EbmNXR2xRQ2VhRUQtWmI4UWlsTGRsTmdKaHA5a3N2SGplUXdqYlpUVzhtenlkRGJabVAxTVJOS29wTlFaR3J4SXY3eU5jZXV6eDhvYW9OREVSU0ZETnNFVjJCaWE5OTRl?oc=5",
+          "time": "2026-12-09T10:06"
+        },
+        {
+          "title": "SNPS: Synopsys Q4 FY26 revenue $2.612B vs $2.255B y/y, FY26...",
+          "source": "Quantisnow（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaDNlX0M3cmc3ZFhiTmJibF91aG9Od0JLRVI2a2YzZDBLRDRTMi1zc2FDX1dBVkJWY3EzYVE4cWt6ckpMd1ZSUlV0RXd6REpIb296VXdZS0xNaGp6aWpRWXhWRF9kMGFiQ3I5MVZlNkxzcVFJQUVQcjd1OHBNTi1tZ2thZ2xlVmlObGdDb2pMRy1sd2gxWVQzTEctTndoNi1DV1E?oc=5",
+          "time": "2026-12-09T09:49"
+        }
+      ],
+      "name": "Synopsys",
+      "grade": "C",
+      "beginner": "中等",
+      "direction": "Long",
+      "score": 55,
+      "levels": {
+        "pmh": 457.04,
+        "pml": 431.25,
+        "pdh": 420.88,
+        "pdl": 399,
+        "pdc": 419.81,
+        "other": [
+          {
+            "label": "50 日線",
+            "price": 452.92
+          },
+          {
+            "label": "20 日高",
+            "price": 470.21
+          },
+          {
+            "label": "20 日線",
+            "price": 429.38
+          }
+        ]
+      },
+      "why": "Synopsys 公布 2026 財年第四季業績（收入 26.12 億美元，去年同期 22.55 億），盤前升約 4%（IBKR 即時 438.00），RVOL 33，但盤前成交只有約 9.3 萬股（IBKR）。",
+      "catalyst": "第四季收入 26.12 億美元，按年增長約 16%（Quantisnow）；Benzinga「Why Is Synopsys Stock Soaring Wednesday?」。業績同預期比較嘅數字未核實。",
+      "technical": "日線跌勢：收市 419.81 低過 50 日線 452.92，20 日線 429.38 低過 50 日線。今日跳空企返 20 日線上面；盤前曾經衝上 457.04 之後回落，而家 438.00。",
+      "setup": "Flat Top：盤前高 457.04，09:35 後升穿先入；未到就唔做",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:12）：QQQ −0.36%、SPY −0.18%、IWM −0.15%、SMH −0.24%、VIX 22.26（+2.0%，IBKR 延遲報價）。今日係聯儲局議息結果公布日（通常美東 14:00），期指輕微偏軟（Benzinga「Futures Fall Ahead of Fed Rate Decision」）；指數日線仍然係跌勢。三星確認以 145 億美元收購 Modexus。今日經濟日曆攞唔到。 SNPS 有自己嘅業績消息。",
+        "fundamentals": "收入增長不錯，但同市場預期比較嘅數字未核實。",
+        "technical": "入場價 457.10 就喺 50 日線 452.92 上面；470.21（20 日高）喺 T1 477.10 之前，可能有阻力。",
+        "tape": "盤前成交約 9.3 萬股（IBKR），買 437.00 × 20／賣 439.00 × 35，差價約 0.5%。",
+        "intuition": "信心偏低：日線跌勢、盤前衝高後回落、離入場價約 1 ATR，只係 C 級。"
+      },
+      "trade": {
+        "side": "Long",
+        "trigger": "09:35 後升穿盤前高 457.04，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+        "entry": 457.1,
+        "stop": 447.1,
+        "target1": 477.1,
+        "target2": 487.1,
+        "rr": 2
+      },
+      "plan": {
+        "long": "升穿 457.04 用 Buy Stop 457.10 入，Stop 447.10（0.5 ATR），T1 477.10、T2 487.10；470.21（20 日高）附近留意阻力，+1R（467.10）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+        "short": "唔做沽空：業績消息向好。",
+        "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。開市跌穿 429.38（20 日線）就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 24 次、贏 2 次、約 −16.6R。"
+      },
+      "risks": [
+        "日線跌勢",
+        "盤前已由 457.04 回落，離入場價約 1 ATR，今日觸發機會細",
+        "盤前成交約 9.3 萬股，未夠 10 萬股",
+        "470.21（20 日高）喺 T1 之前",
+        "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
+      ],
+      "lists": [
+        "IBKR 升幅掃描",
+        "業績股"
+      ],
+      "ibkr": {
+        "at": "2026-12-09T13:12:07.965Z",
+        "atET": "08:12",
+        "status": "REALTIME",
+        "last": 438,
+        "ts": "2026-12-09T13:09:25.000Z",
+        "halted": false,
+        "bid": 437,
+        "ask": 439,
+        "bidSize": 20,
+        "askSize": 35,
+        "volume": 93361.593064,
+        "chgPct": 4.33,
+        "spread": 2,
+        "spreadPct": 0.457,
+        "gapNow": 4.33
+      },
+      "spreadFrom": "IBKR"
+    },
+    {
+      "sym": "LULU",
+      "price": 91.59,
+      "prevClose": 96.12,
+      "gapPct": -7.06,
+      "pmVolume": 267634,
+      "pmVolPct": 8.57,
+      "avgVolume": 3123692,
+      "rvol": 28.19,
+      "spread": 0.24,
+      "spreadPct": 0.26,
+      "atr": 4.74,
+      "atrPct": 4.93,
+      "mktCapB": 10.6,
+      "floatM": 100.71,
+      "rsQqq": -6.48,
+      "rsSpy": -6.73,
+      "ema9": 88.83,
+      "ema9Pct": 0.56,
+      "ema9Step": "5m",
+      "ema9Daily": 101.38,
+      "dailyTrend": "mixed",
+      "news": [
+        {
+          "title": "Analysts Adjust Price Targets for Lululemon Following Earnings Update",
+          "source": "fiscal.ai（Alpaca）",
+          "url": "https://www.marketscreener.com/news/piper-sandler-adjusts-price-target-on-lululemon-athletica-to-60-from-80-maintains-neutral-rating-ce7850dbd988f120",
+          "time": "2026-12-09T12:33"
+        },
+        {
+          "title": "Lululemon Reports Q3 Results, Cuts Annual Guidance, and Announces Exit from Footwear Business",
+          "source": "fiscal.ai（Alpaca）",
+          "url": "https://www.streetinsider.com/Reuters/Lululemon+shares+tumble+as+new+CEOs+warning+stokes+worries+about+lengthy+turnaround/27453997.html",
+          "time": "2026-12-09T12:33"
+        },
+        {
+          "title": "Biggest stock movers Wednesday: AVAV, LULU, and more",
+          "source": "Seeking Alpha（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUl82OGt6MXplVDBxakxxUVJyWG5BRXViUzJPY3ZkdS1XOUxVMDFYU0hVM0ZUaVlYeGVxWGE4ZlJCNFAxeE8wVDNoZDJGWFpNOVBYLTFxSnp3QVRIQmNta0doYW9jZ0d3MUMxanc1clNTSG9zbVJ6cUxvamhhaEJWUHVtR2tNNThhQXU1WlpSTUc?oc=5",
+          "time": "2026-12-09T10:01"
+        },
+        {
+          "title": "Why Is Lululemon Athletica Stock Falling Wednesday? - Lululemon Athletica (NASDAQ:LULU)",
+          "source": "Benzinga（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONlZaNG9qYS1fVXFqZUdGZjNvNlJjTDVMLTBfczUtQUM2Nk5ZbkljZHdYYUxWdkkxU0JOV2lxTW93dEZLVlp5NGtwUERnV25QbkVoQVdBbjhTX011MU1vdWRnLUJ6Y01IcmQ4NEJJWVpNUFBwMXROVmN1eGlNQnJzUUc0LWVvU1NqTkRXdWNCekdiS0RSMTVkei1iNVc?oc=5",
+          "time": "2026-12-09T09:39"
+        }
+      ],
+      "name": "Lululemon",
+      "grade": "C",
+      "beginner": "中等",
+      "direction": "Short",
+      "score": 58,
+      "levels": {
+        "pmh": 89.72,
+        "pml": 87.4,
+        "pdh": 98.54,
+        "pdl": 95.11,
+        "pdc": 96.12,
+        "other": [
+          {
+            "label": "昨日低",
+            "price": 95.11
+          },
+          {
+            "label": "20 日線",
+            "price": 104.51
+          },
+          {
+            "label": "50 日線",
+            "price": 102.15
+          }
+        ]
+      },
+      "why": "Lululemon 第三季業績後下調全年指引，兼宣布退出鞋類業務，盤前跌約 5%（IBKR 即時 91.59，早前跌到 87.40），RVOL 28，盤前成交約 50 萬股（IBKR）。",
+      "catalyst": "下調全年指引、退出鞋類業務（fiscal.ai「Lululemon Reports Q3 Results, Cuts Annual Guidance, and Announces Exit from Footwear Business」）；分析員調整目標價。",
+      "technical": "日線橫行：收市 96.12 低過 20 日線 104.51 同 50 日線 102.15。今日跳空跌穿昨日低 95.11（亦係 20 日低）；盤前 87.40–89.72（Alpaca），IBKR 即時已經反彈到 91.59。",
+      "setup": "開市推動（沽空）：09:35 後跌穿盤前低 87.40 先沽；反彈到 VWAP 失敗都可以考慮",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:12）：QQQ −0.36%、SPY −0.18%、IWM −0.15%、SMH −0.24%、VIX 22.26（+2.0%，IBKR 延遲報價）。今日係聯儲局議息結果公布日（通常美東 14:00），期指輕微偏軟（Benzinga「Futures Fall Ahead of Fed Rate Decision」）；指數日線仍然係跌勢。三星確認以 145 億美元收購 Modexus。今日經濟日曆攞唔到。 LULU 嘅跌幅係公司消息。",
+        "fundamentals": "下調指引係清楚嘅負面消息；退出鞋類可能被部分人睇成聚焦核心業務。",
+        "technical": "跌穿 87.40 下面冇近期日線支持；上面 95.11（昨日低）係阻力。",
+        "tape": "盤前成交約 50 萬股（IBKR），買 91.36 × 200／賣 91.60 × 1，差價約 0.3%。",
+        "intuition": "信心偏低：消息負面，但盤前已經由 87.40 反彈到 91.59，離入場價約 0.9 ATR。"
+      },
+      "trade": {
+        "side": "Short",
+        "trigger": "09:35 後跌穿盤前低 87.40，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 下面，入場前 QQQ 喺 VWAP 下面",
+        "entry": 87.3,
+        "stop": 89.65,
+        "target1": 82.6,
+        "target2": 80.25,
+        "rr": 2
+      },
+      "plan": {
+        "long": "唔做多：下調指引。",
+        "short": "跌穿 87.40 用 Sell Stop 87.30 沽，Stop 89.65（0.5 ATR），T1 82.60、T2 80.25；−1R（84.95）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係跌穿計劃：價格要先跌穿入場價先入場。",
+        "noTrade": "09:30–09:35 唔入場；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 上面就唔沽；11:30 前未觸發就放棄。開市企返 95.11（昨日低）上面就唔沽。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 24 次、贏 2 次、約 −16.6R。"
+      },
+      "risks": [
+        "價格喺 5 分鐘 EMA 9 上面，沽空要等跌返 EMA 9 下面先做",
+        "盤前已經由低位反彈約 4 元，離入場價約 0.9 ATR",
+        "退出鞋類可能被視為好消息，跌勢未必延續",
+        "差價約 0.3%（IBKR）／0.84%（Alpaca）：用限價單",
+        "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
+      ],
+      "lists": [
+        "IBKR 跌幅掃描",
+        "業績股"
+      ],
+      "ibkr": {
+        "at": "2026-12-09T13:12:07.965Z",
+        "atET": "08:12",
+        "status": "REALTIME",
+        "last": 91.59,
+        "ts": "2026-12-09T13:09:42.000Z",
+        "halted": false,
+        "bid": 91.36,
+        "ask": 91.6,
+        "bidSize": 200,
+        "askSize": 1,
+        "volume": 500993.32567,
+        "chgPct": -4.71,
+        "spread": 0.24,
+        "spreadPct": 0.262,
+        "gapNow": -4.71
+      },
+      "spreadFrom": "IBKR"
+    },
+    {
+      "sym": "LYFT",
+      "price": 14.93,
+      "prevClose": 15.41,
+      "gapPct": -3.7,
+      "pmVolume": 211292,
+      "pmVolPct": 1.96,
+      "avgVolume": 10801294,
+      "rvol": 13.22,
+      "spread": 0.18,
+      "spreadPct": 1.21,
+      "atr": 0.93,
+      "atrPct": 6.04,
+      "mktCapB": 5.66,
+      "floatM": 360,
+      "rsQqq": -3.12,
+      "rsSpy": -3.37,
+      "ema9": 14.81,
+      "ema9Pct": 0.2,
+      "ema9Step": "5m",
+      "ema9Daily": 16.66,
+      "dailyTrend": "mixed",
+      "news": [
+        {
+          "title": "Arete Downgrades Lyft to Sell",
+          "source": "fiscal.ai（Alpaca）",
+          "url": "https://www.marketscreener.com/news/arete-downgrades-lyft-to-sell-from-neutral-price-target-is-7-ce7850dad08df523",
+          "time": "2026-12-09T12:33"
+        },
+        {
+          "title": "Why is LYFT stock sliding today?",
+          "source": "Investing.com（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ2xzc19jbFlBTDNLazBNZmJMTzZXOE13WFlKQ0xtVlBiZzdIYTMtUU5sbnYyeDhRaVE1VWlKWEpzMGNiX243RUtZQzFWUTZpSFk4NGh6Zlh6SndjZ2ZJM19UNjRUOVZudlhwckY5VUdQOVQtSlJYdjc0YlFEZF9Iejd3em84QUl2eUhrX3BldjVJbTBTaHZ0Zw?oc=5",
+          "time": "2026-12-09T10:30"
+        },
+        {
+          "title": "Why Lyft (LYFT) Stock Is Down Today",
+          "source": "Quiver Quantitative（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WV2FIR0ZXVHBETDVKaW5ZRVAtcXkxVTE5T3hJTHJOUzFLWHljMTVEQ2hKSFNsaElMY3ZJZ3lQeW5DSWFjM1RfU0lFQkdmU0gyWndUQjZDS1R3UF9zaURVMVVwT1RMNjJ3S2Y0bHM4ZWpTOWVoUHFNcXRRLVQ?oc=5",
+          "time": "2026-12-08T18:34"
+        },
+        {
+          "title": "Emerging robotaxi industry likely to cannibalize rideshare space&#x2014;MoffettNathanson",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/LYFT/news?source=feed_symbol_LYFT",
+          "time": "2026-12-08T15:18"
+        }
+      ],
+      "name": "Lyft",
+      "grade": "B",
+      "beginner": "中等",
+      "direction": "Short",
+      "score": 60,
+      "levels": {
+        "pmh": 15.32,
+        "pml": 14.72,
+        "pdh": 16.51,
+        "pdl": 14.96,
+        "pdc": 15.41,
+        "other": [
+          {
+            "label": "20 日低",
+            "price": 14.96
+          },
+          {
+            "label": "昨日高",
+            "price": 16.51
+          },
+          {
+            "label": "20 日線",
+            "price": 16.88
+          }
+        ]
+      },
+      "why": "Arete 將 Lyft 降評級到 Sell（繼 MoffettNathanson 之後一日內第二間），市場擔心 Robotaxi 搶生意，盤前跌約 3%（IBKR 即時 14.93），RVOL 13，盤前成交約 30 萬股（IBKR）。",
+      "catalyst": "Arete 降評級到 Sell（fiscal.ai）；MoffettNathanson 指 Robotaxi 會蠶食網約車市場（Seeking Alpha）。",
+      "technical": "日線橫行：收市 15.41 低過 20 日線 16.88 同 50 日線 16.65。今日跌穿 20 日低 14.96；盤前 14.72–15.32，而家喺 5 分鐘 EMA 9 附近。",
+      "setup": "開市推動（沽空）：09:35 後跌穿盤前低 14.72 先沽；反彈到 VWAP 失敗都可以考慮",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:12）：QQQ −0.36%、SPY −0.18%、IWM −0.15%、SMH −0.24%、VIX 22.26（+2.0%，IBKR 延遲報價）。今日係聯儲局議息結果公布日（通常美東 14:00），期指輕微偏軟（Benzinga「Futures Fall Ahead of Fed Rate Decision」）；指數日線仍然係跌勢。三星確認以 145 億美元收購 Modexus。今日經濟日曆攞唔到。 LYFT 嘅跌幅係評級消息。",
+        "fundamentals": "連續兩間降評級，題材（Robotaxi 威脅）屬長期壓力。",
+        "technical": "跌穿 14.72 下面冇近期日線支持；上面 14.96（20 日低）同 15.32（盤前高）係阻力。",
+        "tape": "盤前成交約 30 萬股（IBKR），買 14.80 × 2000／賣 14.98 × 99，差價約 1.2%（Alpaca 0.2%）。",
+        "intuition": "信心中等：消息清楚、離入場價只有約 0.3 ATR，但 Gap 只有約 −3%。"
+      },
+      "trade": {
+        "side": "Short",
+        "trigger": "09:35 後跌穿盤前低 14.72，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 下面，入場前 QQQ 喺 VWAP 下面",
+        "entry": 14.68,
+        "stop": 15.15,
+        "target1": 13.74,
+        "target2": 13.27,
+        "rr": 2
+      },
+      "plan": {
+        "long": "唔做多：連續被降評級。",
+        "short": "跌穿 14.72 用 Sell Stop 14.68 沽，Stop 15.15（0.5 ATR），T1 13.74、T2 13.27；−1R（14.21）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係跌穿計劃：價格要先跌穿入場價先入場。",
+        "noTrade": "09:30–09:35 唔入場；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 上面就唔沽；11:30 前未觸發就放棄。開市企返 15.32（盤前高）上面就唔沽。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 24 次、贏 2 次、約 −16.6R。"
+      },
+      "risks": [
+        "價格喺 5 分鐘 EMA 9 上面，沽空要等跌返 EMA 9 下面先做",
+        "Gap 約 −3%～−3.7%，啱啱過 3% 標準",
+        "評級消息力度有限，可能有承接",
+        "差價約 1.2%（IBKR 盤前）：用限價單",
+        "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
+      ],
+      "lists": [
+        "IBKR 跌幅掃描"
+      ],
+      "ibkr": {
+        "at": "2026-12-09T13:12:07.965Z",
+        "atET": "08:12",
+        "status": "REALTIME",
+        "last": 14.93,
+        "ts": "2026-12-09T13:04:27.000Z",
+        "halted": false,
+        "bid": 14.8,
+        "ask": 14.98,
+        "bidSize": 2000,
+        "askSize": 99,
+        "volume": 297979.677822,
+        "chgPct": -3.11,
+        "spread": 0.18,
+        "spreadPct": 1.209,
+        "gapNow": -3.11
+      },
+      "spreadFrom": "IBKR"
+    }
+  ],
+  "watch": [
+    {
+      "sym": "SAIL",
+      "why": "昨日候選股：RVOL 2.45、日線升勢，但差價闊；企返 26.19 上面先考慮。"
+    },
+    {
+      "sym": "GME",
+      "why": "業績收入跌、賣晒比特幣，跌 5.6%、RVOL 4.5，但 ATR 細（0.96）。"
+    },
+    {
+      "sym": "ATEN",
+      "why": "以每股 35 配股，跌 8%；35 附近可能有承接。"
+    },
+    {
+      "sym": "PLAB",
+      "why": "跌 15%、RVOL 48，但搵唔到消息。"
+    },
+    {
+      "sym": "DNTH",
+      "why": "試驗數據正面升 23%，但差價 2%、冇市值數據。"
+    }
+  ],
+  "avoid": [
+    {
+      "sym": "MOD",
+      "why": "三星收購已確認，股價貼住收購價，冇 Day Trade 空間。"
+    },
+    {
+      "sym": "MBX",
+      "why": "升 32% 但搵唔到消息，差價 3.5%。"
+    },
+    {
+      "sym": "KBR",
+      "why": "盤前差價接近 20%，報價唔可靠。"
+    }
+  ],
+  "news": [
+    {
+      "title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
+      "time": "2026-12-09T12:28"
+    },
+    {
+      "title": "Why the Dow and S&P 500 are on ‘death cross’ watch on Fed decision day",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/why-the-dow-and-s-p-500-are-on-death-cross-watch-on-fed-decision-day-8b8a921e?mod=mw_rss_topstories",
+      "time": "2026-12-09T12:27"
+    }
+  ],
+  "lesson": "收購一確認（例如 MOD），股價就會貼住收購價窄幅上落，冇乜 Day Trade 空間；之前嘅傳聞期先係波幅最大嘅時候。",
+  "disclaimer": "Day Trade 風險極高，可能損失全部本金。報告由 AI 整理；落單前請自行核對價位，並按自己嘅風險上限計股數。"
+}
