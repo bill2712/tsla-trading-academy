@@ -1370,5 +1370,173 @@
     }
   ],
   "lesson": "收購一確認（例如 MOD），股價就會貼住收購價窄幅上落，冇乜 Day Trade 空間；之前嘅傳聞期先係波幅最大嘅時候。",
-  "disclaimer": "Day Trade 風險極高，可能損失全部本金。報告由 AI 整理；落單前請自行核對價位，並按自己嘅風險上限計股數。"
+  "disclaimer": "Day Trade 風險極高，可能損失全部本金。報告由 AI 整理；落單前請自行核對價位，並按自己嘅風險上限計股數。",
+  "preopen": {
+    "at": "2026-12-09T13:58:00.637Z",
+    "atET": "08:58",
+    "source": "IBKR",
+    "market": [
+      {
+        "sym": "QQQ",
+        "last": 646.9300000000001,
+        "chgPct": -0.43,
+        "status": "REALTIME"
+      },
+      {
+        "sym": "SPY",
+        "last": 722.89,
+        "chgPct": -0.2,
+        "status": "REALTIME"
+      },
+      {
+        "sym": "IWM",
+        "last": 270.4,
+        "chgPct": -0.03,
+        "status": "REALTIME"
+      }
+    ],
+    "items": [
+      {
+        "sym": "NAVN",
+        "side": "Long",
+        "entry": 33.05,
+        "stop": 32.35,
+        "target1": 34.45,
+        "last": 33,
+        "bid": 32.5,
+        "ask": 33.33,
+        "spreadPct": 2.522,
+        "gapNow": 14.78,
+        "gapReport": 12.24,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 0.04,
+        "status": "waiting",
+        "reason": "未到入場價 33.05（差 0.04 ATR）：按計劃等觸發；買賣差價 2.522% 偏闊",
+        "note": "差 0.04 ATR 就到入場價 33.05，盤前已經試緊 33.00；09:35 後升穿先入，09:30–09:35 唔好追。盤前差價約 2.5%，一定要用限價單。"
+      },
+      {
+        "sym": "CHWY",
+        "side": "Long",
+        "entry": 23.35,
+        "stop": 22.95,
+        "target1": 24.15,
+        "last": 24.52,
+        "bid": 24.45,
+        "ask": 24.55,
+        "spreadPct": 0.408,
+        "gapNow": 19.2,
+        "gapReport": 10.6,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": -1.48,
+        "status": "chase",
+        "reason": "已經高過入場價 23.35（1.48 ATR）：開市唔追；等回調有新 Setup 先算；買賣差價 0.408% 偏闊",
+        "note": "盤前已經升到 24.52（+19%），高過入場價 23.35 約 1.5 ATR，按規則開市唔追；要等回調、有新 Setup（例如企返 5 分鐘 EMA 9 後再升）先算。"
+      },
+      {
+        "sym": "AVAV",
+        "side": "Long",
+        "entry": 122.1,
+        "stop": 118.65,
+        "target1": 129,
+        "last": 120.51,
+        "bid": 120.25,
+        "ask": 120.9,
+        "spreadPct": 0.539,
+        "gapNow": 15.17,
+        "gapReport": 14.14,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 0.23,
+        "status": "waiting",
+        "reason": "未到入場價 122.1（差 0.23 ATR）：按計劃等觸發；買賣差價 0.539% 偏闊",
+        "note": "差 0.23 ATR 到入場價 122.10，按計劃等 09:35 後升穿 122.00。"
+      },
+      {
+        "sym": "SNPS",
+        "side": "Long",
+        "entry": 457.1,
+        "stop": 447.1,
+        "target1": 477.1,
+        "last": 437.6,
+        "bid": 434.01,
+        "ask": 436,
+        "spreadPct": 0.457,
+        "gapNow": 4.24,
+        "gapReport": 4.19,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 0.97,
+        "status": "broken",
+        "reason": "盤前已經跌穿 Stop 447.1：今日計劃作廢；買賣差價 0.457% 偏闊",
+        "note": "程式按 Stop 計，計劃未觸發：要先升穿 457.10 先入，而家 437.60，離入場價約 1 ATR，今日觸發機會細。"
+      },
+      {
+        "sym": "LULU",
+        "side": "Short",
+        "entry": 87.3,
+        "stop": 89.65,
+        "target1": 82.6,
+        "last": 90.7,
+        "bid": 90.67,
+        "ask": 90.89,
+        "spreadPct": 0.242,
+        "gapNow": -5.64,
+        "gapReport": -7.06,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 0.72,
+        "status": "broken",
+        "reason": "盤前已經升穿 Stop 89.65：今日計劃作廢；買賣差價 0.242% 偏闊",
+        "note": "程式按 Stop 計，計劃未觸發：沽空要先跌穿 87.30 先入，而家 90.70，離入場價約 0.7 ATR；開市企返 95.11 就唔沽。"
+      },
+      {
+        "sym": "LYFT",
+        "side": "Short",
+        "entry": 14.68,
+        "stop": 15.15,
+        "target1": 13.74,
+        "last": 14.98,
+        "bid": 14.95,
+        "ask": 15.1,
+        "spreadPct": 0.998,
+        "gapNow": -2.79,
+        "gapReport": -3.7,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 0.32,
+        "status": "waiting",
+        "reason": "未到入場價 14.68（差 0.32 ATR）：按計劃等觸發；買賣差價 0.998% 偏闊",
+        "note": "差 0.32 ATR 到沽空入場價 14.68，按計劃等 09:35 後跌穿 14.72。"
+      }
+    ],
+    "summary": "5 隻仲等緊觸發：Long 專區最接近係 NAVN（差 0.04 ATR 到 33.05），AVAV 差 0.23 ATR；SNPS、LULU 程式顯示「作廢」係因為按 Stop 計，其實未觸發，離入場價約 0.7–1 ATR。CHWY 盤前已升到 24.52，高過入場價約 1.5 ATR，開市唔追。QQQ 即時 −0.43%（IBKR REALTIME），A+ 過濾未齊；今日下晝 2 點議息。",
+    "newMovers": [
+      {
+        "sym": "MSTR",
+        "note": "IBKR 即時 67.74（+5.2%），盤前成交約 310 萬股；加密貨幣股一齊升（COIN +4.7%）。只係提示，唔係候選股。"
+      },
+      {
+        "sym": "COIN",
+        "note": "IBKR 即時 103.26（+4.7%），盤前成交約 61 萬股。只係提示。"
+      },
+      {
+        "sym": "ASST",
+        "note": "IBKR 即時 10.50（+7.4%），盤前成交約 84 萬股；未查消息，只係提示。"
+      }
+    ]
+  }
 }
