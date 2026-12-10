@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-09T13:58:10.725Z",
+ "updated": "2026-12-10T13:12:36.601Z",
  "days": [
+  {
+   "date": "2026-12-10",
+   "version": 3,
+   "status": "premarket",
+   "bias": "偏淡",
+   "headline": "08:30 公布 CPI，期指偏軟。Long 專區只有 1 隻：AVGO（AI 收入目標上調，C 級，Gap 未夠 3%）；沽空 CIEN、ADBE（業績／指引差，日線跌勢）同 B",
+   "n": 4,
+   "top": [
+    {
+     "sym": "AVGO",
+     "gapPct": 2.1,
+     "rvol": 2.22,
+     "beginner": "中等",
+     "grade": "C"
+    },
+    {
+     "sym": "CIEN",
+     "gapPct": -6.33,
+     "rvol": 16.18,
+     "beginner": "中等",
+     "grade": "B"
+    },
+    {
+     "sym": "ADBE",
+     "gapPct": -5.77,
+     "rvol": 11.72,
+     "beginner": "中等",
+     "grade": "B"
+    },
+    {
+     "sym": "BIRK",
+     "gapPct": -13.2,
+     "rvol": 324.18,
+     "beginner": "中等",
+     "grade": "C"
+    }
+   ],
+   "reviewed": false,
+   "again": []
+  },
   {
    "date": "2026-12-09",
    "version": 3,
@@ -52,7 +92,7 @@
      "grade": "B"
     }
    ],
-   "reviewed": false,
+   "reviewed": true,
    "preopen": "08:58",
    "again": []
   },

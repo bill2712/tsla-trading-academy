@@ -490,5 +490,30 @@
   "id": 146405187,
   "type": "STK",
   "name": "A10 Networks"
+ },
+ "CIEN": {
+  "id": 41045553,
+  "type": "STK",
+  "name": "Ciena"
+ },
+ "ADBE": {
+  "id": 265768,
+  "type": "STK",
+  "name": "Adobe"
+ },
+ "BIRK": {
+  "id": 658821477,
+  "type": "STK",
+  "name": "Birkenstock"
+ },
+ "VNDA": {
+  "id": 38689842,
+  "type": "STK",
+  "name": "Vanda Pharmaceuticals"
+ },
+ "RIVN": {
+  "id": 525768800,
+  "type": "STK",
+  "name": "Rivian"
  }
 }

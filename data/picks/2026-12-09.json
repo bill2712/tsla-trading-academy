@@ -1538,5 +1538,77 @@
         "note": "IBKR 即時 10.50（+7.4%），盤前成交約 84 萬股；未查消息，只係提示。"
       }
     ]
+  },
+  "review": {
+    "writtenAt": "2026-12-10T13:07:37.925Z",
+    "summary": "主計劃：冇一筆有效交易，合計 0R。三隻做多一開市就跳過入場價（NAVN 開 33.10、高過入場價 1.32；CHWY 開 24.70；AVAV 開 123.29），全部超過 0.3 ATR，按規則唔追。之後 AVAV 全日升到 142.30、收 140.00（+13.6%），CHWY 收 26.38，NAVN 收 33.83，即係唔追錯失咗升幅。SNPS 14:40 先升穿 457.10，已經過咗 11:30 嘅放棄時間，唔計（收市計約 +0.02R）。沽空 LULU、LYFT 冇觸發，兩隻都反方向升（LULU 收 99.68、+7%）。後備 5 分鐘 ORB（只作記錄）：CHWY、AVAV、LULU 三筆觸發，全部中 Stop（−3R）；NAVN、LYFT 冇觸發。由 10/29 起累計 27 次、贏 2 次、約 −19.6R。",
+    "items": [
+      {
+        "sym": "NAVN",
+        "open": 33.1,
+        "high": 34.93,
+        "low": 32.17,
+        "close": 33.83,
+        "chgFromOpenPct": 2.22,
+        "hitPmh": true,
+        "verdict": "09:35 一開已經穿入場價 1.32（> 0.3 ATR），按規則唔追｜後備 5 分鐘 ORB：入 34.94／Stop 34.24／目標 36.35 → 冇觸發",
+        "note": ""
+      },
+      {
+        "sym": "CHWY",
+        "open": 24.7,
+        "high": 27.25,
+        "low": 24.4,
+        "close": 26.38,
+        "chgFromOpenPct": 6.8,
+        "hitPmh": true,
+        "verdict": "09:35 一開已經穿入場價 1.37（> 0.3 ATR），按規則唔追｜後備 5 分鐘 ORB：入 25.35／Stop 24.96／目標 26.14 → 09:35 觸發，09:35 中 Stop（−1R）",
+        "note": ""
+      },
+      {
+        "sym": "AVAV",
+        "open": 123.29,
+        "high": 142.3,
+        "low": 121.05,
+        "close": 140,
+        "chgFromOpenPct": 13.55,
+        "hitPmh": true,
+        "verdict": "09:35 一開已經穿入場價 7.5（> 0.3 ATR），按規則唔追｜後備 5 分鐘 ORB：入 132.64／Stop 129.2／目標 139.51 → 09:45 觸發，09:50 中 Stop（−1R）",
+        "note": ""
+      },
+      {
+        "sym": "SNPS",
+        "open": 449.59,
+        "high": 467.27,
+        "low": 437.24,
+        "close": 457.32,
+        "chgFromOpenPct": 1.72,
+        "hitPmh": true,
+        "verdict": "14:40 觸發 → 收市前未到 Stop／Target（收市計 0.02R）",
+        "note": ""
+      },
+      {
+        "sym": "LULU",
+        "open": 93.03,
+        "high": 99.73,
+        "low": 91.44,
+        "close": 99.68,
+        "chgFromOpenPct": 7.15,
+        "hitPmh": true,
+        "verdict": "未觸發（入場價冇到）｜後備 5 分鐘 ORB：入 92.59／Stop 94.96／目標 87.85 → 09:35 觸發，10:05 中 Stop（−1R）",
+        "note": ""
+      },
+      {
+        "sym": "LYFT",
+        "open": 15.16,
+        "high": 15.79,
+        "low": 15.16,
+        "close": 15.77,
+        "chgFromOpenPct": 4.06,
+        "hitPmh": true,
+        "verdict": "未觸發（入場價冇到）｜後備 5 分鐘 ORB：入 15.15／Stop 15.44／目標 14.56 → 冇觸發",
+        "note": ""
+      }
+    ]
   }
 }
