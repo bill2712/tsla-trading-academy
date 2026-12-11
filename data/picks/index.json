@@ -1,6 +1,53 @@
 {
- "updated": "2026-12-10T13:58:12.282Z",
+ "updated": "2026-12-11T13:13:48.414Z",
  "days": [
+  {
+   "date": "2026-12-11",
+   "version": 3,
+   "status": "premarket",
+   "bias": "中性偏淡",
+   "headline": "尋日大市急跌後期指橫行。Long 專區 3 隻：NCLH（郵輪板塊、突破 20 日高）同 APP（JPMorgan 升評級）係日線升勢股；AAL（航空板塊，C 級）。沽空 GME、",
+   "n": 5,
+   "top": [
+    {
+     "sym": "NCLH",
+     "gapPct": 4.27,
+     "rvol": 7.08,
+     "beginner": "中等",
+     "grade": "B"
+    },
+    {
+     "sym": "APP",
+     "gapPct": 4.71,
+     "rvol": 3.67,
+     "beginner": "中等",
+     "grade": "B"
+    },
+    {
+     "sym": "AAL",
+     "gapPct": 4.99,
+     "rvol": 10.11,
+     "beginner": "中等",
+     "grade": "C"
+    },
+    {
+     "sym": "GME",
+     "gapPct": -14.98,
+     "rvol": 13.55,
+     "beginner": "中等",
+     "grade": "B"
+    },
+    {
+     "sym": "PL",
+     "gapPct": -14.24,
+     "rvol": 8.92,
+     "beginner": "中等",
+     "grade": "B"
+    }
+   ],
+   "reviewed": false,
+   "again": []
+  },
   {
    "date": "2026-12-10",
    "version": 3,
@@ -38,7 +85,7 @@
      "grade": "C"
     }
    ],
-   "reviewed": false,
+   "reviewed": true,
    "preopen": "08:58",
    "again": []
   },

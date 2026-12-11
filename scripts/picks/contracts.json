@@ -515,5 +515,40 @@
   "id": 525768800,
   "type": "STK",
   "name": "Rivian"
+ },
+ "NCLH": {
+  "id": 120643512,
+  "type": "STK",
+  "name": "Norwegian Cruise Line"
+ },
+ "APP": {
+  "id": 481863646,
+  "type": "STK",
+  "name": "AppLovin"
+ },
+ "AAL": {
+  "id": 139673266,
+  "type": "STK",
+  "name": "American Airlines"
+ },
+ "PL": {
+  "id": 530906124,
+  "type": "STK",
+  "name": "Planet Labs"
+ },
+ "ABNB": {
+  "id": 459530964,
+  "type": "STK",
+  "name": "Airbnb"
+ },
+ "UAL": {
+  "id": 79498203,
+  "type": "STK",
+  "name": "United Airlines"
+ },
+ "DAL": {
+  "id": 44001820,
+  "type": "STK",
+  "name": "Delta Air Lines"
  }
 }

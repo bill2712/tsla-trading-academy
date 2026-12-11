@@ -1,0 +1,1189 @@
+{
+  "version": 3,
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T13:12:49Z",
+  "status": "premarket",
+  "dataQuality": "partial",
+  "scanTime": "08:13",
+  "rules": {
+    "gapAbs": 3,
+    "rvol": 2,
+    "pmVolume": 200000,
+    "pmVolumeEarly": 100000,
+    "floatM": 30,
+    "atrPct": 2,
+    "spreadPct": 0.1
+  },
+  "sources": [
+    {
+      "name": "Alpaca SIP（K 線、RVOL、ATR、EMA 9、日線趨勢）",
+      "ok": true,
+      "note": "數據截至美東約 07:55"
+    },
+    {
+      "name": "IBKR 掃描器（升跌幅、短線成交）",
+      "ok": true,
+      "note": "美東 08:10"
+    },
+    {
+      "name": "IBKR 即時報價（指數同 5 隻候選股）",
+      "ok": true,
+      "note": "REALTIME（VIX 係延遲報價），美東 08:13"
+    },
+    {
+      "name": "IBKR 15 分鐘 K 線（Long 專區）",
+      "ok": false,
+      "note": "今日冇攞；RVOL 用 Alpaca 同時段計"
+    },
+    {
+      "name": "新聞：Alpaca/Benzinga、Seeking Alpha、Google News、MarketWatch、Investing.com、SEC EDGAR",
+      "ok": true
+    },
+    {
+      "name": "Finviz",
+      "ok": true
+    },
+    {
+      "name": "經濟日曆（ForexFactory／Nasdaq）",
+      "ok": false,
+      "note": "今日攞唔到"
+    },
+    {
+      "name": "Yahoo（後備）",
+      "ok": false,
+      "note": "HTTP 429；有 Alpaca，唔需要"
+    },
+    {
+      "name": "TradingCalc（Market Profile + R:R 核對）",
+      "ok": false,
+      "note": "今日冇做；R:R 人手計"
+    },
+    {
+      "name": "trader-news／trader-analyst／trader-pelosi",
+      "ok": false,
+      "note": "skill 未裝，今日冇跑"
+    },
+    {
+      "name": "CNBC／TradeThatSwing 網上搜尋",
+      "ok": false,
+      "note": "今日冇做"
+    },
+    {
+      "name": "IBKR 即時報價同盤前 K 線",
+      "ok": true,
+      "note": "5 隻 pick，美東 08:12"
+    }
+  ],
+  "headline": "尋日大市急跌後期指橫行。Long 專區 3 隻：NCLH（郵輪板塊、突破 20 日高）同 APP（JPMorgan 升評級）係日線升勢股；AAL（航空板塊，C 級）。沽空 GME、PL（各跌約 14%）。",
+  "market": {
+    "bias": "中性偏淡",
+    "summary": "IBKR 即時（08:13）：QQQ +0.24%、SPY 0.00%、IWM −0.09%、SMH +0.63%、VIX 25.69（−2.1%，IBKR 延遲報價）。尋日大市急跌（MarketWatch：S&P 500 只有 29 隻股升，形容為「買家罷市」），SPY 由 717 跌到 703 附近；今朝期指喺低位橫行。航空同郵輪股盤前集體升、能源股集體跌，具體原因未核實。今日經濟日曆攞唔到。指數日線仍然係跌勢。",
+    "base": {
+      "spy": 0,
+      "qqq": 0.24
+    },
+    "indices": [
+      {
+        "sym": "QQQ",
+        "last": 633.56,
+        "chgPct": 0.15,
+        "note": "IBKR 即時 08:10"
+      },
+      {
+        "sym": "SPY",
+        "last": 703.24,
+        "chgPct": -0.04,
+        "note": "IBKR 即時"
+      },
+      {
+        "sym": "IWM",
+        "last": 263.88,
+        "chgPct": -0.09,
+        "note": "IBKR 即時"
+      },
+      {
+        "sym": "SMH",
+        "last": 416.1,
+        "chgPct": 0.63,
+        "note": "IBKR 即時"
+      },
+      {
+        "sym": "VIX",
+        "last": 25.69,
+        "chgPct": -2.06,
+        "note": "IBKR 延遲報價"
+      }
+    ],
+    "events": [],
+    "earnings": [
+      {
+        "sym": "PL",
+        "when": "昨日盤後",
+        "note": "第三季業績後跌約 14%；今日 pick"
+      }
+    ]
+  },
+  "scan": [
+    {
+      "sym": "NCLH",
+      "price": 19.54,
+      "gapPct": 4.27,
+      "rvol": 7.08,
+      "pmVolume": 214714,
+      "avgVolume": 15358007,
+      "floatM": 454.18,
+      "atrPct": 4.43,
+      "spreadPct": 0.21,
+      "rsQqq": 3.96,
+      "ema9Pct": 0.34,
+      "trend": "up",
+      "catalyst": "郵輪板塊升",
+      "verdict": "pick",
+      "note": "日線升勢；RVOL 7、突破 20 日高"
+    },
+    {
+      "sym": "APP",
+      "price": 459,
+      "gapPct": 4.71,
+      "rvol": 3.67,
+      "pmVolume": 75209,
+      "avgVolume": 4787568,
+      "floatM": 263.85,
+      "atrPct": 6.39,
+      "spreadPct": 0.07,
+      "rsQqq": 4.4,
+      "ema9Pct": 0.36,
+      "trend": "up",
+      "catalyst": "JPMorgan 升評級",
+      "verdict": "pick",
+      "note": "日線升勢；RVOL 3.7、突破 20 日高"
+    },
+    {
+      "sym": "AAL",
+      "price": 12.41,
+      "gapPct": 4.99,
+      "rvol": 10.11,
+      "pmVolume": 1796962,
+      "avgVolume": 61428471,
+      "floatM": 652.59,
+      "atrPct": 4.74,
+      "spreadPct": 0.32,
+      "rsQqq": 4.68,
+      "ema9Pct": 0.25,
+      "trend": "down",
+      "catalyst": "航空板塊升",
+      "verdict": "pick",
+      "note": "C 級：RVOL 10、成交大，但原因未核實、日線跌勢"
+    },
+    {
+      "sym": "GME",
+      "price": 21.45,
+      "gapPct": -14.98,
+      "rvol": 13.55,
+      "pmVolume": 633833,
+      "avgVolume": 7216804,
+      "floatM": 421.4,
+      "atrPct": 3.73,
+      "spreadPct": 0.51,
+      "rsQqq": -15.29,
+      "ema9Pct": -0.24,
+      "trend": "mixed",
+      "catalyst": "收入跌、賣比特幣",
+      "verdict": "pick",
+      "note": "RVOL 13.5、盤前成交逾 100 萬股"
+    },
+    {
+      "sym": "PL",
+      "price": 10.6,
+      "gapPct": -14.24,
+      "rvol": 8.92,
+      "pmVolume": 805424,
+      "avgVolume": 8496036,
+      "floatM": 285.9,
+      "atrPct": 7.2,
+      "spreadPct": 0.85,
+      "rsQqq": -14.55,
+      "ema9Pct": -0.55,
+      "trend": "mixed",
+      "catalyst": "第三季業績",
+      "verdict": "pick",
+      "note": "RVOL 8.9、盤前成交逾 100 萬股"
+    },
+    {
+      "sym": "ABNB",
+      "price": 190.5,
+      "gapPct": 3.49,
+      "rvol": 21.96,
+      "pmVolume": 22139,
+      "avgVolume": 4713583,
+      "floatM": 409.67,
+      "atrPct": 3.05,
+      "spreadPct": 0.7,
+      "rsQqq": 3.18,
+      "ema9Pct": 0.07,
+      "trend": "up",
+      "catalyst": "JPMorgan、Piper Sandler 升評級",
+      "verdict": "watch",
+      "note": "盤前成交約 3.3 萬股（IBKR）"
+    },
+    {
+      "sym": "UAL",
+      "price": 107.39,
+      "gapPct": 5.13,
+      "rvol": 9.47,
+      "pmVolume": 67430,
+      "avgVolume": 4379642,
+      "floatM": 322.06,
+      "atrPct": 4.61,
+      "spreadPct": 0.69,
+      "rsQqq": 4.82,
+      "ema9Pct": 0.28,
+      "trend": "down",
+      "catalyst": "航空板塊升",
+      "verdict": "watch",
+      "note": "盤前成交約 6.7 萬股"
+    },
+    {
+      "sym": "DAL",
+      "price": 83.17,
+      "gapPct": 3.75,
+      "rvol": 10.1,
+      "pmVolume": 46637,
+      "avgVolume": 4927492,
+      "floatM": 654.02,
+      "atrPct": 3.67,
+      "spreadPct": 1.03,
+      "rsQqq": 3.44,
+      "ema9Pct": 0.01,
+      "trend": "mixed",
+      "catalyst": "航空板塊升",
+      "verdict": "watch",
+      "note": "盤前成交約 4.7 萬股、差價 1%"
+    },
+    {
+      "sym": "DELL",
+      "price": 312.18,
+      "gapPct": -5.4,
+      "rvol": 3.8,
+      "pmVolume": 506266,
+      "avgVolume": 10198561,
+      "floatM": 292.64,
+      "atrPct": 10.05,
+      "spreadPct": 0.64,
+      "rsQqq": -5.71,
+      "ema9Pct": -0.31,
+      "trend": "down",
+      "catalyst": "Nvidia 改變 AI 伺服器銷售模式",
+      "verdict": "watch",
+      "note": "RVOL 3.8，但 ATR 33 元、Stop 太闊"
+    },
+    {
+      "sym": "RYAAY",
+      "price": 59.06,
+      "gapPct": 6.09,
+      "rvol": 7.38,
+      "pmVolume": 37902,
+      "avgVolume": 854352,
+      "floatM": 517.92,
+      "atrPct": 2.41,
+      "spreadPct": 0.27,
+      "rsQqq": 5.78,
+      "ema9Pct": -0.28,
+      "trend": "mixed",
+      "catalyst": "航空板塊升",
+      "verdict": "watch",
+      "note": "盤前成交約 3.8 萬股"
+    },
+    {
+      "sym": "HBAN",
+      "price": 12.99,
+      "gapPct": -4.06,
+      "rvol": 20.59,
+      "pmVolume": 45353,
+      "avgVolume": 19639876,
+      "floatM": 2000,
+      "atrPct": 2.95,
+      "spreadPct": 0.15,
+      "rsQqq": -4.37,
+      "ema9Pct": -0.56,
+      "trend": "down",
+      "catalyst": "—",
+      "verdict": "skip",
+      "note": "ATR 0.40，跌幅細"
+    },
+    {
+      "sym": "SSL",
+      "price": 10.71,
+      "gapPct": -9.16,
+      "rvol": 13.75,
+      "pmVolume": 34882,
+      "avgVolume": 1358410,
+      "floatM": 633.74,
+      "atrPct": 2.88,
+      "spreadPct": 0.28,
+      "rsQqq": -9.47,
+      "ema9Pct": -0.1,
+      "trend": "down",
+      "catalyst": "能源股跌",
+      "verdict": "skip",
+      "note": "盤前成交約 3.5 萬股"
+    },
+    {
+      "sym": "PFG",
+      "price": 92.25,
+      "gapPct": -5.97,
+      "rvol": 5.57,
+      "pmVolume": 4387,
+      "avgVolume": 1166460,
+      "floatM": 210.71,
+      "atrPct": 3.37,
+      "spreadPct": 1.85,
+      "rsQqq": -6.28,
+      "ema9Pct": 0.57,
+      "trend": "down",
+      "catalyst": "保安事故",
+      "verdict": "avoid",
+      "note": "盤前成交約 4,400 股、差價 1.85%"
+    },
+    {
+      "sym": "CORT",
+      "price": 83,
+      "gapPct": 20.2,
+      "rvol": null,
+      "pmVolume": null,
+      "avgVolume": 956908,
+      "floatM": null,
+      "atrPct": 5.08,
+      "spreadPct": null,
+      "rsQqq": 19.89,
+      "ema9Pct": null,
+      "trend": "down",
+      "catalyst": "—",
+      "verdict": "skip",
+      "note": "收集器冇 RVOL 數據"
+    },
+    {
+      "sym": "AVGO",
+      "price": 326.28,
+      "gapPct": 1.12,
+      "rvol": 1.34,
+      "pmVolume": 479980,
+      "avgVolume": 31570986,
+      "floatM": 4680,
+      "atrPct": 6,
+      "spreadPct": 0.12,
+      "rsQqq": 0.81,
+      "ema9Pct": 0.1,
+      "trend": "down",
+      "catalyst": "—",
+      "verdict": "skip",
+      "note": "RVOL 1.34 未夠 2；昨日候選股"
+    },
+    {
+      "sym": "CIEN",
+      "price": 234.5,
+      "gapPct": 0.4,
+      "rvol": 0.53,
+      "pmVolume": 22101,
+      "avgVolume": 2928231,
+      "floatM": null,
+      "atrPct": 9.82,
+      "spreadPct": 11.78,
+      "rsQqq": 0.09,
+      "ema9Pct": -0.03,
+      "trend": "down",
+      "catalyst": "—",
+      "verdict": "skip",
+      "note": "RVOL 0.53 未夠 2；昨日候選股"
+    },
+    {
+      "sym": "META",
+      "price": 658.78,
+      "gapPct": 1.45,
+      "rvol": 2.11,
+      "pmVolume": 320233,
+      "avgVolume": 14682096,
+      "floatM": 2210,
+      "atrPct": 4.18,
+      "spreadPct": 0.08,
+      "rsQqq": 1.14,
+      "ema9Pct": -0.07,
+      "trend": "mixed",
+      "catalyst": "—",
+      "verdict": "skip",
+      "note": "Gap 1.45%（< 3%）"
+    }
+  ],
+  "fewPicksReason": "只有 5 隻合格（目標 5–7 隻）。ABNB、UAL、DAL 有消息或者板塊走勢，但盤前成交唔夠 10 萬股；能源股跌但 ATR 細或者成交少；昨日 4 隻 RVOL 全部未夠 2。",
+  "longFocus": {
+    "summary": "做多合格 3 隻：NCLH 同 APP 係日線升勢股，兩隻都貼近盤前高、準備突破 20 日高（NCLH 離入場價約 0.1 ATR，APP 約 0.1 ATR）；AAL 跟航空板塊升，但原因未核實、日線跌勢，C 級。尋日大市急跌，A+ 過濾（QQQ 喺 VWAP 上面）唔齊就唔做。09:35 後升穿盤前高先入，11:30 前未觸發就放棄。",
+    "items": [
+      {
+        "sym": "NCLH",
+        "trend": "up",
+        "setups": "Flat Top（19.62）→ EMA 9 回調 → Bull Flag → 30 分鐘 ORB",
+        "note": "冇個別消息，係板塊走勢"
+      },
+      {
+        "sym": "APP",
+        "trend": "up",
+        "setups": "Flat Top（460.55）→ EMA 9 回調 → Bull Flag → 30 分鐘 ORB",
+        "note": "ATR 大，按風險計細注"
+      },
+      {
+        "sym": "AAL",
+        "trend": "down",
+        "setups": "Flat Top（12.60）→ 30 分鐘 ORB",
+        "note": "C 級，原因未核實"
+      }
+    ]
+  },
+  "carryover": {
+    "fromDate": "2026-12-10",
+    "summary": "上一份報告係 12/10（上一個交易日）。4 隻全部 skip：今日盤前 RVOL 全部未夠 2。",
+    "items": [
+      {
+        "sym": "AVGO",
+        "prevSide": "Long",
+        "prevResult": "09:35 一開已經穿入場價 6.55（> 0.3 ATR），按規則唔追",
+        "yClose": 322.66,
+        "yChgPct": 1.99,
+        "yClosePos": 0.03,
+        "yVolRatio": 1.87,
+        "price": 326.28,
+        "gapPct": 1.12,
+        "rvol": 1.34,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 326.28（+1.1%）、RVOL 1.34，未夠 2。昨日開市跳過入場價唔追，衝上 345.70 後收返 322.66。",
+        "levels": "昨日高 345.70、昨日收 322.66"
+      },
+      {
+        "sym": "CIEN",
+        "prevSide": "Short",
+        "prevResult": "09:35 觸發 → 收市前未到 Stop／Target（收市計 0.89R）",
+        "yClose": 233.57,
+        "yChgPct": -11.61,
+        "yClosePos": 0.2,
+        "yVolRatio": 2.3,
+        "price": 234.5,
+        "gapPct": 0.4,
+        "rvol": 0.53,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 234.50（+0.4%）、RVOL 0.53，未夠 2。昨日沽空收市計約 +0.89R。",
+        "levels": "昨日低 227.40、昨日收 233.57"
+      },
+      {
+        "sym": "ADBE",
+        "prevSide": "Short",
+        "prevResult": "未觸發（入場價冇到）",
+        "yClose": 204.02,
+        "yChgPct": -1.96,
+        "yClosePos": 0.71,
+        "yVolRatio": 3.57,
+        "price": 202.65,
+        "gapPct": -0.67,
+        "rvol": 0.55,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 202.65（−0.7%）、RVOL 0.55，未夠 2。昨日沽空冇觸發，反彈收 204.02。",
+        "levels": "昨日高 206.66、昨日收 204.02"
+      },
+      {
+        "sym": "BIRK",
+        "prevSide": "Short",
+        "prevResult": "11:05 觸發 → 收市前未到 Stop／Target（收市計 0.21R）",
+        "yClose": 25.01,
+        "yChgPct": -23.05,
+        "yClosePos": 0.06,
+        "yVolRatio": 11.96,
+        "price": 24.78,
+        "gapPct": -0.92,
+        "rvol": 0.68,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 24.78（−0.9%）、RVOL 0.68，未夠 2。昨日沽空 11:05 觸發，收市計約 +0.21R。",
+        "levels": "昨日低 24.83、昨日收 25.01"
+      }
+    ]
+  },
+  "picks": [
+    {
+      "sym": "NCLH",
+      "price": 19.54,
+      "prevClose": 18.74,
+      "gapPct": 4.27,
+      "pmVolume": 214714,
+      "pmVolPct": 1.4,
+      "avgVolume": 15358007,
+      "rvol": 7.08,
+      "spread": 0.04,
+      "spreadPct": 0.21,
+      "atr": 0.83,
+      "atrPct": 4.43,
+      "mktCapB": 8.96,
+      "floatM": 454.18,
+      "rsQqq": 3.96,
+      "rsSpy": 4.16,
+      "ema9": 19.47,
+      "ema9Pct": 0.34,
+      "ema9Step": "5m",
+      "ema9Daily": 18.47,
+      "dailyTrend": "up",
+      "news": [
+        {
+          "title": "Why Norwegian Cruise Line (NYSE:NCLH) Sailed Higher on the S&P 500 as Cruise Stocks Rallied",
+          "source": "kalkine.com（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMGdEQW9fNW9iM0d2UE5kOUtVQXNDT3NvR3pkeEVSZTVlX25CZHRqS3hZRTJmZzdUZWxuVmFQdU11N2RfZ3JIUFB2UGRrazdaaVBFQnc0VlJxbjBjQlRwSXRLeERuT2ZRdnkxWmRIRkZDS0gzcGtuYzcwcTVxUWwzbnpmaXFpMl9rTnh0U0FWRzZHWjc4dmRrWEVTYjRQbVk5dzB5ajNaX29jX0FIR01ULWxiN0d4bGtuRjJR?oc=5",
+          "time": "2026-12-10T15:04"
+        },
+        {
+          "title": "Norwegian Cruise Line: More Pain In 2027 - Swing-Trade Downside Reversal Ahead (Rating Downgrade)",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/article/4976650-norwegian-cruise-line-more-pain-in-2027-swing-trade-downside-reversal-ahead?source=feed_symbol_NCLH",
+          "time": "2026-12-10T15:00"
+        },
+        {
+          "title": "Norwegian Cruise Line Holdings (NCLH) Presents A Rebound Case, Is The Stock Still Cheap?",
+          "source": "Yahoo Finance（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcWoydXNKMmVubzFfWWhKOFN1cnlFbkVvc1pjZjQ2b3BiOUkwLTlhT2d5eGg1aUNJWmhnRUVxb2JFUlFRYjNkbWRPemN3b29rNGxralB2UFBJMUQtR0hrNFBiSVhfTWZPclBfNk5IdWp5T2w4RWJ4SHh1YUFxczgwSzBWUXAwMDhURU1tRk02bW55dXh3U0VXSDRZZXc3M1NMRFE?oc=5",
+          "time": "2026-12-10T10:09"
+        },
+        {
+          "title": "Norwegian Cruise Line Holdings Ltd. Ordinary Shares (NCLH) Stock Price and Data",
+          "source": "Business Insider（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TY3NNV3U2cHhNc3EtWGM3dlV0dWZ0MlRnN0hUYVVNX1NoU3oteWNwWGF0MjVIdDg3d2lJZ016U0s2TDlYWklzdHp0UGFHMXprc01Rbmo1M0FTaEtUUUFTZDU4OHcwT2dO?oc=5",
+          "time": "2026-12-09T15:59"
+        }
+      ],
+      "name": "Norwegian Cruise Line",
+      "grade": "B",
+      "beginner": "中等",
+      "direction": "Long",
+      "score": 64,
+      "levels": {
+        "pmh": 19.62,
+        "pml": 18.71,
+        "pdh": 19.1,
+        "pdl": 18.65,
+        "pdc": 18.74,
+        "other": [
+          {
+            "label": "20 日高",
+            "price": 19.6
+          },
+          {
+            "label": "昨日高",
+            "price": 19.1
+          },
+          {
+            "label": "20 日線",
+            "price": 17.92
+          }
+        ]
+      },
+      "why": "郵輪股連續兩日向上，NCLH 盤前再升約 4.3%（IBKR 即時 19.54），RVOL 7，盤前成交約 25 萬股（IBKR），差價約 0.2%。日線升勢，貼近 20 日高 19.60。",
+      "catalyst": "冇公司個別消息；係板塊走勢：郵輪同航空股盤前集體升（kalkine「Why Norwegian Cruise Line Sailed Higher on the S&P 500 as Cruise Stocks Rallied」係尋日嘅文章）。今日板塊升嘅具體原因未核實。",
+      "technical": "日線升勢：收市 18.74 高過 20 日線 17.92，20 日線高過 50 日線 16.92。盤前 18.71–19.62，已經高過昨日高 19.10，貼近 20 日高 19.60；而家喺 5 分鐘 EMA 9 上面少少（+0.3%）。",
+      "setup": "Flat Top：盤前高 19.62／20 日高 19.60，09:35 後升穿 19.65 先入；未到就等企返 5 分鐘 EMA 9 之後嘅回調",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:13）：QQQ +0.24%、SPY 0.00%、IWM −0.09%、SMH +0.63%、VIX 25.69（−2.1%，IBKR 延遲報價）。尋日大市急跌（MarketWatch：S&P 500 只有 29 隻股升，形容為「買家罷市」），SPY 由 717 跌到 703 附近；今朝期指喺低位橫行。航空同郵輪股盤前集體升、能源股集體跌，具體原因未核實。今日經濟日曆攞唔到。指數日線仍然係跌勢。 NCLH 跟郵輪板塊升。",
+        "fundamentals": "冇個別消息，靠板塊資金流；力度可能唔持久。",
+        "technical": "升穿 19.62 等於突破 20 日高，上面冇近期日線阻力；下面 19.10（昨日高）同 18.71（盤前低）係支持。",
+        "tape": "盤前成交約 25 萬股（IBKR），買 19.48 × 200／賣 19.52 × 100，差價約 0.2%。",
+        "intuition": "信心中等：日線升勢、突破 20 日高、成交夠，但冇個別消息。"
+      },
+      "trade": {
+        "side": "Long",
+        "trigger": "09:35 後升穿盤前高 19.62，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+        "entry": 19.65,
+        "stop": 19.24,
+        "target1": 20.47,
+        "target2": 20.88,
+        "rr": 2
+      },
+      "plan": {
+        "long": "升穿 19.62 用 Buy Stop 19.65 入，Stop 19.24（0.5 ATR），T1 20.47、T2 20.88；+1R（20.06）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+        "short": "唔做沽空：日線升勢、板塊向好。",
+        "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。開市跌穿 19.10（昨日高）就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 28 次、贏 2 次、約 −20.6R。"
+      },
+      "risks": [
+        "冇個別消息，係板塊走勢，力度可能唔持久",
+        "大市尋日急跌，A+ 過濾（QQQ 喺 VWAP 上面）未必齊",
+        "差價約 0.2%：用限價單",
+        "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
+      ],
+      "lists": [
+        "IBKR 升幅掃描",
+        "Long 專區草稿"
+      ],
+      "ibkr": {
+        "at": "2026-12-11T13:12:49.527Z",
+        "atET": "08:12",
+        "status": "REALTIME",
+        "last": 19.54,
+        "ts": "2026-12-11T12:30:45.000Z",
+        "halted": false,
+        "bid": 19.48,
+        "ask": 19.52,
+        "bidSize": 200,
+        "askSize": 100,
+        "volume": 253806.835241,
+        "chgPct": 4.27,
+        "spread": 0.04,
+        "spreadPct": 0.205,
+        "gapNow": 4.27
+      },
+      "spreadFrom": "IBKR"
+    },
+    {
+      "sym": "APP",
+      "price": 457.8,
+      "prevClose": 438.37,
+      "gapPct": 4.71,
+      "pmVolume": 75209,
+      "pmVolPct": 1.57,
+      "avgVolume": 4787568,
+      "rvol": 3.67,
+      "spread": 0.31,
+      "spreadPct": 0.07,
+      "atr": 28.03,
+      "atrPct": 6.39,
+      "mktCapB": 151.66,
+      "floatM": 263.85,
+      "rsQqq": 4.4,
+      "rsSpy": 4.6,
+      "ema9": 457.34,
+      "ema9Pct": 0.36,
+      "ema9Step": "5m",
+      "ema9Daily": 415.93,
+      "dailyTrend": "up",
+      "news": [
+        {
+          "title": "AppLovin, Duolingo, and Roblox among JPMorgan's upgraded stock picks",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/APP/news?source=feed_symbol_APP",
+          "time": "2026-12-11T12:24"
+        },
+        {
+          "title": "JPMorgan Upgrades AppLovin to Overweight From Neutral",
+          "source": "fiscal.ai（Alpaca）",
+          "url": "https://www.marketscreener.com/news/jpmorgan-upgrades-applovin-to-overweight-from-neutral-price-target-is-525-ce7850d8de88f624",
+          "time": "2026-12-11T11:32"
+        },
+        {
+          "title": "Is Best Ideas Backing Altering The Investment Case For AppLovin Stock (APP)?",
+          "source": "Simply Wall St（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUm9xNEVNckp1ZWdoV3JuOXhvay1DTXJaNDUyVThyZFhrMEdPUDZ4UzhRbEUwSi00Q0tWT05VdzJ4RzRNQzJvcnIxYUJJaC1fRXdxY1ZpSkdZUDZPNWNrRFM0LTZoZEV3VmtXMU5mUzgyQy1mc2xJX3pFa2xYT0tkdlR4QmdvZnVTVmZZdlBoQnUxN2FUODNDcmY4MEJEeWRMdTBKV1BjR1gweW8xVkdia1VQYVRWTl9UWDRzWjlmcGfSAcYBQVVfeXFMTTV6R3p0YWM5ejVtWkpjaUZDOWlQcG5FdGhmd1FOZmdUVzZxRXV4YzYzalRNb0pfRkdWclE2UExHTlljZ2ZnTjIzcFVfdkprZDdfdDdQWEtJdGJHVFloNV9vYkhpWk5LdFBYeHRXOFd3UmM4dG9HMXppMzUyeDhNTnkxc1pEMGUwNjEwc3RYLURXNldMTGhWM1ZFTGxMRVhKYndPMk5TY3A0bk5ZM0FOZHdtR1RkQXU3dzVNTjd4RjRXUzBNbWJ3?oc=5",
+          "time": "2026-12-11T11:12"
+        },
+        {
+          "title": "AppLovin (NasdaqGS:APP) Stock Forecast & Analyst Predictions",
+          "source": "Simply Wall St（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qTVl4Y3VBb2FESUhscDlCdjFZN2tmcTZBRlVGTEJtMGpMOUhyY2RmbzVBeGg3NEN0X2txUmY4dURHN2hpY1hKQ005ZEJ6TWZNemhhMERodmJ6TUZmQ1RfTWxhQXpKV1hJd2Zuck9VQjl0UQ?oc=5",
+          "time": "2026-12-11T09:24"
+        }
+      ],
+      "name": "AppLovin",
+      "grade": "B",
+      "beginner": "中等",
+      "direction": "Long",
+      "score": 64,
+      "levels": {
+        "pmh": 460.55,
+        "pml": 430.66,
+        "pdh": 454.8,
+        "pdl": 431.5,
+        "pdc": 438.37,
+        "other": [
+          {
+            "label": "20 日高／昨日高",
+            "price": 454.8
+          },
+          {
+            "label": "20 日線",
+            "price": 400.68
+          },
+          {
+            "label": "50 日線",
+            "price": 332.35
+          }
+        ]
+      },
+      "why": "JPMorgan 將 AppLovin 評級升到 Overweight，盤前升約 4.4%（IBKR 即時 457.80），RVOL 3.7，盤前成交約 16 萬股（IBKR）。日線升勢，已經高過 20 日高 454.80。",
+      "catalyst": "JPMorgan 升 AppLovin 評級到 Overweight（fiscal.ai；Seeking Alpha「AppLovin, Duolingo, and Roblox among JPMorgan’s upgraded stock picks」）。",
+      "technical": "日線升勢：收市 438.37 高過 20 日線 400.68，20 日線高過 50 日線 332.35。今日跳空高過昨日高同 20 日高 454.80；盤前 430.66–460.55，而家貼近盤前高。",
+      "setup": "Flat Top：盤前高 460.55，09:35 後升穿先入；未到就等企返 5 分鐘 EMA 9 之後嘅回調",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:13）：QQQ +0.24%、SPY 0.00%、IWM −0.09%、SMH +0.63%、VIX 25.69（−2.1%，IBKR 延遲報價）。尋日大市急跌（MarketWatch：S&P 500 只有 29 隻股升，形容為「買家罷市」），SPY 由 717 跌到 703 附近；今朝期指喺低位橫行。航空同郵輪股盤前集體升、能源股集體跌，具體原因未核實。今日經濟日曆攞唔到。指數日線仍然係跌勢。 APP 有自己嘅評級消息。",
+        "fundamentals": "大行升評級，屬中等力度消息。",
+        "technical": "已經突破 20 日高，上面冇近期日線阻力；下面 454.80（昨日高）同 438.37（昨日收）係支持。ATR 28，波幅大。",
+        "tape": "盤前成交約 16 萬股（IBKR），買 457.69／賣 458.00，差價約 0.07%。",
+        "intuition": "信心中等：日線升勢、突破新高、離入場價只有約 0.1 ATR，但評級消息力度有限。"
+      },
+      "trade": {
+        "side": "Long",
+        "trigger": "09:35 後升穿盤前高 460.55，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+        "entry": 460.65,
+        "stop": 446.65,
+        "target1": 488.65,
+        "target2": 502.65,
+        "rr": 2
+      },
+      "plan": {
+        "long": "升穿 460.55 用 Buy Stop 460.65 入，Stop 446.65（0.5 ATR），T1 488.65、T2 502.65；+1R（474.65）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+        "short": "唔做沽空：升評級、日線升勢。",
+        "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。開市跌穿 454.80（昨日高）就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 28 次、贏 2 次、約 −20.6R。"
+      },
+      "risks": [
+        "ATR 28 元，Stop 14 元，要按風險計細注",
+        "評級消息力度有限，開市可能回吐",
+        "大市尋日急跌，A+ 過濾未必齊",
+        "盤前成交約 7.5 萬股，低過 10 萬標準：股價高（約 460 元），成交金額已過 3,000 萬美元，RVOL 達標先揀；開市頭 5 分鐘成交唔夠就唔做"
+      ],
+      "lists": [
+        "IBKR 升幅掃描",
+        "Long 專區草稿"
+      ],
+      "ibkr": {
+        "at": "2026-12-11T13:12:49.527Z",
+        "atET": "08:12",
+        "status": "REALTIME",
+        "last": 457.8,
+        "ts": "2026-12-11T13:10:47.000Z",
+        "halted": false,
+        "bid": 457.69,
+        "ask": 458,
+        "bidSize": 1,
+        "askSize": 80,
+        "volume": 164058.480586,
+        "chgPct": 4.43,
+        "spread": 0.31,
+        "spreadPct": 0.068,
+        "gapNow": 4.43
+      },
+      "spreadFrom": "IBKR"
+    },
+    {
+      "sym": "AAL",
+      "price": 12.37,
+      "prevClose": 11.82,
+      "gapPct": 4.99,
+      "pmVolume": 1796962,
+      "pmVolPct": 2.93,
+      "avgVolume": 61428471,
+      "rvol": 10.11,
+      "spread": 0.04,
+      "spreadPct": 0.32,
+      "atr": 0.56,
+      "atrPct": 4.74,
+      "mktCapB": 8.18,
+      "floatM": 652.59,
+      "rsQqq": 4.68,
+      "rsSpy": 4.88,
+      "ema9": 12.38,
+      "ema9Pct": 0.25,
+      "ema9Step": "5m",
+      "ema9Daily": 12.13,
+      "dailyTrend": "down",
+      "news": [
+        {
+          "title": "Brazil Warns EU of Retaliation Over Anglo American Nickel Deal Review",
+          "source": "fiscal.ai（Alpaca）",
+          "url": "https://www.marketscreener.com/news/brazil-pushes-back-against-eu-review-of-anglo-american-s-nickel-deal-ce7850dbde8ef72c",
+          "time": "2026-12-10T09:32"
+        },
+        {
+          "title": "Airline stocks rise as oil prices slide on easing Middle East tensions",
+          "source": "Finviz",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/airline-stocks-rise-oil-prices-125524544.html",
+          "time": ""
+        },
+        {
+          "title": "United Airlines Holdings Inc. stock outperforms competitors on strong trading day",
+          "source": "Finviz",
+          "url": "https://www.marketwatch.com/data-news/united-airlines-holdings-inc-stock-outperforms-competitors-on-strong-trading-day-5585b682-db83eb01c079?mod=mw_FV",
+          "time": ""
+        },
+        {
+          "title": "Airlines Run Peak Schedules as Thanksgiving Travelers Head Home",
+          "source": "Finviz",
+          "url": "https://finviz.com/news/428021/airlines-run-peak-schedules-as-thanksgiving-travelers-head-home",
+          "time": ""
+        }
+      ],
+      "name": "American Airlines",
+      "grade": "C",
+      "beginner": "中等",
+      "direction": "Long",
+      "score": 56,
+      "levels": {
+        "pmh": 12.6,
+        "pml": 11.87,
+        "pdh": 12.36,
+        "pdl": 11.81,
+        "pdc": 11.82,
+        "other": [
+          {
+            "label": "20 日線",
+            "price": 12.54
+          },
+          {
+            "label": "50 日線",
+            "price": 12.68
+          },
+          {
+            "label": "20 日高",
+            "price": 13.96
+          }
+        ]
+      },
+      "why": "航空股盤前集體升，AAL 升約 4.7%（IBKR 即時 12.37），RVOL 10，盤前成交約 200 萬股（IBKR），差價約 0.3%。",
+      "catalyst": "冇公司個別消息；航空股集體升（UAL、DAL、ALK、Ryanair），Investing.com 有「Why is United Airlines stock surging today?」等文章，但具體原因未核實。",
+      "technical": "日線跌勢：收市 11.82 低過 20 日線 12.54，20 日線低過 50 日線 12.68。今日跳空高過昨日高 12.36；盤前 11.87–12.60，而家喺 5 分鐘 EMA 9 上面少少。上面 12.54（20 日線）、12.68（50 日線）係阻力。",
+      "setup": "Flat Top：盤前高 12.60，09:35 後升穿先入；未到就唔做",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:13）：QQQ +0.24%、SPY 0.00%、IWM −0.09%、SMH +0.63%、VIX 25.69（−2.1%，IBKR 延遲報價）。尋日大市急跌（MarketWatch：S&P 500 只有 29 隻股升，形容為「買家罷市」），SPY 由 717 跌到 703 附近；今朝期指喺低位橫行。航空同郵輪股盤前集體升、能源股集體跌，具體原因未核實。今日經濟日曆攞唔到。指數日線仍然係跌勢。 AAL 跟航空板塊升。",
+        "fundamentals": "原因未核實，靠板塊資金流。",
+        "technical": "入場價 12.62 已經高過 20 日線 12.54，貼近 50 日線 12.68；升穿之後上面 13.96（20 日高）先有阻力。",
+        "tape": "盤前成交約 200 萬股（IBKR），買 12.35 × 11／賣 12.39 × 1000，流動性好。",
+        "intuition": "信心偏低：成交大、流動性好，但升嘅原因未核實、日線跌勢，只係 C 級。"
+      },
+      "trade": {
+        "side": "Long",
+        "trigger": "09:35 後升穿盤前高 12.60，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+        "entry": 12.62,
+        "stop": 12.34,
+        "target1": 13.18,
+        "target2": 13.46,
+        "rr": 2
+      },
+      "plan": {
+        "long": "升穿 12.60 用 Buy Stop 12.62 入，Stop 12.34（0.5 ATR），T1 13.18、T2 13.46；12.68（50 日線）附近留意阻力，+1R（12.90）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+        "short": "唔做沽空：板塊向好。",
+        "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。開市跌穿 12.36（昨日高）就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 28 次、贏 2 次、約 −20.6R。"
+      },
+      "risks": [
+        "升嘅原因未核實",
+        "日線跌勢，12.68（50 日線）就喺入場價上面",
+        "大市尋日急跌，A+ 過濾未必齊",
+        "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
+      ],
+      "lists": [
+        "IBKR 升幅掃描",
+        "IBKR 短線成交"
+      ],
+      "ibkr": {
+        "at": "2026-12-11T13:12:49.527Z",
+        "atET": "08:12",
+        "status": "REALTIME",
+        "last": 12.370000000000001,
+        "ts": "2026-12-11T13:10:45.000Z",
+        "halted": false,
+        "bid": 12.35,
+        "ask": 12.39,
+        "bidSize": 11,
+        "askSize": 1000,
+        "volume": 2015431.539701,
+        "chgPct": 4.65,
+        "spread": 0.04,
+        "spreadPct": 0.323,
+        "gapNow": 4.65
+      },
+      "spreadFrom": "IBKR"
+    },
+    {
+      "sym": "GME",
+      "price": 21.75,
+      "prevClose": 25.23,
+      "gapPct": -14.98,
+      "pmVolume": 633833,
+      "pmVolPct": 8.78,
+      "avgVolume": 7216804,
+      "rvol": 13.55,
+      "spread": 0.11,
+      "spreadPct": 0.51,
+      "atr": 0.94,
+      "atrPct": 3.73,
+      "mktCapB": 10.98,
+      "floatM": 421.4,
+      "rsQqq": -15.29,
+      "rsSpy": -15.09,
+      "ema9": 21.5,
+      "ema9Pct": -0.24,
+      "ema9Step": "5m",
+      "ema9Daily": 25.56,
+      "dailyTrend": "mixed",
+      "news": [
+        {
+          "title": "What is next for GameStop as it stockpiles cash again?",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/GME/news?source=feed_symbol_GME",
+          "time": "2026-12-11T12:42"
+        },
+        {
+          "title": "What is next for GameStop as it stockpiles cash again? (GME:NYSE)",
+          "source": "Seeking Alpha（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNN3lla2c1RnVXVThIU0pDQUljZk5yQ1BMMVJKenVnRmNpSDA4bnRXN1htaV9zSi11dlc5QUJhNWpOZThOUU1UZmVxWVJucUtiNWxXNkhjTDFEMkpVR3FYWUpKNEtDLVJaRUJ4T0RpVXF6NlJzM0x3aGNqLUhnSU9FMUxJZmFtbS1rTXpQRVhWM01xdXNFNmc?oc=5",
+          "time": "2026-12-11T12:42"
+        },
+        {
+          "title": "Why Is GameStop Stock (GME) Falling Over 13% in Overnight Trading?",
+          "source": "TipRanks（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQU41ZXI1VTE1YnJJcnhhN2JkWUNXdVJ4RGNGYXo1LXZxZng5RlVHRXhYVzhTSTJpbUZYZ0FCWElSdzNNOGdqWlZyaDZ1RWR4cXphOEpmcTA5eFctZk5taXdmTGhXTk1MWlBtWjdidzd4czVIbUxrVlZwUExCQmhjWTlwVFlIRFMxRzR1OWNkWkdWVWdGVWVKWmZB?oc=5",
+          "time": "2026-12-11T05:17"
+        },
+        {
+          "title": "GameStop Shares Drop 12.8% in Overnight Trading - GameStop (NYSE:GME), eBay (NASDAQ:EBAY)",
+          "source": "Benzinga（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRHowUHNnbkhCUlVqeDRaS0NVcmg2RXJiY2Y0YnBuWXVCQ1pPWEx1ZXZtN0hUV2o0QXZTb3NTVmdmazAwRHlyN3NZLUVER3hHR2VfSkJHUUVVbDI1bXBFTFpyQTBFb3hvYjlIX2t2b01ub0g5N0I1VGxmb0tLeGtoTllXR3dVeHVsVzVNLXZkU01DbDNlX1RNVHhPWWh0VHpDekQ2N09MRTV6bXFkYXB5WjRRNWZ2M3B3R0ZlVkQ2QkhwQQ?oc=5",
+          "time": "2026-12-11T04:01"
+        }
+      ],
+      "name": "GameStop",
+      "grade": "B",
+      "beginner": "中等",
+      "direction": "Short",
+      "score": 62,
+      "levels": {
+        "pmh": 22.05,
+        "pml": 21.23,
+        "pdh": 25.56,
+        "pdl": 24.83,
+        "pdc": 25.23,
+        "other": [
+          {
+            "label": "20 日低",
+            "price": 24.7
+          },
+          {
+            "label": "昨日低",
+            "price": 24.83
+          },
+          {
+            "label": "20 日線",
+            "price": 25.99
+          }
+        ]
+      },
+      "why": "GameStop 早前公布第三季收入跌 9.1%，又以大折讓賣晒比特幣，今日盤前跌約 14%（IBKR 即時 21.75），RVOL 13.5，盤前成交約 135 萬股（IBKR）。",
+      "catalyst": "第三季收入跌 9.1%、以大折讓賣晒比特幣（Seeking Alpha）；TipRanks「Why Is GameStop Stock (GME) Falling Over 13% in Overnight Trading?」；TradingView 將 GME 列為今日焦點股。今日再急跌嘅直接原因未完全核實。",
+      "technical": "日線橫行：收市 25.23 低過 20 日線 25.99。今日跳空跌穿 20 日低 24.70；盤前 21.23–22.05，而家喺 5 分鐘 EMA 9 附近。",
+      "setup": "開市推動（沽空）：09:35 後跌穿盤前低 21.23 先沽；反彈到 VWAP 失敗都可以考慮",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:13）：QQQ +0.24%、SPY 0.00%、IWM −0.09%、SMH +0.63%、VIX 25.69（−2.1%，IBKR 延遲報價）。尋日大市急跌（MarketWatch：S&P 500 只有 29 隻股升，形容為「買家罷市」），SPY 由 717 跌到 703 附近；今朝期指喺低位橫行。航空同郵輪股盤前集體升、能源股集體跌，具體原因未核實。今日經濟日曆攞唔到。指數日線仍然係跌勢。 GME 嘅跌幅係公司消息。",
+        "fundamentals": "收入下跌加賣比特幣，屬負面；但 GME 散戶多，可能有急彈。",
+        "technical": "跌穿 21.23 下面冇近期日線支持；上面 22.05（盤前高）同 24.70（20 日低）係阻力。ATR 0.94 係跳空前計。",
+        "tape": "盤前成交約 135 萬股（IBKR），買 21.71 × 117／賣 21.82 × 200，差價約 0.5%。",
+        "intuition": "信心中等：成交大、跌穿 20 日低，但散戶股急彈風險高。"
+      },
+      "trade": {
+        "side": "Short",
+        "trigger": "09:35 後跌穿盤前低 21.23，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 下面，入場前 QQQ 喺 VWAP 下面",
+        "entry": 21.2,
+        "stop": 21.67,
+        "target1": 20.26,
+        "target2": 19.79,
+        "rr": 2
+      },
+      "plan": {
+        "long": "唔做多：唔好撈底急跌股。",
+        "short": "跌穿 21.23 用 Sell Stop 21.20 沽，Stop 21.67（0.5 ATR），T1 20.26、T2 19.79；−1R（20.73）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係跌穿計劃：價格要先跌穿入場價先入場。",
+        "noTrade": "09:30–09:35 唔入場；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 上面就唔沽；11:30 前未觸發就放棄。開市企返 22.05（盤前高）上面就唔沽。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 28 次、贏 2 次、約 −20.6R。"
+      },
+      "risks": [
+        "散戶股，急彈風險高",
+        "今日再跌嘅直接原因未完全核實",
+        "ATR 係跳空前計，Stop 0.47 對今日波幅可能太窄",
+        "差價約 0.5%（IBKR）：用限價單",
+        "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
+      ],
+      "lists": [
+        "IBKR 跌幅掃描"
+      ],
+      "ibkr": {
+        "at": "2026-12-11T13:12:49.527Z",
+        "atET": "08:12",
+        "status": "REALTIME",
+        "last": 21.75,
+        "ts": "2026-12-11T13:10:53.000Z",
+        "halted": false,
+        "bid": 21.71,
+        "ask": 21.82,
+        "bidSize": 117,
+        "askSize": 200,
+        "volume": 1346612.558299,
+        "chgPct": -13.79,
+        "spread": 0.11,
+        "spreadPct": 0.505,
+        "gapNow": -13.79
+      },
+      "spreadFrom": "IBKR"
+    },
+    {
+      "sym": "PL",
+      "price": 10.62,
+      "prevClose": 12.36,
+      "gapPct": -14.24,
+      "pmVolume": 805424,
+      "pmVolPct": 9.48,
+      "avgVolume": 8496036,
+      "rvol": 8.92,
+      "spread": 0.09,
+      "spreadPct": 0.85,
+      "atr": 0.89,
+      "atrPct": 7.2,
+      "mktCapB": 3.86,
+      "floatM": 285.9,
+      "rsQqq": -14.55,
+      "rsSpy": -14.35,
+      "ema9": 10.66,
+      "ema9Pct": -0.55,
+      "ema9Step": "5m",
+      "ema9Daily": 11.65,
+      "dailyTrend": "mixed",
+      "news": [
+        {
+          "title": "Stock Market Today: Dow Jones, S&P 500 Futures Fall as Trump's Council Hails ‘Fantastic’ November Inflation Numbers — GME, COST, PL in Focus",
+          "source": "TradingView（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPVEJmemh3V2sxUW5VR1hjLWxjcEhOcWM0STg0cFdDd1U2ajRDSlBjV0d6RTRXRWhCSzl5UkJEV2dydWpUcWU5Z1NFeFV1eEtPVmczcHd6WGZPQmYyVWJxa3U5REVRbl9TOFB1bWp2NVpLOFItSnZMb1BNMDhNSHdVQmdaWGxMMEJwclJ2Ynd1eFBTbGQzZlVGWHFpajJ5UFp1UU1ueVBueGdGMVRDbkpOTzV0V3QyeDJmS2FTU2cyc2lhc0hsdWtrR3pfdFNOV1lDdnplbFI5NUFtd0pjZEhPVzJseDFGRFdiOFZUWXd1M0Voc2Yza0s0Y25iOXNjZEw1WjVvT0xrbjhQQ2thM2hTZm03czJUTTMxY2Zr?oc=5",
+          "time": "2026-12-11T10:15"
+        },
+        {
+          "title": "Biggest stock movers Friday: SFIX, PL, and more",
+          "source": "Seeking Alpha（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1zUUhkeHhTZUk1RmpYdUdpU2VMWnZUWEJVbXNsTXotVGRTSTg1TU9vbUg3UTNIMFk4TEI2ZmV3ZzViYmpYd0N3c3JrU2tFS0NYWUh4b3FRNnNMdTFHQnVQMk9EUlNpeUd4Y0RTWkdZeEFzdE0?oc=5",
+          "time": "2026-12-11T09:02"
+        },
+        {
+          "title": "Planet Labs (PL) Q3 2027 Earnings Call Transcript",
+          "source": "The Motley Fool（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaUd5Z2c3T0VFWjRoWHZnZHd3TW5ES19MYlA1aFVCODk2NnFDcnNXX2VwdC01NmJiX0VtNXZoZXMyZlYtWUwya0Nsb1ZBcDU5NkI4ZDBDenptWmVacmlHbERBXzBMM25OdjBKZXZhc3BHalhIS0JOUllrelI5OUZKZm5UYjFhMXE0bGFmc3ZzYThIckUtWFJ0V0FyTmlVbDVwdUNmbEpCaW1xUQ?oc=5",
+          "time": "2026-12-11T06:08"
+        },
+        {
+          "title": "What Just Happened With Planet Labs PBC (PL)?",
+          "source": "Yahoo Finance（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS2ZmX1FyTkoxUGRUbWEwQVJKYXM5YzkyenROOVJHSGdmTEtVd1AtazU0eVQ1ZWZWcndIMk16U0pFYkhOb3BScmlMbDJiSGI0b28tYWtkSG9HN3BQNW5sOUFKMGEybFpWNlBqMDhSdEF1ZC1kVXcxdGRjQV9mdGZZaGF4NmprMzNlenpLQjBuaHdoOUhtV0ZfZnFR?oc=5",
+          "time": "2026-12-11T03:20"
+        }
+      ],
+      "name": "Planet Labs",
+      "grade": "B",
+      "beginner": "中等",
+      "direction": "Short",
+      "score": 60,
+      "levels": {
+        "pmh": 11,
+        "pml": 10.24,
+        "pdh": 13.03,
+        "pdl": 11.83,
+        "pdc": 12.36,
+        "other": [
+          {
+            "label": "20 日低",
+            "price": 9.71
+          },
+          {
+            "label": "昨日低",
+            "price": 11.83
+          },
+          {
+            "label": "20 日線",
+            "price": 11.79
+          }
+        ]
+      },
+      "why": "Planet Labs 公布第三季業績後盤前跌約 14%（IBKR 即時 10.62），RVOL 8.9，盤前成交約 115 萬股（IBKR）。",
+      "catalyst": "第三季業績（Motley Fool 業績電話會議紀錄；Seeking Alpha「Biggest stock movers Friday: SFIX, PL, and more」）。業績同預期比較嘅具體數字未核實。",
+      "technical": "日線橫行：收市 12.36 高過 20 日線 11.79、低過 50 日線 13.49。今日跳空跌穿 20 日線同昨日低 11.83；盤前 10.24–11.00，而家喺 5 分鐘 EMA 9 下面少少。",
+      "setup": "開市推動（沽空）：09:35 後跌穿盤前低 10.24 先沽；反彈到 VWAP 失敗都可以考慮",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:13）：QQQ +0.24%、SPY 0.00%、IWM −0.09%、SMH +0.63%、VIX 25.69（−2.1%，IBKR 延遲報價）。尋日大市急跌（MarketWatch：S&P 500 只有 29 隻股升，形容為「買家罷市」），SPY 由 717 跌到 703 附近；今朝期指喺低位橫行。航空同郵輪股盤前集體升、能源股集體跌，具體原因未核實。今日經濟日曆攞唔到。指數日線仍然係跌勢。 PL 嘅跌幅係公司業績消息。",
+        "fundamentals": "業績後急跌，具體原因（收入定指引）未核實。",
+        "technical": "跌穿 10.24 下面，9.71（20 日低）係第一個支持，大約喺 T1 9.31 之前；上面 11.00（盤前高）係阻力。",
+        "tape": "盤前成交約 115 萬股（IBKR），買 10.61／賣 10.70，差價約 0.8%。",
+        "intuition": "信心中等：成交大、跌幅大，但業績細節未核實，9.71 有支持。"
+      },
+      "trade": {
+        "side": "Short",
+        "trigger": "09:35 後跌穿盤前低 10.24，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 下面，入場前 QQQ 喺 VWAP 下面",
+        "entry": 10.21,
+        "stop": 10.66,
+        "target1": 9.31,
+        "target2": 8.86,
+        "rr": 2
+      },
+      "plan": {
+        "long": "唔做多：業績後急跌。",
+        "short": "跌穿 10.24 用 Sell Stop 10.21 沽，Stop 10.66（0.5 ATR），T1 9.31、T2 8.86；9.71（20 日低）附近留意反彈，−1R（9.76）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係跌穿計劃：價格要先跌穿入場價先入場。",
+        "noTrade": "09:30–09:35 唔入場；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 上面就唔沽；11:30 前未觸發就放棄。開市企返 11.00（盤前高）上面就唔沽。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 28 次、贏 2 次、約 −20.6R。"
+      },
+      "risks": [
+        "業績細節未核實",
+        "9.71（20 日低）喺 T1 之前，可能有支持",
+        "差價約 0.8%（IBKR）／0.47%（Alpaca）：用限價單",
+        "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
+      ],
+      "lists": [
+        "IBKR 跌幅掃描",
+        "業績股"
+      ],
+      "ibkr": {
+        "at": "2026-12-11T13:12:49.527Z",
+        "atET": "08:12",
+        "status": "REALTIME",
+        "last": 10.620000000000001,
+        "ts": "2026-12-11T13:10:31.000Z",
+        "halted": false,
+        "bid": 10.61,
+        "ask": 10.7,
+        "bidSize": 1,
+        "askSize": 1,
+        "volume": 1154843.952728,
+        "chgPct": -14.08,
+        "spread": 0.09,
+        "spreadPct": 0.845,
+        "gapNow": -14.08
+      },
+      "spreadFrom": "IBKR"
+    }
+  ],
+  "watch": [
+    {
+      "sym": "ABNB",
+      "why": "JPMorgan、Piper Sandler 升評級，日線升勢，但盤前成交約 3.3 萬股；開市成交夠兼升穿 191.78 先考慮。"
+    },
+    {
+      "sym": "UAL",
+      "why": "航空板塊升 5%，但盤前成交約 6.7 萬股。"
+    },
+    {
+      "sym": "DELL",
+      "why": "Nvidia 改變 AI 伺服器銷售模式，跌 5%，但 ATR 33 元。"
+    }
+  ],
+  "avoid": [
+    {
+      "sym": "PFG",
+      "why": "保安事故跌 6%，但盤前成交極少、差價 1.85%。"
+    }
+  ],
+  "news": [
+    {
+      "title": "A ‘buyers strike’ has gripped Wall Street. Only 29 S&P 500 stocks rose in Thursday’s selloff.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/a-buyers-strike-has-gripped-wall-street-only-29-s-p-500-stocks-rose-in-thursdays-selloff-938b7a5f?mod=mw_rss_topstories",
+      "time": "2026-12-11T12:52"
+    },
+    {
+      "title": "Investors hiding in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories",
+      "time": "2026-12-11T12:46"
+    }
+  ],
+  "lesson": "板塊集體郁（例如今日航空、郵輪股）而搵唔到個別消息時，要先搞清楚背後原因（例如油價、宏觀數據）；原因未核實就當 C 級，細注或者只觀察。",
+  "disclaimer": "Day Trade 風險極高，可能損失全部本金。報告由 AI 整理；落單前請自行核對價位，並按自己嘅風險上限計股數。"
+}
