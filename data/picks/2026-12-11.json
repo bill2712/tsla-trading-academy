@@ -1185,5 +1185,148 @@
     }
   ],
   "lesson": "板塊集體郁（例如今日航空、郵輪股）而搵唔到個別消息時，要先搞清楚背後原因（例如油價、宏觀數據）；原因未核實就當 C 級，細注或者只觀察。",
-  "disclaimer": "Day Trade 風險極高，可能損失全部本金。報告由 AI 整理；落單前請自行核對價位，並按自己嘅風險上限計股數。"
+  "disclaimer": "Day Trade 風險極高，可能損失全部本金。報告由 AI 整理；落單前請自行核對價位，並按自己嘅風險上限計股數。",
+  "preopen": {
+    "at": "2026-12-11T13:58:11.914Z",
+    "atET": "08:58",
+    "source": "IBKR",
+    "market": [
+      {
+        "sym": "QQQ",
+        "last": 633.96,
+        "chgPct": 0.21,
+        "status": "REALTIME"
+      },
+      {
+        "sym": "SPY",
+        "last": 703.6800000000001,
+        "chgPct": 0.03,
+        "status": "REALTIME"
+      },
+      {
+        "sym": "IWM",
+        "last": 264.07,
+        "chgPct": -0.02,
+        "status": "REALTIME"
+      }
+    ],
+    "items": [
+      {
+        "sym": "NCLH",
+        "side": "Long",
+        "entry": 19.65,
+        "stop": 19.24,
+        "target1": 20.47,
+        "last": 19.54,
+        "bid": 19.45,
+        "ask": 19.5,
+        "spreadPct": 0.257,
+        "gapNow": 4.27,
+        "gapReport": 4.27,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 0.13,
+        "status": "waiting",
+        "reason": "未到入場價 19.65（差 0.13 ATR）：按計劃等觸發；買賣差價 0.257% 偏闊",
+        "note": "差 0.13 ATR 到入場價 19.65；IBKR 15 分鐘線今日盤前高位 19.60，最後成交 19.54。QQQ 即時 +0.21%，開市企喺 VWAP 上面先做；差價 0.26% 偏闊，用限價單。"
+      },
+      {
+        "sym": "APP",
+        "side": "Long",
+        "entry": 460.65,
+        "stop": 446.65,
+        "target1": 488.65,
+        "last": 457.05,
+        "bid": 456.5,
+        "ask": 458,
+        "spreadPct": 0.328,
+        "gapNow": 4.26,
+        "gapReport": 4.71,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 0.13,
+        "status": "waiting",
+        "reason": "未到入場價 460.65（差 0.13 ATR）：按計劃等觸發；買賣差價 0.328% 偏闊",
+        "note": "差 0.13 ATR 到入場價 460.65；15 分鐘線今日盤前高位 460.50，最後 457.05。盤前成交細、差價約 0.33%，開市頭 5 分鐘成交唔夠就唔做。"
+      },
+      {
+        "sym": "AAL",
+        "side": "Long",
+        "entry": 12.62,
+        "stop": 12.34,
+        "target1": 13.18,
+        "last": 12.42,
+        "bid": 12.41,
+        "ask": 12.45,
+        "spreadPct": 0.322,
+        "gapNow": 5.08,
+        "gapReport": 4.99,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 0.36,
+        "status": "waiting",
+        "reason": "未到入場價 12.62（差 0.36 ATR）：按計劃等觸發；買賣差價 0.322% 偏闊",
+        "note": "差 0.36 ATR 到入場價 12.62；15 分鐘線盤前高位 12.58，日線跌勢、評級 C，只用細注。"
+      },
+      {
+        "sym": "GME",
+        "side": "Short",
+        "entry": 21.2,
+        "stop": 21.67,
+        "target1": 20.26,
+        "last": 21.12,
+        "bid": 21.07,
+        "ask": 21.17,
+        "spreadPct": 0.473,
+        "gapNow": -16.29,
+        "gapReport": -14.98,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": -0.09,
+        "status": "near",
+        "reason": "已經喺入場價 21.2 附近：09:35 後見到確認先入，唔好一開市即追；買賣差價 0.473% 偏闊",
+        "note": "已經喺沽空入場價 21.20 附近（即時 21.12）：唔好一開市就追沽，09:35 後跌穿 21.20 再企唔返先入；差價約 0.47%。"
+      },
+      {
+        "sym": "PL",
+        "side": "Short",
+        "entry": 10.21,
+        "stop": 10.66,
+        "target1": 9.31,
+        "last": 10.700000000000001,
+        "bid": 10.65,
+        "ask": 10.78,
+        "spreadPct": 1.213,
+        "gapNow": -13.43,
+        "gapReport": -14.24,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 0.55,
+        "status": "broken",
+        "reason": "盤前已經升穿 Stop 10.66：今日計劃作廢；買賣差價 1.213% 偏闊",
+        "note": "程式按 Stop 計，計劃未觸發：沽空要先跌穿 10.21 先入，而家反彈到 10.70，已經高過原 Stop 10.66；今日要重新跌穿 10.21 先考慮，差價 1.2% 好闊，新手跳過。"
+      }
+    ],
+    "summary": "5 隻都未觸發，冇一隻要追：Long 專區 NCLH、APP 都差 0.13 ATR 到入場價，NCLH 最穩陣，AAL 差 0.36 ATR。沽空 GME 已經喺入場價附近，09:35 後確認先入；PL 顯示「作廢」係程式按 Stop 計，其實未觸發，但已反彈到 10.70、差價好闊，新手跳過。QQQ 即時 +0.21%（IBKR REALTIME）。",
+    "newMovers": [
+      {
+        "sym": "CORT",
+        "note": "IBKR 即時 80.00（+15.9%），盤前成交約 15.8 萬股；未查消息，只係提示。"
+      },
+      {
+        "sym": "VOR",
+        "note": "IBKR 即時 23.24（+8.7%），盤前成交得約 1,500 股，流動性唔夠。只係提示。"
+      }
+    ]
+  }
 }
