@@ -1,0 +1,1173 @@
+{
+  "version": 3,
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T14:01:33Z",
+  "status": "premarket",
+  "dataQuality": "partial",
+  "scanTime": "08:58",
+  "rules": {
+    "gapAbs": 3,
+    "rvol": 2,
+    "pmVolume": 200000,
+    "pmVolumeEarly": 100000,
+    "floatM": 30,
+    "atrPct": 2,
+    "spreadPct": 0.1
+  },
+  "sources": [
+    {
+      "name": "Alpaca SIP（K 線、RVOL、ATR、EMA 9、日線趨勢）",
+      "ok": true,
+      "note": "美東約 08:58 跑"
+    },
+    {
+      "name": "IBKR 掃描器（升跌幅、短線成交）",
+      "ok": true,
+      "note": "美東 08:58"
+    },
+    {
+      "name": "IBKR 即時報價（指數同 5 隻候選股）",
+      "ok": true,
+      "note": "REALTIME（VIX 係延遲報價），美東 08:59"
+    },
+    {
+      "name": "IBKR 15 分鐘 K 線（Long 專區）",
+      "ok": false,
+      "note": "今日冇攞；RVOL 用 Alpaca 同時段計"
+    },
+    {
+      "name": "新聞：Alpaca/Benzinga、Seeking Alpha、Google News、MarketWatch、Investing.com、SEC EDGAR",
+      "ok": true
+    },
+    {
+      "name": "Finviz",
+      "ok": true
+    },
+    {
+      "name": "經濟日曆（ForexFactory／Nasdaq）",
+      "ok": true,
+      "note": "只見到 08:30 Musalem 講話（低影響）"
+    },
+    {
+      "name": "TradingCalc（Market Profile + R:R 核對）",
+      "ok": false,
+      "note": "今日冇做；R:R 人手計"
+    },
+    {
+      "name": "trader-news／trader-analyst／trader-pelosi",
+      "ok": false,
+      "note": "skill 未裝，今日冇跑"
+    },
+    {
+      "name": "CNBC／TradeThatSwing 網上搜尋",
+      "ok": false,
+      "note": "今日冇做"
+    },
+    {
+      "name": "排程",
+      "ok": false,
+      "note": "今日排程任務延遲約 48 分鐘先送到（美東 08:57 先開始），報告比平時遲"
+    },
+    {
+      "name": "IBKR 即時報價同盤前 K 線",
+      "ok": true,
+      "note": "5 隻 pick，美東 09:01"
+    }
+  ],
+  "headline": "⏰ 今日報告遲咗（美東 08:57 先開始）。期指微升。Long 專區得 1 隻日線升勢股 CELH（C 級，冇消息）；ORKA、LEGN 有藥物數據但盤前已經回吐。沽空 BA（777X 引擎測試失敗）、BMY（中風藥 Phase 3 失敗）。",
+  "market": {
+    "bias": "中性",
+    "summary": "IBKR 即時（08:59）：QQQ +0.20%、SPY +0.35%、IWM +0.68%、SMH +0.12%、VIX 23.51（+1.1%，IBKR 延遲報價）。期指微升，小型股較強。聖路易斯聯儲 Musalem 話仲需要「幾次」加息（Seeking Alpha），今個星期多國央行議息（Investing.com 叫「super week」）。BMY／J&J 中風藥 Phase 3 失敗拖低一批藥股；Boeing 777X 引擎修正測試失敗。指數日線仍然係跌勢。",
+    "base": {
+      "spy": 0.35,
+      "qqq": 0.2
+    },
+    "indices": [
+      {
+        "sym": "QQQ",
+        "last": 641.88,
+        "chgPct": 0.2,
+        "note": "IBKR 即時 08:59"
+      },
+      {
+        "sym": "SPY",
+        "last": 707.76,
+        "chgPct": 0.35,
+        "note": "IBKR 即時"
+      },
+      {
+        "sym": "IWM",
+        "last": 265.03,
+        "chgPct": 0.68,
+        "note": "IBKR 即時"
+      },
+      {
+        "sym": "SMH",
+        "last": 427.54,
+        "chgPct": 0.12,
+        "note": "IBKR 即時"
+      },
+      {
+        "sym": "VIX",
+        "last": 23.51,
+        "chgPct": 1.12,
+        "note": "IBKR 延遲報價"
+      }
+    ],
+    "events": [
+      {
+        "time": "08:30 ET",
+        "name": "FOMC Member Musalem Speaks",
+        "impact": "低",
+        "note": "Seeking Alpha：佢話仲需要幾次加息"
+      }
+    ],
+    "earnings": []
+  },
+  "scan": [
+    {
+      "sym": "CELH",
+      "price": 36.93,
+      "gapPct": 4.29,
+      "rvol": 2.32,
+      "pmVolume": 45783,
+      "avgVolume": 7019621,
+      "floatM": 184.19,
+      "atrPct": 5.76,
+      "spreadPct": 0.24,
+      "rsQqq": 4.12,
+      "ema9Pct": 0.46,
+      "trend": "up",
+      "catalyst": "冇（未核實）",
+      "verdict": "pick",
+      "note": "C 級：日線升勢、RVOL 2.3，但冇消息、成交薄"
+    },
+    {
+      "sym": "ORKA",
+      "price": 106.69,
+      "gapPct": 13.42,
+      "rvol": 107.8,
+      "pmVolume": 207291,
+      "avgVolume": 1143326,
+      "floatM": 60.22,
+      "atrPct": 5.77,
+      "spreadPct": 0.94,
+      "rsQqq": 13.25,
+      "ema9Pct": -1.33,
+      "trend": "mixed",
+      "catalyst": "ORKA-001 第 52 週數據",
+      "verdict": "pick",
+      "note": "RVOL 108；入場價離而家 1.3 ATR"
+    },
+    {
+      "sym": "LEGN",
+      "price": 18.8,
+      "gapPct": 11.97,
+      "rvol": 88.6,
+      "pmVolume": 474894,
+      "avgVolume": 2912511,
+      "floatM": 185.04,
+      "atrPct": 7.21,
+      "spreadPct": 1.85,
+      "rsQqq": 11.8,
+      "ema9Pct": -0.93,
+      "trend": "down",
+      "catalyst": "ASH 早期數據",
+      "verdict": "pick",
+      "note": "C 級：RVOL 89，但日線跌勢、盤前回吐"
+    },
+    {
+      "sym": "BA",
+      "price": 153.43,
+      "gapPct": -4.03,
+      "rvol": 12.11,
+      "pmVolume": 383315,
+      "avgVolume": 6675904,
+      "floatM": 791.59,
+      "atrPct": 3.14,
+      "spreadPct": 0.16,
+      "rsQqq": -4.2,
+      "ema9Pct": -0.26,
+      "trend": "down",
+      "catalyst": "777X 引擎測試失敗",
+      "verdict": "pick",
+      "note": "日線跌勢、RVOL 12、差價細"
+    },
+    {
+      "sym": "BMY",
+      "price": 55.58,
+      "gapPct": -7.21,
+      "rvol": 203.96,
+      "pmVolume": 1546618,
+      "avgVolume": 11982009,
+      "floatM": 2040,
+      "atrPct": 2.77,
+      "spreadPct": 0.16,
+      "rsQqq": -7.38,
+      "ema9Pct": 0.18,
+      "trend": "mixed",
+      "catalyst": "Milvexian Phase 3 失敗",
+      "verdict": "pick",
+      "note": "RVOL 204、盤前成交逾 150 萬股"
+    },
+    {
+      "sym": "SLS",
+      "price": 16.75,
+      "gapPct": 1.15,
+      "rvol": 2.38,
+      "pmVolume": 337118,
+      "avgVolume": 17947849,
+      "floatM": 201.59,
+      "atrPct": 8.76,
+      "spreadPct": 0.79,
+      "rsQqq": 0.98,
+      "ema9Pct": 0.09,
+      "trend": "up",
+      "catalyst": "AML 藥數據",
+      "verdict": "watch",
+      "note": "Gap 1.2%（< 3%）"
+    },
+    {
+      "sym": "SKYD",
+      "price": 7.38,
+      "gapPct": 4.53,
+      "rvol": 3.53,
+      "pmVolume": 88593,
+      "avgVolume": 14819666,
+      "floatM": 2460,
+      "atrPct": 4.25,
+      "spreadPct": 0.14,
+      "rsQqq": 4.36,
+      "ema9Pct": 1.07,
+      "trend": "mixed",
+      "catalyst": "董事買入 1,100 萬美元",
+      "verdict": "watch",
+      "note": "盤前成交約 8.9 萬股"
+    },
+    {
+      "sym": "HPQ",
+      "price": 27.58,
+      "gapPct": -2.85,
+      "rvol": 20.49,
+      "pmVolume": 125871,
+      "avgVolume": 14818735,
+      "floatM": 883.47,
+      "atrPct": 5.99,
+      "spreadPct": 0.58,
+      "rsQqq": -3.02,
+      "ema9Pct": -0.07,
+      "trend": "down",
+      "catalyst": "JPMorgan 降評級",
+      "verdict": "watch",
+      "note": "Gap −2.9%（< 3%）"
+    },
+    {
+      "sym": "PDD",
+      "price": 89.17,
+      "gapPct": -2.57,
+      "rvol": 6.79,
+      "pmVolume": 209522,
+      "avgVolume": 9183955,
+      "floatM": 1390,
+      "atrPct": 3.3,
+      "spreadPct": 0.19,
+      "rsQqq": -2.74,
+      "ema9Pct": 0.02,
+      "trend": "up",
+      "catalyst": "創辦人賣股",
+      "verdict": "watch",
+      "note": "Gap −2.6%（< 3%）"
+    },
+    {
+      "sym": "META",
+      "price": 683,
+      "gapPct": -0.63,
+      "rvol": 2.48,
+      "pmVolume": 685195,
+      "avgVolume": 15279000,
+      "floatM": 2210,
+      "atrPct": 3.96,
+      "spreadPct": 0.07,
+      "rsQqq": -0.8,
+      "ema9Pct": -0.11,
+      "trend": "mixed",
+      "catalyst": "全球服務故障",
+      "verdict": "skip",
+      "note": "Gap −0.6%（< 3%）"
+    },
+    {
+      "sym": "BEKE",
+      "price": 18.59,
+      "gapPct": -2.97,
+      "rvol": 14.81,
+      "pmVolume": 201534,
+      "avgVolume": 4384755,
+      "floatM": 1040,
+      "atrPct": 2.3,
+      "spreadPct": 1.55,
+      "rsQqq": -3.14,
+      "ema9Pct": -0.87,
+      "trend": "up",
+      "catalyst": "—",
+      "verdict": "skip",
+      "note": "差價 1.55%"
+    },
+    {
+      "sym": "CRMD",
+      "price": 5.87,
+      "gapPct": 10.55,
+      "rvol": 137.37,
+      "pmVolume": 161686,
+      "avgVolume": 1889398,
+      "floatM": 72.94,
+      "atrPct": 6.4,
+      "spreadPct": 2.36,
+      "rsQqq": 10.38,
+      "ema9Pct": -1.07,
+      "trend": "down",
+      "catalyst": "8-K",
+      "verdict": "avoid",
+      "note": "差價 2.4%、日線跌勢、股價貼近 5 元"
+    },
+    {
+      "sym": "ORIC",
+      "price": 8.9,
+      "gapPct": 5.2,
+      "rvol": 26.28,
+      "pmVolume": 23912,
+      "avgVolume": 1268528,
+      "floatM": 68.39,
+      "atrPct": 6.74,
+      "spreadPct": 5.63,
+      "rsQqq": 5.03,
+      "ema9Pct": 2.71,
+      "trend": "mixed",
+      "catalyst": "—",
+      "verdict": "avoid",
+      "note": "盤前成交約 2.4 萬股、差價 5.6%"
+    },
+    {
+      "sym": "NCLH",
+      "price": 19.19,
+      "gapPct": 0.52,
+      "rvol": 1.23,
+      "pmVolume": 72825,
+      "avgVolume": 15217457,
+      "floatM": 454.18,
+      "atrPct": 4.14,
+      "spreadPct": 9.15,
+      "rsQqq": 0.35,
+      "ema9Pct": -0.03,
+      "trend": "up",
+      "catalyst": "—",
+      "verdict": "skip",
+      "note": "RVOL 1.23 未夠 2；昨日候選股"
+    },
+    {
+      "sym": "TSLA",
+      "price": 355.83,
+      "gapPct": 1.91,
+      "rvol": 1.39,
+      "pmVolume": 2095413,
+      "avgVolume": 35441480,
+      "floatM": 2820,
+      "atrPct": 6,
+      "spreadPct": 0.07,
+      "rsQqq": 1.74,
+      "ema9Pct": 0.34,
+      "trend": "mixed",
+      "catalyst": "—",
+      "verdict": "skip",
+      "note": "Gap 1.9%、RVOL 1.4"
+    }
+  ],
+  "fewPicksReason": "只有 5 隻合格（目標 5–7 隻）。SLS、HPQ、PDD 有消息但 Gap 未夠 3%；SKYD 盤前成交唔夠 10 萬股；CRMD、ORIC 差價太闊；昨日 5 隻 RVOL 全部未夠 2。",
+  "longFocus": {
+    "summary": "日線升勢做多股得 1 隻：CELH（C 級），RVOL 2.3 啱啱過標準，冇消息、盤前成交薄，入場價 37.00 貼住而家價格。ORKA（日線混合）同 LEGN（日線跌勢）有藥物數據，但盤前已經由高位回吐，入場價離而家 1.3–1.5 ATR。09:35 後升穿盤前高先入，A+ 過濾唔齊就唔做，11:30 前未觸發就放棄。",
+    "items": [
+      {
+        "sym": "CELH",
+        "trend": "up",
+        "setups": "Flat Top（36.97）→ EMA 9 回調 → Bull Flag → 30 分鐘 ORB",
+        "note": "C 級：冇消息、成交薄"
+      },
+      {
+        "sym": "ORKA",
+        "trend": "mixed",
+        "setups": "開市推動（112.01）→ EMA 9 回調 → 30 分鐘 ORB",
+        "note": "盤前回吐，先要企返 5 分鐘 EMA 9"
+      },
+      {
+        "sym": "LEGN",
+        "trend": "down",
+        "setups": "開市推動（20.15）→ 30 分鐘 ORB",
+        "note": "C 級：日線跌勢"
+      }
+    ]
+  },
+  "carryover": {
+    "fromDate": "2026-12-11",
+    "summary": "上一份報告係 12/11（上一個交易日）。5 隻今日盤前 RVOL 全部未夠 2：NCLH 只作觀察（日線仍然升勢），其餘 skip。",
+    "items": [
+      {
+        "sym": "NCLH",
+        "prevSide": "Long",
+        "prevResult": "未觸發（入場價冇到）",
+        "yClose": 19.09,
+        "yChgPct": 1.87,
+        "yClosePos": 0.09,
+        "yVolRatio": 1.01,
+        "price": 19.19,
+        "gapPct": 0.52,
+        "rvol": 1.23,
+        "verdict": "watch",
+        "side": null,
+        "reason": "今日盤前 19.19（+0.52%）、RVOL 1.23，未夠 2。上一日：未觸發（入場價冇到），收 19.09。 日線仍然升勢；開市成交夠平時 2 倍兼升穿 19.57（上一日高）先升級。",
+        "levels": "上一日高 19.57、上一日低 19.05、上一日收 19.09"
+      },
+      {
+        "sym": "APP",
+        "prevSide": "Long",
+        "prevResult": "未觸發（入場價冇到）",
+        "yClose": 448.53,
+        "yChgPct": 2.32,
+        "yClosePos": 0.58,
+        "yVolRatio": 1.01,
+        "price": 454.35,
+        "gapPct": 1.3,
+        "rvol": 0.48,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 454.35（+1.30%）、RVOL 0.48，未夠 2。上一日：未觸發（入場價冇到），收 448.53。",
+        "levels": "上一日高 455.9、上一日低 438.18、上一日收 448.53"
+      },
+      {
+        "sym": "AAL",
+        "prevSide": "Long",
+        "prevResult": "09:35 觸發 → 收市前未到 Stop／Target（收市計 1.04R）",
+        "yClose": 12.92,
+        "yChgPct": 9.31,
+        "yClosePos": 0.81,
+        "yVolRatio": 1.46,
+        "price": 12.87,
+        "gapPct": -0.39,
+        "rvol": 0.12,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 12.87（-0.39%）、RVOL 0.12，未夠 2。上一日：09:35 觸發 → 收市前未到 Stop／Target（收市計 1.04R），收 12.92。",
+        "levels": "上一日高 13.07、上一日低 12.26、上一日收 12.92"
+      },
+      {
+        "sym": "GME",
+        "prevSide": "Short",
+        "prevResult": "14:10 觸發 → 收市前未到 Stop／Target（收市計 0.85R）",
+        "yClose": 20.8,
+        "yChgPct": -17.56,
+        "yClosePos": 0.02,
+        "yVolRatio": 4.93,
+        "price": 20.82,
+        "gapPct": 0.1,
+        "rvol": 0.6,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 20.82（+0.10%）、RVOL 0.6，未夠 2。上一日：14:10 觸發 → 收市前未到 Stop／Target（收市計 0.85R），收 20.8。",
+        "levels": "上一日高 22.99、上一日低 20.75、上一日收 20.8"
+      },
+      {
+        "sym": "PL",
+        "prevSide": "Short",
+        "prevResult": "未觸發（入場價冇到）",
+        "yClose": 11.85,
+        "yChgPct": -4.13,
+        "yClosePos": 0.97,
+        "yVolRatio": 4.23,
+        "price": 11.88,
+        "gapPct": 0.25,
+        "rvol": 0.58,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 11.88（+0.25%）、RVOL 0.58，未夠 2。上一日：未觸發（入場價冇到），收 11.85。",
+        "levels": "上一日高 11.9、上一日低 10.46、上一日收 11.85"
+      }
+    ]
+  },
+  "picks": [
+    {
+      "sym": "CELH",
+      "price": 36.96,
+      "prevClose": 35.41,
+      "gapPct": 4.29,
+      "pmVolume": 45783,
+      "pmVolPct": 0.65,
+      "avgVolume": 7019621,
+      "rvol": 2.32,
+      "spread": 0.09,
+      "spreadPct": 0.24,
+      "atr": 2.04,
+      "atrPct": 5.76,
+      "mktCapB": 9.26,
+      "floatM": 184.19,
+      "rsQqq": 4.12,
+      "rsSpy": 3.98,
+      "ema9": 36.76,
+      "ema9Pct": 0.46,
+      "ema9Step": "5m",
+      "ema9Daily": 34.23,
+      "dailyTrend": "up",
+      "news": [
+        {
+          "title": "New Alani Nu President Might Change The Case For Investing In Celsius (CELH)",
+          "source": "Simply Wall St（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeXFhRFlHYVhEWkNKcm1lZkNlNEl6cmt1REN5V29mQ0drMGZjTENFRkhLcVJIZW02N1pfYmdCcGVUN01kdjBhVWU5QlAxLTd2anpKbDRDZjdSSWtFb1A3Y0FTbmo0NEs1bTBta2dOaTZoSUYtWEFqcWxXaVQwdlZXQ1RidGpQeU0xeW5DVkxVbDdiVWJNMTFfbE00S21PaW9kNWtyamFoZ2c5ZHBYSjRtaVEtQ2xUNVBEQVlHemFWajlDb0lkMXRpbkljT24yQ3RnWUlFbVJuTjc5bE5uRGRsY0tn0gHnAUFVX3lxTE1HNjF0Q3BvVy1SbF9sTEFadW9oUEsxMmszb1p3VEZIcW9rbHdzdHJfWWhLa0xjc3g2Q3JiLUdnZVRRLWdmWkZGRlJUT0xKRllYSjduUTcySXBNVzltcGMxR1phOXZKNnRTdWpwd0xfdzlRVHZoNGFZQ0Y3Nkd2dkY0LUJxYUg1TVhrUUVyZXRTZDlVSXlaVkZhcGJiQks5Y3NHYVV0Q1JXOTQ2Wno4ZVVZRGRHVkRyQllqOWxZSG9Nelowc3VQc1I5OWs5UGFLNWkwbFVBdHZESGpoLXNqUEVudmo4cHB2dw?oc=5",
+          "time": "2026-12-14T04:24"
+        },
+        {
+          "title": "Celsius Tokenized Stock (Robinhood) Price (CELH/USD) Today | Live Price, Market Cap & Chart",
+          "source": "Binance（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1XVmEzRnV6MkpmRUdsQV9uMHBNZEVBX3J6am5qc1hOcDJlZXp5dEV6ZEpLY3lMcjRwR19DbFlXLXJvQi0tUVdFWW5XT0d2TmczLTJlaGp0YkpPUGExQ3pENUx5RGl5VFZpOEJ3eEM2LUFRXzl5WnpLUg?oc=5",
+          "time": "2026-12-13T10:10"
+        },
+        {
+          "title": "Celsius taps former Mondelz exec to oversee Alani Nu",
+          "source": "Finviz",
+          "url": "https://finance.yahoo.com/energy/articles/celsius-taps-former-mondel-z-170000879.html",
+          "time": ""
+        },
+        {
+          "title": "Celsius Holdings Appoints Tanya Berman as President, Alani Nu",
+          "source": "Finviz",
+          "url": "https://finviz.com/news/431122/celsius-holdings-appoints-tanya-berman-as-president-alani-nu",
+          "time": ""
+        }
+      ],
+      "name": "Celsius Holdings",
+      "grade": "C",
+      "beginner": "中等",
+      "direction": "Long",
+      "score": 52,
+      "levels": {
+        "pmh": 36.97,
+        "pml": 35.81,
+        "pdh": 36.72,
+        "pdl": 35.21,
+        "pdc": 35.41,
+        "other": [
+          {
+            "label": "20 日高／昨日高",
+            "price": 36.72
+          },
+          {
+            "label": "20 日線",
+            "price": 32.19
+          },
+          {
+            "label": "50 日線",
+            "price": 30.36
+          }
+        ]
+      },
+      "why": "CELH 盤前升約 4.4%（IBKR 即時 36.96），RVOL 2.3，啱啱過 2；日線升勢，盤前已經高過 20 日高 36.72。但盤前成交得約 6.9 萬股（IBKR），未夠 10 萬。",
+      "catalyst": "搵唔到今日個別消息：Simply Wall St 一篇講 Alani Nu 新總裁嘅分析文，唔算催化劑。升嘅原因未核實。",
+      "technical": "日線升勢：收市 35.41 高過 20 日線 32.19，20 日線高過 50 日線 30.36。盤前 35.81–36.97，貼住盤前高；喺 5 分鐘 EMA 9 上面少少（+0.5%）。",
+      "setup": "Flat Top：盤前高 36.97，09:35 後升穿 37.00 先入；未到就等企返 5 分鐘 EMA 9 之後嘅回調",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:59）：QQQ +0.20%、SPY +0.35%、IWM +0.68%、SMH +0.12%、VIX 23.51（+1.1%，IBKR 延遲報價）。期指微升，小型股較強。聖路易斯聯儲 Musalem 話仲需要「幾次」加息（Seeking Alpha），今個星期多國央行議息（Investing.com 叫「super week」）。BMY／J&J 中風藥 Phase 3 失敗拖低一批藥股；Boeing 777X 引擎修正測試失敗。指數日線仍然係跌勢。 CELH 冇跟大市以外嘅題材。",
+        "fundamentals": "冇消息，催化劑弱。",
+        "technical": "突破 20 日高 36.72，上面冇近期日線阻力；下面 36.72 同 35.81（盤前低）係支持。",
+        "tape": "盤前成交約 6.9 萬股（IBKR），買 36.90／賣 36.99，差價約 0.24%。",
+        "intuition": "信心低：日線升勢同突破有，但冇消息、成交薄，C 級。"
+      },
+      "trade": {
+        "side": "Long",
+        "trigger": "09:35 後升穿盤前高 36.97，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+        "entry": 37,
+        "stop": 35.98,
+        "target1": 39.04,
+        "target2": 40.06,
+        "rr": 2
+      },
+      "plan": {
+        "long": "升穿 36.97 用 Buy Stop 37.00 入，Stop 35.98（0.5 ATR），T1 39.04、T2 40.06；+1R（38.02）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+        "short": "唔做沽空：日線升勢。",
+        "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。開市跌穿 36.72（20 日高）就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 30 次、贏 2 次、約 −22.6R。"
+      },
+      "risks": [
+        "冇消息，升嘅原因未核實",
+        "盤前成交約 6.9 萬股，低過 10 萬標準：揀佢係因為 RVOL 過 2 兼日線升勢；開市頭 5 分鐘成交唔夠平時 2 倍就唔做",
+        "RVOL 2.3 啱啱過標準",
+        "盤前差價約 0.24%，高過 0.1% 標準：開市後差價通常收窄，未收窄就唔做"
+      ],
+      "lists": [
+        "IBKR 升幅掃描",
+        "Long 專區草稿"
+      ],
+      "ibkr": {
+        "at": "2026-12-14T14:01:48.280Z",
+        "atET": "09:01",
+        "status": "REALTIME",
+        "last": 36.96,
+        "ts": "2026-12-14T13:59:03.000Z",
+        "halted": false,
+        "bid": 36.9,
+        "ask": 36.99,
+        "bidSize": 6,
+        "askSize": 26,
+        "volume": 68795.215711,
+        "chgPct": 4.41,
+        "spread": 0.09,
+        "spreadPct": 0.244,
+        "gapNow": 4.38
+      },
+      "spreadFrom": "IBKR"
+    },
+    {
+      "sym": "ORKA",
+      "price": 105,
+      "prevClose": 94.07,
+      "gapPct": 13.42,
+      "pmVolume": 207291,
+      "pmVolPct": 18.13,
+      "avgVolume": 1143326,
+      "rvol": 107.8,
+      "spread": 0.99,
+      "spreadPct": 0.94,
+      "atr": 5.43,
+      "atrPct": 5.77,
+      "mktCapB": 7.12,
+      "floatM": 60.22,
+      "rsQqq": 13.25,
+      "rsSpy": 13.11,
+      "ema9": 108.13,
+      "ema9Pct": -1.33,
+      "ema9Step": "5m",
+      "ema9Daily": 98.45,
+      "dailyTrend": "mixed",
+      "news": [
+        {
+          "title": "Why Is Oruka Therapeutics Stock Soaring Today? - Oruka Therapeutics (NASDAQ:ORKA)",
+          "source": "Benzinga（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNM3RyYWFmYnVvd3JnQVpLQnpjbl9OcUpGU0tpYVhrQnBPWkNXaXVxYjZwV3ZQYXlUT0JzeDNQeUF4a3V6MUdZTXgwcjhFMVg1dUZRM1JQeHNzVkFRVXBSRURwel9IRkpGQzBPY3FBNkplTnNMMloxRmUzNHdiUHEyUGJQY2ZnZGVPbFQxc2FyRnA0ZjZsYVFOdUdZRkNjV20wcXUyS21FOHl6Z0F2UmNiczU2UlU4MTVXMkNIaGFrYjluZ3dvLTAwelVWd08zdmtzelpOQ1dFOXAtbDB4TlE?oc=5",
+          "time": "2026-12-14T13:07"
+        },
+        {
+          "title": "ORKA: Oruka Therapeutics Inc. filed SEC Form 8-K: Regulation FD...",
+          "source": "Quantisnow（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVXp2R1hsM0gwUjl6WW4tNEdzMjJfMUJOUzJ0X2NlM0oxcGtEYjREbmpYQml4c2hzLTlSVGRfRnlySm1pcEExa3VYN2dTalo2c2R0THgtd19qYzhIcGhDclMzSGtsSFA5WE9GN3BPRG9laWRVS0FoQi1GU2JnVFZiQ0R0RlhWNFNkN2hQaFJqdzVjY2xsbW80Rk9PdEhPSU5TMkt2SHI0Nk4?oc=5",
+          "time": "2026-12-14T12:43"
+        },
+        {
+          "title": "ORKA: ORKA-001 sustained PASI 100 in 89% of no-dose responders through Week 52",
+          "source": "TradingView（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQanpZdXQyTWVuMXR0MUp0VnNtcEZXY0NHdkN0WWQ5a0loQWUwVGhIa25MeDRRMkJveE9IUXhpTEF3ekFVVHFMUkdDVkNTTWpqczV6bkxqRzcxc2VrYWpfdFRPaXYzcnRpdDJBRUl1aXh1VGZpV3lkdkNIY0RReTBWNUpmdUZNc3FqUTFBS2YtbHVEeG1kYTRnQkc1WG8zbmlLdHloa2tsTEM0Y1FZdjI4QUxqaTdlczFXb0czVXVpaXl3QU5xNE1zQ1EtQjJndFFSUDZqYnROd2F0SHc2WjNZYVdJZnk2dkpYdnQ3UTNCZzU?oc=5",
+          "time": "2026-12-14T12:40"
+        },
+        {
+          "title": "Oruka Therapeutics Announces Positive Week 52 Results from EVERLAST-A Trial of ORKA-001",
+          "source": "fiscal.ai（Alpaca）",
+          "url": "https://pluang.com/en/news-feed/oruka-therapeutics-hasil-positif-minggu-ke-52-psoriasis",
+          "time": "2026-12-14T12:32"
+        }
+      ],
+      "name": "Oruka Therapeutics",
+      "grade": "B",
+      "beginner": "高風險",
+      "direction": "Long",
+      "score": 62,
+      "levels": {
+        "pmh": 112.01,
+        "pml": 93,
+        "pdh": 95.71,
+        "pdl": 93.1,
+        "pdc": 94.07,
+        "other": [
+          {
+            "label": "20 日高",
+            "price": 111.88
+          },
+          {
+            "label": "52 週高",
+            "price": 115.52
+          },
+          {
+            "label": "20 日線",
+            "price": 100.85
+          }
+        ]
+      },
+      "why": "Oruka 公布 ORKA-001 銀屑病數據：冇再打針嘅反應者入面 89% 維持 PASI 100 到第 52 週（TradingView）。盤前升約 11.6%（IBKR 即時 105.00），RVOL 108，盤前成交約 26 萬股（IBKR）。",
+      "catalyst": "ORKA-001 第 52 週數據：89% 冇再打針嘅反應者維持 PASI 100（TradingView）；Benzinga「Why Is Oruka Therapeutics Stock Soaring Today?」；同日有 8-K（Regulation FD）。",
+      "technical": "日線混合：收市 94.07 低過 20 日線 100.85，但高過 50 日線 93.56。盤前高 112.01 之後回落到 105，喺 5 分鐘 EMA 9（108.13）下面。",
+      "setup": "開市推動：09:35 後升穿盤前高 112.01 先入；回落中，未企返 5 分鐘 EMA 9 唔好撈",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:59）：QQQ +0.20%、SPY +0.35%、IWM +0.68%、SMH +0.12%、VIX 23.51（+1.1%，IBKR 延遲報價）。期指微升，小型股較強。聖路易斯聯儲 Musalem 話仲需要「幾次」加息（Seeking Alpha），今個星期多國央行議息（Investing.com 叫「super week」）。BMY／J&J 中風藥 Phase 3 失敗拖低一批藥股；Boeing 777X 引擎修正測試失敗。指數日線仍然係跌勢。 ORKA 嘅升幅係公司消息，同大市關係細。",
+        "fundamentals": "長期數據正面，屬實質催化劑。",
+        "technical": "112.01 同 20 日高 111.88 重疊，升穿先算突破；52 週高 115.52 係下一個阻力。而家由高位回落約 6%。",
+        "tape": "盤前成交約 26 萬股（IBKR），買 105.00／賣 105.99，差價約 0.94%。",
+        "intuition": "信心中等：消息實在、成交大，但盤前已經由高位回落，入場價離而家約 1.3 ATR。"
+      },
+      "trade": {
+        "side": "Long",
+        "trigger": "09:35 後升穿盤前高 112.01，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+        "entry": 112.05,
+        "stop": 109.33,
+        "target1": 117.49,
+        "target2": 120.21,
+        "rr": 2
+      },
+      "plan": {
+        "long": "升穿 112.01 用 Buy Stop 112.05 入，Stop 109.33（0.5 ATR），T1 117.49、T2 120.21；+1R（114.77）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+        "short": "唔做沽空：消息正面。",
+        "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。開市企唔返 5 分鐘 EMA 9 就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 30 次、贏 2 次、約 −22.6R。"
+      },
+      "risks": [
+        "入場價離而家約 7 元（1.3 ATR），今日可能觸發唔到",
+        "而家喺 5 分鐘 EMA 9 下面，盤前由高位回落",
+        "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做",
+        "生物科技股波幅大，按風險計細注"
+      ],
+      "lists": [
+        "IBKR 升幅掃描"
+      ],
+      "ibkr": {
+        "at": "2026-12-14T14:01:48.280Z",
+        "atET": "09:01",
+        "status": "REALTIME",
+        "last": 105,
+        "ts": "2026-12-14T13:58:40.000Z",
+        "halted": false,
+        "bid": 105,
+        "ask": 105.99,
+        "bidSize": 20,
+        "askSize": 100,
+        "volume": 257468.706988,
+        "chgPct": 11.62,
+        "spread": 0.99,
+        "spreadPct": 0.938,
+        "gapNow": 11.62
+      },
+      "spreadFrom": "IBKR"
+    },
+    {
+      "sym": "LEGN",
+      "price": 18.39,
+      "prevClose": 16.79,
+      "gapPct": 11.97,
+      "pmVolume": 474894,
+      "pmVolPct": 16.31,
+      "avgVolume": 2912511,
+      "rvol": 88.6,
+      "spread": 0.34,
+      "spreadPct": 1.85,
+      "atr": 1.21,
+      "atrPct": 7.21,
+      "mktCapB": 3.56,
+      "floatM": 185.04,
+      "rsQqq": 11.8,
+      "rsSpy": 11.66,
+      "ema9": 18.98,
+      "ema9Pct": -0.93,
+      "ema9Step": "5m",
+      "ema9Daily": 17.34,
+      "dailyTrend": "down",
+      "news": [
+        {
+          "title": "Legend Bio gains after early-stage trial data for lymphoma therapy",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/LEGN/news?source=feed_symbol_LEGN",
+          "time": "2026-12-14T12:00"
+        },
+        {
+          "title": "Legend Biotech Presents Updated Clinical Data for LB2501 at ASH 2026",
+          "source": "fiscal.ai（Alpaca）",
+          "url": "https://www.globenewswire.com/en/news/healthcare/pharmaceuticals",
+          "time": "2026-12-14T02:02"
+        },
+        {
+          "title": "Fulcrum, LEGN, Where Ingrid Zhang Paid Cash for the Room",
+          "source": "Quantisnow（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM2x4cEVrLXQ5dW9fcDFfR0dWeURhd1hpa3BXNG9TMHBIY2NHcUhjVjY3U3g4ckxCM2R6WTRqRWE3dGJmODNPMnZiN3laeEFsNGNXYzY5UUNEeVhTWVdGTGhjdmx0SWhwNW56ZnhIUklYeWZKVG5XeUNpV21nNEVTMVY5Ujd5S2ZTN09tN0p1UGJKR0NINWdoX1FFMzZSR1c5Y2dFV1lGbFk3WVJEMHNZ?oc=5",
+          "time": "2026-12-13T21:37"
+        },
+        {
+          "title": "Legend Biotech Announces New CARVYKTI Clinical Data at ASH Annual Meeting",
+          "source": "fiscal.ai（Alpaca）",
+          "url": "https://www.globenewswire.com/news-release/2026/12/12/3420328/0/en/legend-biotech-announces-new-carvykti-data-reinforcing-durable-outcomes-in-earlier-line-multiple-myeloma-and-informing-strategies-to-optimize-patient-care.html",
+          "time": "2026-12-13T02:02"
+        }
+      ],
+      "name": "Legend Biotech",
+      "grade": "C",
+      "beginner": "高風險",
+      "direction": "Long",
+      "score": 54,
+      "levels": {
+        "pmh": 20.15,
+        "pml": 17,
+        "pdh": 17.44,
+        "pdl": 16.44,
+        "pdc": 16.79,
+        "other": [
+          {
+            "label": "20 日高",
+            "price": 20.16
+          },
+          {
+            "label": "50 日線",
+            "price": 18.93
+          },
+          {
+            "label": "20 日線",
+            "price": 17.19
+          }
+        ]
+      },
+      "why": "Legend 喺 ASH 2026 公布 LB2501 淋巴瘤早期數據（GlobeNewswire），盤前升約 9.5%（IBKR 即時 18.39），RVOL 89，盤前成交約 51 萬股（IBKR）。",
+      "catalyst": "LB2501 ASH 2026 更新數據（GlobeNewswire）；Seeking Alpha「Legend Bio gains after early-stage trial data for lymphoma therapy」。係早期數據。",
+      "technical": "日線跌勢：收市 16.79 低過 50 日線 18.93。盤前高 20.15 之後回落到 18.39，喺 5 分鐘 EMA 9（18.98）下面。",
+      "setup": "開市推動：09:35 後升穿盤前高 20.15 先入；回落中唔好撈",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:59）：QQQ +0.20%、SPY +0.35%、IWM +0.68%、SMH +0.12%、VIX 23.51（+1.1%，IBKR 延遲報價）。期指微升，小型股較強。聖路易斯聯儲 Musalem 話仲需要「幾次」加息（Seeking Alpha），今個星期多國央行議息（Investing.com 叫「super week」）。BMY／J&J 中風藥 Phase 3 失敗拖低一批藥股；Boeing 777X 引擎修正測試失敗。指數日線仍然係跌勢。 LEGN 嘅升幅係公司消息。",
+        "fundamentals": "早期臨床數據，力度有限。",
+        "technical": "20.15 同 20 日高 20.16 重疊，升穿先算突破；而家由高位回落約 9%。",
+        "tape": "盤前成交約 51 萬股（IBKR），買 18.20／賣 18.54，差價約 1.8%。",
+        "intuition": "信心低：日線跌勢、盤前已經大幅回吐、差價闊，C 級。"
+      },
+      "trade": {
+        "side": "Long",
+        "trigger": "09:35 後升穿盤前高 20.15，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+        "entry": 20.17,
+        "stop": 19.56,
+        "target1": 21.39,
+        "target2": 22,
+        "rr": 2
+      },
+      "plan": {
+        "long": "升穿 20.15 用 Buy Stop 20.17 入，Stop 19.56（0.5 ATR），T1 21.39、T2 22.00；+1R（20.78）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+        "short": "唔做沽空：消息正面。",
+        "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。開市跌穿 17.44（昨日高）就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 30 次、贏 2 次、約 −22.6R。"
+      },
+      "risks": [
+        "日線跌勢，盤前已經由高位回吐約 9%",
+        "入場價離而家約 1.5 ATR",
+        "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做",
+        "而家喺 5 分鐘 EMA 9 下面"
+      ],
+      "lists": [
+        "IBKR 升幅掃描"
+      ],
+      "ibkr": {
+        "at": "2026-12-14T14:01:48.280Z",
+        "atET": "09:01",
+        "status": "REALTIME",
+        "last": 18.39,
+        "ts": "2026-12-14T13:53:59.000Z",
+        "halted": false,
+        "bid": 18.2,
+        "ask": 18.54,
+        "bidSize": 122,
+        "askSize": 1,
+        "volume": 507014.546716,
+        "chgPct": 9.53,
+        "spread": 0.34,
+        "spreadPct": 1.851,
+        "gapNow": 9.53
+      },
+      "spreadFrom": "IBKR"
+    },
+    {
+      "sym": "BA",
+      "price": 152.48,
+      "prevClose": 159.87,
+      "gapPct": -4.03,
+      "pmVolume": 383315,
+      "pmVolPct": 5.74,
+      "avgVolume": 6675904,
+      "rvol": 12.11,
+      "spread": 0.24,
+      "spreadPct": 0.16,
+      "atr": 5.02,
+      "atrPct": 3.14,
+      "mktCapB": 120.68,
+      "floatM": 791.59,
+      "rsQqq": -4.2,
+      "rsSpy": -4.34,
+      "ema9": 153.83,
+      "ema9Pct": -0.26,
+      "ema9Step": "5m",
+      "ema9Daily": 163.93,
+      "dailyTrend": "down",
+      "news": [
+        {
+          "title": "Boeing, GE Aerospace shares fall after 777X engine fix fails testing",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/BA/news?source=feed_symbol_BA",
+          "time": "2026-12-14T13:30"
+        },
+        {
+          "title": "Boeing Secures Orders and Lease Agreements in Vietnam",
+          "source": "fiscal.ai（Alpaca）",
+          "url": "https://www.prnewswire.com/news-releases/financial-services-latest-news/contracts-list/",
+          "time": "2026-12-14T11:32"
+        },
+        {
+          "title": "Boeing 777X Faces Potential Further Delays",
+          "source": "fiscal.ai（Alpaca）",
+          "url": "https://www.marketscreener.com/news/boeing-777x-risks-facing-further-delays-as-ge-changes-engine-fix-ce7850d9d08dff21",
+          "time": "2026-12-14T11:32"
+        },
+        {
+          "title": "What's Going On With Boeing Stock Monday? - GE Aerospace (NYSE:GE), Boeing (NYSE:BA)",
+          "source": "Benzinga（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQV1VNZ0RhVnQwbXJ0YmRORG02UDYzbmJBRFk2VzBPbWxZT2lwUVVWdzNVUnpJNlZ1TEJnbDhhS1lWZWJldmNta25GWkxvb3paMjhJWDNOUVV3TjhFVE51Y0lCY1NGbkwwQWJTSGxDSjVSeWY3Zk5vM3VRdzRrWFBHTDd0Q2ZyblBtdWlpM2FEeE9EY05GclFZbm05aTk2SDcxSmNtejFzVHRDSGFRYVJ4R0ZqRlp1ZV9tV1hBVWlOTkc?oc=5",
+          "time": "2026-12-14T10:00"
+        }
+      ],
+      "name": "Boeing",
+      "grade": "B",
+      "beginner": "中等",
+      "direction": "Short",
+      "score": 64,
+      "levels": {
+        "pmh": 159.5,
+        "pml": 152.95,
+        "pdh": 162.43,
+        "pdl": 158.81,
+        "pdc": 159.87,
+        "other": [
+          {
+            "label": "20 日低",
+            "price": 155.56
+          },
+          {
+            "label": "20 日線",
+            "price": 165.37
+          },
+          {
+            "label": "50 日線",
+            "price": 175.42
+          }
+        ]
+      },
+      "why": "Boeing 777X 引擎修正測試失敗、可能再延遲（Seeking Alpha、MarketScreener），盤前跌約 4.6%（IBKR 即時 152.48），RVOL 12，盤前成交約 57 萬股（IBKR），差價細。",
+      "catalyst": "Seeking Alpha「Boeing, GE Aerospace shares fall after 777X engine fix fails testing」；MarketScreener「Boeing 777X Faces Potential Further Delays」。同日有越南訂單消息（PR Newswire），屬正面但細。",
+      "technical": "日線跌勢：收市 159.87 低過 20 日線 165.37，20 日線低過 50 日線 175.42。今日跳空跌穿 20 日低 155.56；喺 5 分鐘 EMA 9（153.83）下面。",
+      "setup": "開市推動（沽空）：09:35 後跌穿 152.40 先沽；反彈到 VWAP 失敗都可以考慮",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:59）：QQQ +0.20%、SPY +0.35%、IWM +0.68%、SMH +0.12%、VIX 23.51（+1.1%，IBKR 延遲報價）。期指微升，小型股較強。聖路易斯聯儲 Musalem 話仲需要「幾次」加息（Seeking Alpha），今個星期多國央行議息（Investing.com 叫「super week」）。BMY／J&J 中風藥 Phase 3 失敗拖低一批藥股；Boeing 777X 引擎修正測試失敗。指數日線仍然係跌勢。 BA 嘅跌幅係公司消息。",
+        "fundamentals": "777X 再延遲屬負面消息。",
+        "technical": "已經跌穿 20 日低，下面冇近期日線支持；上面 155.56（20 日低）同 159.50（盤前高）係阻力。",
+        "tape": "盤前成交約 57 萬股（IBKR），買 152.50／賣 152.74，差價約 0.16%。",
+        "intuition": "信心中等偏高：日線跌勢、消息清楚、成交夠、差價細。"
+      },
+      "trade": {
+        "side": "Short",
+        "trigger": "09:35 後跌穿 152.40，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 下面，入場前 QQQ 喺 VWAP 下面",
+        "entry": 152.4,
+        "stop": 154.91,
+        "target1": 147.38,
+        "target2": 144.87,
+        "rr": 2
+      },
+      "plan": {
+        "long": "唔做多：負面消息、日線跌勢。",
+        "short": "IBKR 即時價 152.48 已經低過 Alpaca 盤前低 152.95，入場價改為 152.40（開市前要再核對）。跌穿用 Sell Stop 152.40 沽，Stop 154.91（0.5 ATR），T1 147.38、T2 144.87；−1R（149.89）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係跌穿計劃：價格要先跌穿入場價先入場。",
+        "noTrade": "09:30–09:35 唔入場；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 上面就唔沽；11:30 前未觸發就放棄。開市企返 155.56（20 日低）上面就唔沽。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 30 次、贏 2 次、約 −22.6R。"
+      },
+      "risks": [
+        "已經跳空跌 4–5%，開市可能先反彈",
+        "入場價貼住而家價格，開市前要再核對",
+        "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
+      ],
+      "lists": [
+        "IBKR 跌幅掃描"
+      ],
+      "ibkr": {
+        "at": "2026-12-14T14:01:48.280Z",
+        "atET": "09:01",
+        "status": "REALTIME",
+        "last": 152.48,
+        "ts": "2026-12-14T13:59:11.000Z",
+        "halted": false,
+        "bid": 152.5,
+        "ask": 152.74,
+        "bidSize": 2,
+        "askSize": 1,
+        "volume": 567092.899562,
+        "chgPct": -4.62,
+        "spread": 0.24,
+        "spreadPct": 0.157,
+        "gapNow": -4.62
+      },
+      "spreadFrom": "IBKR"
+    },
+    {
+      "sym": "BMY",
+      "price": 55.59,
+      "prevClose": 59.9,
+      "gapPct": -7.21,
+      "pmVolume": 1546618,
+      "pmVolPct": 12.91,
+      "avgVolume": 11982009,
+      "rvol": 203.96,
+      "spread": 0.09,
+      "spreadPct": 0.16,
+      "atr": 1.66,
+      "atrPct": 2.77,
+      "mktCapB": 113.79,
+      "floatM": 2040,
+      "rsQqq": -7.38,
+      "rsSpy": -7.52,
+      "ema9": 55.48,
+      "ema9Pct": 0.18,
+      "ema9Step": "5m",
+      "ema9Daily": 61.87,
+      "dailyTrend": "mixed",
+      "news": [
+        {
+          "title": "Why is BMY stock down today? Bristol Myers falls about 8% after its stroke drug misses in a big trial",
+          "source": "Nacionale（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMV9NTWJiS1NtSGNuLUpoLW5pNVF6b0tTNkQ1WS10RjQ1NFZtRkhkNDhjdjQ1OEEzZWNWRzhpTks5WE1ObW9OMHp2Q3dxaW96UldLTVFmdzU2VGtIV1RJRU5xcC13SUhTV1hUZDk5eWhBWFRpb1NHVXREb3FkcnBDdnJ3M2F4djBtX3JFelhJcjhQSGZFdmxkRld1Y0QzYk1ZVnFKLVJQVm1MRXN1?oc=5",
+          "time": "2026-12-14T13:28"
+        },
+        {
+          "title": "Bristol Myers Squibb and Johnson & Johnson Phase 3 Milvexian Trial Fails Primary Endpoint",
+          "source": "fiscal.ai（Alpaca）",
+          "url": "https://www.marketscreener.com/news/bristol-myers-j-j-anticoagulant-fails-in-secondary-stroke-study-ce7850ded889f22d",
+          "time": "2026-12-14T13:01"
+        },
+        {
+          "title": "Bristol-Myers Squibb Co (BMY:CT): Stock Price, Quote and News",
+          "source": "BNN Bloomberg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yTU1MZlpoYVZhSWlBZXhXM3IzYXdmNGNQMy1GNEEwSmxoelR3U19NMXJ4UXRNOXJFMEF4bjJwajhJU0hudzNIQl9aWVZER2RyVjA0?oc=5",
+          "time": "2026-12-14T12:52"
+        },
+        {
+          "title": "Bristol Myers, J&J slip after failure in late-stage stroke trial",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/BMY/news?source=feed_symbol_BMY",
+          "time": "2026-12-14T12:29"
+        }
+      ],
+      "name": "Bristol-Myers Squibb",
+      "grade": "B",
+      "beginner": "中等",
+      "direction": "Short",
+      "score": 62,
+      "levels": {
+        "pmh": 60.4,
+        "pml": 52.99,
+        "pdh": 61.57,
+        "pdl": 59.69,
+        "pdc": 59.9,
+        "other": [
+          {
+            "label": "20 日低",
+            "price": 57.88
+          },
+          {
+            "label": "20 日線",
+            "price": 61.69
+          },
+          {
+            "label": "50 日線",
+            "price": 61.28
+          }
+        ]
+      },
+      "why": "BMY 同 J&J 嘅中風藥 Milvexian Phase 3 冇達到主要目標（MarketScreener），盤前跌約 7.2%（IBKR 即時 55.59），RVOL 204，盤前成交約 168 萬股（IBKR）。",
+      "catalyst": "Milvexian Phase 3 二級中風預防研究失敗（MarketScreener）；MarketWatch 形容係「stunning」失敗，影響一批藥股。",
+      "technical": "日線橫行：收市 59.90 低過 20 日線 61.69。今日跳空跌穿 20 日低 57.88；盤前 52.99–60.40，而家喺 5 分鐘 EMA 9（55.48）上面少少。",
+      "setup": "開市推動（沽空）：09:35 後跌穿盤前低 52.99 先沽；反彈到 VWAP 失敗都可以考慮",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:59）：QQQ +0.20%、SPY +0.35%、IWM +0.68%、SMH +0.12%、VIX 23.51（+1.1%，IBKR 延遲報價）。期指微升，小型股較強。聖路易斯聯儲 Musalem 話仲需要「幾次」加息（Seeking Alpha），今個星期多國央行議息（Investing.com 叫「super week」）。BMY／J&J 中風藥 Phase 3 失敗拖低一批藥股；Boeing 777X 引擎修正測試失敗。指數日線仍然係跌勢。 BMY 嘅跌幅係公司消息。",
+        "fundamentals": "重要後期藥物失敗，屬大型負面消息。",
+        "technical": "跌穿 52.99 下面冇近期日線支持；上面 57.88（20 日低）係阻力。ATR 1.66 係跳空前計。",
+        "tape": "盤前成交約 168 萬股（IBKR），買 55.58／賣 55.67，差價約 0.16%。",
+        "intuition": "信心中等：消息大、成交大，但盤前區間好闊，入場價離而家約 1.6 ATR。"
+      },
+      "trade": {
+        "side": "Short",
+        "trigger": "09:35 後跌穿盤前低 52.99，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 下面，入場前 QQQ 喺 VWAP 下面",
+        "entry": 52.97,
+        "stop": 53.8,
+        "target1": 51.31,
+        "target2": 50.48,
+        "rr": 2
+      },
+      "plan": {
+        "long": "唔做多：唔好撈底急跌股。",
+        "short": "跌穿 52.99 用 Sell Stop 52.97 沽，Stop 53.80（0.5 ATR），T1 51.31、T2 50.48；−1R（52.14）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係跌穿計劃：價格要先跌穿入場價先入場。",
+        "noTrade": "09:30–09:35 唔入場；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 上面就唔沽；11:30 前未觸發就放棄。開市企返 57.88（20 日低）上面就唔沽。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 30 次、贏 2 次、約 −22.6R。"
+      },
+      "risks": [
+        "入場價離而家約 2.6 元（1.6 ATR），今日可能觸發唔到",
+        "ATR 係跳空前計，Stop 0.83 對今日波幅可能太窄",
+        "而家喺 5 分鐘 EMA 9 上面少少：跌穿 EMA 9 先算轉弱",
+        "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
+      ],
+      "lists": [
+        "IBKR 跌幅掃描"
+      ],
+      "ibkr": {
+        "at": "2026-12-14T14:01:48.280Z",
+        "atET": "09:01",
+        "status": "REALTIME",
+        "last": 55.59,
+        "ts": "2026-12-14T13:59:25.000Z",
+        "halted": false,
+        "bid": 55.58,
+        "ask": 55.67,
+        "bidSize": 5,
+        "askSize": 500,
+        "volume": 1683099.241894,
+        "chgPct": -7.2,
+        "spread": 0.09,
+        "spreadPct": 0.162,
+        "gapNow": -7.2
+      },
+      "spreadFrom": "IBKR"
+    }
+  ],
+  "watch": [
+    {
+      "sym": "SLS",
+      "why": "AML 藥數據令回應率翻倍，日線升勢、盤前成交約 34 萬股，但 Gap 得 1.2%；開市升穿 17.71（盤前高）兼成交夠先考慮。"
+    },
+    {
+      "sym": "SKYD",
+      "why": "董事買入約 1,100 萬美元股份，RVOL 3.5，但盤前成交約 8.9 萬股。"
+    },
+    {
+      "sym": "HPQ",
+      "why": "JPMorgan 降評級到 Underweight，RVOL 20，但 Gap −2.9%。"
+    }
+  ],
+  "avoid": [
+    {
+      "sym": "CRMD",
+      "why": "RVOL 高，但差價 2.4%、日線跌勢、股價貼近 5 元。"
+    }
+  ],
+  "news": [
+    {
+      "title": "St. Louis Fed's Musalem says a 'few' more rate hikes are needed",
+      "source": "Seeking Alpha 快訊",
+      "url": "https://seekingalpha.com/news/4682094-st-louis-feds-musalem-says-a-few-more-rate-hikes-are-needed?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "time": "2026-12-14T13:48"
+    },
+    {
+      "title": "The ‘stunning’ failure of a stroke-prevention drug is rippling across several biopharma stocks",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/the-stunning-failure-of-a-stroke-prevention-drug-is-rippling-across-several-biopharma-stocks-bf93c94e?mod=mw_rss_topstories",
+      "time": "2026-12-14T13:42"
+    },
+    {
+      "title": "European shares edge off two-week lows as central bank ’super week’ looms",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/european-shares-edge-off-twoweek-lows-as-central-bank-super-week-looms-5084543",
+      "time": "2026-12-14T13:33"
+    }
+  ],
+  "lesson": "盤前大升嘅消息股（今日 ORKA、LEGN）如果已經由盤前高回吐一大截，用盤前高做入場價會離得好遠；寧願等佢企返 VWAP 同 5 分鐘 EMA 9，再升穿盤前高先追。",
+  "disclaimer": "Day Trade 風險極高，可能損失全部本金。報告由 AI 整理；落單前請自行核對價位，並按自己嘅風險上限計股數。"
+}

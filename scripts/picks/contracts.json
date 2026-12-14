@@ -550,5 +550,35 @@
   "id": 44001820,
   "type": "STK",
   "name": "Delta Air Lines"
+ },
+ "CELH": {
+  "id": 71364351,
+  "type": "STK",
+  "name": "Celsius Holdings"
+ },
+ "ORKA": {
+  "id": 726080140,
+  "type": "STK",
+  "name": "Oruka Therapeutics"
+ },
+ "LEGN": {
+  "id": 425569443,
+  "type": "STK",
+  "name": "Legend Biotech ADR"
+ },
+ "BA": {
+  "id": 4762,
+  "type": "STK",
+  "name": "Boeing"
+ },
+ "BMY": {
+  "id": 5111,
+  "type": "STK",
+  "name": "Bristol-Myers Squibb"
+ },
+ "HPQ": {
+  "id": 209411801,
+  "type": "STK",
+  "name": "HP Inc"
  }
 }

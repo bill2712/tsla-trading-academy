@@ -1,6 +1,53 @@
 {
- "updated": "2026-12-11T13:58:33.773Z",
+ "updated": "2026-12-14T14:01:53.960Z",
  "days": [
+  {
+   "date": "2026-12-14",
+   "version": 3,
+   "status": "premarket",
+   "bias": "中性",
+   "headline": "⏰ 今日報告遲咗（美東 08:57 先開始）。期指微升。Long 專區得 1 隻日線升勢股 CELH（C 級，冇消息）；ORKA、LEGN 有藥物數據但盤前已經回吐。沽空 BA（7",
+   "n": 5,
+   "top": [
+    {
+     "sym": "CELH",
+     "gapPct": 4.29,
+     "rvol": 2.32,
+     "beginner": "中等",
+     "grade": "C"
+    },
+    {
+     "sym": "ORKA",
+     "gapPct": 13.42,
+     "rvol": 107.8,
+     "beginner": "高風險",
+     "grade": "B"
+    },
+    {
+     "sym": "LEGN",
+     "gapPct": 11.97,
+     "rvol": 88.6,
+     "beginner": "高風險",
+     "grade": "C"
+    },
+    {
+     "sym": "BA",
+     "gapPct": -4.03,
+     "rvol": 12.11,
+     "beginner": "中等",
+     "grade": "B"
+    },
+    {
+     "sym": "BMY",
+     "gapPct": -7.21,
+     "rvol": 203.96,
+     "beginner": "中等",
+     "grade": "B"
+    }
+   ],
+   "reviewed": false,
+   "again": []
+  },
   {
    "date": "2026-12-11",
    "version": 3,
@@ -45,7 +92,7 @@
      "grade": "B"
     }
    ],
-   "reviewed": false,
+   "reviewed": true,
    "preopen": "08:58",
    "again": []
   },

@@ -1328,5 +1328,66 @@
         "note": "IBKR 即時 23.24（+8.7%），盤前成交得約 1,500 股，流動性唔夠。只係提示。"
       }
     ]
+  },
+  "review": {
+    "writtenAt": "2026-12-14T13:57:34.890Z",
+    "summary": "主計劃 2 隻觸發：AAL 做多 09:35 觸發，收市計約 +1.04R；GME 沽空 14:10 先觸發，收市計約 +0.85R，合共約 +1.9R（兩隻都未到 Target，係收市價計）。NCLH、APP、PL 冇到入場價；PL 開市反而急升到 11.90，冇觸發係好事。後備 ORB（只作記錄）：NCLH、PL 都中 Stop，當日 −2R；由 2026-10-29 起累計 30 次、贏 2 次、約 −22.6R。",
+    "items": [
+      {
+        "sym": "NCLH",
+        "open": 19.43,
+        "high": 19.57,
+        "low": 19.05,
+        "close": 19.08,
+        "chgFromOpenPct": -1.8,
+        "hitPmh": false,
+        "verdict": "未觸發（入場價冇到）｜後備 5 分鐘 ORB：入 19.54／Stop 19.22／目標 20.18 → 09:35 觸發，12:35 中 Stop（−1R）",
+        "note": ""
+      },
+      {
+        "sym": "APP",
+        "open": 455.37,
+        "high": 455.9,
+        "low": 438.18,
+        "close": 448.54,
+        "chgFromOpenPct": -1.5,
+        "hitPmh": false,
+        "verdict": "未觸發（入場價冇到）｜後備 5 分鐘 ORB：入 455.91／Stop 441.9／目標 483.94 → 冇觸發",
+        "note": ""
+      },
+      {
+        "sym": "AAL",
+        "open": 12.45,
+        "high": 13.07,
+        "low": 12.26,
+        "close": 12.91,
+        "chgFromOpenPct": 3.69,
+        "hitPmh": true,
+        "verdict": "09:35 觸發 → 收市前未到 Stop／Target（收市計 1.04R）",
+        "note": ""
+      },
+      {
+        "sym": "GME",
+        "open": 21.66,
+        "high": 22.99,
+        "low": 20.75,
+        "close": 20.8,
+        "chgFromOpenPct": -3.97,
+        "hitPmh": true,
+        "verdict": "14:10 觸發 → 收市前未到 Stop／Target（收市計 0.85R）",
+        "note": ""
+      },
+      {
+        "sym": "PL",
+        "open": 11.05,
+        "high": 11.9,
+        "low": 10.46,
+        "close": 11.85,
+        "chgFromOpenPct": 7.19,
+        "hitPmh": true,
+        "verdict": "未觸發（入場價冇到）｜後備 5 分鐘 ORB：入 10.7／Stop 11.15／目標 9.81 → 09:35 觸發，10:10 中 Stop（−1R）",
+        "note": ""
+      }
+    ]
   }
 }
