@@ -1303,5 +1303,66 @@
     ],
     "summary": "5 隻都未觸發，冇一隻要追：Long 專區最接近係 CELH（36.86，就喺入場價 37.00 下面）；ORKA、LEGN 顯示「作廢」係程式按 Stop 計，其實未觸發，但離入場價 1.3–1.5 ATR。沽空 BA 差 0.03 ATR 最接近，09:35 後確認先入；BMY 一樣係程式按 Stop 計，離入場價約 1.6 ATR。QQQ 即時 +0.19%（IBKR REALTIME）。",
     "newMovers": []
+  },
+  "review": {
+    "writtenAt": "2026-12-15T13:09:19.557Z",
+    "summary": "主計劃 2 隻觸發：ORKA 做多 09:35 觸發即刻中 Stop（−1R），之後先升到 118.72；BA 沽空 09:35 觸發，成交價 151.73 跳過入場價，收市計約 +0.17R。合共約 −0.83R。CELH、LEGN、BMY 冇到入場價；CELH 收市跌 6%、LEGN 跌 11%，冇觸發係好事。後備 ORB（只作記錄）：BMY 中 Stop，當日 −1R；由 2026-10-29 起累計 31 次、贏 2 次、約 −23.6R。",
+    "items": [
+      {
+        "sym": "CELH",
+        "open": 36.8,
+        "high": 37.2,
+        "low": 34.48,
+        "close": 34.53,
+        "chgFromOpenPct": -6.17,
+        "hitPmh": true,
+        "verdict": "未觸發（入場價冇到）｜後備 5 分鐘 ORB：入 37.21／Stop 36.3／目標 39.03 → 冇觸發",
+        "note": ""
+      },
+      {
+        "sym": "ORKA",
+        "open": 104.68,
+        "high": 118.72,
+        "low": 103,
+        "close": 109.38,
+        "chgFromOpenPct": 4.49,
+        "hitPmh": true,
+        "verdict": "09:35 觸發 → 09:35 中 Stop（−1R）",
+        "note": ""
+      },
+      {
+        "sym": "LEGN",
+        "open": 17.95,
+        "high": 18.2,
+        "low": 15.7,
+        "close": 16.04,
+        "chgFromOpenPct": -10.67,
+        "hitPmh": false,
+        "verdict": "未觸發（入場價冇到）｜後備 5 分鐘 ORB：入 18.21／Stop 17.61／目標 19.42 → 冇觸發",
+        "note": ""
+      },
+      {
+        "sym": "BA",
+        "open": 153.81,
+        "high": 154.18,
+        "low": 150.06,
+        "close": 151.18,
+        "chgFromOpenPct": -1.71,
+        "hitPmh": false,
+        "verdict": "09:35 觸發 → 收市前未到 Stop／Target（收市計 0.17R）；成交價 151.73（跳過入場價）",
+        "note": ""
+      },
+      {
+        "sym": "BMY",
+        "open": 55.44,
+        "high": 55.85,
+        "low": 53.4,
+        "close": 54.87,
+        "chgFromOpenPct": -1.04,
+        "hitPmh": false,
+        "verdict": "未觸發（入場價冇到）｜後備 5 分鐘 ORB：入 53.89／Stop 54.72／目標 52.23 → 09:35 觸發，09:40 中 Stop（−1R）",
+        "note": ""
+      }
+    ]
   }
 }

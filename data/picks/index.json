@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-14T14:02:25.385Z",
+ "updated": "2026-12-15T13:12:41.214Z",
  "days": [
+  {
+   "date": "2026-12-15",
+   "version": 3,
+   "status": "premarket",
+   "bias": "中性偏好",
+   "headline": "Oracle 業績帶動期指反彈約 1%。Long 專區 3 隻：KOD（Phase 3 正面、日線升勢）、ORCL（業績指引向好）、AGLT（C 級）。沽空 BP（回購延後）。",
+   "n": 4,
+   "top": [
+    {
+     "sym": "KOD",
+     "gapPct": 13.2,
+     "rvol": 125.13,
+     "beginner": "高風險",
+     "grade": "B"
+    },
+    {
+     "sym": "ORCL",
+     "gapPct": 4.79,
+     "rvol": 4.41,
+     "beginner": "中等",
+     "grade": "B"
+    },
+    {
+     "sym": "AGLT",
+     "gapPct": 4.64,
+     "rvol": 2.66,
+     "beginner": "高風險",
+     "grade": "C"
+    },
+    {
+     "sym": "BP",
+     "gapPct": -3.15,
+     "rvol": 8.47,
+     "beginner": "中等",
+     "grade": "B"
+    }
+   ],
+   "reviewed": false,
+   "again": []
+  },
   {
    "date": "2026-12-14",
    "version": 3,
@@ -45,7 +85,7 @@
      "grade": "B"
     }
    ],
-   "reviewed": false,
+   "reviewed": true,
    "preopen": "09:02",
    "again": []
   },

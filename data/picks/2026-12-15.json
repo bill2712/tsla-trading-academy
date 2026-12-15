@@ -1,0 +1,1023 @@
+{
+  "version": 3,
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T13:12:22Z",
+  "status": "premarket",
+  "dataQuality": "partial",
+  "scanTime": "08:11",
+  "rules": {
+    "gapAbs": 3,
+    "rvol": 2,
+    "pmVolume": 200000,
+    "pmVolumeEarly": 100000,
+    "floatM": 30,
+    "atrPct": 2,
+    "spreadPct": 0.1
+  },
+  "sources": [
+    {
+      "name": "Alpaca SIP（K 線、RVOL、ATR、EMA 9、日線趨勢）",
+      "ok": true,
+      "note": "數據截至美東約 08:00"
+    },
+    {
+      "name": "IBKR 掃描器（升跌幅、短線成交）",
+      "ok": true,
+      "note": "美東 08:11"
+    },
+    {
+      "name": "IBKR 即時報價（指數同 4 隻候選股）",
+      "ok": true,
+      "note": "REALTIME（VIX 係延遲報價），美東 08:12–08:16"
+    },
+    {
+      "name": "IBKR 15 分鐘 K 線（Long 專區）",
+      "ok": false,
+      "note": "今日冇攞；RVOL 用 Alpaca 同時段計"
+    },
+    {
+      "name": "IBKR 業績摘要（ORCL）",
+      "ok": false,
+      "note": "今日冇攞；業績數字來自 Seeking Alpha"
+    },
+    {
+      "name": "新聞：Alpaca/Benzinga、Seeking Alpha、Google News、Investing.com、SEC EDGAR",
+      "ok": true
+    },
+    {
+      "name": "Finviz",
+      "ok": true
+    },
+    {
+      "name": "經濟日曆（ForexFactory／Nasdaq）",
+      "ok": false,
+      "note": "今日攞唔到資料"
+    },
+    {
+      "name": "TradingCalc（Market Profile + R:R 核對）",
+      "ok": false,
+      "note": "今日冇做；R:R 人手計"
+    },
+    {
+      "name": "trader-news／trader-analyst／trader-pelosi",
+      "ok": false,
+      "note": "skill 未裝，今日冇跑"
+    },
+    {
+      "name": "CNBC／TradeThatSwing 網上搜尋",
+      "ok": false,
+      "note": "今日冇做"
+    },
+    {
+      "name": "IBKR 即時報價同盤前 K 線",
+      "ok": true,
+      "note": "4 隻 pick，美東 08:12"
+    }
+  ],
+  "headline": "Oracle 業績帶動期指反彈約 1%。Long 專區 3 隻：KOD（Phase 3 正面、日線升勢）、ORCL（業績指引向好）、AGLT（C 級）。沽空 BP（回購延後）。",
+  "market": {
+    "bias": "中性偏好",
+    "summary": "IBKR 即時（08:12）：QQQ +1.18%、SPY +0.93%、IWM +0.73%、SMH +1.17%、VIX 23.34（−5.2%，IBKR 延遲報價）。尋日收市大市回落（SPY 收 697.43），今朝期指反彈，Investing.com 話係 Oracle 業績帶動 AI 股氣氛。WSJ 報道亞特蘭大聯儲 Bostic 唔支持點陣圖較低嘅 2027 利率預測。能源股（BP、TotalEnergies、Shell）盤前偏軟。指數日線仍然係跌勢。今日經濟日曆攞唔到資料。",
+    "base": {
+      "spy": 0.93,
+      "qqq": 1.18
+    },
+    "indices": [
+      {
+        "sym": "QQQ",
+        "last": 639.25,
+        "chgPct": 1.18,
+        "note": "IBKR 即時 08:16"
+      },
+      {
+        "sym": "SPY",
+        "last": 703.89,
+        "chgPct": 0.93,
+        "note": "IBKR 即時"
+      },
+      {
+        "sym": "IWM",
+        "last": 261.76,
+        "chgPct": 0.73,
+        "note": "IBKR 即時"
+      },
+      {
+        "sym": "SMH",
+        "last": 419.73,
+        "chgPct": 1.17,
+        "note": "IBKR 即時"
+      },
+      {
+        "sym": "VIX",
+        "last": 23.34,
+        "chgPct": -5.16,
+        "note": "IBKR 延遲報價"
+      }
+    ],
+    "events": [],
+    "earnings": [
+      {
+        "sym": "ORCL",
+        "when": "昨日盤後",
+        "note": "FY27 收入指引 900 億美元以上；今日 pick"
+      }
+    ]
+  },
+  "scan": [
+    {
+      "sym": "KOD",
+      "price": 134.75,
+      "gapPct": 13.2,
+      "rvol": 125.13,
+      "pmVolume": 78204,
+      "avgVolume": 766617,
+      "floatM": 59.81,
+      "atrPct": 4.95,
+      "spreadPct": 1.13,
+      "rsQqq": 12.08,
+      "ema9Pct": -0.49,
+      "trend": "up",
+      "catalyst": "Phase 3 PEAK 正面",
+      "verdict": "pick",
+      "note": "日線升勢；RVOL 125；Phase 3 正面"
+    },
+    {
+      "sym": "ORCL",
+      "price": 103.32,
+      "gapPct": 4.79,
+      "rvol": 4.41,
+      "pmVolume": 2467411,
+      "avgVolume": 32894775,
+      "floatM": 1910,
+      "atrPct": 5.84,
+      "spreadPct": 0.11,
+      "rsQqq": 3.67,
+      "ema9Pct": 0.93,
+      "trend": "down",
+      "catalyst": "Q2 業績、FY27 指引",
+      "verdict": "pick",
+      "note": "RVOL 4.4、盤前成交逾 200 萬股"
+    },
+    {
+      "sym": "AGLT",
+      "price": 11.27,
+      "gapPct": 4.64,
+      "rvol": 2.66,
+      "pmVolume": 73983,
+      "avgVolume": 3115153,
+      "floatM": 38.85,
+      "atrPct": 11.51,
+      "spreadPct": 0.44,
+      "rsQqq": 3.52,
+      "ema9Pct": 0.24,
+      "trend": "mixed",
+      "catalyst": "業務更新預期",
+      "verdict": "pick",
+      "note": "C 級：RVOL 2.7，冇新消息"
+    },
+    {
+      "sym": "BP",
+      "price": 40.62,
+      "gapPct": -3.15,
+      "rvol": 8.47,
+      "pmVolume": 646317,
+      "avgVolume": 6540039,
+      "floatM": 2580,
+      "atrPct": 2.17,
+      "spreadPct": 2.85,
+      "rsQqq": -4.27,
+      "ema9Pct": -0.26,
+      "trend": "down",
+      "catalyst": "回購延後",
+      "verdict": "pick",
+      "note": "日線跌勢、RVOL 8.5、成交大"
+    },
+    {
+      "sym": "ABVX",
+      "price": 74.76,
+      "gapPct": 4.9,
+      "rvol": 10.61,
+      "pmVolume": 41449,
+      "avgVolume": 2117930,
+      "floatM": 79.31,
+      "atrPct": 6.3,
+      "spreadPct": 0.44,
+      "rsQqq": 3.78,
+      "ema9Pct": -0.19,
+      "trend": "down",
+      "catalyst": "Q3 業績",
+      "verdict": "watch",
+      "note": "盤前成交約 4.1 萬股、日線跌勢"
+    },
+    {
+      "sym": "RLAY",
+      "price": 20.99,
+      "gapPct": 7.2,
+      "rvol": 7.25,
+      "pmVolume": 8181,
+      "avgVolume": 3109127,
+      "floatM": 173.08,
+      "atrPct": 5.31,
+      "spreadPct": 0.81,
+      "rsQqq": 6.08,
+      "ema9Pct": -0.03,
+      "trend": "up",
+      "catalyst": "—",
+      "verdict": "watch",
+      "note": "盤前成交約 8,200 股"
+    },
+    {
+      "sym": "MSFT",
+      "price": 434.06,
+      "gapPct": 1.37,
+      "rvol": 3.1,
+      "pmVolume": 585863,
+      "avgVolume": 27675860,
+      "floatM": 7310,
+      "atrPct": 3.49,
+      "spreadPct": 0.11,
+      "rsQqq": 0.25,
+      "ema9Pct": 0.14,
+      "trend": "down",
+      "catalyst": "JPMorgan Analyst Focus List",
+      "verdict": "watch",
+      "note": "Gap 1.4%（< 3%）"
+    },
+    {
+      "sym": "PLAY",
+      "price": 6.07,
+      "gapPct": 19.02,
+      "rvol": 21.38,
+      "pmVolume": 70508,
+      "avgVolume": 1642420,
+      "floatM": null,
+      "atrPct": 10.98,
+      "spreadPct": 0.83,
+      "rsQqq": 17.9,
+      "ema9Pct": 1.49,
+      "trend": "down",
+      "catalyst": "未核實",
+      "verdict": "watch",
+      "note": "冇消息、差價 0.83%、日線跌勢"
+    },
+    {
+      "sym": "ABSI",
+      "price": 5.5,
+      "gapPct": -46.5,
+      "rvol": 765.57,
+      "pmVolume": 15652072,
+      "avgVolume": 4738077,
+      "floatM": 149.12,
+      "atrPct": 9.05,
+      "spreadPct": 0.18,
+      "rsQqq": -47.62,
+      "ema9Pct": -27.06,
+      "trend": "mixed",
+      "catalyst": "Phase 2a 數據後急跌",
+      "verdict": "avoid",
+      "note": "已經跌 46%、股價貼近 5 元"
+    },
+    {
+      "sym": "SNDX",
+      "price": 8.07,
+      "gapPct": -3.81,
+      "rvol": 11.38,
+      "pmVolume": 11478,
+      "avgVolume": 3656211,
+      "floatM": 81.82,
+      "atrPct": 8.23,
+      "spreadPct": 6.62,
+      "rsQqq": -4.93,
+      "ema9Pct": -1.09,
+      "trend": "down",
+      "catalyst": "Jefferies 降評級",
+      "verdict": "avoid",
+      "note": "差價 6.6%"
+    },
+    {
+      "sym": "ACI",
+      "price": 11.55,
+      "gapPct": -3.1,
+      "rvol": 7.98,
+      "pmVolume": 52300,
+      "avgVolume": 6304098,
+      "floatM": 315.09,
+      "atrPct": 3.86,
+      "spreadPct": 1.73,
+      "rsQqq": -4.22,
+      "ema9Pct": -0.26,
+      "trend": "down",
+      "catalyst": "Wells Fargo 降評級",
+      "verdict": "skip",
+      "note": "差價 1.7%"
+    },
+    {
+      "sym": "TTE",
+      "price": 79.78,
+      "gapPct": -1.89,
+      "rvol": 9.11,
+      "pmVolume": 33756,
+      "avgVolume": 1097785,
+      "floatM": 2100,
+      "atrPct": 1.88,
+      "spreadPct": 0.05,
+      "rsQqq": -3.01,
+      "ema9Pct": -0.31,
+      "trend": "down",
+      "catalyst": "出售剛果油田權益",
+      "verdict": "skip",
+      "note": "Gap −1.9%（< 3%）"
+    },
+    {
+      "sym": "SHEL",
+      "price": 90.62,
+      "gapPct": -1.8,
+      "rvol": 3.29,
+      "pmVolume": 156208,
+      "avgVolume": 4091486,
+      "floatM": 2810,
+      "atrPct": 2.04,
+      "spreadPct": 0.04,
+      "rsQqq": -2.92,
+      "ema9Pct": -0.02,
+      "trend": "down",
+      "catalyst": "—",
+      "verdict": "skip",
+      "note": "Gap −1.8%（< 3%）"
+    },
+    {
+      "sym": "TSLA",
+      "price": 370.82,
+      "gapPct": 2.28,
+      "rvol": 0.86,
+      "pmVolume": 921148,
+      "avgVolume": 36022972,
+      "floatM": 2820,
+      "atrPct": 5.25,
+      "spreadPct": 0.05,
+      "rsQqq": 1.16,
+      "ema9Pct": -0.03,
+      "trend": "mixed",
+      "catalyst": "—",
+      "verdict": "skip",
+      "note": "Gap 2.28%、RVOL 0.86，未達標"
+    }
+  ],
+  "fewPicksReason": "只有 4 隻合格（目標 5–7 隻）。ABVX、RLAY 盤前成交太少；MSFT、TTE、SHEL Gap 未夠 3%；ABSI 已經跌 46%、股價貼近 5 元；SNDX、ACI 差價太闊；昨日 5 隻 RVOL 全部未夠 2。",
+  "longFocus": {
+    "summary": "做多合格 3 隻，日線升勢得 KOD 一隻：Phase 3 正面、跳空到 52 週新高，但盤前由 143 回落到 134.60，入場價離而家約 1.4 ATR、差價闊。ORCL 業績後已經高過盤前高，入場價 104.85 貼住而家價格，但日線跌勢。AGLT 係 C 級題材股。09:35 後升穿先入，A+ 過濾唔齊就唔做，11:30 前未觸發就放棄。",
+    "items": [
+      {
+        "sym": "KOD",
+        "trend": "up",
+        "setups": "Flat Top（143.00）→ EMA 9 回調 → Bull Flag → 30 分鐘 ORB",
+        "note": "成交薄、差價闊，先要企返 5 分鐘 EMA 9"
+      },
+      {
+        "sym": "ORCL",
+        "trend": "down",
+        "setups": "開市推動（104.85）→ EMA 9 回調 → 30 分鐘 ORB",
+        "note": "20 日線 105.49 就喺上面"
+      },
+      {
+        "sym": "AGLT",
+        "trend": "mixed",
+        "setups": "Flat Top（11.40）→ 30 分鐘 ORB",
+        "note": "C 級：冇新消息"
+      }
+    ]
+  },
+  "carryover": {
+    "fromDate": "2026-12-14",
+    "summary": "上一份報告係 12/14（上一個交易日）。5 隻全部 skip：今日盤前 RVOL 全部未夠 2。",
+    "items": [
+      {
+        "sym": "CELH",
+        "prevSide": "Long",
+        "prevResult": "未觸發（入場價冇到）",
+        "yClose": 34.53,
+        "yChgPct": -2.47,
+        "yClosePos": 0.02,
+        "yVolRatio": 0.9,
+        "price": 34.76,
+        "gapPct": 0.67,
+        "rvol": 0.08,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 34.76（+0.67%）、RVOL 0.08，未夠 2。上一日：未觸發（入場價冇到），收 34.53。",
+        "levels": "上一日高 37.2、上一日低 34.48、上一日收 34.53"
+      },
+      {
+        "sym": "ORKA",
+        "prevSide": "Long",
+        "prevResult": "09:35 觸發 → 09:35 中 Stop（−1R）",
+        "yClose": 109.37,
+        "yChgPct": 16.26,
+        "yClosePos": 0.41,
+        "yVolRatio": 5.21,
+        "price": 111.69,
+        "gapPct": 2.12,
+        "rvol": 0.2,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 111.69（+2.12%）、RVOL 0.2，未夠 2。上一日：09:35 觸發 → 09:35 中 Stop（−1R），收 109.37。",
+        "levels": "上一日高 118.72、上一日低 103、上一日收 109.37"
+      },
+      {
+        "sym": "LEGN",
+        "prevSide": "Long",
+        "prevResult": "未觸發（入場價冇到）",
+        "yClose": 16.05,
+        "yChgPct": -4.41,
+        "yClosePos": 0.14,
+        "yVolRatio": 2.4,
+        "price": 16.24,
+        "gapPct": 1.18,
+        "rvol": 0.05,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 16.24（+1.18%）、RVOL 0.05，未夠 2。上一日：未觸發（入場價冇到），收 16.05。",
+        "levels": "上一日高 18.2、上一日低 15.7、上一日收 16.05"
+      },
+      {
+        "sym": "BA",
+        "prevSide": "Short",
+        "prevResult": "09:35 觸發 → 收市前未到 Stop／Target（收市計 0.17R）；成交價 151.73（跳過入場價）",
+        "yClose": 151.17,
+        "yChgPct": -5.44,
+        "yClosePos": 0.27,
+        "yVolRatio": 2.73,
+        "price": 152.09,
+        "gapPct": 0.61,
+        "rvol": 0.43,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 152.09（+0.61%）、RVOL 0.43，未夠 2。上一日：09:35 觸發 → 收市前未到 Stop／Target（收市計 0.17R）；成交價 151.73（跳過入場價），收 151.17。",
+        "levels": "上一日高 154.18、上一日低 150.06、上一日收 151.17"
+      },
+      {
+        "sym": "BMY",
+        "prevSide": "Short",
+        "prevResult": "未觸發（入場價冇到）",
+        "yClose": 54.87,
+        "yChgPct": -8.4,
+        "yClosePos": 0.6,
+        "yVolRatio": 3.96,
+        "price": 55.22,
+        "gapPct": 0.64,
+        "rvol": 0.14,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 55.22（+0.64%）、RVOL 0.14，未夠 2。上一日：未觸發（入場價冇到），收 54.87。",
+        "levels": "上一日高 55.85、上一日低 53.4、上一日收 54.87"
+      }
+    ]
+  },
+  "picks": [
+    {
+      "sym": "KOD",
+      "price": 134.6,
+      "prevClose": 119.04,
+      "gapPct": 13.2,
+      "pmVolume": 78204,
+      "pmVolPct": 10.2,
+      "avgVolume": 766617,
+      "rvol": 125.13,
+      "spread": 1.5,
+      "spreadPct": 1.13,
+      "atr": 5.89,
+      "atrPct": 4.95,
+      "mktCapB": 8.55,
+      "floatM": 59.81,
+      "rsQqq": 12.08,
+      "rsSpy": 12.3,
+      "ema9": 135.41,
+      "ema9Pct": -0.49,
+      "ema9Step": "5m",
+      "ema9Daily": 116.73,
+      "dailyTrend": "up",
+      "news": [
+        {
+          "title": "Kodiak Sciences Announces Positive Topline Results from Phase 3 PEAK Study of Keyzelody™ (KSI-101)",
+          "source": "fiscal.ai（Alpaca）",
+          "url": "https://stocknews.ai/signal/n-6b2128a31018d3cf2ac194c4",
+          "time": "2026-12-15T12:32"
+        },
+        {
+          "title": "KOD: Keyzelody met PEAK’s key endpoints, delivering strong vision gains and retinal drying",
+          "source": "TradingView（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNa2ZWSnIzQTRoa20xbDVXUzFCdkdSZ0h5RG1Gc2JwNUVUNFAwUFdQRjEtdF9BU2tzSXF6bnBwdGpxOUZSZTU4YVBwVVJpSElTTVJrZU9PcjhPMjB3S3RJcEZXeDAzazdHSS1pUll1WWFPV0laUlFDRkU3TDJwNDBhNVZ2YkJsVDhFWW1BcVFIODFmeENPWGhac0xLRnFKVGxxdWNBVnVONGxtaWx6Ymh4V2RJSk9qMVppUUlNYk5sYWJ4Q3ZjVlVzZ25lTkduSFBBWkNsRllhTFlkWjRqcDBPbHF6dzJzYS1FODVWXzd0bldPTi1wal9PV0ZhTm9QdnBJ?oc=5",
+          "time": "2026-12-15T12:08"
+        },
+        {
+          "title": "Kodiak Sciences jumps 14% after Keyzelody meets Phase 3 trial goals",
+          "source": "Finviz",
+          "url": "https://finance.yahoo.com/healthcare/articles/kodiak-sciences-jumps-14-keyzelody-124629344.html",
+          "time": ""
+        },
+        {
+          "title": "Keyzelody (KSI-101) Meets Primary and Key Secondary Endpoints in Phase 3 PEAK Study in Patients with Macular Edema Secondary to Inflammation (MESI), Demonstrating a Potential New Intravitreal Biologic Therapy with a Fast and Powerful Efficacy Profile",
+          "source": "Finviz",
+          "url": "https://finviz.com/news/433508/keyzelody-ksi-101-meets-primary-and-key-secondary-endpoints-in-phase-3-peak-study-in-patients-with-macular-edema-secondary-to-inflammation-mesi-demonstrating-a-potential-new-intravitreal-biologic-therapy-with-a-fast-and-powerful-efficacy-profile",
+          "time": ""
+        }
+      ],
+      "name": "Kodiak Sciences",
+      "grade": "B",
+      "beginner": "高風險",
+      "direction": "Long",
+      "score": 64,
+      "levels": {
+        "pmh": 143,
+        "pml": 122.01,
+        "pdh": 121.39,
+        "pdl": 116.98,
+        "pdc": 119.04,
+        "other": [
+          {
+            "label": "20 日高／52 週高",
+            "price": 123
+          },
+          {
+            "label": "20 日線",
+            "price": 111.54
+          },
+          {
+            "label": "50 日線",
+            "price": 102
+          }
+        ]
+      },
+      "why": "Kodiak 公布 Phase 3 PEAK 研究 Keyzelody（KSI-101）正面頂線結果（fiscal.ai／Alpaca），盤前升約 13%（IBKR 即時 134.60），RVOL 125，日線升勢，跳空高過 52 週高 123。",
+      "catalyst": "Phase 3 PEAK 研究達到主要終點：視力改善同視網膜乾化（TradingView）。後期臨床成功，屬實質催化劑。",
+      "technical": "日線升勢：收市 119.04 高過 20 日線 111.54，20 日線高過 50 日線 102.00。今日跳空高過 52 週高 123；盤前 122.01–143.00，由高位回落到 134.60，喺 5 分鐘 EMA 9（135.41）下面少少。",
+      "setup": "Flat Top：盤前高 143.00，09:35 後升穿 143.05 先入；未到就等企返 5 分鐘 EMA 9 之後嘅回調",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:12）：QQQ +1.18%、SPY +0.93%、IWM +0.73%、SMH +1.17%、VIX 23.34（−5.2%，IBKR 延遲報價）。尋日收市大市回落（SPY 收 697.43），今朝期指反彈，Investing.com 話係 Oracle 業績帶動 AI 股氣氛。WSJ 報道亞特蘭大聯儲 Bostic 唔支持點陣圖較低嘅 2027 利率預測。能源股（BP、TotalEnergies、Shell）盤前偏軟。指數日線仍然係跌勢。今日經濟日曆攞唔到資料。 KOD 嘅升幅係公司消息。",
+        "fundamentals": "Phase 3 正面結果，屬重大催化劑。",
+        "technical": "跳空到 52 週新高，上面冇日線阻力；下面 123（舊高）同 122.01（盤前低）係支持。",
+        "tape": "盤前成交約 9.2 萬股（IBKR），買 131.50／賣 133.00，差價約 1.1%；最後成交時間較早。",
+        "intuition": "信心中等：消息強、日線升勢，但盤前成交薄、差價闊，入場價離而家約 1.4 ATR。"
+      },
+      "trade": {
+        "side": "Long",
+        "trigger": "09:35 後升穿盤前高 143.00，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+        "entry": 143.05,
+        "stop": 140.1,
+        "target1": 148.95,
+        "target2": 151.9,
+        "rr": 2
+      },
+      "plan": {
+        "long": "升穿 143.00 用 Buy Stop 143.05 入，Stop 140.10（0.5 ATR），T1 148.95、T2 151.90；+1R（146.00）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+        "short": "唔做沽空：Phase 3 正面、日線升勢。",
+        "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。開市跌穿 123（舊 52 週高）就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 31 次、贏 2 次、約 −23.6R。"
+      },
+      "risks": [
+        "盤前成交約 9.2 萬股（IBKR），低過 10 萬標準：揀佢係因為 RVOL 125 兼 Phase 3 消息；開市頭 5 分鐘成交唔夠平時 2 倍就唔做",
+        "盤前差價高過 0.1% 標準：開市後差價通常收窄，未收窄就唔做",
+        "而家喺 5 分鐘 EMA 9 下面少少：企返先算轉強",
+        "入場價離而家約 1.4 ATR，今日可能觸發唔到"
+      ],
+      "lists": [
+        "IBKR 升幅掃描",
+        "Long 專區草稿"
+      ],
+      "ibkr": {
+        "at": "2026-12-15T13:12:35.441Z",
+        "atET": "08:12",
+        "status": "REALTIME",
+        "last": 134.6,
+        "ts": "2026-12-15T12:51:33.000Z",
+        "halted": false,
+        "bid": 131.5,
+        "ask": 133,
+        "bidSize": 50,
+        "askSize": 140,
+        "volume": 91914.464611,
+        "chgPct": 13.07,
+        "spread": 1.5,
+        "spreadPct": 1.134,
+        "gapNow": 13.07
+      },
+      "spreadFrom": "IBKR"
+    },
+    {
+      "sym": "ORCL",
+      "price": 104.79,
+      "prevClose": 98.6,
+      "gapPct": 4.79,
+      "pmVolume": 2467411,
+      "pmVolPct": 7.5,
+      "avgVolume": 32894775,
+      "rvol": 4.41,
+      "spread": 0.11,
+      "spreadPct": 0.11,
+      "atr": 5.76,
+      "atrPct": 5.84,
+      "mktCapB": 333.13,
+      "floatM": 1910,
+      "rsQqq": 3.67,
+      "rsSpy": 3.89,
+      "ema9": 102.37,
+      "ema9Pct": 0.93,
+      "ema9Step": "5m",
+      "ema9Daily": 100.04,
+      "dailyTrend": "down",
+      "news": [
+        {
+          "title": "Oracle's cloud capacity arrives ahead of schedule, but long-term overhangs persist: analysts",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/ORCL/news?source=feed_symbol_ORCL",
+          "time": "2026-12-15T13:01"
+        },
+        {
+          "title": "Oracle Launches New Purchasing Model for AI and Cloud Portfolio",
+          "source": "fiscal.ai（Alpaca）",
+          "url": "https://www.marketscreener.com/news/oracle-launches-new-purchasing-model-for-ai-and-cloud-portfolio-ce7850ded089f42c",
+          "time": "2026-12-15T11:32"
+        },
+        {
+          "title": "Oracle projects FY2027 revenue of $90B+ and raises non-GAAP EPS outlook to $8.10+ as it expects ~(-$5B) free cash flow in 2H FY2027",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/ORCL/news?source=feed_symbol_ORCL",
+          "time": "2026-12-15T01:05"
+        },
+        {
+          "title": "Oracle Corporation (ORCL) Q2 2027 Earnings Call Transcript",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/article/4977799-oracle-corporation-orcl-q2-2027-earnings-call-transcript?source=feed_symbol_ORCL",
+          "time": "2026-12-15T01:04"
+        }
+      ],
+      "name": "Oracle",
+      "grade": "B",
+      "beginner": "中等",
+      "direction": "Long",
+      "score": 64,
+      "levels": {
+        "pmh": 103.59,
+        "pml": 99.53,
+        "pdh": 103.5,
+        "pdl": 97.44,
+        "pdc": 98.6,
+        "other": [
+          {
+            "label": "昨日高",
+            "price": 103.5
+          },
+          {
+            "label": "20 日線",
+            "price": 105.49
+          },
+          {
+            "label": "50 日線",
+            "price": 120.47
+          }
+        ]
+      },
+      "why": "Oracle 公布第二季業績，預測 2027 財年收入 900 億美元以上、上調 non-GAAP EPS 預測到 8.10 美元以上（Seeking Alpha）。盤前升約 6.3%（IBKR 即時 104.79），RVOL 4.4，盤前成交約 452 萬股（IBKR），差價細。",
+      "catalyst": "Q2 2027 業績：FY2027 收入預測 900 億美元以上、non-GAAP EPS 預測上調到 8.10 美元以上，但預期自由現金流約 −50 億美元（Seeking Alpha）；分析師話雲端容量提早到位，但長期隱憂仍在。IBKR 業績摘要今日冇攞。",
+      "technical": "日線跌勢：收市 98.60 低過 20 日線 105.49，20 日線低過 50 日線 120.47。盤前 99.53–103.59，IBKR 即時 104.79 已經高過 Alpaca 盤前高同昨日高 103.50；喺 5 分鐘 EMA 9 上面。",
+      "setup": "開市推動：IBKR 即時價已經高過盤前高，入場價改為 104.85（開市前要再核對）；跌返 103.50 下面就等 EMA 9 回調",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:12）：QQQ +1.18%、SPY +0.93%、IWM +0.73%、SMH +1.17%、VIX 23.34（−5.2%，IBKR 延遲報價）。尋日收市大市回落（SPY 收 697.43），今朝期指反彈，Investing.com 話係 Oracle 業績帶動 AI 股氣氛。WSJ 報道亞特蘭大聯儲 Bostic 唔支持點陣圖較低嘅 2027 利率預測。能源股（BP、TotalEnergies、Shell）盤前偏軟。指數日線仍然係跌勢。今日經濟日曆攞唔到資料。 ORCL 業績係今朝期指上升嘅主因之一。",
+        "fundamentals": "收入同 EPS 指引向好，但自由現金流負數。",
+        "technical": "升穿昨日高 103.50；上面 105.49（20 日線）係第一個阻力。",
+        "tape": "盤前成交約 452 萬股（IBKR），買 104.60／賣 104.71，差價約 0.1%。",
+        "intuition": "信心中等：業績同成交都夠，但日線跌勢，20 日線就喺上面。"
+      },
+      "trade": {
+        "side": "Long",
+        "trigger": "09:35 後升穿 104.85，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+        "entry": 104.85,
+        "stop": 101.97,
+        "target1": 110.61,
+        "target2": 113.49,
+        "rr": 2
+      },
+      "plan": {
+        "long": "IBKR 即時 104.79 已經高過 Alpaca 盤前高 103.59，入場價改為 104.85（開市前要再核對）。升穿用 Buy Stop 104.85 入，Stop 101.97（0.5 ATR），T1 110.61、T2 113.49；+1R（107.73）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+        "short": "唔做沽空：業績指引向好。",
+        "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。開市跌穿 103.50（昨日高）就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 31 次、贏 2 次、約 −23.6R。"
+      },
+      "risks": [
+        "日線跌勢，20 日線 105.49 就喺入場價上面",
+        "業績後跳空，開市可能先回吐",
+        "入場價貼住而家價格，開市前要再核對",
+        "盤前差價約 0.11%，略高過 0.1% 標準：成交大，開市後通常收窄"
+      ],
+      "lists": [
+        "IBKR 升幅掃描"
+      ],
+      "ibkr": {
+        "at": "2026-12-15T13:12:35.441Z",
+        "atET": "08:12",
+        "status": "REALTIME",
+        "last": 104.79,
+        "ts": "2026-12-15T13:11:06.000Z",
+        "halted": false,
+        "bid": 104.6,
+        "ask": 104.71,
+        "bidSize": 154,
+        "askSize": 3,
+        "volume": 4523009.893462,
+        "chgPct": 6.28,
+        "spread": 0.11,
+        "spreadPct": 0.105,
+        "gapNow": 6.28
+      },
+      "spreadFrom": "IBKR"
+    },
+    {
+      "sym": "AGLT",
+      "price": 11.31,
+      "prevClose": 10.77,
+      "gapPct": 4.64,
+      "pmVolume": 73983,
+      "pmVolPct": 2.37,
+      "avgVolume": 3115153,
+      "rvol": 2.66,
+      "spread": 0.05,
+      "spreadPct": 0.44,
+      "atr": 1.24,
+      "atrPct": 11.51,
+      "mktCapB": 2.75,
+      "floatM": 38.85,
+      "rsQqq": 3.52,
+      "rsSpy": 3.74,
+      "ema9": 11.24,
+      "ema9Pct": 0.24,
+      "ema9Step": "5m",
+      "ema9Daily": 9.37,
+      "dailyTrend": "mixed",
+      "news": [
+        {
+          "title": "Agility Robotics (AGLT) Jumps Before Updates As Valuation Questions Still Linger",
+          "source": "Yahoo Finance（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcEdVRlVsdXBIUW50YWx0YW1sQTJvMWJvQWNMS0tYZ1JPb2ZScnJiVEVOeWN2b1FWV09fd1JiYXlRVkxNNVJaejRiWnZDZUIxZGZmVlJ6RzhUcFFmNDI4dU1NVkF4ZWN3U2dOUGVuNXUwVW4ybVFDQXJZdzR4SHRyWHpTYktMRW9pOTQ3X3pJQ1BxRGlNQndHMFA1UDZqQzFVc3c?oc=5",
+          "time": "2026-12-14T13:09"
+        },
+        {
+          "title": "Can Agility Robotics (AGLT) Justify Its Price After A 42% Jump?",
+          "source": "Yahoo Finance（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVEpHYWdoTTN2amhCQkZDSkctUzZxM2h3WHZqeVRuUUI1cVlIanZCN0ZZNnJWR2VIV2szR29kbkJwOHpTazhsc24yX1JQNHB6M1p2SVZ5RTlXNVZrN18wZUMwRThyMXJ3b1kxQlFVbG9wV3ZodWNnOFJieVB5QXRnWktoVll6OUpuTXptZVhFcWFPVWNmVWNZeThkbkZnZDVKdGc?oc=5",
+          "time": "2026-12-14T12:08"
+        },
+        {
+          "title": "Agility Robotics (AGLT) Climbs 22% Ahead of This Week’s Business Updates",
+          "source": "Yahoo Finance（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX21NZDVpdTdhUDBQS3ZSSDRhNHpoWWNyS3dmVFh2QjUxWTFxVVJfUUFVYTNXS2VIYnhrdjdId0psZmw4ZXkyNjdySEgzWDNEdGNuQmpXVmFMbl95ZHNzRjhiT19Dbi1pSm1fbXR0ZGNuSVVFcXZpcFQ3SUZORGV4c2h6TERsVldvaVRYb1NGSUNTZHlPMHpEWEhBYmk?oc=5",
+          "time": "2026-12-14T03:09"
+        },
+        {
+          "title": "Agility Robotics to Showcase Next-Generation Humanoid Robot Digit 5 at CES 2027",
+          "source": "Finviz",
+          "url": "https://finviz.com/news/433526/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027",
+          "time": ""
+        }
+      ],
+      "name": "Agility Robotics",
+      "grade": "C",
+      "beginner": "高風險",
+      "direction": "Long",
+      "score": 52,
+      "levels": {
+        "pmh": 11.4,
+        "pml": 11.01,
+        "pdh": 10.98,
+        "pdl": 10.01,
+        "pdc": 10.77,
+        "other": [
+          {
+            "label": "20 日高／昨日高",
+            "price": 10.98
+          },
+          {
+            "label": "20 日線",
+            "price": 7.92
+          },
+          {
+            "label": "50 日線",
+            "price": 9.31
+          }
+        ]
+      },
+      "why": "Agility Robotics 本週有業務更新（Yahoo Finance），上週已經急升；今日盤前再升約 5%（IBKR 即時 11.31），RVOL 2.7，盤前成交約 11 萬股（IBKR）。",
+      "catalyst": "Yahoo Finance：「Climbs 22% Ahead of This Week’s Business Updates」、「Jumps Before Updates As Valuation Questions Still Linger」。業務更新嘅日期同內容未核實；今日冇新消息。",
+      "technical": "日線混合：收市 10.77 高過 20 日線 7.92 同 50 日線 9.31，但 20 日線低過 50 日線。盤前 11.01–11.40，已經高過 20 日高 10.98；喺 5 分鐘 EMA 9 上面少少。",
+      "setup": "Flat Top：盤前高 11.40，09:35 後升穿 11.42 先入",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:12）：QQQ +1.18%、SPY +0.93%、IWM +0.73%、SMH +1.17%、VIX 23.34（−5.2%，IBKR 延遲報價）。尋日收市大市回落（SPY 收 697.43），今朝期指反彈，Investing.com 話係 Oracle 業績帶動 AI 股氣氛。WSJ 報道亞特蘭大聯儲 Bostic 唔支持點陣圖較低嘅 2027 利率預測。能源股（BP、TotalEnergies、Shell）盤前偏軟。指數日線仍然係跌勢。今日經濟日曆攞唔到資料。 AGLT 係題材股。",
+        "fundamentals": "靠業務更新預期，冇實質新消息。",
+        "technical": "升穿 11.40 上面冇近期日線阻力；下面 10.98（20 日高）係支持。ATR 11.5%，波幅大。",
+        "tape": "盤前成交約 11 萬股（IBKR），買 11.30／賣 11.35，差價約 0.4%。",
+        "intuition": "信心低：冇新消息、估值有質疑，C 級。"
+      },
+      "trade": {
+        "side": "Long",
+        "trigger": "09:35 後升穿盤前高 11.40，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+        "entry": 11.42,
+        "stop": 10.8,
+        "target1": 12.66,
+        "target2": 13.28,
+        "rr": 2
+      },
+      "plan": {
+        "long": "升穿 11.40 用 Buy Stop 11.42 入，Stop 10.80（0.5 ATR），T1 12.66、T2 13.28；+1R（12.04）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+        "short": "唔做沽空：題材升勢。",
+        "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。開市跌穿 10.98（20 日高）就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 31 次、贏 2 次、約 −23.6R。"
+      },
+      "risks": [
+        "冇新消息，靠預期，估值有質疑",
+        "RVOL 2.7 啱啱過標準",
+        "ATR 11.5%，波幅大，按風險計細注",
+        "盤前差價高過 0.1% 標準：開市後差價通常收窄，未收窄就唔做",
+        "Alpaca 盤前成交約 7.4 萬股（IBKR 約 11 萬），低過 10 萬標準：開市頭 5 分鐘成交唔夠平時 2 倍就唔做"
+      ],
+      "lists": [
+        "IBKR 升幅掃描"
+      ],
+      "ibkr": {
+        "at": "2026-12-15T13:12:35.441Z",
+        "atET": "08:12",
+        "status": "REALTIME",
+        "last": 11.31,
+        "ts": "2026-12-15T12:59:55.000Z",
+        "halted": false,
+        "bid": 11.3,
+        "ask": 11.35,
+        "bidSize": 3,
+        "askSize": 134,
+        "volume": 109285.203024,
+        "chgPct": 5.01,
+        "spread": 0.05,
+        "spreadPct": 0.442,
+        "gapNow": 5.01
+      },
+      "spreadFrom": "IBKR"
+    },
+    {
+      "sym": "BP",
+      "price": 40.6,
+      "prevClose": 41.94,
+      "gapPct": -3.15,
+      "pmVolume": 646317,
+      "pmVolPct": 9.88,
+      "avgVolume": 6540039,
+      "rvol": 8.47,
+      "spread": 1.16,
+      "spreadPct": 2.85,
+      "atr": 0.91,
+      "atrPct": 2.17,
+      "mktCapB": 104.32,
+      "floatM": 2580,
+      "rsQqq": -4.27,
+      "rsSpy": -4.05,
+      "ema9": 40.73,
+      "ema9Pct": -0.26,
+      "ema9Step": "5m",
+      "ema9Daily": 43.44,
+      "dailyTrend": "down",
+      "news": [
+        {
+          "title": "BP to Reinstate Buybacks When Gearing Falls to Targeted Range",
+          "source": "Bloomberg.com（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMDVQSkpsdXBtSWFVY1djamJQYVU5ZG1nanFjVXhiTVRFalBpM1VDM1VPOFpTSEx2RkRCRVUzd3h3MURKS2VxUFRTZVRmd0Y3dFdYeGp2dnpSX0RHRnMweE5WeDRRaFBrLV85TlBUUEVsNEx4bGNLR3N6NWxVcnA4YkkyMWR2RVA0OTltMUpveTdTSms5dDFoQWlhWnRUaVFkdUZVMFlnTjVScjJVaExnMGhB?oc=5",
+          "time": "2026-12-15T12:36"
+        },
+        {
+          "title": "BP flags return to share buybacks, possibly from end-2027",
+          "source": "Reuters（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdUdzd0xBT2h3UW01YmZXeTdydi1MMHdyYVQxOUZZYW8tcDBPbWZXSmZKRVM3Tk5vYjRXalNxZTFqZk1nZkxBWGJpeVQwLVB4YWIyTEtJNF9Od2VRLXRfZDVnUDhrTFR6aTBidjB6ZGRIaHBJekNzM1Mzb290djR4Um1DcE9BVUFQX0lOdm16WXp0SmhtQm82TmFGdmtMWF9tUkE?oc=5",
+          "time": "2026-12-15T12:35"
+        },
+        {
+          "title": "BP expects 2027 capex of $14B–15B",
+          "source": "Breakingthenews.net（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWEVCVExFeHg1U2xUNW9TamZkc09pdlFPcnk0VjRZcnl2YVNFWDE4dnRZc1M0c0VfcnZjVVhiOWlGZXdZbERKZURIeFJ6a0V0STNOdUdDV2swdjRKZ1JHblhzRWNtSEpGdEFCZWRReGk1ZGFZWTNwZ0k3TVhrN215VUR5YlZoNVdxTWc?oc=5",
+          "time": "2026-12-15T12:34"
+        },
+        {
+          "title": "BP flags return to share buybacks",
+          "source": "marketscreener.com（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZmVWSklWdnRaM2FfQllNMTlfTmZkRTdZMTdWbkRkYUdndExWOFFOWkUyTDdQcTlwS0JMb05SR2JUTjNYaVVmaWRkODNBakNteFdYemhESUExcmlTQUx2NW91eTF0QVBmYVpsNTFDQUxzamhRaGx1RHJJQ0tBV01PVGVpSVI3VThhNmVqQ1N5cw?oc=5",
+          "time": "2026-12-15T12:10"
+        }
+      ],
+      "name": "BP",
+      "grade": "B",
+      "beginner": "中等",
+      "direction": "Short",
+      "score": 60,
+      "levels": {
+        "pmh": 42.18,
+        "pml": 40.35,
+        "pdh": 42.78,
+        "pdl": 41.92,
+        "pdc": 41.94,
+        "other": [
+          {
+            "label": "20 日低",
+            "price": 41.39
+          },
+          {
+            "label": "20 日線",
+            "price": 43.68
+          },
+          {
+            "label": "50 日線",
+            "price": 45.99
+          }
+        ]
+      },
+      "why": "BP 話要等負債比率回到目標範圍先恢復回購，可能 2027 年底先開始（Reuters），2027 年資本開支 140–150 億美元。盤前跌約 3.2%（IBKR 即時 40.60），RVOL 8.5，盤前成交約 109 萬股（IBKR）。",
+      "catalyst": "Reuters「BP flags return to share buybacks, possibly from end-2027」；Bloomberg「BP to Reinstate Buybacks When Gearing Falls to Targeted Range」；2027 年資本開支 140–150 億美元。回購延後屬負面。",
+      "technical": "日線跌勢：收市 41.94 低過 20 日線 43.68，20 日線低過 50 日線 45.99。今日跳空跌穿 20 日低 41.39；盤前 40.35–42.18，喺 5 分鐘 EMA 9（40.73）下面。",
+      "setup": "開市推動（沽空）：09:35 後跌穿盤前低 40.35 先沽；反彈到 VWAP 失敗都可以考慮",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:12）：QQQ +1.18%、SPY +0.93%、IWM +0.73%、SMH +1.17%、VIX 23.34（−5.2%，IBKR 延遲報價）。尋日收市大市回落（SPY 收 697.43），今朝期指反彈，Investing.com 話係 Oracle 業績帶動 AI 股氣氛。WSJ 報道亞特蘭大聯儲 Bostic 唔支持點陣圖較低嘅 2027 利率預測。能源股（BP、TotalEnergies、Shell）盤前偏軟。指數日線仍然係跌勢。今日經濟日曆攞唔到資料。 能源股盤前普遍偏軟。",
+        "fundamentals": "回購延後、資本開支高，屬負面。",
+        "technical": "跌穿 40.35 下面冇近期日線支持；上面 41.39（20 日低）係阻力。ATR 0.91，波幅細。",
+        "tape": "盤前成交約 109 萬股（IBKR）；IBKR 而家報價 40.19／41.35 好闊，Alpaca 報價差價約 0.07%，開市前要再睇。",
+        "intuition": "信心中等：日線跌勢、消息清楚、成交大；但 ATR 細，目標有限。"
+      },
+      "trade": {
+        "side": "Short",
+        "trigger": "09:35 後跌穿盤前低 40.35，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 下面，入場前 QQQ 喺 VWAP 下面",
+        "entry": 40.33,
+        "stop": 40.79,
+        "target1": 39.41,
+        "target2": 38.95,
+        "rr": 2
+      },
+      "plan": {
+        "long": "唔做多：負面消息、日線跌勢。",
+        "short": "跌穿 40.35 用 Sell Stop 40.33 沽，Stop 40.79（0.5 ATR），T1 39.41、T2 38.95；−1R（39.87）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係跌穿計劃：價格要先跌穿入場價先入場。",
+        "noTrade": "09:30–09:35 唔入場；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 上面就唔沽；11:30 前未觸發就放棄。開市企返 41.39（20 日低）上面就唔沽。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 31 次、贏 2 次、約 −23.6R。"
+      },
+      "risks": [
+        "大市今朝反彈，沽空要等 QQQ 喺 VWAP 下面",
+        "ATR 0.91，目標有限",
+        "IBKR 而家買賣報價好闊（40.19／41.35），開市前要再核對差價"
+      ],
+      "lists": [
+        "IBKR 跌幅掃描"
+      ],
+      "ibkr": {
+        "at": "2026-12-15T13:12:35.441Z",
+        "atET": "08:12",
+        "status": "REALTIME",
+        "last": 40.6,
+        "ts": "2026-12-15T13:08:07.000Z",
+        "halted": false,
+        "bid": 40.19,
+        "ask": 41.35,
+        "bidSize": 1,
+        "askSize": 100,
+        "volume": 1089027.179063,
+        "chgPct": -3.2,
+        "spread": 1.16,
+        "spreadPct": 2.845,
+        "gapNow": -3.2
+      },
+      "spreadFrom": "IBKR"
+    }
+  ],
+  "watch": [
+    {
+      "sym": "ABVX",
+      "why": "Q3 業績，RVOL 10.6，但盤前成交約 4.1 萬股、日線跌勢；開市成交夠兼升穿 76.42（盤前高）先考慮。"
+    },
+    {
+      "sym": "MSFT",
+      "why": "JPMorgan 加入 Analyst Focus List，RVOL 3.1，但 Gap 得 1.4%。"
+    },
+    {
+      "sym": "RLAY",
+      "why": "盤前升 7%，日線升勢，但盤前成交得約 8,200 股。"
+    }
+  ],
+  "avoid": [
+    {
+      "sym": "ABSI",
+      "why": "脫髮藥 Phase 2a 數據後反而急跌 46%，股價貼近 5 元，波幅極大。"
+    }
+  ],
+  "news": [
+    {
+      "title": "Atlanta Fed's Bostic ruled out of December dot plot's lower 2027 rate projection: WSJ",
+      "source": "Seeking Alpha 快訊",
+      "url": "https://seekingalpha.com/news/4682504-atlanta-feds-bostic-ruled-out-of-december-dot-plots-lower-2027-rate-projection-wsj?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "time": "2026-12-15T13:00"
+    },
+    {
+      "title": "US stock futures up as Oracle results boost AI sentiment",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rebound-as-oracle-results-ease-ai-nervousness-5087039",
+      "time": "2026-12-15T12:48"
+    }
+  ],
+  "lesson": "業績後跳空嘅股（今日 ORCL）如果 IBKR 即時價已經高過 Alpaca 盤前高，入場價要按即時價重寫；開市前一定要再核對。",
+  "disclaimer": "Day Trade 風險極高，可能損失全部本金。報告由 AI 整理；落單前請自行核對價位，並按自己嘅風險上限計股數。"
+}

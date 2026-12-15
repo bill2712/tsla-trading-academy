@@ -580,5 +580,30 @@
   "id": 209411801,
   "type": "STK",
   "name": "HP Inc"
+ },
+ "KOD": {
+  "id": 335906881,
+  "type": "STK",
+  "name": "Kodiak Sciences"
+ },
+ "AGLT": {
+  "id": 941904811,
+  "type": "STK",
+  "name": "Agility Robotics"
+ },
+ "BP": {
+  "id": 5171,
+  "type": "STK",
+  "name": "BP ADR"
+ },
+ "ABVX": {
+  "id": 660328706,
+  "type": "STK",
+  "name": "Abivax ADR"
+ },
+ "ABSI": {
+  "id": 504239576,
+  "type": "STK",
+  "name": "Absci"
  }
 }
