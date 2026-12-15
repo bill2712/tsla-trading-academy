@@ -1019,5 +1019,118 @@
     }
   ],
   "lesson": "業績後跳空嘅股（今日 ORCL）如果 IBKR 即時價已經高過 Alpaca 盤前高，入場價要按即時價重寫；開市前一定要再核對。",
-  "disclaimer": "Day Trade 風險極高，可能損失全部本金。報告由 AI 整理；落單前請自行核對價位，並按自己嘅風險上限計股數。"
+  "disclaimer": "Day Trade 風險極高，可能損失全部本金。報告由 AI 整理；落單前請自行核對價位，並按自己嘅風險上限計股數。",
+  "preopen": {
+    "at": "2026-12-15T13:57:53.459Z",
+    "atET": "08:57",
+    "source": "IBKR",
+    "market": [
+      {
+        "sym": "QQQ",
+        "last": 637.71,
+        "chgPct": 0.94,
+        "status": "REALTIME"
+      },
+      {
+        "sym": "SPY",
+        "last": 702.17,
+        "chgPct": 0.68,
+        "status": "REALTIME"
+      },
+      {
+        "sym": "IWM",
+        "last": 261.12,
+        "chgPct": 0.48,
+        "status": "REALTIME"
+      }
+    ],
+    "items": [
+      {
+        "sym": "KOD",
+        "side": "Long",
+        "entry": 143.05,
+        "stop": 140.1,
+        "target1": 148.95,
+        "last": 131.69,
+        "bid": 131,
+        "ask": 134,
+        "spreadPct": 2.264,
+        "gapNow": 10.63,
+        "gapReport": 13.2,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 1.93,
+        "status": "broken",
+        "reason": "盤前已經跌穿 Stop 140.1：今日計劃作廢；買賣差價 2.264% 偏闊",
+        "note": "程式按 Stop 計，計劃未觸發：要先升穿 143.00 先入，而家回落到 131.69，離入場價約 1.9 ATR；買賣報價 131.00／134.00 好闊，今日觸發機會細。"
+      },
+      {
+        "sym": "ORCL",
+        "side": "Long",
+        "entry": 104.85,
+        "stop": 101.97,
+        "target1": 110.61,
+        "last": 103.83,
+        "bid": 103.8,
+        "ask": 103.88,
+        "spreadPct": 0.077,
+        "gapNow": 5.3,
+        "gapReport": 4.79,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 0.18,
+        "status": "waiting",
+        "reason": "未到入場價 104.85（差 0.18 ATR）：按計劃等觸發",
+        "note": "差 0.18 ATR 到入場價 104.85（即時 103.83，盤前已經由 104.79 回落）；差價約 0.08%。09:35 後升穿先入，QQQ 要喺 VWAP 上面。"
+      },
+      {
+        "sym": "AGLT",
+        "side": "Long",
+        "entry": 11.42,
+        "stop": 10.8,
+        "target1": 12.66,
+        "last": 11.08,
+        "bid": 11,
+        "ask": 11.27,
+        "spreadPct": 2.425,
+        "gapNow": 2.88,
+        "gapReport": 4.64,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 0.27,
+        "status": "waiting",
+        "reason": "未到入場價 11.42（差 0.27 ATR）：按計劃等觸發；買賣差價 2.425% 偏闊",
+        "note": "差 0.27 ATR 到入場價 11.42（即時 11.08）；買賣報價 11.00／11.27 好闊，開市差價未收窄就唔做。"
+      },
+      {
+        "sym": "BP",
+        "side": "Short",
+        "entry": 40.33,
+        "stop": 40.79,
+        "target1": 39.41,
+        "last": 40.69,
+        "bid": 40.19,
+        "ask": 41.35,
+        "spreadPct": 2.845,
+        "gapNow": -2.98,
+        "gapReport": -3.15,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 0.4,
+        "status": "waiting",
+        "reason": "未到入場價 40.33（差 0.4 ATR）：按計劃等觸發；買賣差價 2.845% 偏闊",
+        "note": "差 0.4 ATR 到沽空入場價 40.33（即時 40.69）；IBKR 買賣報價仲係 40.19／41.35，開市前要再睇差價。大市反彈，QQQ 要喺 VWAP 下面先沽。"
+      }
+    ],
+    "summary": "4 隻都未觸發，冇一隻要追：Long 專區最接近係 ORCL（差 0.18 ATR 到 104.85），AGLT 差 0.27 ATR；KOD 顯示「作廢」係程式按 Stop 計，其實未觸發，但已回落到 131.69、離入場價約 1.9 ATR。沽空 BP 差 0.4 ATR。QQQ 即時 +0.94%（IBKR REALTIME）。",
+    "newMovers": []
+  }
 }
