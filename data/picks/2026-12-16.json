@@ -41,8 +41,9 @@
       "note": "今日冇攞；業績數字來自 Seeking Alpha"
     },
     {
-      "name": "新聞：Alpaca/Benzinga、Seeking Alpha、Google News、MarketWatch、Investing.com、Finviz、SEC",
-      "ok": true
+      "name": "新聞（Benzinga、Seeking Alpha、Google News、MarketWatch 等）",
+      "ok": true,
+      "note": "Alpaca/Benzinga、Seeking Alpha、Google News、MarketWatch、Investing.com、Finviz、SEC EDGAR"
     },
     {
       "name": "經濟日曆（ForexFactory／Nasdaq）",

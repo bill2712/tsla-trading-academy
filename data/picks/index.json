@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-15T13:58:01.941Z",
+ "updated": "2026-12-16T13:13:03.121Z",
  "days": [
+  {
+   "date": "2026-12-16",
+   "version": 3,
+   "status": "premarket",
+   "bias": "中性偏好",
+   "headline": "期指反彈，半導體領升（SMH +3.7%）。Long 專區 4 隻：XENE（Phase 3 正面）、ALKS（C 級）係日線升勢股；JBL（業績勝預期）、STM（AWS 大單）。",
+   "n": 6,
+   "top": [
+    {
+     "sym": "XENE",
+     "gapPct": 18.69,
+     "rvol": 502.42,
+     "beginner": "高風險",
+     "grade": "B"
+    },
+    {
+     "sym": "ALKS",
+     "gapPct": 15.83,
+     "rvol": 86.3,
+     "beginner": "高風險",
+     "grade": "C"
+    },
+    {
+     "sym": "JBL",
+     "gapPct": 13.84,
+     "rvol": 308.08,
+     "beginner": "中等",
+     "grade": "B"
+    },
+    {
+     "sym": "STM",
+     "gapPct": 7.61,
+     "rvol": 7.15,
+     "beginner": "中等",
+     "grade": "B"
+    },
+    {
+     "sym": "AG",
+     "gapPct": -10.79,
+     "rvol": 11.34,
+     "beginner": "中等",
+     "grade": "B"
+    },
+    {
+     "sym": "TTD",
+     "gapPct": -4.03,
+     "rvol": 9.26,
+     "beginner": "中等",
+     "grade": "C"
+    }
+   ],
+   "reviewed": false,
+   "again": []
+  },
   {
    "date": "2026-12-15",
    "version": 3,
@@ -38,7 +92,7 @@
      "grade": "B"
     }
    ],
-   "reviewed": false,
+   "reviewed": true,
    "preopen": "08:57",
    "again": []
   },
