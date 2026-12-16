@@ -1,0 +1,1219 @@
+{
+  "version": 3,
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T13:12:29Z",
+  "status": "premarket",
+  "dataQuality": "partial",
+  "scanTime": "08:12",
+  "rules": {
+    "gapAbs": 3,
+    "rvol": 2,
+    "pmVolume": 200000,
+    "pmVolumeEarly": 100000,
+    "floatM": 30,
+    "atrPct": 2,
+    "spreadPct": 0.1
+  },
+  "sources": [
+    {
+      "name": "Alpaca SIP（K 線、RVOL、ATR、EMA 9、日線趨勢）",
+      "ok": true,
+      "note": "數據截至美東約 08:00"
+    },
+    {
+      "name": "IBKR 掃描器（升跌幅、短線成交）",
+      "ok": true,
+      "note": "美東 08:12"
+    },
+    {
+      "name": "IBKR 即時報價（指數同 6 隻候選股）",
+      "ok": true,
+      "note": "REALTIME（VIX 係延遲報價），美東 08:14–08:18"
+    },
+    {
+      "name": "IBKR 15 分鐘 K 線（Long 專區）",
+      "ok": false,
+      "note": "今日冇攞；RVOL 用 Alpaca 同時段計"
+    },
+    {
+      "name": "IBKR 業績摘要（JBL）",
+      "ok": false,
+      "note": "今日冇攞；業績數字來自 Seeking Alpha"
+    },
+    {
+      "name": "新聞：Alpaca/Benzinga、Seeking Alpha、Google News、MarketWatch、Investing.com、Finviz、SEC",
+      "ok": true
+    },
+    {
+      "name": "經濟日曆（ForexFactory／Nasdaq）",
+      "ok": false,
+      "note": "今日攞唔到資料"
+    },
+    {
+      "name": "TradingCalc（Market Profile + R:R 核對）",
+      "ok": false,
+      "note": "今日冇做；R:R 人手計"
+    },
+    {
+      "name": "trader-news／trader-analyst／trader-pelosi",
+      "ok": false,
+      "note": "skill 未裝，今日冇跑"
+    },
+    {
+      "name": "CNBC／TradeThatSwing 網上搜尋",
+      "ok": false,
+      "note": "今日冇做"
+    },
+    {
+      "name": "IBKR 即時報價同盤前 K 線",
+      "ok": true,
+      "note": "6 隻 pick，美東 08:12"
+    }
+  ],
+  "headline": "期指反彈，半導體領升（SMH +3.7%）。Long 專區 4 隻：XENE（Phase 3 正面）、ALKS（C 級）係日線升勢股；JBL（業績勝預期）、STM（AWS 大單）。沽空 AG（全股票收購）、TTD（C 級）。",
+  "market": {
+    "bias": "中性偏好",
+    "summary": "IBKR 即時（08:14）：QQQ +1.44%、SPY +0.65%、IWM +0.44%、SMH +3.73%、VIX 24.27（−4.5%，IBKR 延遲報價）。尋日收市大市再跌（SPY 收 688.57），今朝期指反彈，半導體同電子製造股領升：Jabil 業績勝預期兼上調指引、STMicro 再接 AWS 大單。MarketWatch：參議院聽日會就 Nvidia 質詢商務部長 Lutnick。指數日線仍然係跌勢。今日經濟日曆攞唔到資料。",
+    "base": {
+      "spy": 0.65,
+      "qqq": 1.44
+    },
+    "indices": [
+      {
+        "sym": "QQQ",
+        "last": 635.57,
+        "chgPct": 1.44,
+        "note": "IBKR 即時 08:18"
+      },
+      {
+        "sym": "SPY",
+        "last": 693.08,
+        "chgPct": 0.65,
+        "note": "IBKR 即時"
+      },
+      {
+        "sym": "IWM",
+        "last": 257.7,
+        "chgPct": 0.44,
+        "note": "IBKR 即時"
+      },
+      {
+        "sym": "SMH",
+        "last": 424.85,
+        "chgPct": 3.73,
+        "note": "IBKR 即時"
+      },
+      {
+        "sym": "VIX",
+        "last": 24.27,
+        "chgPct": -4.45,
+        "note": "IBKR 延遲報價"
+      }
+    ],
+    "events": [],
+    "earnings": [
+      {
+        "sym": "JBL",
+        "when": "今日盤前",
+        "note": "EPS 4.96 美元、收入 125.5 億美元，雙雙勝預期；今日 pick"
+      }
+    ]
+  },
+  "scan": [
+    {
+      "sym": "XENE",
+      "price": 50.24,
+      "gapPct": 18.69,
+      "rvol": 502.42,
+      "pmVolume": 454693,
+      "avgVolume": 1346020,
+      "floatM": 93.11,
+      "atrPct": 3.07,
+      "spreadPct": 0.8,
+      "rsQqq": 17.35,
+      "ema9Pct": 4.86,
+      "trend": "up",
+      "catalyst": "Phase 3 X-NOVA2 正面",
+      "verdict": "pick",
+      "note": "日線升勢；RVOL 502；Phase 3 正面"
+    },
+    {
+      "sym": "ALKS",
+      "price": 61.84,
+      "gapPct": 15.83,
+      "rvol": 86.3,
+      "pmVolume": 130319,
+      "avgVolume": 1786883,
+      "floatM": 163.04,
+      "atrPct": 3.8,
+      "spreadPct": 1.48,
+      "rsQqq": 14.49,
+      "ema9Pct": 4.53,
+      "trend": "up",
+      "catalyst": "Phase 2 Vibrance-3 正面",
+      "verdict": "pick",
+      "note": "C 級：日線升勢、RVOL 86，但差價好闊"
+    },
+    {
+      "sym": "JBL",
+      "price": 270.44,
+      "gapPct": 13.84,
+      "rvol": 308.08,
+      "pmVolume": 204872,
+      "avgVolume": 1173406,
+      "floatM": 100.66,
+      "atrPct": 4.23,
+      "spreadPct": 0.18,
+      "rsQqq": 12.5,
+      "ema9Pct": 3.3,
+      "trend": "down",
+      "catalyst": "業績勝預期兼上調指引",
+      "verdict": "pick",
+      "note": "RVOL 308、業績勝預期"
+    },
+    {
+      "sym": "STM",
+      "price": 43,
+      "gapPct": 7.61,
+      "rvol": 7.15,
+      "pmVolume": 412762,
+      "avgVolume": 10061557,
+      "floatM": 892.9,
+      "atrPct": 4.75,
+      "spreadPct": 0.09,
+      "rsQqq": 6.27,
+      "ema9Pct": 0.1,
+      "trend": "down",
+      "catalyst": "AWS 大單",
+      "verdict": "pick",
+      "note": "RVOL 7、差價細"
+    },
+    {
+      "sym": "AG",
+      "price": 10.5,
+      "gapPct": -10.79,
+      "rvol": 11.34,
+      "pmVolume": 1204055,
+      "avgVolume": 14581261,
+      "floatM": 486.33,
+      "atrPct": 5.35,
+      "spreadPct": 0.38,
+      "rsQqq": -12.13,
+      "ema9Pct": -0.96,
+      "trend": "down",
+      "catalyst": "全股票收購 Endeavour",
+      "verdict": "pick",
+      "note": "RVOL 11、盤前成交逾 100 萬股"
+    },
+    {
+      "sym": "TTD",
+      "price": 13.58,
+      "gapPct": -4.03,
+      "rvol": 9.26,
+      "pmVolume": 351351,
+      "avgVolume": 16682862,
+      "floatM": 418.53,
+      "atrPct": 6.01,
+      "spreadPct": 0.66,
+      "rsQqq": -5.37,
+      "ema9Pct": -0.17,
+      "trend": "mixed",
+      "catalyst": "目標價 12 美元（未核實）",
+      "verdict": "pick",
+      "note": "C 級：RVOL 9.3，消息弱"
+    },
+    {
+      "sym": "CBRS",
+      "price": 115,
+      "gapPct": 5.53,
+      "rvol": 2.03,
+      "pmVolume": 195680,
+      "avgVolume": 11512765,
+      "floatM": 141.06,
+      "atrPct": 10.4,
+      "spreadPct": 0.26,
+      "rsQqq": 4.19,
+      "ema9Pct": -0.07,
+      "trend": "mixed",
+      "catalyst": "Susquehanna 正面評級",
+      "verdict": "watch",
+      "note": "RVOL 2.03 啱啱過、ATR 10%"
+    },
+    {
+      "sym": "GRAL",
+      "price": 93.54,
+      "gapPct": 7.52,
+      "rvol": 75.4,
+      "pmVolume": 32799,
+      "avgVolume": 698165,
+      "floatM": 42.44,
+      "atrPct": 8.28,
+      "spreadPct": 0.27,
+      "rsQqq": 6.18,
+      "ema9Pct": -0.08,
+      "trend": "down",
+      "catalyst": "—",
+      "verdict": "watch",
+      "note": "盤前成交約 3.3 萬股"
+    },
+    {
+      "sym": "EXK",
+      "price": 7.68,
+      "gapPct": 14.63,
+      "rvol": 46.92,
+      "pmVolume": 1290364,
+      "avgVolume": 8178002,
+      "floatM": 295.58,
+      "atrPct": 6.12,
+      "spreadPct": 0.26,
+      "rsQqq": 13.29,
+      "ema9Pct": -0.43,
+      "trend": "mixed",
+      "catalyst": "被 First Majestic 收購",
+      "verdict": "avoid",
+      "note": "被收購，股價會跟收購價走"
+    },
+    {
+      "sym": "GYRE",
+      "price": 5.28,
+      "gapPct": 17.59,
+      "rvol": 157.03,
+      "pmVolume": 318612,
+      "avgVolume": 336335,
+      "floatM": null,
+      "atrPct": 6.68,
+      "spreadPct": 0.57,
+      "rsQqq": 16.25,
+      "ema9Pct": 0.93,
+      "trend": "mixed",
+      "catalyst": "—",
+      "verdict": "skip",
+      "note": "股價貼近 5 元、冇消息"
+    },
+    {
+      "sym": "FLEX",
+      "price": 78.84,
+      "gapPct": 5.57,
+      "rvol": 4.01,
+      "pmVolume": 12918,
+      "avgVolume": 4817031,
+      "floatM": 367.02,
+      "atrPct": 6.71,
+      "spreadPct": 2.25,
+      "rsQqq": 4.23,
+      "ema9Pct": 1.17,
+      "trend": "mixed",
+      "catalyst": "跟 Jabil 升",
+      "verdict": "skip",
+      "note": "差價 2.25%"
+    },
+    {
+      "sym": "TSLA",
+      "price": 371.22,
+      "gapPct": 1.38,
+      "rvol": 0.31,
+      "pmVolume": 335790,
+      "avgVolume": 36074715,
+      "floatM": 2820,
+      "atrPct": 5.24,
+      "spreadPct": 0.1,
+      "rsQqq": 0.04,
+      "ema9Pct": -0.01,
+      "trend": "mixed",
+      "catalyst": "—",
+      "verdict": "skip",
+      "note": "Gap 1.38%、RVOL 0.31，未達標"
+    }
+  ],
+  "longFocus": {
+    "summary": "做多合格 4 隻，日線升勢 2 隻：XENE（Phase 3 正面、RVOL 502、成交最大）係 Long 專區最好嗰隻，但入場價 53.25 離而家約 2.4 元，而且跳空前 ATR 細，Stop 可能太窄；ALKS 差價好闊，C 級。JBL、STM 嘅 IBKR 即時價已經高過盤前高，入場價貼住而家價格，開市前要再核對。09:35 後升穿先入，A+ 過濾唔齊就唔做，11:30 前未觸發就放棄。",
+    "items": [
+      {
+        "sym": "XENE",
+        "trend": "up",
+        "setups": "Flat Top（53.21）→ EMA 9 回調 → Bull Flag → 30 分鐘 ORB",
+        "note": "跳空前 ATR 細，細注"
+      },
+      {
+        "sym": "ALKS",
+        "trend": "up",
+        "setups": "Flat Top（61.84）→ EMA 9 回調 → 30 分鐘 ORB",
+        "note": "C 級：差價闊"
+      },
+      {
+        "sym": "JBL",
+        "trend": "down",
+        "setups": "開市推動（278.10）→ EMA 9 回調 → Bull Flag → 30 分鐘 ORB",
+        "note": "業績強，但跳空 17%"
+      },
+      {
+        "sym": "STM",
+        "trend": "down",
+        "setups": "開市推動（43.50）→ EMA 9 回調 → 30 分鐘 ORB",
+        "note": "50 日線 45.11 有阻力"
+      }
+    ]
+  },
+  "carryover": {
+    "fromDate": "2026-12-15",
+    "summary": "上一份報告係 12/15（上一個交易日）。4 隻全部 skip：今日盤前 RVOL 全部未夠 2。",
+    "items": [
+      {
+        "sym": "KOD",
+        "prevSide": "Long",
+        "prevResult": "未觸發（入場價冇到）",
+        "yClose": 123.09,
+        "yChgPct": 3.4,
+        "yClosePos": 0.3,
+        "yVolRatio": 4.66,
+        "price": 122,
+        "gapPct": -0.89,
+        "rvol": 0.03,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 122（-0.89%）、RVOL 0.03，未夠 2。上一日：未觸發（入場價冇到），收 123.09。",
+        "levels": "上一日高 135、上一日低 118.1、上一日收 123.09"
+      },
+      {
+        "sym": "ORCL",
+        "prevSide": "Long",
+        "prevResult": "09:35 一開已經穿入場價 3.64（> 0.3 ATR），按規則唔追",
+        "yClose": 108.32,
+        "yChgPct": 9.86,
+        "yClosePos": 0.77,
+        "yVolRatio": 3,
+        "price": 109.8,
+        "gapPct": 1.37,
+        "rvol": 0.83,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 109.8（+1.37%）、RVOL 0.83，未夠 2。上一日：09:35 一開已經穿入場價 3.64（> 0.3 ATR），按規則唔追，收 108.32。",
+        "levels": "上一日高 110.29、上一日低 101.58、上一日收 108.32"
+      },
+      {
+        "sym": "AGLT",
+        "prevSide": "Long",
+        "prevResult": "未觸發（入場價冇到）",
+        "yClose": 10.72,
+        "yChgPct": -0.46,
+        "yClosePos": 0.26,
+        "yVolRatio": 1.76,
+        "price": 10.96,
+        "gapPct": 2.24,
+        "rvol": 0.78,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 10.96（+2.24%）、RVOL 0.78，未夠 2。上一日：未觸發（入場價冇到），收 10.72。",
+        "levels": "上一日高 11.36、上一日低 10.49、上一日收 10.72"
+      },
+      {
+        "sym": "BP",
+        "prevSide": "Short",
+        "prevResult": "15:50 觸發 → 收市前未到 Stop／Target（收市計 -0.04R）",
+        "yClose": 40.37,
+        "yChgPct": -3.74,
+        "yClosePos": 0.04,
+        "yVolRatio": 1.93,
+        "price": 40.41,
+        "gapPct": 0.1,
+        "rvol": 0.91,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 40.41（+0.10%）、RVOL 0.91，未夠 2。上一日：15:50 觸發 → 收市前未到 Stop／Target（收市計 -0.04R），收 40.37。",
+        "levels": "上一日高 41.44、上一日低 40.32、上一日收 40.37"
+      }
+    ]
+  },
+  "picks": [
+    {
+      "sym": "XENE",
+      "price": 50.84,
+      "prevClose": 42.33,
+      "gapPct": 18.69,
+      "pmVolume": 454693,
+      "pmVolPct": 33.78,
+      "avgVolume": 1346020,
+      "rvol": 502.42,
+      "spread": 0.41,
+      "spreadPct": 0.8,
+      "atr": 1.3,
+      "atrPct": 3.07,
+      "mktCapB": 4.95,
+      "floatM": 93.11,
+      "rsQqq": 17.35,
+      "rsSpy": 18,
+      "ema9": 47.92,
+      "ema9Pct": 4.86,
+      "ema9Step": "5m",
+      "ema9Daily": 41.26,
+      "dailyTrend": "up",
+      "news": [
+        {
+          "title": "Xenon (XENE) Hits Phase 3 Depression Endpoint; Shares Surge Premarket",
+          "source": "GuruFocus（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWDBSNFk3blAxc0ZiWDJBRWtLcWlOTENqMnlfajh0aV80MC1xSDFfMWE2X2dXMzNLdUczSHEyRzBTck5YNVhrRTZ1WUdNMGZpTDJRaXllTElSdVFETzdNWEVsMHNaaV9GTWxDcEdCaGFhajQ3cnVQSjZwOTEzOTRpeWdrWHlFNWtXTEdOYlpNSHA0VFphb2xzS0YtTHdzS2VsS0QzOXhHbVQ?oc=5",
+          "time": "2026-12-16T13:04"
+        },
+        {
+          "title": "Xenon seizure therapy scores late-stage trial win in depression",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/XENE/news?source=feed_symbol_XENE",
+          "time": "2026-12-16T12:32"
+        },
+        {
+          "title": "Xenon Pharmaceuticals Announces Positive Topline Results from Phase 3 X-NOVA2 Trial of Azetukalner in Major Depressive Disorder",
+          "source": "fiscal.ai（Alpaca）",
+          "url": "https://www.morningstar.com/news/globe-newswire/9897145/xenon-announces-positive-topline-data-from-phase-3-x-nova2-trial-of-azetukalner-in-major-depressive-disorder",
+          "time": "2026-12-16T12:32"
+        },
+        {
+          "title": "XENE: Azetukalner met the Phase 3 MDD primary endpoint, with significant early and week 6 benefits",
+          "source": "TradingView（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOOVN3N2hGRm44NHJRVWxra3ZEMEFfTW1aWmdBMHVxam9zSHFJdy1Rby13MDRYWW9rd3VGTkd4ZzZaNlJqS2twTjFEREVnNVIwYTVNbFBqTDRCOV9pTko5Nl9zTU5WTi1NWDR4bGxfVHczcHhWaTU0eDhCYkMxaTlNTEFucnBvV1hhbmwwcVhKbmtBX3ZWcENwSTA2d25aTk53cWxQSHVVcDhIblJfTU9pOENPX3k2R2xfdmFzX1d4dUI3Y3RrOU1XYkF2VGwxLVZyNjVDWXYwdkJhRXF5ZlJsU0JjbGl2Y3pKZzJUM0dyV0RtWWhLUEEzYUU2NnRCd2U1YmJwVUxTT2E3Y1E?oc=5",
+          "time": "2026-12-16T12:05"
+        }
+      ],
+      "name": "Xenon Pharmaceuticals",
+      "grade": "B",
+      "beginner": "高風險",
+      "direction": "Long",
+      "score": 66,
+      "levels": {
+        "pmh": 53.21,
+        "pml": 46.1,
+        "pdh": 42.69,
+        "pdl": 41.42,
+        "pdc": 42.33,
+        "other": [
+          {
+            "label": "20 日高／昨日高",
+            "price": 42.69
+          },
+          {
+            "label": "20 日線",
+            "price": 40.28
+          },
+          {
+            "label": "52 週高",
+            "price": 72.66
+          }
+        ]
+      },
+      "why": "Xenon 公布 azetukalner 治抑鬱症 Phase 3 X-NOVA2 正面頂線結果（GlobeNewswire 經 Morningstar），盤前升約 20%（IBKR 即時 50.84），RVOL 502，盤前成交約 56 萬股（IBKR），日線升勢。",
+      "catalyst": "Phase 3 X-NOVA2 達到主要終點，第 6 週同早期都有顯著改善（TradingView）；Seeking Alpha「Xenon seizure therapy scores late-stage trial win in depression」。後期臨床成功，屬重大催化劑。",
+      "technical": "日線升勢：收市 42.33 高過 20 日線 40.28，20 日線高過 50 日線 38.44。今日跳空高過 20 日高 42.69；盤前 46.10–53.21，喺 5 分鐘 EMA 9 上面。",
+      "setup": "Flat Top：盤前高 53.21，09:35 後升穿 53.25 先入；未到就等 EMA 9 回調企穩",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:14）：QQQ +1.44%、SPY +0.65%、IWM +0.44%、SMH +3.73%、VIX 24.27（−4.5%，IBKR 延遲報價）。尋日收市大市再跌（SPY 收 688.57），今朝期指反彈，半導體同電子製造股領升：Jabil 業績勝預期兼上調指引、STMicro 再接 AWS 大單。MarketWatch：參議院聽日會就 Nvidia 質詢商務部長 Lutnick。指數日線仍然係跌勢。今日經濟日曆攞唔到資料。 XENE 嘅升幅係公司消息。",
+        "fundamentals": "Phase 3 正面，屬重大催化劑。",
+        "technical": "上面冇近期日線阻力（52 週高 72.66 好遠）；下面 46.10（盤前低）同 42.69（舊 20 日高）係支持。ATR 1.30 係跳空前計，今日波幅會大好多。",
+        "tape": "盤前成交約 56 萬股（IBKR），買 50.84／賣 51.25，差價約 0.8%。",
+        "intuition": "信心中等偏高：消息強、成交大、日線升勢；但 Stop 用跳空前 ATR 計會太窄。"
+      },
+      "trade": {
+        "side": "Long",
+        "trigger": "09:35 後升穿盤前高 53.21，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+        "entry": 53.25,
+        "stop": 52.6,
+        "target1": 54.55,
+        "target2": 55.2,
+        "rr": 2
+      },
+      "plan": {
+        "long": "升穿 53.21 用 Buy Stop 53.25 入，Stop 52.60（0.5 ATR），T1 54.55、T2 55.20；+1R（53.90）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+        "short": "唔做沽空：消息正面。",
+        "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。開市跌穿 46.10（盤前低）就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 32 次、贏 2 次、約 −24.6R。"
+      },
+      "risks": [
+        "ATR 1.30 係跳空前計，Stop 0.65 對今日波幅好可能太窄，要按風險計細注",
+        "入場價離而家約 2.4 元",
+        "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
+      ],
+      "lists": [
+        "IBKR 升幅掃描",
+        "Long 專區草稿"
+      ],
+      "ibkr": {
+        "at": "2026-12-16T13:12:45.769Z",
+        "atET": "08:12",
+        "status": "REALTIME",
+        "last": 50.84,
+        "ts": "2026-12-16T13:11:08.000Z",
+        "halted": false,
+        "bid": 50.84,
+        "ask": 51.25,
+        "bidSize": 400,
+        "askSize": 150,
+        "volume": 555135.276998,
+        "chgPct": 20.1,
+        "spread": 0.41,
+        "spreadPct": 0.803,
+        "gapNow": 20.1
+      },
+      "spreadFrom": "IBKR"
+    },
+    {
+      "sym": "ALKS",
+      "price": 59.99,
+      "prevClose": 53.39,
+      "gapPct": 15.83,
+      "pmVolume": 130319,
+      "pmVolPct": 7.29,
+      "avgVolume": 1786883,
+      "rvol": 86.3,
+      "spread": 0.9,
+      "spreadPct": 1.48,
+      "atr": 2.03,
+      "atrPct": 3.8,
+      "mktCapB": 10.22,
+      "floatM": 163.04,
+      "rsQqq": 14.49,
+      "rsSpy": 15.14,
+      "ema9": 59.16,
+      "ema9Pct": 4.53,
+      "ema9Step": "5m",
+      "ema9Daily": 52.25,
+      "dailyTrend": "up",
+      "news": [
+        {
+          "title": "Why Is Alkermes (ALKS) Stock Up in Premarket Trading Today? Phase 2 Alixorexton Data",
+          "source": "GuruFocus（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcVhlakNuOHEtbG1WNXdVblNBVFQyZ0xOZFRjV3dCMi1UUEQ1M194Z0NnREo5M1lqN2p2bXB3NWtYcXpNWnFGMDRfb2FLcjdER2phcm9sNFI2R3Y2WDJSVGdpV2NLbXRxbHN1TzRpNUVEbnVSLV9xcHdDVkZFak1PVFRkSlVTNkZlQm9OSVVwQlktTnhOVUxNX0FqaUlxYlE2aFJ5N0w3UUV1bG9rN19uNHNYSTdaUUpqNmgwRw?oc=5",
+          "time": "2026-12-16T12:36"
+        },
+        {
+          "title": "Alkermes Announces Positive Topline Results From Vibrance-3 Phase 2 Study of Alixorexton in Patients With Idiopathic Hypersomnia",
+          "source": "Finviz",
+          "url": "https://finviz.com/news/434087/alkermes-announces-positive-topline-results-from-vibrance-3-phase-2-study-of-alixorexton-in-patients-with-idiopathic-hypersomnia",
+          "time": ""
+        },
+        {
+          "title": "Alkermes Appoints Michelle L. Kramer, M.D., M.P.H. as Chief Development Officer",
+          "source": "Finviz",
+          "url": "https://finviz.com/news/430547/alkermes-appoints-michelle-l-kramer-md-mph-as-chief-development-officer",
+          "time": ""
+        },
+        {
+          "title": "Alkermes to Participate in the 9th Annual Evercore Healthcare Conference",
+          "source": "Finviz",
+          "url": "https://finviz.com/news/427056/alkermes-to-participate-in-the-9th-annual-evercore-healthcare-conference",
+          "time": ""
+        }
+      ],
+      "name": "Alkermes",
+      "grade": "C",
+      "beginner": "高風險",
+      "direction": "Long",
+      "score": 58,
+      "levels": {
+        "pmh": 61.84,
+        "pml": 54.11,
+        "pdh": 54.58,
+        "pdl": 52.83,
+        "pdc": 53.39,
+        "other": [
+          {
+            "label": "52 週高",
+            "price": 55.67
+          },
+          {
+            "label": "20 日高",
+            "price": 54.65
+          },
+          {
+            "label": "20 日線",
+            "price": 50.36
+          }
+        ]
+      },
+      "why": "Alkermes 公布 alixorexton 治原發性嗜睡症 Phase 2 Vibrance-3 正面頂線結果（Finviz），盤前升約 12–16%（IBKR 最後成交 59.99，報價 60.50／61.40），RVOL 86，日線升勢，跳空高過 52 週高 55.67。",
+      "catalyst": "Phase 2 Vibrance-3 正面頂線結果（Finviz）；GuruFocus「Why Is Alkermes (ALKS) Stock Up in Premarket Trading Today?」。係 Phase 2，力度比 Phase 3 弱。",
+      "technical": "日線升勢：收市 53.39 高過 20 日線 50.36，20 日線高過 50 日線 46.45。今日跳空到 52 週新高；盤前 54.11–61.84，貼近盤前高。",
+      "setup": "Flat Top：盤前高 61.84，09:35 後升穿 61.90 先入",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:14）：QQQ +1.44%、SPY +0.65%、IWM +0.44%、SMH +3.73%、VIX 24.27（−4.5%，IBKR 延遲報價）。尋日收市大市再跌（SPY 收 688.57），今朝期指反彈，半導體同電子製造股領升：Jabil 業績勝預期兼上調指引、STMicro 再接 AWS 大單。MarketWatch：參議院聽日會就 Nvidia 質詢商務部長 Lutnick。指數日線仍然係跌勢。今日經濟日曆攞唔到資料。 ALKS 嘅升幅係公司消息。",
+        "fundamentals": "Phase 2 正面數據。",
+        "technical": "52 週新高，上面冇日線阻力；下面 55.67（舊 52 週高）係支持。",
+        "tape": "盤前成交約 13 萬股（IBKR），報價 60.50／61.40，差價約 1.5%；最後成交時間較早。",
+        "intuition": "信心中低：消息同日線都好，但差價好闊，C 級。"
+      },
+      "trade": {
+        "side": "Long",
+        "trigger": "09:35 後升穿盤前高 61.84，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+        "entry": 61.9,
+        "stop": 60.88,
+        "target1": 63.94,
+        "target2": 64.96,
+        "rr": 2
+      },
+      "plan": {
+        "long": "升穿 61.84 用 Buy Stop 61.90 入，Stop 60.88（0.5 ATR），T1 63.94、T2 64.96；+1R（62.92）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+        "short": "唔做沽空：消息正面。",
+        "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。開市跌穿 55.67（舊 52 週高）就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 32 次、贏 2 次、約 −24.6R。"
+      },
+      "risks": [
+        "盤前差價約 1.5%（IBKR），高過 0.1% 標準好多：揀佢係因為 RVOL 同消息達標；開市後差價未收窄到 0.2% 以下就唔做",
+        "ATR 2.03 係跳空前計，Stop 可能太窄",
+        "Phase 2 數據，力度有限"
+      ],
+      "lists": [
+        "IBKR 升幅掃描",
+        "Long 專區草稿"
+      ],
+      "ibkr": {
+        "at": "2026-12-16T13:12:45.769Z",
+        "atET": "08:12",
+        "status": "REALTIME",
+        "last": 59.99,
+        "ts": "2026-12-16T12:28:39.000Z",
+        "halted": false,
+        "bid": 60.5,
+        "ask": 61.4,
+        "bidSize": 100,
+        "askSize": 500,
+        "volume": 133471.671432,
+        "chgPct": 12.36,
+        "spread": 0.9,
+        "spreadPct": 1.477,
+        "gapNow": 12.36
+      },
+      "spreadFrom": "IBKR"
+    },
+    {
+      "sym": "JBL",
+      "price": 278,
+      "prevClose": 237.56,
+      "gapPct": 13.84,
+      "pmVolume": 204872,
+      "pmVolPct": 17.46,
+      "avgVolume": 1173406,
+      "rvol": 308.08,
+      "spread": 0.51,
+      "spreadPct": 0.18,
+      "atr": 10.04,
+      "atrPct": 4.23,
+      "mktCapB": 28.6,
+      "floatM": 100.66,
+      "rsQqq": 12.5,
+      "rsSpy": 13.15,
+      "ema9": 261.8,
+      "ema9Pct": 3.3,
+      "ema9Step": "5m",
+      "ema9Daily": 237.86,
+      "dailyTrend": "down",
+      "news": [
+        {
+          "title": "Jabil shares jump after the beat and raise",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/JBL/news?source=feed_symbol_JBL",
+          "time": "2026-12-16T12:59"
+        },
+        {
+          "title": "Jabil shares jump after the beat and raise (JBL)",
+          "source": "Seeking Alpha（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQb1MxZmRINWEwemN3b3ZRXy1qdHo0b1VGTFFlWld2aFJFZ2VhQmVURFIzUW5PcGx4QUM4Y2RxZmV0dDVhaU95U1BOOEpUd09UTXo0azNJUHF3WTZQTG52eUFIbklkX0xtdDZrSnlhajVoZmdWZS01c2lDOWpBbnpXd05n?oc=5",
+          "time": "2026-12-16T12:59"
+        },
+        {
+          "title": "JBL: Jabil Inc. filed SEC Form 8-K: Results of Operations and Financial Condition, Financial Statements and Exhibits",
+          "source": "Quantisnow（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVkF6b200RWpDbHpScFMzTDBVQTFmZU53bWRaNGlLcjl1XzZFdUdNWWNENEtKSWJlR1d5ZmZGWXVRdFZLd0xReXhmV2FZenhPdmdUVzhpZk82LXRRNkdCazAteXhJejZLQlZjUzFCWUJ6OF92bFhUd3RVbFVWbzBmaXh6OVhMZHVReEdsWjNVdFhUYTZMUG44UQ?oc=5",
+          "time": "2026-12-16T12:39"
+        },
+        {
+          "title": "Jabil Non-GAAP EPS of $4.96 beats by $0.91, revenue of $12.55B beats by $1.54B",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/JBL/news?source=feed_symbol_JBL",
+          "time": "2026-12-16T12:34"
+        }
+      ],
+      "name": "Jabil",
+      "grade": "B",
+      "beginner": "中等",
+      "direction": "Long",
+      "score": 64,
+      "levels": {
+        "pmh": 272.32,
+        "pml": 237.65,
+        "pdh": 242.19,
+        "pdl": 233.74,
+        "pdc": 237.56,
+        "other": [
+          {
+            "label": "20 日高",
+            "price": 263.12
+          },
+          {
+            "label": "50 日線",
+            "price": 261.95
+          },
+          {
+            "label": "20 日線",
+            "price": 240.39
+          }
+        ]
+      },
+      "why": "Jabil 業績勝預期兼上調指引：non-GAAP EPS 4.96 美元，高過預期 0.91 美元；收入 125.5 億美元，高過預期 15.4 億美元（Seeking Alpha）。盤前升約 17%（IBKR 即時 278.00），RVOL 308，盤前成交約 38 萬股（IBKR）。",
+      "catalyst": "Seeking Alpha：「Jabil Non-GAAP EPS of $4.96 beats by $0.91, revenue of $12.55B beats by $1.54B」、「Jabil shares jump after the beat and raise」；同日有 8-K。IBKR 業績摘要今日冇攞。",
+      "technical": "日線跌勢：收市 237.56 低過 20 日線 240.39，20 日線低過 50 日線 261.95。今日跳空高過 50 日線同 20 日高 263.12；IBKR 即時 278.00 已經高過 Alpaca 盤前高 272.32。",
+      "setup": "開市推動：IBKR 即時價已經高過盤前高，入場價改為 278.10（開市前要再核對）；開市回落就等 EMA 9 回調",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:14）：QQQ +1.44%、SPY +0.65%、IWM +0.44%、SMH +3.73%、VIX 24.27（−4.5%，IBKR 延遲報價）。尋日收市大市再跌（SPY 收 688.57），今朝期指反彈，半導體同電子製造股領升：Jabil 業績勝預期兼上調指引、STMicro 再接 AWS 大單。MarketWatch：參議院聽日會就 Nvidia 質詢商務部長 Lutnick。指數日線仍然係跌勢。今日經濟日曆攞唔到資料。 JBL 業績帶動電子製造同半導體股。",
+        "fundamentals": "業績大幅勝預期兼上調指引，屬強催化劑。",
+        "technical": "跳空高過 50 日線 261.95 同 20 日高 263.12；再上面收集器冇近期日線阻力數據（52 週高 428.93 好遠）。",
+        "tape": "盤前成交約 38 萬股（IBKR），買 277.49／賣 278.00，差價約 0.18%。",
+        "intuition": "信心中等：業績強、成交夠，但跳空 17% 後開市可能先回吐。"
+      },
+      "trade": {
+        "side": "Long",
+        "trigger": "09:35 後升穿 278.10，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+        "entry": 278.1,
+        "stop": 273.08,
+        "target1": 288.14,
+        "target2": 293.16,
+        "rr": 2
+      },
+      "plan": {
+        "long": "IBKR 即時 278.00 已經高過 Alpaca 盤前高 272.32，入場價改為 278.10（開市前要再核對）。升穿用 Buy Stop 278.10 入，Stop 273.08（0.5 ATR），T1 288.14、T2 293.16；+1R（283.12）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+        "short": "唔做沽空：消息正面。",
+        "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。開市跌穿 263.12（舊 20 日高）就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 32 次、贏 2 次、約 −24.6R。"
+      },
+      "risks": [
+        "日線跌勢，跳空 17% 後開市可能回吐",
+        "入場價貼住而家價格，開市前要再核對",
+        "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
+      ],
+      "lists": [
+        "IBKR 升幅掃描"
+      ],
+      "ibkr": {
+        "at": "2026-12-16T13:12:45.769Z",
+        "atET": "08:12",
+        "status": "REALTIME",
+        "last": 278,
+        "ts": "2026-12-16T13:09:47.000Z",
+        "halted": false,
+        "bid": 277.49,
+        "ask": 278,
+        "bidSize": 9,
+        "askSize": 2,
+        "volume": 382764.639774,
+        "chgPct": 17.02,
+        "spread": 0.51,
+        "spreadPct": 0.184,
+        "gapNow": 17.02
+      },
+      "spreadFrom": "IBKR"
+    },
+    {
+      "sym": "STM",
+      "price": 43.42,
+      "prevClose": 39.96,
+      "gapPct": 7.61,
+      "pmVolume": 412762,
+      "pmVolPct": 4.1,
+      "avgVolume": 10061557,
+      "rvol": 7.15,
+      "spread": 0.04,
+      "spreadPct": 0.09,
+      "atr": 1.9,
+      "atrPct": 4.75,
+      "mktCapB": 38.86,
+      "floatM": 892.9,
+      "rsQqq": 6.27,
+      "rsSpy": 6.92,
+      "ema9": 42.95,
+      "ema9Pct": 0.1,
+      "ema9Step": "5m",
+      "ema9Daily": 40.86,
+      "dailyTrend": "down",
+      "news": [
+        {
+          "title": "STMicroelectronics (STM) Lands Second Multibillion-Dollar AWS Laser Deal; GF Value Shows Shares Above Estimate",
+          "source": "GuruFocus（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWmhPTmJKZ1B1RHJsLTFuczNBVDBTeXhBS0F3eFNDOGlpTnRZSWtIOVZieGVETGtrRHdvTkoyTnpabUVxWVFiMzNjNFZCMjNlVFVoTTFQLVFvN09YVXFTZldUUVl5OHpLWmNyRUZVT3JSN2l2WkpPRXh1OXduNER2U3BuQ3p0bTc0VlJxaGJQdmdZMnl6QjhUUVFhZU1QQmItQWFDdlZJM2NQd1BSMWNac3dOUjk5N0hpTkphQmRrRXc3NWlPV1NjNGJhNzlnS1E0QnhmaWdIdlhxWm82WlE?oc=5",
+          "time": "2026-12-16T12:06"
+        },
+        {
+          "title": "Technology sector bullish on Milan stock exchange, STM leads gains",
+          "source": "www.marketscreener.com（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPazU0UVhnVXZBTFVMMUFIZVVQOXRoMVFHWkF2MmdWcTV1S2hPeHJNZVJyVHVoUWczcVhYenluMi0ta0dCYVlfbVBPU2xId3ZCc0hDTWdrem12OW5LNTBoRkU5WkVFdTdtRk1aSDJKc1EzU0VIT3h2UG1BOVdIMGd1aTY4RHBtTm9Wc05Na2g2OUdUZHdTVEtzU2RrZlZzcjAxWTlOWFNBZFN3STFxemtPZGNPYzk5S1Z5aGc?oc=5",
+          "time": "2026-12-16T11:46"
+        },
+        {
+          "title": "STMicro stock pops on Amazon Web Services, Almae deals",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/STM/news?source=feed_symbol_STM",
+          "time": "2026-12-16T10:54"
+        },
+        {
+          "title": "STMicro stock pops on Amazon Web Services, Almae deals (STM)",
+          "source": "Seeking Alpha（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYV9iTWFHQVQtTDkwSHZzQ1dKY2xFa1h2R0ZGT0VNN3dhY2VZNU5yYllBdjlmN3hvUGdpWDlVSDNFT3E5Qmp2ZlV0UWhoREw2TGJFOHU2Q3ZQV2pwNjhsT280UXdsYV9VQ0YzQkZyRkpWZWhNRWVEdkx0dlM2T0xiZTlzaUVmazAtZHhhYXBvVDgxbHJYWXc?oc=5",
+          "time": "2026-12-16T10:54"
+        }
+      ],
+      "name": "STMicroelectronics",
+      "grade": "B",
+      "beginner": "中等",
+      "direction": "Long",
+      "score": 62,
+      "levels": {
+        "pmh": 43.19,
+        "pml": 41.98,
+        "pdh": 40.91,
+        "pdl": 39.63,
+        "pdc": 39.96,
+        "other": [
+          {
+            "label": "20 日線",
+            "price": 41.73
+          },
+          {
+            "label": "50 日線",
+            "price": 45.11
+          },
+          {
+            "label": "20 日高",
+            "price": 46.44
+          }
+        ]
+      },
+      "why": "STMicro 再接 AWS 多十億美元激光（光通訊）訂單，加上 Almae 交易（Seeking Alpha、GuruFocus），盤前升約 8.7%（IBKR 即時 43.42），RVOL 7，盤前成交約 56 萬股（IBKR），差價細。",
+      "catalyst": "Seeking Alpha「STMicro stock pops on Amazon Web Services, Almae deals」；GuruFocus「Lands Second Multibillion-Dollar AWS Laser Deal」；米蘭交易所科技股亦以 STM 領升（MarketScreener）。",
+      "technical": "日線跌勢：收市 39.96 低過 20 日線 41.73，20 日線低過 50 日線 45.11。今日跳空高過 20 日線；IBKR 即時 43.42 已經高過 Alpaca 盤前高 43.19。",
+      "setup": "開市推動：IBKR 即時價已經高過盤前高，入場價改為 43.50（開市前要再核對）",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:14）：QQQ +1.44%、SPY +0.65%、IWM +0.44%、SMH +3.73%、VIX 24.27（−4.5%，IBKR 延遲報價）。尋日收市大市再跌（SPY 收 688.57），今朝期指反彈，半導體同電子製造股領升：Jabil 業績勝預期兼上調指引、STMicro 再接 AWS 大單。MarketWatch：參議院聽日會就 Nvidia 質詢商務部長 Lutnick。指數日線仍然係跌勢。今日經濟日曆攞唔到資料。 STM 跟半導體板塊升。",
+        "fundamentals": "大客戶訂單，屬實質催化劑。",
+        "technical": "升穿 43.50 之後，上面 45.11（50 日線）係第一個阻力，離入場價約 1 ATR。",
+        "tape": "盤前成交約 56 萬股（IBKR），買 43.46／賣 43.50，差價約 0.09%。",
+        "intuition": "信心中等：消息同成交都好，但 50 日線阻力近，日線跌勢。"
+      },
+      "trade": {
+        "side": "Long",
+        "trigger": "09:35 後升穿 43.50，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+        "entry": 43.5,
+        "stop": 42.55,
+        "target1": 45.4,
+        "target2": 46.35,
+        "rr": 2
+      },
+      "plan": {
+        "long": "IBKR 即時 43.42 已經高過 Alpaca 盤前高 43.19，入場價改為 43.50（開市前要再核對）。升穿用 Buy Stop 43.50 入，Stop 42.55（0.5 ATR），T1 45.40、T2 46.35；+1R（44.45）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+        "short": "唔做沽空：消息正面。",
+        "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。開市跌穿 41.98（盤前低）就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 32 次、贏 2 次、約 −24.6R。"
+      },
+      "risks": [
+        "日線跌勢，50 日線 45.11 喺 T1 之前，可能有阻力",
+        "入場價貼住而家價格，開市前要再核對"
+      ],
+      "lists": [
+        "IBKR 升幅掃描"
+      ],
+      "ibkr": {
+        "at": "2026-12-16T13:12:45.769Z",
+        "atET": "08:12",
+        "status": "REALTIME",
+        "last": 43.42,
+        "ts": "2026-12-16T13:10:54.000Z",
+        "halted": false,
+        "bid": 43.46,
+        "ask": 43.5,
+        "bidSize": 300,
+        "askSize": 686,
+        "volume": 559803.042223,
+        "chgPct": 8.66,
+        "spread": 0.04,
+        "spreadPct": 0.092,
+        "gapNow": 8.66
+      },
+      "spreadFrom": "IBKR"
+    },
+    {
+      "sym": "AG",
+      "price": 10.48,
+      "prevClose": 11.77,
+      "gapPct": -10.79,
+      "pmVolume": 1204055,
+      "pmVolPct": 8.26,
+      "avgVolume": 14581261,
+      "rvol": 11.34,
+      "spread": 0.04,
+      "spreadPct": 0.38,
+      "atr": 0.63,
+      "atrPct": 5.35,
+      "mktCapB": 5.18,
+      "floatM": 486.33,
+      "rsQqq": -12.13,
+      "rsSpy": -11.48,
+      "ema9": 10.6,
+      "ema9Pct": -0.96,
+      "ema9Step": "5m",
+      "ema9Daily": 12.17,
+      "dailyTrend": "down",
+      "news": [
+        {
+          "title": "First Majestic Silver Announces Acquisition of Endeavour Silver",
+          "source": "fiscal.ai（Alpaca）",
+          "url": "https://www.newsfilecorp.com/release/328932/",
+          "time": "2026-12-16T12:32"
+        },
+        {
+          "title": "First Majestic Silver to buy Endeavour Silver in $2.6B all-stock deal",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/AG/news?source=feed_symbol_AG",
+          "time": "2026-12-16T12:05"
+        },
+        {
+          "title": "vVARDIS Holding AG Stock Grades | VVVV",
+          "source": "Barron's（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLU3duTHo1Z1Jna05yQ2p5bEVENER6bWxOS2FjM0VKZFgyeWZvSlVwbVpveG9uM1hYV25xcjVRR0dUa1RuY1dQMW9JV29wWVF1QnhFUTVfMWVoRWRGdlk4Yk5rcHNHU2tQTlRnag?oc=5",
+          "time": "2026-12-15T21:11"
+        },
+        {
+          "title": "First Majestic To Acquire Endeavour Silver In $2.6B Deal Here Are The Takeaways",
+          "source": "Finviz",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/first-majestic-acquire-endeavour-silver-122912979.html",
+          "time": ""
+        }
+      ],
+      "name": "First Majestic Silver",
+      "grade": "B",
+      "beginner": "中等",
+      "direction": "Short",
+      "score": 60,
+      "levels": {
+        "pmh": 11.73,
+        "pml": 10.33,
+        "pdh": 12.08,
+        "pdl": 11.75,
+        "pdc": 11.77,
+        "other": [
+          {
+            "label": "20 日低",
+            "price": 10.06
+          },
+          {
+            "label": "20 日線",
+            "price": 12.04
+          },
+          {
+            "label": "50 日線",
+            "price": 14.07
+          }
+        ]
+      },
+      "why": "First Majestic 宣布以全股票方式、約 26 億美元收購 Endeavour Silver（Seeking Alpha），收購方股價盤前跌約 11%（IBKR 即時 10.48），RVOL 11，盤前成交約 140 萬股（IBKR）。",
+      "catalyst": "Seeking Alpha「First Majestic Silver to buy Endeavour Silver in $2.6B all-stock deal」；公司公告（Newsfile）。全股票收購會攤薄現有股東；金銀礦股今朝亦普遍偏軟。",
+      "technical": "日線跌勢：收市 11.77 低過 20 日線 12.04，20 日線低過 50 日線 14.07。盤前 10.33–11.73，喺 5 分鐘 EMA 9（10.60）下面。",
+      "setup": "開市推動（沽空）：09:35 後跌穿盤前低 10.33 先沽；反彈到 VWAP 失敗都可以考慮",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:14）：QQQ +1.44%、SPY +0.65%、IWM +0.44%、SMH +3.73%、VIX 24.27（−4.5%，IBKR 延遲報價）。尋日收市大市再跌（SPY 收 688.57），今朝期指反彈，半導體同電子製造股領升：Jabil 業績勝預期兼上調指引、STMicro 再接 AWS 大單。MarketWatch：參議院聽日會就 Nvidia 質詢商務部長 Lutnick。指數日線仍然係跌勢。今日經濟日曆攞唔到資料。 大市反彈對沽空唔利，要等 QQQ 喺 VWAP 下面。",
+        "fundamentals": "全股票收購、攤薄股東，屬負面。",
+        "technical": "跌穿 10.33 之後，下面 10.06（20 日低）係第一個支持，離入場價約 0.4 ATR。",
+        "tape": "盤前成交約 140 萬股（IBKR），買 10.44／賣 10.48，差價約 0.4%。",
+        "intuition": "信心中等：消息清楚、成交大，但 20 日低支持近、大市反彈。"
+      },
+      "trade": {
+        "side": "Short",
+        "trigger": "09:35 後跌穿盤前低 10.33，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 下面，入場前 QQQ 喺 VWAP 下面",
+        "entry": 10.31,
+        "stop": 10.63,
+        "target1": 9.67,
+        "target2": 9.35,
+        "rr": 2
+      },
+      "plan": {
+        "long": "唔做多：收購方被攤薄、日線跌勢。",
+        "short": "跌穿 10.33 用 Sell Stop 10.31 沽，Stop 10.63（0.5 ATR），T1 9.67、T2 9.35；−1R（9.99）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係跌穿計劃：價格要先跌穿入場價先入場。",
+        "noTrade": "09:30–09:35 唔入場；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 上面就唔沽；11:30 前未觸發就放棄。開市企返 10.60（5 分鐘 EMA 9）上面就唔沽。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 32 次、贏 2 次、約 −24.6R。"
+      },
+      "risks": [
+        "20 日低 10.06 喺 T1 之前，可能有支持",
+        "大市反彈，沽空要等 QQQ 喺 VWAP 下面",
+        "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
+      ],
+      "lists": [
+        "IBKR 跌幅掃描"
+      ],
+      "ibkr": {
+        "at": "2026-12-16T13:12:45.769Z",
+        "atET": "08:12",
+        "status": "REALTIME",
+        "last": 10.48,
+        "ts": "2026-12-16T13:10:26.000Z",
+        "halted": false,
+        "bid": 10.44,
+        "ask": 10.48,
+        "bidSize": 25,
+        "askSize": 100,
+        "volume": 1400808.147426,
+        "chgPct": -10.96,
+        "spread": 0.04,
+        "spreadPct": 0.382,
+        "gapNow": -10.96
+      },
+      "spreadFrom": "IBKR"
+    },
+    {
+      "sym": "TTD",
+      "price": 13.69,
+      "prevClose": 14.15,
+      "gapPct": -4.03,
+      "pmVolume": 351351,
+      "pmVolPct": 2.11,
+      "avgVolume": 16682862,
+      "rvol": 9.26,
+      "spread": 0.09,
+      "spreadPct": 0.66,
+      "atr": 0.85,
+      "atrPct": 6.01,
+      "mktCapB": 6.48,
+      "floatM": 418.53,
+      "rsQqq": -5.37,
+      "rsSpy": -4.72,
+      "ema9": 13.6,
+      "ema9Pct": -0.17,
+      "ema9Step": "5m",
+      "ema9Daily": 14.65,
+      "dailyTrend": "mixed",
+      "news": [
+        {
+          "title": "New Analyst Forecast: $TTD Given $12 Price Target",
+          "source": "Quiver Quantitative（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWkkybjRKX044WmxvbTg1d1lVUTRkSmRJT245QkRXNFBhc2Nvc3cxQ3FTZFdPN3RqcFJldHR5eFF0QjFYby1OOTVOMzI4QWFBbXVrU25iMnlfNXZXZzE1TjdQQjY1S19VNHd1NFV2eTFqN3JScGhJS25WODJhaTlOQTJpaVNTVDlqaDBUX0tYVGdOZw?oc=5",
+          "time": "2026-12-16T12:21"
+        },
+        {
+          "title": "Can TTD Stock 2x From Here?",
+          "source": "Trefis（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZUo1NlZpM2Y1dWpMbll6QnY4WXhuRVJiZFBJMXdHdVN2OWQ4NUI3U0k0SVZiQy1MR2JReFBCUlFvb2ZfdktKTUk1dzFMR3IxRDViOEdNYU9aSXM2TFpXVFRsQmhMdzZ0UUY0cUtKTWtlc1VRaGNVNUNwaWRTY01zWF9KOExheVQzMDVaZ3p3Zw?oc=5",
+          "time": "2026-12-16T08:30"
+        },
+        {
+          "title": "The Trade Desk Inc (TTD) Stock Down 3.1% -- Now Undervalued? GF Score: 84/100",
+          "source": "GuruFocus（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY3E0YTg4ZnVWWXZHNUVnaTdoMkdueVQtQS1ZWElaQTd5XzJraGM5dnZBLS1iSGZDYkMwd0o1Q000VjcxTVNBZ3psYjRWZWxDMWxFYlNzN3BMOGpLR01DZnZlOTVIUDdNNGNSWFRYMXBzYmp6V1NDMC1MenVRZVpac09vMmpvTUVUNHprX0lSek1CTG90SlVVZTlwSV9feUxXNkRPcEZpQ3VmUQ?oc=5",
+          "time": "2026-12-16T00:16"
+        },
+        {
+          "title": "Can The Trade Desk (TTD) Turn Better Ad Results Into Revenue Growth?",
+          "source": "Yahoo Finance（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSmpkUGgtZ1Nwc0ZKa2ZQYmtRdlAxZF9qMWd0SGhoeFVFdjd5TmxyUVROb1c2WFZYalpQR092SllIRElBSk1WZ1YyOXhZSHVCbkNuOHAtekNNRks5UXlDOUt5bkRZUUlpVzdlTS16SW1NbXZwWnFYUVlRejdOeEp1YnVpT1NxOEtfbHhIeG5iV2ExVDFZOVVBRnNn?oc=5",
+          "time": "2026-12-15T21:10"
+        }
+      ],
+      "name": "The Trade Desk",
+      "grade": "C",
+      "beginner": "中等",
+      "direction": "Short",
+      "score": 54,
+      "levels": {
+        "pmh": 14.24,
+        "pml": 13.48,
+        "pdh": 14.91,
+        "pdl": 14.11,
+        "pdc": 14.15,
+        "other": [
+          {
+            "label": "20 日低",
+            "price": 13.29
+          },
+          {
+            "label": "20 日線",
+            "price": 14.6
+          },
+          {
+            "label": "50 日線",
+            "price": 13.72
+          }
+        ]
+      },
+      "why": "TTD 盤前跌約 3.3%（IBKR 即時 13.69），RVOL 9.3，盤前成交約 41 萬股（IBKR）。Quiver Quantitative 報道有分析師將目標價定喺 12 美元；邊間行、係咪降評級未核實。",
+      "catalyst": "Quiver Quantitative「New Analyst Forecast: $TTD Given $12 Price Target」；細節未核實。下跌原因唔算清楚。",
+      "technical": "日線混合：收市 14.15 低過 20 日線 14.60，但高過 50 日線 13.72。盤前 13.48–14.24，喺 5 分鐘 EMA 9 附近。",
+      "setup": "開市推動（沽空）：09:35 後跌穿盤前低 13.48 先沽",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:14）：QQQ +1.44%、SPY +0.65%、IWM +0.44%、SMH +3.73%、VIX 24.27（−4.5%，IBKR 延遲報價）。尋日收市大市再跌（SPY 收 688.57），今朝期指反彈，半導體同電子製造股領升：Jabil 業績勝預期兼上調指引、STMicro 再接 AWS 大單。MarketWatch：參議院聽日會就 Nvidia 質詢商務部長 Lutnick。指數日線仍然係跌勢。今日經濟日曆攞唔到資料。 大市反彈對沽空唔利。",
+        "fundamentals": "只有目標價消息，力度弱。",
+        "technical": "跌穿 13.48 之後，下面 13.29（20 日低）係支持，離入場價約 0.2 ATR。",
+        "tape": "盤前成交約 41 萬股（IBKR），買 13.64／賣 13.73，差價約 0.7%。",
+        "intuition": "信心低：消息弱、支持近，C 級。"
+      },
+      "trade": {
+        "side": "Short",
+        "trigger": "09:35 後跌穿盤前低 13.48，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 下面，入場前 QQQ 喺 VWAP 下面",
+        "entry": 13.46,
+        "stop": 13.89,
+        "target1": 12.6,
+        "target2": 12.17,
+        "rr": 2
+      },
+      "plan": {
+        "long": "唔做多：日線轉弱。",
+        "short": "跌穿 13.48 用 Sell Stop 13.46 沽，Stop 13.89（0.5 ATR），T1 12.60、T2 12.17；−1R（13.03）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係跌穿計劃：價格要先跌穿入場價先入場。",
+        "noTrade": "09:30–09:35 唔入場；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 上面就唔沽；11:30 前未觸發就放棄。開市企返 14.24（盤前高）上面就唔沽。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 32 次、贏 2 次、約 −24.6R。"
+      },
+      "risks": [
+        "下跌原因未完全核實",
+        "20 日低 13.29 好近，可能有支持",
+        "大市反彈，沽空要等 QQQ 喺 VWAP 下面",
+        "盤前差價高過 0.1% 標準：開市後差價通常收窄，未收窄就唔做"
+      ],
+      "lists": [
+        "IBKR 跌幅掃描"
+      ],
+      "ibkr": {
+        "at": "2026-12-16T13:12:45.769Z",
+        "atET": "08:12",
+        "status": "REALTIME",
+        "last": 13.69,
+        "ts": "2026-12-16T13:09:18.000Z",
+        "halted": false,
+        "bid": 13.64,
+        "ask": 13.73,
+        "bidSize": 1000,
+        "askSize": 2,
+        "volume": 411086.469999,
+        "chgPct": -3.25,
+        "spread": 0.09,
+        "spreadPct": 0.658,
+        "gapNow": -3.25
+      },
+      "spreadFrom": "IBKR"
+    }
+  ],
+  "watch": [
+    {
+      "sym": "CBRS",
+      "why": "Susquehanna 首予正面評級，RVOL 2.03、盤前成交約 20 萬股，但 ATR 10%；開市升穿 115.93（盤前高）兼成交夠先考慮。"
+    },
+    {
+      "sym": "GRAL",
+      "why": "盤前升 7.5%、RVOL 75，但盤前成交約 3.3 萬股、原因未核實。"
+    }
+  ],
+  "avoid": [
+    {
+      "sym": "EXK",
+      "why": "被 First Majestic 全股票收購，股價會跟收購比例走，唔適合做突破。"
+    }
+  ],
+  "news": [
+    {
+      "title": "The Senate is set to hammer Howard Lutnick over Nvidia tomorrow. Here’s the possible danger to markets.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories",
+      "time": "2026-12-16T13:00"
+    },
+    {
+      "title": "Five US states sue American, Chinese AI giants, demand independent safety oversight",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/five-us-states-sue-american-chinese-ai-giants-demand-independent-safety-oversight-5089889",
+      "time": "2026-12-16T12:54"
+    }
+  ],
+  "lesson": "跳空好大嘅消息股（今日 XENE 升 20%），用跳空前嘅 ATR 計 Stop 會太窄；要用開市後頭幾支 K 線嘅實際波幅重新計股數，或者直接細注。",
+  "disclaimer": "Day Trade 風險極高，可能損失全部本金。報告由 AI 整理；落單前請自行核對價位，並按自己嘅風險上限計股數。"
+}

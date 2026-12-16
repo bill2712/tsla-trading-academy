@@ -605,5 +605,40 @@
   "id": 504239576,
   "type": "STK",
   "name": "Absci"
+ },
+ "XENE": {
+  "id": 170553308,
+  "type": "STK",
+  "name": "Xenon Pharmaceuticals"
+ },
+ "ALKS": {
+  "id": 94892734,
+  "type": "STK",
+  "name": "Alkermes"
+ },
+ "JBL": {
+  "id": 4457282,
+  "type": "STK",
+  "name": "Jabil"
+ },
+ "STM": {
+  "id": 12460,
+  "type": "STK",
+  "name": "STMicroelectronics NY"
+ },
+ "AG": {
+  "id": 41855679,
+  "type": "STK",
+  "name": "First Majestic Silver"
+ },
+ "TTD": {
+  "id": 248755440,
+  "type": "STK",
+  "name": "The Trade Desk"
+ },
+ "EXK": {
+  "id": 36525494,
+  "type": "STK",
+  "name": "Endeavour Silver"
  }
 }
