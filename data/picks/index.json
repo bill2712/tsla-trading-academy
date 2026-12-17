@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-16T13:58:12.400Z",
+ "updated": "2026-12-17T13:14:38.013Z",
  "days": [
+  {
+   "date": "2026-12-17",
+   "version": 3,
+   "status": "premarket",
+   "bias": "偏好",
+   "headline": "期指大升，晶片領漲（QQQ +1.9%、SMH +3.5%）。Long 專區冇日線升勢股；做多 5 隻：MRNA（癌症疫苗數據）、ARM、NVDA（晶片反彈）、IREN、TEM（C",
+   "n": 6,
+   "top": [
+    {
+     "sym": "MRNA",
+     "gapPct": 23.17,
+     "rvol": 141.28,
+     "beginner": "高風險",
+     "grade": "B"
+    },
+    {
+     "sym": "ARM",
+     "gapPct": 8.66,
+     "rvol": 8.78,
+     "beginner": "中等",
+     "grade": "B"
+    },
+    {
+     "sym": "NVDA",
+     "gapPct": 4.87,
+     "rvol": 2.46,
+     "beginner": "中等",
+     "grade": "B"
+    },
+    {
+     "sym": "IREN",
+     "gapPct": 7.57,
+     "rvol": 3.91,
+     "beginner": "高風險",
+     "grade": "C"
+    },
+    {
+     "sym": "TEM",
+     "gapPct": 9.65,
+     "rvol": 14.56,
+     "beginner": "高風險",
+     "grade": "C"
+    },
+    {
+     "sym": "LEN",
+     "gapPct": -7.62,
+     "rvol": 35.04,
+     "beginner": "中等",
+     "grade": "B"
+    }
+   ],
+   "reviewed": false,
+   "again": []
+  },
   {
    "date": "2026-12-16",
    "version": 3,
@@ -52,7 +106,7 @@
      "grade": "C"
     }
    ],
-   "reviewed": false,
+   "reviewed": true,
    "preopen": "08:58",
    "again": []
   },

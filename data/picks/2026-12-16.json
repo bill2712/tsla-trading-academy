@@ -1371,5 +1371,77 @@
     ],
     "summary": "6 隻都未觸發：Long 專區最好嘅 XENE 差 0.19 ATR 到 53.25，STM 差 0.01 ATR，ALKS 差 0.4 ATR；JBL 已經升到 283.00，高過入場價 0.49 ATR，開市唔追。沽空 TTD 差 0.16 ATR、AG 差 0.33 ATR，但 QQQ 即時 +1.43%（IBKR REALTIME），大市反彈對沽空唔利。",
     "newMovers": []
+  },
+  "review": {
+    "writtenAt": "2026-12-17T13:10:16.908Z",
+    "summary": "主計劃有輸有贏：ALKS 09:35 觸發（成交 61.94，跳過入場價），09:40 到 Target 1，約 +1.9R；STM 09:35 觸發後 11:10 中 Stop，−1R；沽空 AG 09:35 觸發，收市未到 Stop／Target，收市計約 −0.52R。XENE 09:35 第一支 K 線已經穿入場價 1.15（> 0.3 ATR），按規則唔追；JBL 13:50 先觸發，已經過咗做多計劃 11:30 放棄時間，唔計入（收市計會係 1.86R）；TTD 冇到入場價。三單合計約 +0.38R。後備 ORB（只作記錄）：XENE 09:35 觸發即中 Stop，當日 −1R；由 2026-10-29 起累計 33 次、贏 2 次、約 −25.6R。",
+    "items": [
+      {
+        "sym": "XENE",
+        "open": 53.45,
+        "high": 55.44,
+        "low": 51.16,
+        "close": 52.87,
+        "chgFromOpenPct": -1.09,
+        "hitPmh": true,
+        "verdict": "09:35 一開已經穿入場價 1.15（> 0.3 ATR），按規則唔追｜後備 5 分鐘 ORB：入 55.32／Stop 54.67／目標 56.62 → 09:35 觸發，09:35 中 Stop（−1R）",
+        "note": ""
+      },
+      {
+        "sym": "ALKS",
+        "open": 61.01,
+        "high": 69.02,
+        "low": 60.48,
+        "close": 67.86,
+        "chgFromOpenPct": 11.23,
+        "hitPmh": true,
+        "verdict": "09:35 觸發 → 09:40 到 Target 1（+1.9R）；成交價 61.94（跳過入場價）",
+        "note": ""
+      },
+      {
+        "sym": "JBL",
+        "open": 287.08,
+        "high": 293.5,
+        "low": 266.72,
+        "close": 287.43,
+        "chgFromOpenPct": 0.12,
+        "hitPmh": true,
+        "verdict": "13:50 觸發 → 收市前未到 Stop／Target（收市計 1.86R）",
+        "note": ""
+      },
+      {
+        "sym": "STM",
+        "open": 43.09,
+        "high": 44.23,
+        "low": 42.3,
+        "close": 43.82,
+        "chgFromOpenPct": 1.69,
+        "hitPmh": true,
+        "verdict": "09:35 觸發 → 11:10 中 Stop（−1R）；成交價 43.7（跳過入場價）",
+        "note": ""
+      },
+      {
+        "sym": "AG",
+        "open": 10.64,
+        "high": 10.72,
+        "low": 9.97,
+        "close": 10.48,
+        "chgFromOpenPct": -1.55,
+        "hitPmh": false,
+        "verdict": "09:35 觸發 → 收市前未到 Stop／Target（收市計 -0.52R）",
+        "note": ""
+      },
+      {
+        "sym": "TTD",
+        "open": 13.64,
+        "high": 14.43,
+        "low": 13.56,
+        "close": 14.31,
+        "chgFromOpenPct": 4.91,
+        "hitPmh": true,
+        "verdict": "未觸發（入場價冇到）｜後備 5 分鐘 ORB：入 13.55／Stop 13.97／目標 12.7 → 冇觸發",
+        "note": ""
+      }
+    ]
   }
 }

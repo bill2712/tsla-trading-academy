@@ -640,5 +640,25 @@
   "id": 36525494,
   "type": "STK",
   "name": "Endeavour Silver"
+ },
+ "MRNA": {
+  "id": 344809106,
+  "type": "STK",
+  "name": "Moderna"
+ },
+ "TEM": {
+  "id": 709237125,
+  "type": "STK",
+  "name": "Tempus AI"
+ },
+ "IREN": {
+  "id": 526906130,
+  "type": "STK",
+  "name": "IREN"
+ },
+ "LEN": {
+  "id": 9091,
+  "type": "STK",
+  "name": "Lennar"
  }
 }
