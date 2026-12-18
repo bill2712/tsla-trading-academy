@@ -1,0 +1,712 @@
+{
+  "version": 3,
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T13:12:20Z",
+  "status": "premarket",
+  "dataQuality": "partial",
+  "scanTime": "08:11",
+  "rules": {
+    "gapAbs": 3,
+    "rvol": 2,
+    "pmVolume": 200000,
+    "pmVolumeEarly": 100000,
+    "floatM": 30,
+    "atrPct": 2,
+    "spreadPct": 0.1
+  },
+  "sources": [
+    {
+      "name": "Alpaca SIP（K 線、RVOL、ATR、EMA 9、日線趨勢）",
+      "ok": true,
+      "note": "數據截至美東約 08:10"
+    },
+    {
+      "name": "IBKR 掃描器（升跌幅、短線成交）",
+      "ok": true,
+      "note": "美東 08:10"
+    },
+    {
+      "name": "IBKR 即時報價（指數同 2 隻候選股）",
+      "ok": true,
+      "note": "REALTIME（VIX 係延遲報價），美東 08:10–08:12"
+    },
+    {
+      "name": "IBKR 15 分鐘 K 線（Long 專區）",
+      "ok": false,
+      "note": "今日冇做多候選股，唔需要"
+    },
+    {
+      "name": "IBKR 業績摘要",
+      "ok": false,
+      "note": "今日冇攞；業績資料來自 Seeking Alpha／MarketScreener"
+    },
+    {
+      "name": "新聞（Benzinga、Seeking Alpha、Google News、MarketWatch 等）",
+      "ok": true,
+      "note": "Alpaca/Benzinga、Seeking Alpha、Google News、MarketWatch、Investing.com、Finviz、SEC EDGAR"
+    },
+    {
+      "name": "經濟日曆（ForexFactory／Nasdaq）",
+      "ok": false,
+      "note": "ForexFactory HTTP 429 限流，冇繞過；Nasdaq 日期會錯開所以唔用"
+    },
+    {
+      "name": "TradingCalc（Market Profile + R:R 核對）",
+      "ok": false,
+      "note": "今日冇做；R:R 人手計"
+    },
+    {
+      "name": "trader-news／trader-analyst／trader-pelosi",
+      "ok": false,
+      "note": "skill 未裝，今日冇跑"
+    },
+    {
+      "name": "CNBC／TradeThatSwing 網上搜尋",
+      "ok": false,
+      "note": "今日冇做"
+    },
+    {
+      "name": "IBKR 即時報價同盤前 K 線",
+      "ok": true,
+      "note": "2 隻 pick，美東 08:12"
+    }
+  ],
+  "headline": "Micron 指引失望拖低科技股（QQQ −0.6%、SMH −1.8%），今日係 triple witching。Long 專區今日冇合格做多股。只得 2 隻沽空：NKE（業績後目標價被降）、BB（C 級，好消息反跌）。",
+  "fewPicksReason": "今日盤前 RVOL ≥ 2 兼跳空 ≥ 3% 嘅股好少：Micron 拖低科技股，大部分異動股 RVOL 未夠 2（MU 1.66、SNDK 0.81、MSTR 0.7），其餘 RVOL 夠嘅（KYTX、XPRO、TENB）盤前成交得一兩萬股或者差價太闊。唔降標準，所以只得 2 隻。",
+  "market": {
+    "bias": "偏弱",
+    "summary": "IBKR 即時（08:12）：QQQ −0.59%、SPY −0.29%、IWM −0.03%、SMH −1.83%、VIX 20.72（+1.7%，IBKR 延遲報價）。Micron 業績創紀錄兼宣布 360 億美元回購，但指引令人失望，盤前跌約 5.6%，拖低科技股（Investing.com：「Tech stocks dip as Micron outlook underwhelms」）。今日係季度期權到期日（triple witching，MarketWatch 話規模約 9 萬億美元），成交同波動可能比平時大。指數日線仍然係跌勢。今日經濟日曆攞唔到資料（ForexFactory HTTP 429，冇繞過）。",
+    "base": {
+      "spy": -0.29,
+      "qqq": -0.59
+    },
+    "indices": [
+      {
+        "sym": "QQQ",
+        "last": 663.47,
+        "chgPct": -0.59,
+        "note": "IBKR 即時 08:12"
+      },
+      {
+        "sym": "SPY",
+        "last": 714.7,
+        "chgPct": -0.29,
+        "note": "IBKR 即時"
+      },
+      {
+        "sym": "IWM",
+        "last": 264.85,
+        "chgPct": -0.03,
+        "note": "IBKR 即時"
+      },
+      {
+        "sym": "SMH",
+        "last": 459.7,
+        "chgPct": -1.83,
+        "note": "IBKR 即時"
+      },
+      {
+        "sym": "VIX",
+        "last": 20.72,
+        "chgPct": 1.67,
+        "note": "IBKR 延遲報價"
+      }
+    ],
+    "events": [
+      {
+        "time": "全日",
+        "name": "季度期權到期（triple witching）",
+        "impact": "medium",
+        "note": "MarketWatch 話規模約 9 萬億美元；收市前成交同波動可能異常"
+      }
+    ],
+    "earnings": [
+      {
+        "sym": "MU",
+        "when": "尋日盤後",
+        "note": "第一財季業績創紀錄、宣布 360 億美元回購，但指引令人失望，盤前跌約 5.6%；觀察"
+      },
+      {
+        "sym": "NKE",
+        "when": "尋日盤後",
+        "note": "維持 FY27 經調整 EPS 1.15–1.35 美元；Truist 目標價降到 24 美元；今日沽空 pick"
+      },
+      {
+        "sym": "BB",
+        "when": "尋日盤後",
+        "note": "FY27 收入指引上調到 6.35–6.43 億美元，股價反跌；今日沽空 pick（C 級）"
+      },
+      {
+        "sym": "DRI",
+        "when": "今日盤前",
+        "note": "盤前升約 5%，但 Alpaca 盤前成交得約 1.2 萬股；數字未核實"
+      }
+    ]
+  },
+  "scan": [
+    {
+      "sym": "NKE",
+      "price": 32.95,
+      "gapPct": -3.12,
+      "rvol": 7.58,
+      "pmVolume": 673293,
+      "avgVolume": 24580490,
+      "floatM": 1180,
+      "atrPct": 3.12,
+      "spreadPct": 0.21,
+      "rsQqq": -2.57,
+      "ema9Pct": -0.04,
+      "trend": "down",
+      "catalyst": "第二季業績；Truist 降目標價",
+      "verdict": "pick",
+      "note": "RVOL 7.6、差價細、日線跌勢"
+    },
+    {
+      "sym": "BB",
+      "price": 11.26,
+      "gapPct": -3.84,
+      "rvol": 5.25,
+      "pmVolume": 480127,
+      "avgVolume": 13317182,
+      "floatM": 585.34,
+      "atrPct": 5.29,
+      "spreadPct": 0.45,
+      "rsQqq": -3.29,
+      "ema9Pct": -1,
+      "trend": "up",
+      "catalyst": "業績兼上調指引，股價反跌",
+      "verdict": "pick",
+      "note": "C 級：RVOL 5.3，但日線升勢、消息向好"
+    },
+    {
+      "sym": "MU",
+      "price": 811.28,
+      "gapPct": -5.64,
+      "rvol": 1.66,
+      "pmVolume": 1373680,
+      "avgVolume": 41259948,
+      "floatM": 1280,
+      "atrPct": 6.81,
+      "spreadPct": 0.02,
+      "rsQqq": -5.09,
+      "ema9Pct": -0.23,
+      "trend": "mixed",
+      "catalyst": "業績創紀錄、360 億美元回購，但指引失望",
+      "verdict": "watch",
+      "note": "RVOL 1.66，未夠 2"
+    },
+    {
+      "sym": "KYTX",
+      "price": 6.52,
+      "gapPct": 3.82,
+      "rvol": 7.61,
+      "pmVolume": 37838,
+      "avgVolume": 1256425,
+      "floatM": 39.81,
+      "atrPct": 6.69,
+      "spreadPct": 3.75,
+      "rsQqq": 4.37,
+      "ema9Pct": 1.08,
+      "trend": "mixed",
+      "catalyst": "FDA 受理 BLA（日期未核實）",
+      "verdict": "skip",
+      "note": "盤前成交約 3.8 萬股、差價 3.75%"
+    },
+    {
+      "sym": "TENB",
+      "price": 54.61,
+      "gapPct": 2.98,
+      "rvol": 2.74,
+      "pmVolume": 11060,
+      "avgVolume": 3251386,
+      "floatM": 102.9,
+      "atrPct": 6.34,
+      "spreadPct": 0.39,
+      "rsQqq": 3.53,
+      "ema9Pct": 0.51,
+      "trend": "up",
+      "catalyst": "Wells Fargo 上調目標價",
+      "verdict": "skip",
+      "note": "Gap 2.98% 未夠 3%、盤前成交約 1.1 萬股"
+    },
+    {
+      "sym": "XPRO",
+      "price": 10.65,
+      "gapPct": 5.24,
+      "rvol": 18.11,
+      "pmVolume": 9508,
+      "avgVolume": 1457623,
+      "floatM": 110.64,
+      "atrPct": 6.32,
+      "spreadPct": 1.95,
+      "rsQqq": 5.79,
+      "ema9Pct": -0.15,
+      "trend": "down",
+      "catalyst": "—",
+      "verdict": "skip",
+      "note": "盤前成交約 1 萬股、差價 1.95%"
+    },
+    {
+      "sym": "SNDK",
+      "price": 91.37,
+      "gapPct": -5.37,
+      "rvol": 0.81,
+      "pmVolume": 2286588,
+      "avgVolume": 116450971,
+      "floatM": 1120,
+      "atrPct": 9.34,
+      "spreadPct": 0.03,
+      "rsQqq": -4.82,
+      "ema9Pct": -0.14,
+      "trend": "mixed",
+      "catalyst": "跟 Micron 跌",
+      "verdict": "skip",
+      "note": "RVOL 0.81"
+    },
+    {
+      "sym": "MSTR",
+      "price": 55.61,
+      "gapPct": -5.43,
+      "rvol": 0.74,
+      "pmVolume": 694260,
+      "avgVolume": 36858751,
+      "floatM": 401.61,
+      "atrPct": 9.95,
+      "spreadPct": 0.11,
+      "rsQqq": -4.88,
+      "ema9Pct": -0.38,
+      "trend": "down",
+      "catalyst": "—",
+      "verdict": "skip",
+      "note": "RVOL 0.7"
+    },
+    {
+      "sym": "TKLF",
+      "price": 2.64,
+      "gapPct": 82.07,
+      "rvol": 15971.89,
+      "pmVolume": 31384769,
+      "avgVolume": 15978,
+      "floatM": null,
+      "atrPct": 8.28,
+      "spreadPct": 1.19,
+      "rsQqq": 82.62,
+      "ema9Pct": 2.47,
+      "trend": "mixed",
+      "catalyst": "—",
+      "verdict": "avoid",
+      "note": "股價低過 5 元、差價 1.19%"
+    },
+    {
+      "sym": "TSLA",
+      "price": 374.7,
+      "gapPct": -0.35,
+      "rvol": 0.22,
+      "pmVolume": 216347,
+      "avgVolume": 36309563,
+      "floatM": 2820,
+      "atrPct": 4.76,
+      "spreadPct": 0.12,
+      "rsQqq": 0.2,
+      "ema9Pct": -0.11,
+      "trend": "down",
+      "catalyst": "—",
+      "verdict": "skip",
+      "note": "Gap -0.35%、RVOL 0.22，未達標"
+    }
+  ],
+  "longFocus": {
+    "summary": "今日冇合格做多股，照直寫：冇一隻跳空向上 ≥ 3% 兼盤前 RVOL ≥ 2 而又有足夠盤前成交。唔好為咗做而做；如果開市後有股 RVOL 升到 2 以上、而且符合 Flat Top／EMA 9 回調條件，先當新機會睇，11:30 後就唔做。",
+    "items": []
+  },
+  "carryover": {
+    "fromDate": "2026-12-17",
+    "summary": "上一份報告係 12/17（上一個交易日）。6 隻都唔係 again：今日盤前 RVOL 全部未夠 2；ARM 只觀察，其餘 skip。",
+    "items": [
+      {
+        "sym": "MRNA",
+        "prevSide": "Long",
+        "prevResult": "10:45 觸發 → 10:55 中 Stop（−1R）",
+        "yClose": 242.05,
+        "yChgPct": 9.61,
+        "yClosePos": 0.06,
+        "yVolRatio": 4.38,
+        "price": 245.63,
+        "gapPct": 1.48,
+        "rvol": 0.35,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 245.63（+1.48%）、RVOL 0.35，未夠 2。上一日：10:45 觸發 → 10:55 中 Stop（−1R），收 242.05。",
+        "levels": "上一日高 282.5、上一日低 239.25、上一日收 242.05"
+      },
+      {
+        "sym": "ARM",
+        "prevSide": "Long",
+        "prevResult": "09:35 觸發 → 收市前未到 Stop／Target（收市計 0.83R）",
+        "yClose": 192.6,
+        "yChgPct": 12.77,
+        "yClosePos": 0.99,
+        "yVolRatio": 2.2,
+        "price": 188.5,
+        "gapPct": -2.13,
+        "rvol": 1.2,
+        "verdict": "watch",
+        "side": null,
+        "reason": "今日盤前 188.5（-2.13%）、RVOL 1.2，未夠 2。上一日：09:35 觸發 → 收市前未到 Stop／Target（收市計 0.83R），收 192.6。尋日收喺全日高位附近；要開市後 RVOL 升到 2 以上、企返上一日收 192.60 上面先考慮升級。",
+        "levels": "上一日高 192.77、上一日低 181.22、上一日收 192.6"
+      },
+      {
+        "sym": "NVDA",
+        "prevSide": "Long",
+        "prevResult": "09:35 觸發 → 13:20 到 Target 1（+1.21R）；成交價 131.84（跳過入場價）",
+        "yClose": 137.77,
+        "yChgPct": 11.75,
+        "yClosePos": 0.91,
+        "yVolRatio": 1.19,
+        "price": 136.38,
+        "gapPct": -1.01,
+        "rvol": 1.02,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 136.38（-1.01%）、RVOL 1.02，未夠 2。上一日：09:35 觸發 → 13:20 到 Target 1（+1.21R）；成交價 131.84（跳過入場價），收 137.77。",
+        "levels": "上一日高 138.46、上一日低 130.35、上一日收 137.77"
+      },
+      {
+        "sym": "IREN",
+        "prevSide": "Long",
+        "prevResult": "09:35 觸發 → 收市前未到 Stop／Target（收市計 -0.3R）；成交價 13.45（跳過入場價）",
+        "yClose": 13.19,
+        "yChgPct": 7.32,
+        "yClosePos": 0.13,
+        "yVolRatio": 1.2,
+        "price": 12.96,
+        "gapPct": -1.74,
+        "rvol": 0.91,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 12.96（-1.74%）、RVOL 0.91，未夠 2。上一日：09:35 觸發 → 收市前未到 Stop／Target（收市計 -0.3R）；成交價 13.45（跳過入場價），收 13.19。",
+        "levels": "上一日高 13.84、上一日低 13.09、上一日收 13.19"
+      },
+      {
+        "sym": "TEM",
+        "prevSide": "Long",
+        "prevResult": "10:10 觸發 → 11:55 中 Stop（−1R）",
+        "yClose": 65.79,
+        "yChgPct": 12.71,
+        "yClosePos": 0.84,
+        "yVolRatio": 1.52,
+        "price": 65.05,
+        "gapPct": -1.12,
+        "rvol": 0.29,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 65.05（-1.12%）、RVOL 0.29，未夠 2。上一日：10:10 觸發 → 11:55 中 Stop（−1R），收 65.79。",
+        "levels": "上一日高 66.5、上一日低 61.95、上一日收 65.79"
+      },
+      {
+        "sym": "LEN",
+        "prevSide": "Short",
+        "prevResult": "未觸發（入場價冇到）",
+        "yClose": 66.09,
+        "yChgPct": -5.49,
+        "yClosePos": 0.41,
+        "yVolRatio": 3.57,
+        "price": 66.02,
+        "gapPct": -0.11,
+        "rvol": 1.1,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 66.02（-0.11%）、RVOL 1.1，未夠 2。上一日：未觸發（入場價冇到），收 66.09。",
+        "levels": "上一日高 68.76、上一日低 64.21、上一日收 66.09"
+      }
+    ]
+  },
+  "picks": [
+    {
+      "sym": "NKE",
+      "price": 32.97,
+      "prevClose": 34.01,
+      "gapPct": -3.12,
+      "pmVolume": 673293,
+      "pmVolPct": 2.74,
+      "avgVolume": 24580490,
+      "rvol": 7.58,
+      "spread": 0.07,
+      "spreadPct": 0.21,
+      "atr": 1.06,
+      "atrPct": 3.12,
+      "mktCapB": 48.91,
+      "floatM": 1180,
+      "rsQqq": -2.57,
+      "rsSpy": -2.53,
+      "ema9": 32.96,
+      "ema9Pct": -0.04,
+      "ema9Step": "5m",
+      "ema9Daily": 34.3,
+      "dailyTrend": "down",
+      "news": [
+        {
+          "title": "Analysts Adjust Nike Price Targets Following Quarterly Results",
+          "source": "fiscal.ai（Alpaca）",
+          "url": "https://www.marketscreener.com/news/truist-adjusts-price-target-on-nike-to-24-from-29-maintains-sell-rating-ce7850ddd08af22c",
+          "time": "2026-12-18T12:32"
+        },
+        {
+          "title": "NKE Stock Heads For Worst Year Ever, But One Analyst Sees ‘Sound Turnaround Plan’ Post-Q2 Earnings",
+          "source": "Stocktwits（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQLTFYR0YwYl9OZHV3b0R4TEpib1hpYjBxQzhTeHNNeHdDSlJ3cXhyZEpudTJCZUNGU19LTjdGcmZUMVRhemdGbFIxMkJBVm1HYmEwcElXS1g5SS1CTkRVMXdOTXc3TE9xU3M3aDBiX1F5bXlId1NoYnczRk1UZThERWxMQzIzNDJjR3BjeF9JOFJpWE53cmdSX0lpOW9CR1ozeHYtcVFCemg2RF8yRldVSk9ORnRzaUd5Mml0ZHNEdHkyRDdZRGludjc0dkFLUQ?oc=5",
+          "time": "2026-12-18T08:20"
+        },
+        {
+          "title": "Nike reaffirms FY27 adjusted EPS $1.15-$1.35 while targeting $2.5B Pace savings by FY31",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/NKE/news?source=feed_symbol_NKE",
+          "time": "2026-12-18T01:00"
+        },
+        {
+          "title": "NIKE, Inc. (NKE) Q2 2027 Earnings Call Transcript",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/article/4978827-nike-inc-nke-q2-2027-earnings-call-transcript?source=feed_symbol_NKE",
+          "time": "2026-12-18T00:59"
+        }
+      ],
+      "name": "Nike",
+      "grade": "B",
+      "beginner": "中等",
+      "direction": "Short",
+      "score": 64,
+      "levels": {
+        "pmh": 33.25,
+        "pml": 32.8,
+        "pdh": 34.12,
+        "pdl": 33.47,
+        "pdc": 34.01,
+        "other": [
+          {
+            "label": "20 日低",
+            "price": 32.89
+          },
+          {
+            "label": "昨日低",
+            "price": 33.47
+          },
+          {
+            "label": "20 日線",
+            "price": 34.83
+          }
+        ]
+      },
+      "why": "Nike 第二季業績後盤前跌約 3.1%（IBKR 即時 32.97），RVOL 7.6，盤前成交約 93 萬股（IBKR），差價細。Truist 將目標價由 29 美元降到 24 美元（MarketScreener）。",
+      "catalyst": "Seeking Alpha：Nike 維持 FY27 經調整 EPS 1.15–1.35 美元，目標 FY31 前透過 Pace 計劃慳 25 億美元；多間券商業績後調整目標價（MarketScreener：Truist 降到 24 美元）。Stocktwits 話股價走向有史以來最差一年。消息偏負面，但唔係大爆冷。",
+      "technical": "日線跌勢：收 34.01 低過 20 日線 34.83 同 50 日線 36.47。今日跳空跌穿昨日低 33.47，同 20 日低 32.89 差唔多；盤前 32.80–33.25，貼住 5 分鐘 EMA 9。",
+      "setup": "開市推動（向下）：09:35 後跌穿盤前低 32.80 先沽；未到就等反彈到 EMA 9 受阻",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:12）：QQQ −0.59%、SPY −0.29%、IWM −0.03%、SMH −1.83%、VIX 20.72（+1.7%，IBKR 延遲報價）。Micron 業績創紀錄兼宣布 360 億美元回購，但指引令人失望，盤前跌約 5.6%，拖低科技股（Investing.com：「Tech stocks dip as Micron outlook underwhelms」）。今日係季度期權到期日（triple witching，MarketWatch 話規模約 9 萬億美元），成交同波動可能比平時大。指數日線仍然係跌勢。今日經濟日曆攞唔到資料（ForexFactory HTTP 429，冇繞過）。 大市偏弱，對沽空有利。",
+        "fundamentals": "業績後目標價被降，管理層維持全年指引；催化劑中等。",
+        "technical": "跌穿 32.80 就跌穿 20 日低 32.89，下面冇近期日線支持；上面 33.25（盤前高）同 33.47（昨日低）係阻力。ATR 1.06，波幅細。",
+        "tape": "盤前成交約 93 萬股（IBKR），買 32.93／賣 33.00，差價約 0.2%。",
+        "intuition": "信心中等：日線跌勢、消息偏負面、流動性好；但跌幅只係 3%，ATR 細，目標唔大。"
+      },
+      "trade": {
+        "side": "Short",
+        "trigger": "09:35 後跌穿盤前低 32.80，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 下面，入場前 QQQ 喺 VWAP 下面",
+        "entry": 32.78,
+        "stop": 33.31,
+        "target1": 31.72,
+        "target2": 31.19,
+        "rr": 2
+      },
+      "plan": {
+        "long": "唔做多：業績後目標價被降、日線跌勢。",
+        "short": "跌穿 32.80 用 Sell Stop 32.78 沽，Stop 33.31（0.5 ATR），T1 31.72（2R）、T2 31.19（3R）；−1R（32.25）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係跌穿計劃：價格要先跌穿入場價先入場。",
+        "noTrade": "09:30–09:35 唔入場；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 上面就唔沽；11:30 前未觸發就放棄。開市企返 33.25（盤前高）上面、或者 QQQ 喺 VWAP 上面就唔沽。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 33 次、贏 2 次、約 −25.6R。"
+      },
+      "risks": [
+        "ATR 只有 1.06（3.1%），目標細，手續費佔比較大",
+        "股價已經喺 52 週低附近，可能有抄底買盤",
+        "triple witching 日，波動可能異常",
+        "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
+      ],
+      "lists": [
+        "IBKR 跌幅掃描"
+      ],
+      "ibkr": {
+        "at": "2026-12-18T13:12:20.646Z",
+        "atET": "08:12",
+        "status": "REALTIME",
+        "last": 32.97,
+        "ts": "2026-12-18T13:11:15.000Z",
+        "halted": false,
+        "bid": 32.93,
+        "ask": 33,
+        "bidSize": 100,
+        "askSize": 501,
+        "volume": 927689.054871,
+        "chgPct": -3.06,
+        "spread": 0.07,
+        "spreadPct": 0.212,
+        "gapNow": -3.06
+      },
+      "spreadFrom": "IBKR"
+    },
+    {
+      "sym": "BB",
+      "price": 11.15,
+      "prevClose": 11.71,
+      "gapPct": -3.84,
+      "pmVolume": 480127,
+      "pmVolPct": 3.61,
+      "avgVolume": 13317182,
+      "rvol": 5.25,
+      "spread": 0.05,
+      "spreadPct": 0.45,
+      "atr": 0.62,
+      "atrPct": 5.29,
+      "mktCapB": 6.57,
+      "floatM": 585.34,
+      "rsQqq": -3.29,
+      "rsSpy": -3.25,
+      "ema9": 11.37,
+      "ema9Pct": -1,
+      "ema9Step": "5m",
+      "ema9Daily": 10.95,
+      "dailyTrend": "up",
+      "news": [
+        {
+          "title": "BlackBerry (BB) Stock Drops Nearly 5% Overnight: What You Should Know",
+          "source": "Benzinga（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSGU0ZTc1Vzk5elg0bHRuYm1LVTYteHN4ZTIzNWF0Sl9mdEpmdXNHWmo2c2FOT0NzbmVibndPTE1DV0IxaVpTbkJBekRFQnQxOEQ5YmNHejZJZ0VXd2tMTEt5cWp1Y0Z6MnJoVXd2WUh4YW84aVdyVVZfS3padnB4Wjk5WTY5OXBRZVpCSEJ1bm0xazhGY2RZOXU1RVBDRGsxQ1F4U3BiSWI4VXVhWEptVURpekt5dGdlczhqRHBDMA?oc=5",
+          "time": "2026-12-18T05:15"
+        },
+        {
+          "title": "BlackBerry raises fiscal 2027 outlook to $635M-$643M revenue and $171M-$179M adjusted EBITDA, backed by QNX momentum",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/BB/news?source=feed_symbol_BB",
+          "time": "2026-12-18T04:20"
+        },
+        {
+          "title": "BlackBerry Limited 2027 Q3 - Results - Earnings Call Presentation",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/article/4978877-blackberry-limited-2027-q3-results-earnings-call-presentation?source=feed_symbol_BB",
+          "time": "2026-12-18T04:20"
+        },
+        {
+          "title": "BlackBerry Limited (BB:CA) Q3 2027 Earnings Call Transcript",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/article/4978831-blackberry-limited-bb-ca-q3-2027-earnings-call-transcript?source=feed_symbol_BB",
+          "time": "2026-12-18T04:19"
+        }
+      ],
+      "name": "BlackBerry",
+      "grade": "C",
+      "beginner": "高風險",
+      "direction": "Short",
+      "score": 52,
+      "levels": {
+        "pmh": 11.9,
+        "pml": 11.01,
+        "pdh": 11.81,
+        "pdl": 11.31,
+        "pdc": 11.71,
+        "other": [
+          {
+            "label": "20 日線",
+            "price": 10.02
+          },
+          {
+            "label": "昨日低",
+            "price": 11.31
+          },
+          {
+            "label": "20 日高／昨日高",
+            "price": 11.81
+          }
+        ]
+      },
+      "why": "BlackBerry 第三季業績後上調全年指引，但盤前反而跌約 4.8%（IBKR 即時 11.15），RVOL 5.3，盤前成交約 69 萬股（IBKR）。",
+      "catalyst": "Seeking Alpha：BlackBerry 將 FY27 收入指引上調到 6.35–6.43 億美元、經調整 EBITDA 1.71–1.79 億美元（QNX 帶動）；Benzinga：股價隔夜跌近 5%。好消息跌，屬「消息出貨」，原因未完全核實。",
+      "technical": "日線升勢：收 11.71 高過 20 日線 10.02 同 50 日線 9.26，尋日創 20 日高 11.81。今日跳空跌穿昨日低 11.31；盤前 11.01–11.90，喺 5 分鐘 EMA 9 下面（−1%）。",
+      "setup": "開市推動（向下）：09:35 後跌穿盤前低 11.01 先沽；未到就唔做",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:12）：QQQ −0.59%、SPY −0.29%、IWM −0.03%、SMH −1.83%、VIX 20.72（+1.7%，IBKR 延遲報價）。Micron 業績創紀錄兼宣布 360 億美元回購，但指引令人失望，盤前跌約 5.6%，拖低科技股（Investing.com：「Tech stocks dip as Micron outlook underwhelms」）。今日係季度期權到期日（triple witching，MarketWatch 話規模約 9 萬億美元），成交同波動可能比平時大。指數日線仍然係跌勢。今日經濟日曆攞唔到資料（ForexFactory HTTP 429，冇繞過）。 大市偏弱對沽空有利。",
+        "fundamentals": "業績同指引其實向好，下跌係獲利回吐，屬逆消息沽空。",
+        "technical": "日線升勢入面嘅回調；跌穿 11.01 之後下面 10.02（20 日線）係支持，喺 T2 10.06 附近。上面 11.31（昨日低）係阻力。",
+        "tape": "盤前成交約 69 萬股（IBKR），買 11.12／賣 11.17，差價約 0.45%。",
+        "intuition": "信心低：逆日線升勢沽空、消息本身向好，C 級，細注。"
+      },
+      "trade": {
+        "side": "Short",
+        "trigger": "09:35 後跌穿盤前低 11.01，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 下面，入場前 QQQ 喺 VWAP 下面",
+        "entry": 10.99,
+        "stop": 11.3,
+        "target1": 10.37,
+        "target2": 10.06,
+        "rr": 2
+      },
+      "plan": {
+        "long": "唔做多：今日冇做多計劃；企返 11.81 上面只係觀察。",
+        "short": "跌穿 11.01 用 Sell Stop 10.99 沽，Stop 11.30（0.5 ATR），T1 10.37、T2 10.06；到 10.06 附近（20 日線 10.02）見承接就全走。 11:30 前未觸發就放棄。呢個係跌穿計劃：價格要先跌穿入場價先入場。",
+        "noTrade": "09:30–09:35 唔入場；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 上面就唔沽；11:30 前未觸發就放棄。日線升勢、消息向好：開市企返 11.31 上面就唔沽。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 33 次、贏 2 次、約 −25.6R。"
+      },
+      "risks": [
+        "日線升勢，逆勢沽空",
+        "業績同指引向好，買盤隨時返嚟",
+        "20 日線 10.02 喺 T2 附近，可能有支持",
+        "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
+      ],
+      "lists": [
+        "IBKR 跌幅掃描"
+      ],
+      "ibkr": {
+        "at": "2026-12-18T13:12:20.646Z",
+        "atET": "08:12",
+        "status": "REALTIME",
+        "last": 11.15,
+        "ts": "2026-12-18T13:10:21.000Z",
+        "halted": false,
+        "bid": 11.12,
+        "ask": 11.17,
+        "bidSize": 5,
+        "askSize": 1,
+        "volume": 689621.403962,
+        "chgPct": -4.78,
+        "spread": 0.05,
+        "spreadPct": 0.449,
+        "gapNow": -4.78
+      },
+      "spreadFrom": "IBKR"
+    }
+  ],
+  "watch": [
+    {
+      "sym": "MU",
+      "why": "業績後跌約 5.6%、盤前成交約 137 萬股，但 RVOL 1.66 未夠 2；開市後 RVOL 升到 2 以上兼跌穿 806.08（盤前低）先考慮沽空。"
+    },
+    {
+      "sym": "ARM",
+      "why": "尋日收喺全日高位；今日盤前 188.50、RVOL 1.2，未夠 2。"
+    }
+  ],
+  "avoid": [
+    {
+      "sym": "TKLF",
+      "why": "股價低過 5 元、盤前急升 80%、差價闊，唔啱 day trade 新手。"
+    }
+  ],
+  "news": [
+    {
+      "title": "Tech stocks dip as Micron outlook underwhelms, denting AI trade enthusiasm",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-micron-slides-past-upbeat-earnings-5093970",
+      "time": "2026-12-18T12:45"
+    },
+    {
+      "title": "How Friday’s record $9 trillion ‘triple witching’ could clear a path for a monster year-end rally",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/how-fridays-record-9-trillion-triple-witching-could-clear-a-path-for-a-monster-year-end-rally-f0c316ae?mod=mw_rss_topstories",
+      "time": "2026-12-18T12:13"
+    }
+  ],
+  "lesson": "冇合格做多股嘅日子，唔做都係一種決定：RVOL ≥ 2 係最基本嘅過濾，為咗湊數降低標準，輸嘅機會只會更大。",
+  "disclaimer": "Day Trade 風險極高，可能損失全部本金。報告由 AI 整理；落單前請自行核對價位，並按自己嘅風險上限計股數。"
+}

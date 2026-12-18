@@ -660,5 +660,15 @@
   "id": 9091,
   "type": "STK",
   "name": "Lennar"
+ },
+ "NKE": {
+  "id": 10291,
+  "type": "STK",
+  "name": "Nike"
+ },
+ "BB": {
+  "id": 131217639,
+  "type": "STK",
+  "name": "BlackBerry"
  }
 }

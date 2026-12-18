@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-17T13:57:56.874Z",
+ "updated": "2026-12-18T13:12:25.918Z",
  "days": [
+  {
+   "date": "2026-12-18",
+   "version": 3,
+   "status": "premarket",
+   "bias": "偏弱",
+   "headline": "Micron 指引失望拖低科技股（QQQ −0.6%、SMH −1.8%），今日係 triple witching。Long 專區今日冇合格做多股。只得 2 隻沽空：NKE（業績後",
+   "n": 2,
+   "top": [
+    {
+     "sym": "NKE",
+     "gapPct": -3.12,
+     "rvol": 7.58,
+     "beginner": "中等",
+     "grade": "B"
+    },
+    {
+     "sym": "BB",
+     "gapPct": -3.84,
+     "rvol": 5.25,
+     "beginner": "高風險",
+     "grade": "C"
+    }
+   ],
+   "reviewed": false,
+   "again": []
+  },
   {
    "date": "2026-12-17",
    "version": 3,
@@ -52,7 +78,7 @@
      "grade": "B"
     }
    ],
-   "reviewed": false,
+   "reviewed": true,
    "preopen": "08:57",
    "again": []
   },
