@@ -708,5 +708,76 @@
     }
   ],
   "lesson": "冇合格做多股嘅日子，唔做都係一種決定：RVOL ≥ 2 係最基本嘅過濾，為咗湊數降低標準，輸嘅機會只會更大。",
-  "disclaimer": "Day Trade 風險極高，可能損失全部本金。報告由 AI 整理；落單前請自行核對價位，並按自己嘅風險上限計股數。"
+  "disclaimer": "Day Trade 風險極高，可能損失全部本金。報告由 AI 整理；落單前請自行核對價位，並按自己嘅風險上限計股數。",
+  "preopen": {
+    "at": "2026-12-18T13:57:52.425Z",
+    "atET": "08:57",
+    "source": "IBKR",
+    "market": [
+      {
+        "sym": "QQQ",
+        "last": 663.04,
+        "chgPct": -0.65,
+        "status": "REALTIME"
+      },
+      {
+        "sym": "SPY",
+        "last": 715.01,
+        "chgPct": -0.25,
+        "status": "REALTIME"
+      },
+      {
+        "sym": "IWM",
+        "last": 264.77,
+        "chgPct": -0.06,
+        "status": "REALTIME"
+      }
+    ],
+    "items": [
+      {
+        "sym": "NKE",
+        "side": "Short",
+        "entry": 32.78,
+        "stop": 33.31,
+        "target1": 31.72,
+        "last": 33.1,
+        "bid": 33.05,
+        "ask": 33.1,
+        "spreadPct": 0.151,
+        "gapNow": -2.68,
+        "gapReport": -3.12,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 0.3,
+        "status": "waiting",
+        "reason": "未到入場價 32.78（差 0.3 ATR）：按計劃等觸發；買賣差價 0.151% 偏闊",
+        "note": ""
+      },
+      {
+        "sym": "BB",
+        "side": "Short",
+        "entry": 10.99,
+        "stop": 11.3,
+        "target1": 10.37,
+        "last": 11.290000000000001,
+        "bid": 11.26,
+        "ask": 11.32,
+        "spreadPct": 0.531,
+        "gapNow": -3.59,
+        "gapReport": -3.84,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 0.48,
+        "status": "waiting",
+        "reason": "未到入場價 10.99（差 0.48 ATR）：按計劃等觸發；買賣差價 0.531% 偏闊",
+        "note": "盤前由 11.15 反彈到 11.29，買賣差價闊到約 0.5%；開市企返 11.31（上一日低）上面就唔沽。"
+      }
+    ],
+    "summary": "IBKR 即時（08:58）：QQQ −0.65%，大市仲係偏弱。今日冇做多候選股（Long 專區空）；2 隻沽空都未觸發：NKE 33.10 離入場價 32.78 差 0.3 ATR，BB 反彈到 11.29，差 0.48 ATR。冇隻已過入場價或者作廢。",
+    "newMovers": []
+  }
 }
