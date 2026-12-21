@@ -670,5 +670,30 @@
   "id": 131217639,
   "type": "STK",
   "name": "BlackBerry"
+ },
+ "XE": {
+  "id": 876880491,
+  "type": "STK",
+  "name": "X-Energy"
+ },
+ "VST": {
+  "id": 254457731,
+  "type": "STK",
+  "name": "Vistra"
+ },
+ "XPEV": {
+  "id": 441828902,
+  "type": "STK",
+  "name": "XPeng"
+ },
+ "MLYS": {
+  "id": 613058315,
+  "type": "STK",
+  "name": "Mineralys Therapeutics"
+ },
+ "VKTX": {
+  "id": 192379311,
+  "type": "STK",
+  "name": "Viking Therapeutics"
  }
 }

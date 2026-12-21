@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-18T13:57:59.106Z",
+ "updated": "2026-12-21T13:13:02.196Z",
  "days": [
+  {
+   "date": "2026-12-21",
+   "version": 3,
+   "status": "premarket",
+   "bias": "中性偏好",
+   "headline": "期指溫和向上（QQQ +0.4%），核能題材做主角。Long 專區冇日線升勢股；做多 5 隻：XE、VST（核電合作）、MLYS（FDA 批准）、GOOGL、XPEV（C 級）。沽",
+   "n": 6,
+   "top": [
+    {
+     "sym": "XE",
+     "gapPct": 16.61,
+     "rvol": 34.41,
+     "beginner": "高風險",
+     "grade": "B"
+    },
+    {
+     "sym": "VST",
+     "gapPct": 4.34,
+     "rvol": 16.42,
+     "beginner": "中等",
+     "grade": "B"
+    },
+    {
+     "sym": "GOOGL",
+     "gapPct": 3.48,
+     "rvol": 2.51,
+     "beginner": "中等",
+     "grade": "C"
+    },
+    {
+     "sym": "XPEV",
+     "gapPct": 10.16,
+     "rvol": 5.45,
+     "beginner": "中等",
+     "grade": "C"
+    },
+    {
+     "sym": "MLYS",
+     "gapPct": 9.18,
+     "rvol": 85.42,
+     "beginner": "高風險",
+     "grade": "B"
+    },
+    {
+     "sym": "VKTX",
+     "gapPct": -19.8,
+     "rvol": 31.49,
+     "beginner": "高風險",
+     "grade": "C"
+    }
+   ],
+   "reviewed": false,
+   "again": []
+  },
   {
    "date": "2026-12-18",
    "version": 3,
@@ -24,7 +78,7 @@
      "grade": "C"
     }
    ],
-   "reviewed": false,
+   "reviewed": true,
    "preopen": "08:57",
    "again": []
   },
