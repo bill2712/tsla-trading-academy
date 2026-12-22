@@ -695,5 +695,25 @@
   "id": 192379311,
   "type": "STK",
   "name": "Viking Therapeutics"
+ },
+ "AMRZ": {
+  "id": 792315797,
+  "type": "STK",
+  "name": "Amrize"
+ },
+ "GILD": {
+  "id": 269753,
+  "type": "STK",
+  "name": "Gilead Sciences"
+ },
+ "MP": {
+  "id": 455592408,
+  "type": "STK",
+  "name": "MP Materials"
+ },
+ "LRCX": {
+  "id": 732440574,
+  "type": "STK",
+  "name": "Lam Research"
  }
 }

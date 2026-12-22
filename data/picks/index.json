@@ -1,6 +1,53 @@
 {
- "updated": "2026-12-21T13:58:14.584Z",
+ "updated": "2026-12-22T13:13:27.800Z",
  "days": [
+  {
+   "date": "2026-12-22",
+   "version": 3,
+   "status": "premarket",
+   "bias": "偏弱",
+   "headline": "國會收緊對華晶片出口，半導體大跌（SMH −5.2%、QQQ −1.5%）。Long 專區 1 隻日線升勢股：AMRZ（Elliott 入股）；另外 GILD（FDA 加速批准）、",
+   "n": 5,
+   "top": [
+    {
+     "sym": "AMRZ",
+     "gapPct": 5.79,
+     "rvol": 20.79,
+     "beginner": "中等",
+     "grade": "B"
+    },
+    {
+     "sym": "GILD",
+     "gapPct": 4.4,
+     "rvol": 18.78,
+     "beginner": "中等",
+     "grade": "B"
+    },
+    {
+     "sym": "MP",
+     "gapPct": 5.08,
+     "rvol": 13.25,
+     "beginner": "高風險",
+     "grade": "C"
+    },
+    {
+     "sym": "LRCX",
+     "gapPct": -6.85,
+     "rvol": 3.42,
+     "beginner": "中等",
+     "grade": "B"
+    },
+    {
+     "sym": "AGLT",
+     "gapPct": -7.92,
+     "rvol": 3.16,
+     "beginner": "高風險",
+     "grade": "C"
+    }
+   ],
+   "reviewed": false,
+   "again": []
+  },
   {
    "date": "2026-12-21",
    "version": 3,
@@ -52,7 +99,7 @@
      "grade": "C"
     }
    ],
-   "reviewed": false,
+   "reviewed": true,
    "preopen": "08:58",
    "again": []
   },
