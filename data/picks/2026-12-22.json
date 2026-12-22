@@ -1,1126 +1,1260 @@
 {
- "version": 3,
- "date": "2026-12-22",
- "generatedAt": "2026-12-22T13:13:21Z",
- "status": "premarket",
- "dataQuality": "partial",
- "scanTime": "08:10",
- "rules": {
-  "gapAbs": 3,
-  "rvol": 2,
-  "pmVolume": 200000,
-  "pmVolumeEarly": 100000,
-  "floatM": 30,
-  "atrPct": 2,
-  "spreadPct": 0.1
- },
- "sources": [
-  {
-   "name": "Alpaca SIP（K 線、RVOL、ATR、EMA 9、日線趨勢）",
-   "ok": true,
-   "note": "數據截至美東約 08:10"
+  "version": 3,
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T13:13:21Z",
+  "status": "premarket",
+  "dataQuality": "partial",
+  "scanTime": "08:10",
+  "rules": {
+    "gapAbs": 3,
+    "rvol": 2,
+    "pmVolume": 200000,
+    "pmVolumeEarly": 100000,
+    "floatM": 30,
+    "atrPct": 2,
+    "spreadPct": 0.1
   },
-  {
-   "name": "IBKR 掃描器（升跌幅、短線成交）",
-   "ok": true,
-   "note": "美東 08:10"
-  },
-  {
-   "name": "IBKR 即時報價（指數同 5 隻候選股）",
-   "ok": true,
-   "note": "REALTIME（VIX 係延遲報價），美東 08:10–08:12"
-  },
-  {
-   "name": "IBKR 15 分鐘 K 線（Long 專區）",
-   "ok": false,
-   "note": "今日冇攞；RVOL 用 Alpaca 同時段計"
-  },
-  {
-   "name": "IBKR 業績摘要",
-   "ok": false,
-   "note": "今日冇業績候選股"
-  },
-  {
-   "name": "新聞（Benzinga、Seeking Alpha、Google News、MarketWatch 等）",
-   "ok": true,
-   "note": "Alpaca/Benzinga、Seeking Alpha、Google News、MarketWatch、Investing.com、Finviz、SEC EDGAR；MP、AGLT 搵唔到原因"
-  },
-  {
-   "name": "經濟日曆（Nasdaq）",
-   "ok": true,
-   "note": "收集器用咗 Nasdaq 錯開一日嘅結果（10:00 消費者信心）；ForexFactory 冇對照"
-  },
-  {
-   "name": "TradingCalc（Market Profile + R:R 核對）",
-   "ok": false,
-   "note": "今日冇做；R:R 人手計"
-  },
-  {
-   "name": "trader-news／trader-analyst／trader-pelosi",
-   "ok": false,
-   "note": "skill 未裝，今日冇跑"
-  },
-  {
-   "name": "CNBC／TradeThatSwing 網上搜尋",
-   "ok": false,
-   "note": "今日冇做"
-  },
-  {
-   "name": "IBKR 即時報價同盤前 K 線",
-   "ok": true,
-   "note": "5 隻 pick，美東 08:13"
-  }
- ],
- "headline": "國會收緊對華晶片出口，半導體大跌（SMH −5.2%、QQQ −1.5%）。Long 專區 1 隻日線升勢股：AMRZ（Elliott 入股）；另外 GILD（FDA 加速批准）、MP（C 級）。沽空 LRCX（出口管制）、AGLT（C 級）。大市弱，做多要等 QQQ 企返 VWAP。",
- "fewPicksReason": "今日 RVOL ≥ 2 兼跳空 ≥ 3% 嘅股唔多：晶片股雖然大跌，但大部分 RVOL 未夠 2（NVDA 1.1、AMD 0.9、MU 0.7），夠 RVOL 嘅（KLAC、ALAB、SMTC）盤前成交太少；生物科技異動股（CGEM、LEGN、PEPG）差價太闊。唔降標準，所以只得 5 隻。",
- "market": {
-  "bias": "偏弱",
-  "summary": "IBKR 即時（08:12）：QQQ −1.52%、SPY −0.54%、IWM −0.58%、SMH −5.17%、VIX 17.80（+4.7%，IBKR 延遲報價）。半導體大跌：國會通過收緊對華晶片出口管制（Seeking Alpha、MarketWatch 話 Nvidia、ASML 跌），Lam Research、Marvell 等跌 6–7%。10:00 公布 12 月消費者信心指數（預期 101.6，前值 103.3）。指數日線仍然係跌勢。",
-  "base": {
-   "spy": -0.54,
-   "qqq": -1.52
-  },
-  "indices": [
-   {
-    "sym": "QQQ",
-    "last": 667.69,
-    "chgPct": -1.52,
-    "note": "IBKR 即時 08:12"
-   },
-   {
-    "sym": "SPY",
-    "last": 727.5,
-    "chgPct": -0.54,
-    "note": "IBKR 即時"
-   },
-   {
-    "sym": "IWM",
-    "last": 266.05,
-    "chgPct": -0.58,
-    "note": "IBKR 即時"
-   },
-   {
-    "sym": "SMH",
-    "last": 441.85,
-    "chgPct": -5.17,
-    "note": "IBKR 即時"
-   },
-   {
-    "sym": "VIX",
-    "last": 17.8,
-    "chgPct": 4.71,
-    "note": "IBKR 延遲報價"
-   }
+  "sources": [
+    {
+      "name": "Alpaca SIP（K 線、RVOL、ATR、EMA 9、日線趨勢）",
+      "ok": true,
+      "note": "數據截至美東約 08:10"
+    },
+    {
+      "name": "IBKR 掃描器（升跌幅、短線成交）",
+      "ok": true,
+      "note": "美東 08:10"
+    },
+    {
+      "name": "IBKR 即時報價（指數同 5 隻候選股）",
+      "ok": true,
+      "note": "REALTIME（VIX 係延遲報價），美東 08:10–08:12"
+    },
+    {
+      "name": "IBKR 15 分鐘 K 線（Long 專區）",
+      "ok": false,
+      "note": "今日冇攞；RVOL 用 Alpaca 同時段計"
+    },
+    {
+      "name": "IBKR 業績摘要",
+      "ok": false,
+      "note": "今日冇業績候選股"
+    },
+    {
+      "name": "新聞（Benzinga、Seeking Alpha、Google News、MarketWatch 等）",
+      "ok": true,
+      "note": "Alpaca/Benzinga、Seeking Alpha、Google News、MarketWatch、Investing.com、Finviz、SEC EDGAR；MP、AGLT 搵唔到原因"
+    },
+    {
+      "name": "經濟日曆（Nasdaq）",
+      "ok": true,
+      "note": "收集器用咗 Nasdaq 錯開一日嘅結果（10:00 消費者信心）；ForexFactory 冇對照"
+    },
+    {
+      "name": "TradingCalc（Market Profile + R:R 核對）",
+      "ok": false,
+      "note": "今日冇做；R:R 人手計"
+    },
+    {
+      "name": "trader-news／trader-analyst／trader-pelosi",
+      "ok": false,
+      "note": "skill 未裝，今日冇跑"
+    },
+    {
+      "name": "CNBC／TradeThatSwing 網上搜尋",
+      "ok": false,
+      "note": "今日冇做"
+    },
+    {
+      "name": "IBKR 即時報價同盤前 K 線",
+      "ok": true,
+      "note": "5 隻 pick，美東 08:13"
+    }
   ],
-  "events": [
-   {
-    "time": "10:00 ET",
-    "name": "12 月消費者信心指數（Conference Board）",
-    "impact": "medium",
-    "note": "預期 101.6，前值 103.3（Nasdaq 日曆，日期錯開一日，未經 ForexFactory 對照）"
-   }
+  "headline": "國會收緊對華晶片出口，半導體大跌（SMH −5.2%、QQQ −1.5%）。Long 專區 1 隻日線升勢股：AMRZ（Elliott 入股）；另外 GILD（FDA 加速批准）、MP（C 級）。沽空 LRCX（出口管制）、AGLT（C 級）。大市弱，做多要等 QQQ 企返 VWAP。",
+  "fewPicksReason": "今日 RVOL ≥ 2 兼跳空 ≥ 3% 嘅股唔多：晶片股雖然大跌，但大部分 RVOL 未夠 2（NVDA 1.1、AMD 0.9、MU 0.7），夠 RVOL 嘅（KLAC、ALAB、SMTC）盤前成交太少；生物科技異動股（CGEM、LEGN、PEPG）差價太闊。唔降標準，所以只得 5 隻。",
+  "market": {
+    "bias": "偏弱",
+    "summary": "IBKR 即時（08:12）：QQQ −1.52%、SPY −0.54%、IWM −0.58%、SMH −5.17%、VIX 17.80（+4.7%，IBKR 延遲報價）。半導體大跌：國會通過收緊對華晶片出口管制（Seeking Alpha、MarketWatch 話 Nvidia、ASML 跌），Lam Research、Marvell 等跌 6–7%。10:00 公布 12 月消費者信心指數（預期 101.6，前值 103.3）。指數日線仍然係跌勢。",
+    "base": {
+      "spy": -0.54,
+      "qqq": -1.52
+    },
+    "indices": [
+      {
+        "sym": "QQQ",
+        "last": 667.69,
+        "chgPct": -1.52,
+        "note": "IBKR 即時 08:12"
+      },
+      {
+        "sym": "SPY",
+        "last": 727.5,
+        "chgPct": -0.54,
+        "note": "IBKR 即時"
+      },
+      {
+        "sym": "IWM",
+        "last": 266.05,
+        "chgPct": -0.58,
+        "note": "IBKR 即時"
+      },
+      {
+        "sym": "SMH",
+        "last": 441.85,
+        "chgPct": -5.17,
+        "note": "IBKR 即時"
+      },
+      {
+        "sym": "VIX",
+        "last": 17.8,
+        "chgPct": 4.71,
+        "note": "IBKR 延遲報價"
+      }
+    ],
+    "events": [
+      {
+        "time": "10:00 ET",
+        "name": "12 月消費者信心指數（Conference Board）",
+        "impact": "medium",
+        "note": "預期 101.6，前值 103.3（Nasdaq 日曆，日期錯開一日，未經 ForexFactory 對照）"
+      }
+    ],
+    "earnings": [
+      {
+        "sym": "PAYX",
+        "when": "今日盤前",
+        "note": "預期 EPS 1.29 美元；唔喺候選股"
+      }
+    ]
+  },
+  "scan": [
+    {
+      "sym": "AMRZ",
+      "price": 45.85,
+      "gapPct": 5.79,
+      "rvol": 20.79,
+      "pmVolume": 292947,
+      "avgVolume": 4394351,
+      "floatM": 459.16,
+      "atrPct": 3.09,
+      "spreadPct": 0.15,
+      "rsQqq": 7.18,
+      "ema9Pct": 0.05,
+      "trend": "up",
+      "catalyst": "Elliott 持股 3.26%",
+      "verdict": "pick",
+      "note": "日線升勢；RVOL 21；Elliott 入股"
+    },
+    {
+      "sym": "GILD",
+      "price": 162.51,
+      "gapPct": 4.4,
+      "rvol": 18.78,
+      "pmVolume": 89438,
+      "avgVolume": 8241798,
+      "floatM": 1240,
+      "atrPct": 2.55,
+      "spreadPct": 0.31,
+      "rsQqq": 5.79,
+      "ema9Pct": 0.36,
+      "trend": "mixed",
+      "catalyst": "FDA 加速批准 ZENDDMYA",
+      "verdict": "pick",
+      "note": "RVOL 19、FDA 加速批准；盤前成交偏少"
+    },
+    {
+      "sym": "MP",
+      "price": 37.65,
+      "gapPct": 5.08,
+      "rvol": 13.25,
+      "pmVolume": 401829,
+      "avgVolume": 6971350,
+      "floatM": 144.96,
+      "atrPct": 7.2,
+      "spreadPct": 0.35,
+      "rsQqq": 6.47,
+      "ema9Pct": 0.27,
+      "trend": "down",
+      "catalyst": "未核實",
+      "verdict": "pick",
+      "note": "C 級：RVOL 13，但原因未核實"
+    },
+    {
+      "sym": "LRCX",
+      "price": 178.04,
+      "gapPct": -6.85,
+      "rvol": 3.42,
+      "pmVolume": 161771,
+      "avgVolume": 13389977,
+      "floatM": 1250,
+      "atrPct": 6.33,
+      "spreadPct": 0.23,
+      "rsQqq": -5.46,
+      "ema9Pct": -0.2,
+      "trend": "down",
+      "catalyst": "對華出口管制；Mizuho 降目標價",
+      "verdict": "pick",
+      "note": "RVOL 3.4、出口管制、降目標價"
+    },
+    {
+      "sym": "AGLT",
+      "price": 14.89,
+      "gapPct": -7.92,
+      "rvol": 3.16,
+      "pmVolume": 212301,
+      "avgVolume": 4725232,
+      "floatM": 159.34,
+      "atrPct": 8.72,
+      "spreadPct": 0.41,
+      "rsQqq": -6.53,
+      "ema9Pct": -0.91,
+      "trend": "mixed",
+      "catalyst": "未核實（獲利回吐）",
+      "verdict": "pick",
+      "note": "C 級：急升後回吐，原因未核實"
+    },
+    {
+      "sym": "PEPG",
+      "price": 5.17,
+      "gapPct": 18.04,
+      "rvol": 107.17,
+      "pmVolume": 218098,
+      "avgVolume": 2295866,
+      "floatM": 61.77,
+      "atrPct": 8.9,
+      "spreadPct": 1.56,
+      "rsQqq": 19.43,
+      "ema9Pct": 0.59,
+      "trend": "mixed",
+      "catalyst": "DM1 數據正面；配股",
+      "verdict": "watch",
+      "note": "RVOL 107，但股價貼近 5 元、差價 1.56%，而且宣布 1.25 億美元配股"
+    },
+    {
+      "sym": "CGEM",
+      "price": 7.89,
+      "gapPct": -10.95,
+      "rvol": 584.9,
+      "pmVolume": 573199,
+      "avgVolume": 958627,
+      "floatM": 49.18,
+      "atrPct": 9.82,
+      "spreadPct": 1.78,
+      "rsQqq": -9.56,
+      "ema9Pct": -4.03,
+      "trend": "down",
+      "catalyst": "未核實",
+      "verdict": "avoid",
+      "note": "盤前高低 10.90–6.65 波動極大、差價 1.78%，新聞同價格方向唔一致"
+    },
+    {
+      "sym": "LEGN",
+      "price": 17.25,
+      "gapPct": -11.67,
+      "rvol": 9.57,
+      "pmVolume": 258395,
+      "avgVolume": 3721722,
+      "floatM": 185.01,
+      "atrPct": 7.63,
+      "spreadPct": 1.32,
+      "rsQqq": -10.28,
+      "ema9Pct": 0.98,
+      "trend": "mixed",
+      "catalyst": "—",
+      "verdict": "skip",
+      "note": "差價 1.32%、冇今日消息"
+    },
+    {
+      "sym": "KLAC",
+      "price": 138.23,
+      "gapPct": -5.99,
+      "rvol": 4.52,
+      "pmVolume": 56679,
+      "avgVolume": 12313716,
+      "floatM": 1300,
+      "atrPct": 5.72,
+      "spreadPct": 0.18,
+      "rsQqq": -4.6,
+      "ema9Pct": -0.28,
+      "trend": "mixed",
+      "catalyst": "出口管制",
+      "verdict": "skip",
+      "note": "盤前成交約 5.7 萬股"
+    },
+    {
+      "sym": "ALAB",
+      "price": 207.53,
+      "gapPct": -7.55,
+      "rvol": 2.38,
+      "pmVolume": 96526,
+      "avgVolume": 5081884,
+      "floatM": 143.76,
+      "atrPct": 8.69,
+      "spreadPct": 0.77,
+      "rsQqq": -6.16,
+      "ema9Pct": -0.41,
+      "trend": "mixed",
+      "catalyst": "出口管制",
+      "verdict": "skip",
+      "note": "盤前成交約 9.7 萬股、差價 0.77%"
+    },
+    {
+      "sym": "NVDA",
+      "price": 134.33,
+      "gapPct": -5.03,
+      "rvol": 1.15,
+      "pmVolume": 7365268,
+      "avgVolume": 314022218,
+      "floatM": 23090,
+      "atrPct": 5.43,
+      "spreadPct": 0.04,
+      "rsQqq": -3.64,
+      "ema9Pct": 0.08,
+      "trend": "mixed",
+      "catalyst": "出口管制",
+      "verdict": "skip",
+      "note": "RVOL 1.1"
+    },
+    {
+      "sym": "TSLA",
+      "price": 387.7,
+      "gapPct": -0.98,
+      "rvol": 0.66,
+      "pmVolume": 346765,
+      "avgVolume": 36842905,
+      "floatM": 2820,
+      "atrPct": 4.66,
+      "spreadPct": 0.08,
+      "rsQqq": 0.41,
+      "ema9Pct": -0.03,
+      "trend": "up",
+      "catalyst": "—",
+      "verdict": "skip",
+      "note": "Gap -0.98%、RVOL 0.66，未達標"
+    }
   ],
-  "earnings": [
-   {
-    "sym": "PAYX",
-    "when": "今日盤前",
-    "note": "預期 EPS 1.29 美元；唔喺候選股"
-   }
-  ]
- },
- "scan": [
-  {
-   "sym": "AMRZ",
-   "price": 45.85,
-   "gapPct": 5.79,
-   "rvol": 20.79,
-   "pmVolume": 292947,
-   "avgVolume": 4394351,
-   "floatM": 459.16,
-   "atrPct": 3.09,
-   "spreadPct": 0.15,
-   "rsQqq": 7.18,
-   "ema9Pct": 0.05,
-   "trend": "up",
-   "catalyst": "Elliott 持股 3.26%",
-   "verdict": "pick",
-   "note": "日線升勢；RVOL 21；Elliott 入股"
-  },
-  {
-   "sym": "GILD",
-   "price": 162.51,
-   "gapPct": 4.4,
-   "rvol": 18.78,
-   "pmVolume": 89438,
-   "avgVolume": 8241798,
-   "floatM": 1240,
-   "atrPct": 2.55,
-   "spreadPct": 0.31,
-   "rsQqq": 5.79,
-   "ema9Pct": 0.36,
-   "trend": "mixed",
-   "catalyst": "FDA 加速批准 ZENDDMYA",
-   "verdict": "pick",
-   "note": "RVOL 19、FDA 加速批准；盤前成交偏少"
-  },
-  {
-   "sym": "MP",
-   "price": 37.65,
-   "gapPct": 5.08,
-   "rvol": 13.25,
-   "pmVolume": 401829,
-   "avgVolume": 6971350,
-   "floatM": 144.96,
-   "atrPct": 7.2,
-   "spreadPct": 0.35,
-   "rsQqq": 6.47,
-   "ema9Pct": 0.27,
-   "trend": "down",
-   "catalyst": "未核實",
-   "verdict": "pick",
-   "note": "C 級：RVOL 13，但原因未核實"
-  },
-  {
-   "sym": "LRCX",
-   "price": 178.04,
-   "gapPct": -6.85,
-   "rvol": 3.42,
-   "pmVolume": 161771,
-   "avgVolume": 13389977,
-   "floatM": 1250,
-   "atrPct": 6.33,
-   "spreadPct": 0.23,
-   "rsQqq": -5.46,
-   "ema9Pct": -0.2,
-   "trend": "down",
-   "catalyst": "對華出口管制；Mizuho 降目標價",
-   "verdict": "pick",
-   "note": "RVOL 3.4、出口管制、降目標價"
-  },
-  {
-   "sym": "AGLT",
-   "price": 14.89,
-   "gapPct": -7.92,
-   "rvol": 3.16,
-   "pmVolume": 212301,
-   "avgVolume": 4725232,
-   "floatM": 159.34,
-   "atrPct": 8.72,
-   "spreadPct": 0.41,
-   "rsQqq": -6.53,
-   "ema9Pct": -0.91,
-   "trend": "mixed",
-   "catalyst": "未核實（獲利回吐）",
-   "verdict": "pick",
-   "note": "C 級：急升後回吐，原因未核實"
-  },
-  {
-   "sym": "PEPG",
-   "price": 5.17,
-   "gapPct": 18.04,
-   "rvol": 107.17,
-   "pmVolume": 218098,
-   "avgVolume": 2295866,
-   "floatM": 61.77,
-   "atrPct": 8.9,
-   "spreadPct": 1.56,
-   "rsQqq": 19.43,
-   "ema9Pct": 0.59,
-   "trend": "mixed",
-   "catalyst": "DM1 數據正面；配股",
-   "verdict": "watch",
-   "note": "RVOL 107，但股價貼近 5 元、差價 1.56%，而且宣布 1.25 億美元配股"
-  },
-  {
-   "sym": "CGEM",
-   "price": 7.89,
-   "gapPct": -10.95,
-   "rvol": 584.9,
-   "pmVolume": 573199,
-   "avgVolume": 958627,
-   "floatM": 49.18,
-   "atrPct": 9.82,
-   "spreadPct": 1.78,
-   "rsQqq": -9.56,
-   "ema9Pct": -4.03,
-   "trend": "down",
-   "catalyst": "未核實",
-   "verdict": "avoid",
-   "note": "盤前高低 10.90–6.65 波動極大、差價 1.78%，新聞同價格方向唔一致"
-  },
-  {
-   "sym": "LEGN",
-   "price": 17.25,
-   "gapPct": -11.67,
-   "rvol": 9.57,
-   "pmVolume": 258395,
-   "avgVolume": 3721722,
-   "floatM": 185.01,
-   "atrPct": 7.63,
-   "spreadPct": 1.32,
-   "rsQqq": -10.28,
-   "ema9Pct": 0.98,
-   "trend": "mixed",
-   "catalyst": "—",
-   "verdict": "skip",
-   "note": "差價 1.32%、冇今日消息"
-  },
-  {
-   "sym": "KLAC",
-   "price": 138.23,
-   "gapPct": -5.99,
-   "rvol": 4.52,
-   "pmVolume": 56679,
-   "avgVolume": 12313716,
-   "floatM": 1300,
-   "atrPct": 5.72,
-   "spreadPct": 0.18,
-   "rsQqq": -4.6,
-   "ema9Pct": -0.28,
-   "trend": "mixed",
-   "catalyst": "出口管制",
-   "verdict": "skip",
-   "note": "盤前成交約 5.7 萬股"
-  },
-  {
-   "sym": "ALAB",
-   "price": 207.53,
-   "gapPct": -7.55,
-   "rvol": 2.38,
-   "pmVolume": 96526,
-   "avgVolume": 5081884,
-   "floatM": 143.76,
-   "atrPct": 8.69,
-   "spreadPct": 0.77,
-   "rsQqq": -6.16,
-   "ema9Pct": -0.41,
-   "trend": "mixed",
-   "catalyst": "出口管制",
-   "verdict": "skip",
-   "note": "盤前成交約 9.7 萬股、差價 0.77%"
-  },
-  {
-   "sym": "NVDA",
-   "price": 134.33,
-   "gapPct": -5.03,
-   "rvol": 1.15,
-   "pmVolume": 7365268,
-   "avgVolume": 314022218,
-   "floatM": 23090,
-   "atrPct": 5.43,
-   "spreadPct": 0.04,
-   "rsQqq": -3.64,
-   "ema9Pct": 0.08,
-   "trend": "mixed",
-   "catalyst": "出口管制",
-   "verdict": "skip",
-   "note": "RVOL 1.1"
-  },
-  {
-   "sym": "TSLA",
-   "price": 387.7,
-   "gapPct": -0.98,
-   "rvol": 0.66,
-   "pmVolume": 346765,
-   "avgVolume": 36842905,
-   "floatM": 2820,
-   "atrPct": 4.66,
-   "spreadPct": 0.08,
-   "rsQqq": 0.41,
-   "ema9Pct": -0.03,
-   "trend": "up",
-   "catalyst": "—",
-   "verdict": "skip",
-   "note": "Gap -0.98%、RVOL 0.66，未達標"
-  }
- ],
- "longFocus": {
-  "summary": "日線升勢做多 1 隻：AMRZ（Elliott 入股、RVOL 21、差價細）係 Long 專區最好嗰隻；GILD（FDA 加速批准）同 MP（C 級，原因未核實）係日線橫行同跌勢。今日大市弱（QQQ −1.5%），A+ 過濾要 QQQ 喺 VWAP 上面，好可能三隻都做唔到，唔好勉強。09:35 後升穿先入，11:30 前未觸發就放棄。",
-  "items": [
-   {
-    "sym": "AMRZ",
-    "trend": "up",
-    "setups": "Flat Top（46.00）→ EMA 9 回調 → Bull Flag → 30 分鐘 ORB",
-    "note": "ATR 細，目標唔大"
-   },
-   {
-    "sym": "GILD",
-    "trend": "mixed",
-    "setups": "開市推動（164.05）→ EMA 9 回調 → 30 分鐘 ORB",
-    "note": "50 日線、20 日線阻力近"
-   },
-   {
-    "sym": "MP",
-    "trend": "down",
-    "setups": "開市推動（37.95）→ 30 分鐘 ORB",
-    "note": "C 級：原因未核實"
-   }
-  ]
- },
- "carryover": {
-  "fromDate": "2026-12-21",
-  "summary": "上一份報告係 12/21（上一個交易日）。6 隻全部 skip：今日盤前 RVOL 全部未夠 2。",
-  "items": [
-   {
-    "sym": "XE",
-    "prevSide": "Long",
-    "prevResult": "09:35 觸發 → 09:40 中 Stop（−1R）",
-    "yClose": 10.39,
-    "yChgPct": 9.25,
-    "yClosePos": 0.3,
-    "yVolRatio": 2.93,
-    "price": 9.99,
-    "gapPct": -3.85,
-    "rvol": 0.85,
-    "verdict": "skip",
-    "side": null,
-    "reason": "今日盤前 9.99（-3.85%）、RVOL 0.85，未夠 2。上一日：09:35 觸發 → 09:40 中 Stop（−1R），收 10.39。",
-    "levels": "上一日高 11.32、上一日低 9.99、上一日收 10.39"
-   },
-   {
-    "sym": "VST",
-    "prevSide": "Long",
-    "prevResult": "未觸發（入場價冇到）",
-    "yClose": 148.9,
-    "yChgPct": 6.46,
-    "yClosePos": 0.8,
-    "yVolRatio": 1.82,
-    "price": 145.13,
-    "gapPct": -2.53,
-    "rvol": 0.84,
-    "verdict": "skip",
-    "side": null,
-    "reason": "今日盤前 145.13（-2.53%）、RVOL 0.84，未夠 2。上一日：未觸發（入場價冇到），收 148.9。",
-    "levels": "上一日高 150.01、上一日低 144.51、上一日收 148.9"
-   },
-   {
-    "sym": "GOOGL",
-    "prevSide": "Long",
-    "prevResult": "09:35 觸發 → 11:50 中 Stop（−1R）；成交價 295.99（跳過入場價）",
-    "yClose": 290.16,
-    "yChgPct": 2.72,
-    "yClosePos": 0.2,
-    "yVolRatio": 0.97,
-    "price": 287.38,
-    "gapPct": -0.96,
-    "rvol": 0.74,
-    "verdict": "skip",
-    "side": null,
-    "reason": "今日盤前 287.38（-0.96%）、RVOL 0.74，未夠 2。上一日：09:35 觸發 → 11:50 中 Stop（−1R）；成交價 295.99（跳過入場價），收 290.16。",
-    "levels": "上一日高 296.69、上一日低 288.48、上一日收 290.16"
-   },
-   {
-    "sym": "XPEV",
-    "prevSide": "Long",
-    "prevResult": "未觸發（入場價冇到）",
-    "yClose": 10.08,
-    "yChgPct": 7.81,
-    "yClosePos": 0.27,
-    "yVolRatio": 1.22,
-    "price": 9.89,
-    "gapPct": -1.88,
-    "rvol": 0.21,
-    "verdict": "skip",
-    "side": null,
-    "reason": "今日盤前 9.89（-1.88%）、RVOL 0.21，未夠 2。上一日：未觸發（入場價冇到），收 10.08。",
-    "levels": "上一日高 10.24、上一日低 10.02、上一日收 10.08"
-   },
-   {
-    "sym": "MLYS",
-    "prevSide": "Long",
-    "prevResult": "未觸發（入場價冇到）",
-    "yClose": 13.68,
-    "yChgPct": 8.23,
-    "yClosePos": 0.62,
-    "yVolRatio": 5.9,
-    "price": 13.74,
-    "gapPct": 0.44,
-    "rvol": 0.28,
-    "verdict": "skip",
-    "side": null,
-    "reason": "今日盤前 13.74（+0.44%）、RVOL 0.28，未夠 2。上一日：未觸發（入場價冇到），收 13.68。",
-    "levels": "上一日高 14.45、上一日低 12.41、上一日收 13.68"
-   },
-   {
-    "sym": "VKTX",
-    "prevSide": "Short",
-    "prevResult": "09:35 觸發 → 15:40 到 Target 1（+2R）",
-    "yClose": 28.03,
-    "yChgPct": -27.72,
-    "yClosePos": 0.04,
-    "yVolRatio": 3.72,
-    "price": 28.02,
-    "gapPct": -0.04,
-    "rvol": 0.75,
-    "verdict": "skip",
-    "side": null,
-    "reason": "今日盤前 28.02（-0.04%）、RVOL 0.75，未夠 2。上一日：09:35 觸發 → 15:40 到 Target 1（+2R），收 28.03。",
-    "levels": "上一日高 32.57、上一日低 27.82、上一日收 28.03"
-   }
-  ]
- },
- "picks": [
-  {
-   "sym": "AMRZ",
-   "price": 45.64,
-   "prevClose": 43.34,
-   "gapPct": 5.79,
-   "pmVolume": 292947,
-   "pmVolPct": 6.67,
-   "avgVolume": 4394351,
-   "rvol": 20.79,
-   "spread": 0.07,
-   "spreadPct": 0.15,
-   "atr": 1.34,
-   "atrPct": 3.09,
-   "mktCapB": 24.85,
-   "floatM": 459.16,
-   "rsQqq": 7.18,
-   "rsSpy": 6.23,
-   "ema9": 45.83,
-   "ema9Pct": 0.05,
-   "ema9Step": "5m",
-   "ema9Daily": 42.8,
-   "dailyTrend": "up",
-   "news": [
-    {
-     "title": "Elliott Builds Stake in Amrize (AMRZ), Shares Rise",
-     "source": "GuruFocus（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMWEzS3dmeFAxYXlNbDNZU3Qtb244bE83QnlfQ0tUOFR6NEdrMWc2RlM4aHZIU1E5U2Z4Xzl0M25UY0V0NExDMl92eHdLRVVITHpLb2Y4SGZuWlprbFl0dmg2N0ZLRTBmTnJja2FBZU4wLW9hVlFoT3oxeEk0MmotRDNIRlpLdDJPMmJ1Vnc5WQ?oc=5",
-     "time": "2026-12-22T12:33"
-    },
-    {
-     "title": "Elliott Investment Management Discloses 3.26% Stake in Amrize Ltd",
-     "source": "fiscal.ai（Alpaca）",
-     "url": "https://ch.marketscreener.com/boerse-nachrichten/aktienkurs-von-amrize-spiegelt-laut-elliott-die-staerken-des-geschaefts-nicht-vollstaendig-wider-vorboe-ce7850d3de8bf523",
-     "time": "2026-12-22T12:32"
-    },
-    {
-     "title": "Biggest stock movers Tuesday: Chip stocks, AMRZ, VOYG, and more",
-     "source": "Seeking Alpha（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcXczNTluNzNZbDBBazh2aGZCSVNHNVBDZ0Q3dDhGcENVT3A3UHhQMFVNeWVBbnZZX1FKbGZwbE84b1VzLVBLbWFzbTN1NF9BdFdzUTBqUFdrYzkyUjhnb290eXVRMWRvSEE0OHNtTWt3Tjczek5zU0Q0bFZaMXg5V2pudFFjVXpiMXZjYzVYZU5oM2NYck9oQkswV0huZw?oc=5",
-     "time": "2026-12-22T10:04"
-    },
-    {
-     "title": "AMRZ Stock: Elliott Takes Major Stake in Amrize",
-     "source": "GuruFocus（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNX2ZwdllEZkFYN1BmcHlCMmlWLVl4MWVzWjlUSVQ3d2QtMFQ4RmVRVG1zcVFQdDlJbmlKd2tfR3dpTXFnZHJkclBldGgtUVRNcU1xb3lFd1hzT1RjZUVsbHJIRXpDaWZPaGw0VlBSQllIQ2F3V1A3bEhYZVEzd25XeVNBQXR2dzFyVGhKR0RB?oc=5",
-     "time": "2026-12-22T08:04"
-    }
-   ],
-   "name": "Amrize",
-   "grade": "B",
-   "beginner": "中等",
-   "direction": "Long",
-   "score": 66,
-   "levels": {
-    "pmh": 46,
-    "pml": 45.03,
-    "pdh": 43.75,
-    "pdl": 43.04,
-    "pdc": 43.34,
-    "other": [
-     {
-      "label": "20 日高",
-      "price": 44.59
-     },
-     {
-      "label": "昨日高",
-      "price": 43.75
-     },
-     {
-      "label": "20 日線",
-      "price": 42.85
-     }
+  "longFocus": {
+    "summary": "日線升勢做多 1 隻：AMRZ（Elliott 入股、RVOL 21、差價細）係 Long 專區最好嗰隻；GILD（FDA 加速批准）同 MP（C 級，原因未核實）係日線橫行同跌勢。今日大市弱（QQQ −1.5%），A+ 過濾要 QQQ 喺 VWAP 上面，好可能三隻都做唔到，唔好勉強。09:35 後升穿先入，11:30 前未觸發就放棄。",
+    "items": [
+      {
+        "sym": "AMRZ",
+        "trend": "up",
+        "setups": "Flat Top（46.00）→ EMA 9 回調 → Bull Flag → 30 分鐘 ORB",
+        "note": "ATR 細，目標唔大"
+      },
+      {
+        "sym": "GILD",
+        "trend": "mixed",
+        "setups": "開市推動（164.05）→ EMA 9 回調 → 30 分鐘 ORB",
+        "note": "50 日線、20 日線阻力近"
+      },
+      {
+        "sym": "MP",
+        "trend": "down",
+        "setups": "開市推動（37.95）→ 30 分鐘 ORB",
+        "note": "C 級：原因未核實"
+      }
     ]
-   },
-   "why": "維權基金 Elliott 披露持有 Amrize 3.26%（Alpaca/fiscal.ai、GuruFocus），盤前升約 5.3%（IBKR 即時 45.64），RVOL 21，盤前成交約 34 萬股（IBKR），日線升勢。",
-   "catalyst": "Elliott Investment Management 披露持股 3.26%；Seeking Alpha 將 AMRZ 列入「Biggest stock movers Tuesday」。維權基金入股，屬中至強催化劑。",
-   "technical": "日線升勢：收 43.34 高過 20 日線 42.85，20 日線高過 50 日線 41.20。今日跳空高過 20 日高 44.59；盤前 45.03–46.00，貼住 5 分鐘 EMA 9。",
-   "setup": "Flat Top：盤前高 46.00，09:35 後升穿 46.05 先入；未到就等 EMA 9 回調企穩",
-   "pillars": {
-    "bigPicture": "IBKR 即時（08:12）：QQQ −1.52%、SPY −0.54%、IWM −0.58%、SMH −5.17%、VIX 17.80（+4.7%，IBKR 延遲報價）。半導體大跌：國會通過收緊對華晶片出口管制（Seeking Alpha、MarketWatch 話 Nvidia、ASML 跌），Lam Research、Marvell 等跌 6–7%。10:00 公布 12 月消費者信心指數（預期 101.6，前值 103.3）。指數日線仍然係跌勢。 AMRZ 屬建材股，同晶片跌冇直接關係，但大市弱會拖累做多。",
-    "fundamentals": "維權基金入股，市場預期會推動改革。",
-    "technical": "上面冇近期日線阻力（52 週高 65.94 好遠）；下面 44.59（舊 20 日高）同 45.03（盤前低）係支持。ATR 1.34（3.1%），目標唔大。",
-    "tape": "盤前成交約 34 萬股（IBKR），買 45.59／賣 45.66，差價約 0.15%。",
-    "intuition": "信心中等：日線升勢加維權消息，但大市弱，要等 QQQ 企返 VWAP。"
-   },
-   "trade": {
-    "side": "Long",
-    "trigger": "09:35 後升穿盤前高 46.00，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
-    "entry": 46.05,
-    "stop": 45.38,
-    "target1": 47.39,
-    "target2": 48.06,
-    "rr": 2
-   },
-   "plan": {
-    "long": "升穿 46.00 用 Buy Stop 46.05 入，Stop 45.38（0.5 ATR），T1 47.39（2R）、T2 48.06（3R）；+1R（46.72）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
-    "short": "唔做沽空：消息正面。",
-    "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。大市（QQQ −1.5%）偏弱：入場前 QQQ 要喺 VWAP 上面先做，否則今日唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 34 次、贏 2 次、約 −25.7R。"
-   },
-   "risks": [
-    "ATR 只有 1.34（3.1%），目標細",
-    "大市（QQQ −1.5%）偏弱：入場前 QQQ 要喺 VWAP 上面先做，否則今日唔做",
-    "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
-   ],
-   "lists": [
-    "IBKR 升幅掃描"
-   ],
-   "ibkr": {
-    "at": "2026-12-22T13:13:27.676Z",
-    "atET": "08:13",
-    "status": "REALTIME",
-    "last": 45.64,
-    "ts": "2026-12-22T13:06:55.000Z",
-    "halted": false,
-    "bid": 45.59,
-    "ask": 45.66,
-    "bidSize": 270,
-    "askSize": 790,
-    "volume": 339607.528571,
-    "chgPct": 5.31,
-    "spread": 0.07,
-    "spreadPct": 0.153,
-    "gapNow": 5.31
-   },
-   "spreadFrom": "IBKR"
   },
-  {
-   "sym": "GILD",
-   "price": 162.73,
-   "prevClose": 155.66,
-   "gapPct": 4.4,
-   "pmVolume": 89438,
-   "pmVolPct": 1.09,
-   "avgVolume": 8241798,
-   "rvol": 18.78,
-   "spread": 0.5,
-   "spreadPct": 0.31,
-   "atr": 3.97,
-   "atrPct": 2.55,
-   "mktCapB": 201.82,
-   "floatM": 1240,
-   "rsQqq": 5.79,
-   "rsSpy": 4.84,
-   "ema9": 161.93,
-   "ema9Pct": 0.36,
-   "ema9Step": "5m",
-   "ema9Daily": 159.79,
-   "dailyTrend": "mixed",
-   "news": [
-    {
-     "title": "Gilead Sciences Receives FDA Accelerated Approval for ZENDDMYA for Multiple Myeloma",
-     "source": "fiscal.ai（Alpaca）",
-     "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
-     "time": "2026-12-22T13:01"
-    },
-    {
-     "title": "Gilead Stock Before Wednesday's FDA Decision: Can GILD Clear $156.91?",
-     "source": "TradingKey（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNRl9PSk1mem8tWUswSGhLdHRaRzN0UmZUOF9SQ2hyNTVUR3RJUlZzOW5Od2o4Tm1PTF85Q1VwaktqNWYwSTBMalQxVXhSaFpaNDI3TzRDSDNiUWJxRlpXdTVzMFI2bjd0S2hYb2dnSTFLMElsM0VtZ3FNMnZTdWM1NFJyM3lLWlNlYVYtUWloLXhPMnpRa2tXcXRxRG1kQkQ3ZUlCNC1kUmZqOVk2VEVHLWRyUk9ZbUk2R2RyWWFXRm9FSms1THVpVjlwOS1lbnk4dWMzWkZzZGZXUEJweE5Ocm8ybDl0LW1Ia1dFVmJrM1pmNjJHSEdORnhrSnZmNm9ZaXhSRUJlTzNSa2VMZXpDOW03TUdSUHBUSWY2Qk1udzNJTDQ?oc=5",
-     "time": "2026-12-22T07:50"
-    },
-    {
-     "title": "Gilead Sciences Exercises Option to Acquire Immuno-Oncology Program from Tentarix",
-     "source": "fiscal.ai（Alpaca）",
-     "url": "https://www.marketscreener.com/news/gilead-sciences-acquires-immuno-oncology-program-from-tentarix-ce7850d3d881f220",
-     "time": "2026-12-21T14:32"
-    },
-    {
-     "title": "Gilead acquires Tentarix's immuno-oncology program",
-     "source": "Seeking Alpha",
-     "url": "https://seekingalpha.com/symbol/GILD/news?source=feed_symbol_GILD",
-     "time": "2026-12-21T14:21"
-    }
-   ],
-   "name": "Gilead Sciences",
-   "grade": "B",
-   "beginner": "中等",
-   "direction": "Long",
-   "score": 62,
-   "levels": {
-    "pmh": 163.98,
-    "pml": 156.64,
-    "pdh": 156.38,
-    "pdl": 153.85,
-    "pdc": 155.66,
-    "other": [
-     {
-      "label": "50 日線",
-      "price": 164.98
-     },
-     {
-      "label": "20 日線",
-      "price": 168.06
-     },
-     {
-      "label": "昨日高",
-      "price": 156.38
-     }
+  "carryover": {
+    "fromDate": "2026-12-21",
+    "summary": "上一份報告係 12/21（上一個交易日）。6 隻全部 skip：今日盤前 RVOL 全部未夠 2。",
+    "items": [
+      {
+        "sym": "XE",
+        "prevSide": "Long",
+        "prevResult": "09:35 觸發 → 09:40 中 Stop（−1R）",
+        "yClose": 10.39,
+        "yChgPct": 9.25,
+        "yClosePos": 0.3,
+        "yVolRatio": 2.93,
+        "price": 9.99,
+        "gapPct": -3.85,
+        "rvol": 0.85,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 9.99（-3.85%）、RVOL 0.85，未夠 2。上一日：09:35 觸發 → 09:40 中 Stop（−1R），收 10.39。",
+        "levels": "上一日高 11.32、上一日低 9.99、上一日收 10.39"
+      },
+      {
+        "sym": "VST",
+        "prevSide": "Long",
+        "prevResult": "未觸發（入場價冇到）",
+        "yClose": 148.9,
+        "yChgPct": 6.46,
+        "yClosePos": 0.8,
+        "yVolRatio": 1.82,
+        "price": 145.13,
+        "gapPct": -2.53,
+        "rvol": 0.84,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 145.13（-2.53%）、RVOL 0.84，未夠 2。上一日：未觸發（入場價冇到），收 148.9。",
+        "levels": "上一日高 150.01、上一日低 144.51、上一日收 148.9"
+      },
+      {
+        "sym": "GOOGL",
+        "prevSide": "Long",
+        "prevResult": "09:35 觸發 → 11:50 中 Stop（−1R）；成交價 295.99（跳過入場價）",
+        "yClose": 290.16,
+        "yChgPct": 2.72,
+        "yClosePos": 0.2,
+        "yVolRatio": 0.97,
+        "price": 287.38,
+        "gapPct": -0.96,
+        "rvol": 0.74,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 287.38（-0.96%）、RVOL 0.74，未夠 2。上一日：09:35 觸發 → 11:50 中 Stop（−1R）；成交價 295.99（跳過入場價），收 290.16。",
+        "levels": "上一日高 296.69、上一日低 288.48、上一日收 290.16"
+      },
+      {
+        "sym": "XPEV",
+        "prevSide": "Long",
+        "prevResult": "未觸發（入場價冇到）",
+        "yClose": 10.08,
+        "yChgPct": 7.81,
+        "yClosePos": 0.27,
+        "yVolRatio": 1.22,
+        "price": 9.89,
+        "gapPct": -1.88,
+        "rvol": 0.21,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 9.89（-1.88%）、RVOL 0.21，未夠 2。上一日：未觸發（入場價冇到），收 10.08。",
+        "levels": "上一日高 10.24、上一日低 10.02、上一日收 10.08"
+      },
+      {
+        "sym": "MLYS",
+        "prevSide": "Long",
+        "prevResult": "未觸發（入場價冇到）",
+        "yClose": 13.68,
+        "yChgPct": 8.23,
+        "yClosePos": 0.62,
+        "yVolRatio": 5.9,
+        "price": 13.74,
+        "gapPct": 0.44,
+        "rvol": 0.28,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 13.74（+0.44%）、RVOL 0.28，未夠 2。上一日：未觸發（入場價冇到），收 13.68。",
+        "levels": "上一日高 14.45、上一日低 12.41、上一日收 13.68"
+      },
+      {
+        "sym": "VKTX",
+        "prevSide": "Short",
+        "prevResult": "09:35 觸發 → 15:40 到 Target 1（+2R）",
+        "yClose": 28.03,
+        "yChgPct": -27.72,
+        "yClosePos": 0.04,
+        "yVolRatio": 3.72,
+        "price": 28.02,
+        "gapPct": -0.04,
+        "rvol": 0.75,
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 28.02（-0.04%）、RVOL 0.75，未夠 2。上一日：09:35 觸發 → 15:40 到 Target 1（+2R），收 28.03。",
+        "levels": "上一日高 32.57、上一日低 27.82、上一日收 28.03"
+      }
     ]
-   },
-   "why": "FDA 加速批准 Gilead 嘅 ZENDDMYA 治多發性骨髓瘤（Alpaca/fiscal.ai），盤前升約 4.5%（IBKR 即時 162.73），RVOL 19，盤前成交約 14 萬股（IBKR）。",
-   "catalyst": "FDA 加速批准新藥（Alpaca/fiscal.ai）；Investing.com：「Why is Gilead Sciences stock surging today?」。屬重大催化劑，但大型藥廠一隻新藥對整體影響有限。",
-   "technical": "日線橫行（mixed）：收 155.66 低過 20 日線 168.06 同 50 日線 164.98。今日跳空高過昨日高 156.38；盤前 156.64–163.98，喺 5 分鐘 EMA 9 上面少少。",
-   "setup": "開市推動：09:35 後升穿盤前高 163.98 先入；未到就等 EMA 9 回調企穩",
-   "pillars": {
-    "bigPicture": "IBKR 即時（08:12）：QQQ −1.52%、SPY −0.54%、IWM −0.58%、SMH −5.17%、VIX 17.80（+4.7%，IBKR 延遲報價）。半導體大跌：國會通過收緊對華晶片出口管制（Seeking Alpha、MarketWatch 話 Nvidia、ASML 跌），Lam Research、Marvell 等跌 6–7%。10:00 公布 12 月消費者信心指數（預期 101.6，前值 103.3）。指數日線仍然係跌勢。 GILD 屬防守性藥股，今日跌市入面相對強。",
-    "fundamentals": "FDA 加速批准，屬正面消息。",
-    "technical": "入場 164.05 之後，上面 164.98（50 日線）好近，168.06（20 日線）喺 T1 168.03 附近，阻力多。ATR 3.97（2.5%）。",
-    "tape": "盤前成交約 14 萬股（IBKR），買 162.50／賣 163.00，差價約 0.3%。",
-    "intuition": "信心中等：消息清楚，但阻力近、ATR 細。"
-   },
-   "trade": {
-    "side": "Long",
-    "trigger": "09:35 後升穿盤前高 163.98，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
-    "entry": 164.05,
-    "stop": 162.06,
-    "target1": 168.03,
-    "target2": 170.02,
-    "rr": 2
-   },
-   "plan": {
-    "long": "升穿 163.98 用 Buy Stop 164.05 入，Stop 162.06（0.5 ATR），T1 168.03、T2 170.02；到 168 附近（20 日線）見滯就先減注。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
-    "short": "唔做沽空：消息正面。",
-    "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。大市（QQQ −1.5%）偏弱：入場前 QQQ 要喺 VWAP 上面先做，否則今日唔做；升唔過 164.98（50 日線）就唔加注。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 34 次、贏 2 次、約 −25.7R。"
-   },
-   "risks": [
-    "50 日線 164.98 同 20 日線 168.06 都係阻力",
-    "Alpaca 盤前成交約 8.9 萬股（IBKR 約 14 萬股），偏少",
-    "大市（QQQ −1.5%）偏弱：入場前 QQQ 要喺 VWAP 上面先做，否則今日唔做",
-    "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
-   ],
-   "lists": [
-    "IBKR 升幅掃描"
-   ],
-   "ibkr": {
-    "at": "2026-12-22T13:13:27.676Z",
-    "atET": "08:13",
-    "status": "REALTIME",
-    "last": 162.73,
-    "ts": "2026-12-22T13:10:50.000Z",
-    "halted": false,
-    "bid": 162.5,
-    "ask": 163,
-    "bidSize": 15,
-    "askSize": 110,
-    "volume": 136975.860698,
-    "chgPct": 4.54,
-    "spread": 0.5,
-    "spreadPct": 0.307,
-    "gapNow": 4.54
-   },
-   "spreadFrom": "IBKR"
   },
-  {
-   "sym": "MP",
-   "price": 37.26,
-   "prevClose": 35.83,
-   "gapPct": 5.08,
-   "pmVolume": 401829,
-   "pmVolPct": 5.76,
-   "avgVolume": 6971350,
-   "rvol": 13.25,
-   "spread": 0.13,
-   "spreadPct": 0.35,
-   "atr": 2.58,
-   "atrPct": 7.2,
-   "mktCapB": 6.66,
-   "floatM": 144.96,
-   "rsQqq": 6.47,
-   "rsSpy": 5.52,
-   "ema9": 37.55,
-   "ema9Pct": 0.27,
-   "ema9Step": "5m",
-   "ema9Daily": 35.08,
-   "dailyTrend": "down",
-   "news": [
+  "picks": [
     {
-     "title": "MP Materials Elects Joseph W. Gorder to Board",
-     "source": "Finviz",
-     "url": "https://finviz.com/news/435020/mp-materials-elects-joseph-w-gorder-to-board",
-     "time": ""
+      "sym": "AMRZ",
+      "price": 45.64,
+      "prevClose": 43.34,
+      "gapPct": 5.79,
+      "pmVolume": 292947,
+      "pmVolPct": 6.67,
+      "avgVolume": 4394351,
+      "rvol": 20.79,
+      "spread": 0.07,
+      "spreadPct": 0.15,
+      "atr": 1.34,
+      "atrPct": 3.09,
+      "mktCapB": 24.85,
+      "floatM": 459.16,
+      "rsQqq": 7.18,
+      "rsSpy": 6.23,
+      "ema9": 45.83,
+      "ema9Pct": 0.05,
+      "ema9Step": "5m",
+      "ema9Daily": 42.8,
+      "dailyTrend": "up",
+      "news": [
+        {
+          "title": "Elliott Builds Stake in Amrize (AMRZ), Shares Rise",
+          "source": "GuruFocus（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMWEzS3dmeFAxYXlNbDNZU3Qtb244bE83QnlfQ0tUOFR6NEdrMWc2RlM4aHZIU1E5U2Z4Xzl0M25UY0V0NExDMl92eHdLRVVITHpLb2Y4SGZuWlprbFl0dmg2N0ZLRTBmTnJja2FBZU4wLW9hVlFoT3oxeEk0MmotRDNIRlpLdDJPMmJ1Vnc5WQ?oc=5",
+          "time": "2026-12-22T12:33"
+        },
+        {
+          "title": "Elliott Investment Management Discloses 3.26% Stake in Amrize Ltd",
+          "source": "fiscal.ai（Alpaca）",
+          "url": "https://ch.marketscreener.com/boerse-nachrichten/aktienkurs-von-amrize-spiegelt-laut-elliott-die-staerken-des-geschaefts-nicht-vollstaendig-wider-vorboe-ce7850d3de8bf523",
+          "time": "2026-12-22T12:32"
+        },
+        {
+          "title": "Biggest stock movers Tuesday: Chip stocks, AMRZ, VOYG, and more",
+          "source": "Seeking Alpha（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcXczNTluNzNZbDBBazh2aGZCSVNHNVBDZ0Q3dDhGcENVT3A3UHhQMFVNeWVBbnZZX1FKbGZwbE84b1VzLVBLbWFzbTN1NF9BdFdzUTBqUFdrYzkyUjhnb290eXVRMWRvSEE0OHNtTWt3Tjczek5zU0Q0bFZaMXg5V2pudFFjVXpiMXZjYzVYZU5oM2NYck9oQkswV0huZw?oc=5",
+          "time": "2026-12-22T10:04"
+        },
+        {
+          "title": "AMRZ Stock: Elliott Takes Major Stake in Amrize",
+          "source": "GuruFocus（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNX2ZwdllEZkFYN1BmcHlCMmlWLVl4MWVzWjlUSVQ3d2QtMFQ4RmVRVG1zcVFQdDlJbmlKd2tfR3dpTXFnZHJkclBldGgtUVRNcU1xb3lFd1hzT1RjZUVsbHJIRXpDaWZPaGw0VlBSQllIQ2F3V1A3bEhYZVEzd25XeVNBQXR2dzFyVGhKR0RB?oc=5",
+          "time": "2026-12-22T08:04"
+        }
+      ],
+      "name": "Amrize",
+      "grade": "B",
+      "beginner": "中等",
+      "direction": "Long",
+      "score": 66,
+      "levels": {
+        "pmh": 46,
+        "pml": 45.03,
+        "pdh": 43.75,
+        "pdl": 43.04,
+        "pdc": 43.34,
+        "other": [
+          {
+            "label": "20 日高",
+            "price": 44.59
+          },
+          {
+            "label": "昨日高",
+            "price": 43.75
+          },
+          {
+            "label": "20 日線",
+            "price": 42.85
+          }
+        ]
+      },
+      "why": "維權基金 Elliott 披露持有 Amrize 3.26%（Alpaca/fiscal.ai、GuruFocus），盤前升約 5.3%（IBKR 即時 45.64），RVOL 21，盤前成交約 34 萬股（IBKR），日線升勢。",
+      "catalyst": "Elliott Investment Management 披露持股 3.26%；Seeking Alpha 將 AMRZ 列入「Biggest stock movers Tuesday」。維權基金入股，屬中至強催化劑。",
+      "technical": "日線升勢：收 43.34 高過 20 日線 42.85，20 日線高過 50 日線 41.20。今日跳空高過 20 日高 44.59；盤前 45.03–46.00，貼住 5 分鐘 EMA 9。",
+      "setup": "Flat Top：盤前高 46.00，09:35 後升穿 46.05 先入；未到就等 EMA 9 回調企穩",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:12）：QQQ −1.52%、SPY −0.54%、IWM −0.58%、SMH −5.17%、VIX 17.80（+4.7%，IBKR 延遲報價）。半導體大跌：國會通過收緊對華晶片出口管制（Seeking Alpha、MarketWatch 話 Nvidia、ASML 跌），Lam Research、Marvell 等跌 6–7%。10:00 公布 12 月消費者信心指數（預期 101.6，前值 103.3）。指數日線仍然係跌勢。 AMRZ 屬建材股，同晶片跌冇直接關係，但大市弱會拖累做多。",
+        "fundamentals": "維權基金入股，市場預期會推動改革。",
+        "technical": "上面冇近期日線阻力（52 週高 65.94 好遠）；下面 44.59（舊 20 日高）同 45.03（盤前低）係支持。ATR 1.34（3.1%），目標唔大。",
+        "tape": "盤前成交約 34 萬股（IBKR），買 45.59／賣 45.66，差價約 0.15%。",
+        "intuition": "信心中等：日線升勢加維權消息，但大市弱，要等 QQQ 企返 VWAP。"
+      },
+      "trade": {
+        "side": "Long",
+        "trigger": "09:35 後升穿盤前高 46.00，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+        "entry": 46.05,
+        "stop": 45.38,
+        "target1": 47.39,
+        "target2": 48.06,
+        "rr": 2
+      },
+      "plan": {
+        "long": "升穿 46.00 用 Buy Stop 46.05 入，Stop 45.38（0.5 ATR），T1 47.39（2R）、T2 48.06（3R）；+1R（46.72）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+        "short": "唔做沽空：消息正面。",
+        "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。大市（QQQ −1.5%）偏弱：入場前 QQQ 要喺 VWAP 上面先做，否則今日唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 34 次、贏 2 次、約 −25.7R。"
+      },
+      "risks": [
+        "ATR 只有 1.34（3.1%），目標細",
+        "大市（QQQ −1.5%）偏弱：入場前 QQQ 要喺 VWAP 上面先做，否則今日唔做",
+        "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
+      ],
+      "lists": [
+        "IBKR 升幅掃描"
+      ],
+      "ibkr": {
+        "at": "2026-12-22T13:13:27.676Z",
+        "atET": "08:13",
+        "status": "REALTIME",
+        "last": 45.64,
+        "ts": "2026-12-22T13:06:55.000Z",
+        "halted": false,
+        "bid": 45.59,
+        "ask": 45.66,
+        "bidSize": 270,
+        "askSize": 790,
+        "volume": 339607.528571,
+        "chgPct": 5.31,
+        "spread": 0.07,
+        "spreadPct": 0.153,
+        "gapNow": 5.31
+      },
+      "spreadFrom": "IBKR"
     },
     {
-     "title": "Howard Lutnick Is Moving More Stocks Than Just Nvidia",
-     "source": "Finviz",
-     "url": "https://www.barrons.com/articles/usa-rare-earth-stock-lutnick-nvidia-testimony-ee54e8c5?mod=bar_FV",
-     "time": ""
+      "sym": "GILD",
+      "price": 162.73,
+      "prevClose": 155.66,
+      "gapPct": 4.4,
+      "pmVolume": 89438,
+      "pmVolPct": 1.09,
+      "avgVolume": 8241798,
+      "rvol": 18.78,
+      "spread": 0.5,
+      "spreadPct": 0.31,
+      "atr": 3.97,
+      "atrPct": 2.55,
+      "mktCapB": 201.82,
+      "floatM": 1240,
+      "rsQqq": 5.79,
+      "rsSpy": 4.84,
+      "ema9": 161.93,
+      "ema9Pct": 0.36,
+      "ema9Step": "5m",
+      "ema9Daily": 159.79,
+      "dailyTrend": "mixed",
+      "news": [
+        {
+          "title": "Gilead Sciences Receives FDA Accelerated Approval for ZENDDMYA for Multiple Myeloma",
+          "source": "fiscal.ai（Alpaca）",
+          "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
+          "time": "2026-12-22T13:01"
+        },
+        {
+          "title": "Gilead Stock Before Wednesday's FDA Decision: Can GILD Clear $156.91?",
+          "source": "TradingKey（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNRl9PSk1mem8tWUswSGhLdHRaRzN0UmZUOF9SQ2hyNTVUR3RJUlZzOW5Od2o4Tm1PTF85Q1VwaktqNWYwSTBMalQxVXhSaFpaNDI3TzRDSDNiUWJxRlpXdTVzMFI2bjd0S2hYb2dnSTFLMElsM0VtZ3FNMnZTdWM1NFJyM3lLWlNlYVYtUWloLXhPMnpRa2tXcXRxRG1kQkQ3ZUlCNC1kUmZqOVk2VEVHLWRyUk9ZbUk2R2RyWWFXRm9FSms1THVpVjlwOS1lbnk4dWMzWkZzZGZXUEJweE5Ocm8ybDl0LW1Ia1dFVmJrM1pmNjJHSEdORnhrSnZmNm9ZaXhSRUJlTzNSa2VMZXpDOW03TUdSUHBUSWY2Qk1udzNJTDQ?oc=5",
+          "time": "2026-12-22T07:50"
+        },
+        {
+          "title": "Gilead Sciences Exercises Option to Acquire Immuno-Oncology Program from Tentarix",
+          "source": "fiscal.ai（Alpaca）",
+          "url": "https://www.marketscreener.com/news/gilead-sciences-acquires-immuno-oncology-program-from-tentarix-ce7850d3d881f220",
+          "time": "2026-12-21T14:32"
+        },
+        {
+          "title": "Gilead acquires Tentarix's immuno-oncology program",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/GILD/news?source=feed_symbol_GILD",
+          "time": "2026-12-21T14:21"
+        }
+      ],
+      "name": "Gilead Sciences",
+      "grade": "B",
+      "beginner": "中等",
+      "direction": "Long",
+      "score": 62,
+      "levels": {
+        "pmh": 163.98,
+        "pml": 156.64,
+        "pdh": 156.38,
+        "pdl": 153.85,
+        "pdc": 155.66,
+        "other": [
+          {
+            "label": "50 日線",
+            "price": 164.98
+          },
+          {
+            "label": "20 日線",
+            "price": 168.06
+          },
+          {
+            "label": "昨日高",
+            "price": 156.38
+          }
+        ]
+      },
+      "why": "FDA 加速批准 Gilead 嘅 ZENDDMYA 治多發性骨髓瘤（Alpaca/fiscal.ai），盤前升約 4.5%（IBKR 即時 162.73），RVOL 19，盤前成交約 14 萬股（IBKR）。",
+      "catalyst": "FDA 加速批准新藥（Alpaca/fiscal.ai）；Investing.com：「Why is Gilead Sciences stock surging today?」。屬重大催化劑，但大型藥廠一隻新藥對整體影響有限。",
+      "technical": "日線橫行（mixed）：收 155.66 低過 20 日線 168.06 同 50 日線 164.98。今日跳空高過昨日高 156.38；盤前 156.64–163.98，喺 5 分鐘 EMA 9 上面少少。",
+      "setup": "開市推動：09:35 後升穿盤前高 163.98 先入；未到就等 EMA 9 回調企穩",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:12）：QQQ −1.52%、SPY −0.54%、IWM −0.58%、SMH −5.17%、VIX 17.80（+4.7%，IBKR 延遲報價）。半導體大跌：國會通過收緊對華晶片出口管制（Seeking Alpha、MarketWatch 話 Nvidia、ASML 跌），Lam Research、Marvell 等跌 6–7%。10:00 公布 12 月消費者信心指數（預期 101.6，前值 103.3）。指數日線仍然係跌勢。 GILD 屬防守性藥股，今日跌市入面相對強。",
+        "fundamentals": "FDA 加速批准，屬正面消息。",
+        "technical": "入場 164.05 之後，上面 164.98（50 日線）好近，168.06（20 日線）喺 T1 168.03 附近，阻力多。ATR 3.97（2.5%）。",
+        "tape": "盤前成交約 14 萬股（IBKR），買 162.50／賣 163.00，差價約 0.3%。",
+        "intuition": "信心中等：消息清楚，但阻力近、ATR 細。"
+      },
+      "trade": {
+        "side": "Long",
+        "trigger": "09:35 後升穿盤前高 163.98，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+        "entry": 164.05,
+        "stop": 162.06,
+        "target1": 168.03,
+        "target2": 170.02,
+        "rr": 2
+      },
+      "plan": {
+        "long": "升穿 163.98 用 Buy Stop 164.05 入，Stop 162.06（0.5 ATR），T1 168.03、T2 170.02；到 168 附近（20 日線）見滯就先減注。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+        "short": "唔做沽空：消息正面。",
+        "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。大市（QQQ −1.5%）偏弱：入場前 QQQ 要喺 VWAP 上面先做，否則今日唔做；升唔過 164.98（50 日線）就唔加注。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 34 次、贏 2 次、約 −25.7R。"
+      },
+      "risks": [
+        "50 日線 164.98 同 20 日線 168.06 都係阻力",
+        "Alpaca 盤前成交約 8.9 萬股（IBKR 約 14 萬股），偏少",
+        "大市（QQQ −1.5%）偏弱：入場前 QQQ 要喺 VWAP 上面先做，否則今日唔做",
+        "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
+      ],
+      "lists": [
+        "IBKR 升幅掃描"
+      ],
+      "ibkr": {
+        "at": "2026-12-22T13:13:27.676Z",
+        "atET": "08:13",
+        "status": "REALTIME",
+        "last": 162.73,
+        "ts": "2026-12-22T13:10:50.000Z",
+        "halted": false,
+        "bid": 162.5,
+        "ask": 163,
+        "bidSize": 15,
+        "askSize": 110,
+        "volume": 136975.860698,
+        "chgPct": 4.54,
+        "spread": 0.5,
+        "spreadPct": 0.307,
+        "gapNow": 4.54
+      },
+      "spreadFrom": "IBKR"
     },
     {
-     "title": "Why This Rare-Earth Miner Chose Wall Street Over Washington",
-     "source": "Finviz",
-     "url": "https://www.barrons.com/articles/usa-rare-earth-stock-offering-washington-0df28be8?mod=bar_FV",
-     "time": ""
+      "sym": "MP",
+      "price": 37.26,
+      "prevClose": 35.83,
+      "gapPct": 5.08,
+      "pmVolume": 401829,
+      "pmVolPct": 5.76,
+      "avgVolume": 6971350,
+      "rvol": 13.25,
+      "spread": 0.13,
+      "spreadPct": 0.35,
+      "atr": 2.58,
+      "atrPct": 7.2,
+      "mktCapB": 6.66,
+      "floatM": 144.96,
+      "rsQqq": 6.47,
+      "rsSpy": 5.52,
+      "ema9": 37.55,
+      "ema9Pct": 0.27,
+      "ema9Step": "5m",
+      "ema9Daily": 35.08,
+      "dailyTrend": "down",
+      "news": [
+        {
+          "title": "MP Materials Elects Joseph W. Gorder to Board",
+          "source": "Finviz",
+          "url": "https://finviz.com/news/435020/mp-materials-elects-joseph-w-gorder-to-board",
+          "time": ""
+        },
+        {
+          "title": "Howard Lutnick Is Moving More Stocks Than Just Nvidia",
+          "source": "Finviz",
+          "url": "https://www.barrons.com/articles/usa-rare-earth-stock-lutnick-nvidia-testimony-ee54e8c5?mod=bar_FV",
+          "time": ""
+        },
+        {
+          "title": "Why This Rare-Earth Miner Chose Wall Street Over Washington",
+          "source": "Finviz",
+          "url": "https://www.barrons.com/articles/usa-rare-earth-stock-offering-washington-0df28be8?mod=bar_FV",
+          "time": ""
+        },
+        {
+          "title": "LINDIAN BECOMES A RARE EARTHS PRODUCER WITH FIRST MONAZITE CONCENTRATE DELIVERED ON SCHEDULE AT KANGANKUNDE",
+          "source": "Finviz",
+          "url": "https://finviz.com/news/430904/lindian-becomes-a-rare-earths-producer-with-first-monazite-concentrate-delivered-on-schedule-at-kangankunde",
+          "time": ""
+        }
+      ],
+      "name": "MP Materials",
+      "grade": "C",
+      "beginner": "高風險",
+      "direction": "Long",
+      "score": 54,
+      "levels": {
+        "pmh": 37.89,
+        "pml": 36,
+        "pdh": 37.37,
+        "pdl": 35.66,
+        "pdc": 35.83,
+        "other": [
+          {
+            "label": "50 日線",
+            "price": 37.55
+          },
+          {
+            "label": "20 日高",
+            "price": 41.97
+          },
+          {
+            "label": "20 日線",
+            "price": 36.46
+          }
+        ]
+      },
+      "why": "稀土股盤前升約 4%（IBKR 即時 37.26），RVOL 13，盤前成交約 53 萬股（IBKR）；但今日升嘅具體原因未核實。",
+      "catalyst": "只搵到 Finviz 嘅董事任命同稀土行業文章，冇今日具體消息。原因未核實，所以 C 級。",
+      "technical": "日線跌勢：收 35.83 低過 20 日線 36.46 同 50 日線 37.55。盤前 36.00–37.89，喺 5 分鐘 EMA 9 上面少少。",
+      "setup": "開市推動：09:35 後升穿盤前高 37.89 先入；未到就唔做",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:12）：QQQ −1.52%、SPY −0.54%、IWM −0.58%、SMH −5.17%、VIX 17.80（+4.7%，IBKR 延遲報價）。半導體大跌：國會通過收緊對華晶片出口管制（Seeking Alpha、MarketWatch 話 Nvidia、ASML 跌），Lam Research、Marvell 等跌 6–7%。10:00 公布 12 月消費者信心指數（預期 101.6，前值 103.3）。指數日線仍然係跌勢。 MP 屬稀土，同對華出口題材有關聯，但未核實。",
+        "fundamentals": "冇核實到催化劑。",
+        "technical": "入場 37.95 喺 50 日線 37.55 上面；上面 41.97（20 日高）係下一個阻力。ATR 2.58（7.2%）。",
+        "tape": "盤前成交約 53 萬股（IBKR），買 37.25／賣 37.38，差價約 0.35%。",
+        "intuition": "信心低：原因唔清楚、日線跌勢。"
+      },
+      "trade": {
+        "side": "Long",
+        "trigger": "09:35 後升穿盤前高 37.89，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+        "entry": 37.95,
+        "stop": 36.66,
+        "target1": 40.53,
+        "target2": 41.82,
+        "rr": 2
+      },
+      "plan": {
+        "long": "升穿 37.89 用 Buy Stop 37.95 入，Stop 36.66（0.5 ATR），T1 40.53、T2 41.82；+1R（39.24）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+        "short": "唔做沽空：今日冇沽空計劃。",
+        "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。大市（QQQ −1.5%）偏弱：入場前 QQQ 要喺 VWAP 上面先做，否則今日唔做；原因未核實，細注。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 34 次、贏 2 次、約 −25.7R。"
+      },
+      "risks": [
+        "升嘅原因未核實",
+        "日線跌勢",
+        "大市（QQQ −1.5%）偏弱：入場前 QQQ 要喺 VWAP 上面先做，否則今日唔做",
+        "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
+      ],
+      "lists": [
+        "IBKR 升幅掃描"
+      ],
+      "ibkr": {
+        "at": "2026-12-22T13:13:27.676Z",
+        "atET": "08:13",
+        "status": "REALTIME",
+        "last": 37.26,
+        "ts": "2026-12-22T13:09:26.000Z",
+        "halted": false,
+        "bid": 37.25,
+        "ask": 37.38,
+        "bidSize": 100,
+        "askSize": 50,
+        "volume": 526692.668447,
+        "chgPct": 3.99,
+        "spread": 0.13,
+        "spreadPct": 0.348,
+        "gapNow": 3.99
+      },
+      "spreadFrom": "IBKR"
     },
     {
-     "title": "LINDIAN BECOMES A RARE EARTHS PRODUCER WITH FIRST MONAZITE CONCENTRATE DELIVERED ON SCHEDULE AT KANGANKUNDE",
-     "source": "Finviz",
-     "url": "https://finviz.com/news/430904/lindian-becomes-a-rare-earths-producer-with-first-monazite-concentrate-delivered-on-schedule-at-kangankunde",
-     "time": ""
+      "sym": "LRCX",
+      "price": 177.14,
+      "prevClose": 191.13,
+      "gapPct": -6.85,
+      "pmVolume": 161771,
+      "pmVolPct": 1.21,
+      "avgVolume": 13389977,
+      "rvol": 3.42,
+      "spread": 0.4,
+      "spreadPct": 0.23,
+      "atr": 12.09,
+      "atrPct": 6.33,
+      "mktCapB": 221.46,
+      "floatM": 1250,
+      "rsQqq": -5.46,
+      "rsSpy": -6.41,
+      "ema9": 178.4,
+      "ema9Pct": -0.2,
+      "ema9Step": "5m",
+      "ema9Daily": 189.67,
+      "dailyTrend": "down",
+      "news": [
+        {
+          "title": "LRCX, MRVL, and LITE compared: valuation, growth, and risk",
+          "source": "Investing.com（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOakhHR2tEZm9reEsxRlk0NzcySG5IR3JESjc1TXhFWmNaNHNSeWxOMDBybmgxc0FtUVVZOExHZlQ2N1RHamkyRFZKcnpqN3FjbWpQZUprVE5vWGdVaV9UY3I4NGRTbnJZMVA1V2k0WDhZaGdGU1VOQl8zMGI3cVhZdUJ0U1ZMdnlINTRYTjdyWEVRaU5PSE56WFN1NW5ZNkcyRTVUUkFQVnc4U2xtMVFmN29WbTZ2Zw?oc=5",
+          "time": "2026-12-22T13:07"
+        },
+        {
+          "title": "Mizuho Adjusts Price Target on Lam Research to $275 From $360",
+          "source": "fiscal.ai（Alpaca）",
+          "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-lam-research-to-275-from-360-ce7850d3d188f225",
+          "time": "2026-12-22T12:32"
+        },
+        {
+          "title": "Semiconductor Stocks Decline Following New US Export Restrictions to China",
+          "source": "fiscal.ai（Alpaca）",
+          "url": "https://fourweekmba.com/ai-13-chip-stocks-lose-market-value-premarket-december-22/",
+          "time": "2026-12-22T11:31"
+        },
+        {
+          "title": "Chip, AI stocks slide as Congress advances bill to tighten China export curbs",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/LRCX/news?source=feed_symbol_LRCX",
+          "time": "2026-12-22T10:37"
+        }
+      ],
+      "name": "Lam Research",
+      "grade": "B",
+      "beginner": "中等",
+      "direction": "Short",
+      "score": 64,
+      "levels": {
+        "pmh": 183,
+        "pml": 177.72,
+        "pdh": 194.47,
+        "pdl": 186.09,
+        "pdc": 191.13,
+        "other": [
+          {
+            "label": "20 日低",
+            "price": 171.21
+          },
+          {
+            "label": "昨日低",
+            "price": 186.09
+          },
+          {
+            "label": "20 日線",
+            "price": 192.26
+          }
+        ]
+      },
+      "why": "國會推進收緊對華晶片出口管制，晶片設備股急跌：盤前跌約 7.3%（IBKR 即時 177.14），RVOL 3.4，盤前成交約 26 萬股（IBKR）。Mizuho 將目標價由 360 美元降到 275 美元（Alpaca/fiscal.ai）。",
+      "catalyst": "Seeking Alpha：「Chip, AI stocks slide as Congress advances bill to tighten China export curbs」；MarketWatch：Nvidia、ASML 喺 Match Act 通過後下跌；Mizuho 降目標價。屬重大板塊負面消息。",
+      "technical": "日線跌勢：收 191.13 低過 20 日線 192.26 同 50 日線 219.83。今日跳空跌穿昨日低 186.09；盤前 177.72–183.00，IBKR 即時價已經跌穿盤前低。",
+      "setup": "開市推動（向下）：IBKR 即時價已經喺盤前低 177.72 下面，09:35 後跌穿 176.95 先沽（開市前要再核對）；未到就等反彈到 EMA 9 受阻",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:12）：QQQ −1.52%、SPY −0.54%、IWM −0.58%、SMH −5.17%、VIX 17.80（+4.7%，IBKR 延遲報價）。半導體大跌：國會通過收緊對華晶片出口管制（Seeking Alpha、MarketWatch 話 Nvidia、ASML 跌），Lam Research、Marvell 等跌 6–7%。10:00 公布 12 月消費者信心指數（預期 101.6，前值 103.3）。指數日線仍然係跌勢。 大市同板塊都弱，對沽空有利。",
+        "fundamentals": "出口管制直接打擊晶片設備商對華收入，加上券商降目標價。",
+        "technical": "跌穿 176.95 之後，下面 171.21（20 日低）喺 T1 164.87 之前，可能有支持。上面 183.00（盤前高）同 186.09（昨日低）係阻力。ATR 12.09。",
+        "tape": "盤前成交約 26 萬股（IBKR），買 177.00／賣 177.40，差價約 0.23%。",
+        "intuition": "信心中等：消息清楚、日線跌勢；但已經跌 7%，開市可能先反彈。"
+      },
+      "trade": {
+        "side": "Short",
+        "trigger": "09:35 後跌穿 176.95（IBKR 價已經過盤前低 177.72），首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 下面，入場前 QQQ 喺 VWAP 下面",
+        "entry": 176.95,
+        "stop": 182.99,
+        "target1": 164.87,
+        "target2": 158.83,
+        "rr": 2
+      },
+      "plan": {
+        "long": "唔做多：出口管制利淡、日線跌勢。",
+        "short": "跌穿 176.95 用 Sell Stop 176.95 沽，Stop 182.99（0.5 ATR），T1 164.87、T2 158.83；到 171.21（20 日低）見承接就先減注。 11:30 前未觸發就放棄。呢個係跌穿計劃：價格要先跌穿入場價先入場。",
+        "noTrade": "09:30–09:35 唔入場；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 上面就唔沽；11:30 前未觸發就放棄。開市前要再核對：入場價係按 IBKR 即時價定；開市企返 183.00（盤前高）上面、或者 QQQ 喺 VWAP 上面就唔沽。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 34 次、贏 2 次、約 −25.7R。"
+      },
+      "risks": [
+        "入場價係按 IBKR 即時價定，開市前要再核對",
+        "20 日低 171.21 喺 T1 之前，可能有支持",
+        "已經跌 7%，開市可能先反彈",
+        "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
+      ],
+      "lists": [
+        "IBKR 跌幅掃描"
+      ],
+      "ibkr": {
+        "at": "2026-12-22T13:13:27.676Z",
+        "atET": "08:13",
+        "status": "REALTIME",
+        "last": 177.14000000000001,
+        "ts": "2026-12-22T13:11:15.000Z",
+        "halted": false,
+        "bid": 177,
+        "ask": 177.4,
+        "bidSize": 1,
+        "askSize": 120,
+        "volume": 259217.06974,
+        "chgPct": -7.32,
+        "spread": 0.4,
+        "spreadPct": 0.226,
+        "gapNow": -7.32
+      },
+      "spreadFrom": "IBKR"
+    },
+    {
+      "sym": "AGLT",
+      "price": 14.7,
+      "prevClose": 16.17,
+      "gapPct": -7.92,
+      "pmVolume": 212301,
+      "pmVolPct": 4.49,
+      "avgVolume": 4725232,
+      "rvol": 3.16,
+      "spread": 0.06,
+      "spreadPct": 0.41,
+      "atr": 1.41,
+      "atrPct": 8.72,
+      "mktCapB": 3.57,
+      "floatM": 159.34,
+      "rsQqq": -6.53,
+      "rsSpy": -7.48,
+      "ema9": 15.03,
+      "ema9Pct": -0.91,
+      "ema9Step": "5m",
+      "ema9Daily": 12.02,
+      "dailyTrend": "mixed",
+      "news": [
+        {
+          "title": "What’s Behind Agility Robotics’ (AGLT) Eye-Popping 57% Rally in Just 3 Days?",
+          "source": "Yahoo Finance（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNGtsT2F5c0RkeHBxUjlYcjBfQ2Nya0ZvU3Zkb1pvMXNxcFB6anZjaFJNdURKMXBLeGJlSWhXcW5sS2lCQXFkc0xNZnlIa0RkMWM3d29ka1RlTlZCQkVjWVNpSnE2RkZlZThzWHNOUTVqSDE3aXU0dXBpQXY1YzFnanVLQkdGTzBQVnpMeWRVTXM5UnJXRW9vU2hwaFY2dw?oc=5",
+          "time": "2026-12-22T04:09"
+        },
+        {
+          "title": "AGLT Stock Jumps 9% on Digit 5 CES 2027 Plans",
+          "source": "GuruFocus（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSm9hd2owZmwzZFZUMkZ3VmdBWFFSX1FETVdNLUdzbVVlLVBDdWZ3OGFNTGJiX2E5RWZNQ2F5VDNHeEY3QmN2Tjc3dDQ2SWpuVVhnNVo4ZzVlMm0tU0ZwWnByaVdHdnpPN0lZNzBSQnBKY2dZUGFoekdTWUtoVUdrVXZFUUNSQzU3YnRz?oc=5",
+          "time": "2026-12-21T16:19"
+        },
+        {
+          "title": "Agility Robotics picks up 9%, extending its two-day advance",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/AGLT/news?source=feed_symbol_AGLT",
+          "time": "2026-12-21T15:41"
+        },
+        {
+          "title": "Agility Robotics picks up 9%, extending its two-day advance (AGLT)",
+          "source": "Seeking Alpha（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNjZKeEpFcVliMVlUVWctUDNaZ25GSUxhX0hiQldWaDlUYkg1d2xUUXhFSWV5WkxGSmZMS05TNE5vQzhRR2JiVkppZ2pGeEVtVDF1WG0tUXNnejNvNXE2UnNpYXVlbEtEUHRjSnpiVTl1YWJPQmRoZmt4dUNDMjlBZkNwczhFVk1uQk5qbjc0REh0a2QwOE0zcWx3MA?oc=5",
+          "time": "2026-12-21T15:41"
+        }
+      ],
+      "name": "Agility Robotics",
+      "grade": "C",
+      "beginner": "高風險",
+      "direction": "Short",
+      "score": 52,
+      "levels": {
+        "pmh": 15.78,
+        "pml": 14.8,
+        "pdh": 16.25,
+        "pdl": 14.21,
+        "pdc": 16.17,
+        "other": [
+          {
+            "label": "昨日低",
+            "price": 14.21
+          },
+          {
+            "label": "昨日高／20 日高",
+            "price": 16.25
+          },
+          {
+            "label": "20 日線",
+            "price": 9.41
+          }
+        ]
+      },
+      "why": "三日急升 57% 之後回吐：盤前跌約 9.1%（IBKR 即時 14.70），RVOL 3.2，盤前成交約 40 萬股（IBKR）；冇搵到今日具體負面消息。",
+      "catalyst": "Yahoo Finance：「What’s Behind Agility Robotics’ (AGLT) Eye-Popping 57% Rally in Just 3 Days?」；GuruFocus：尋日因 CES 2027 Digit 5 計劃升 9%。今日下跌似係獲利回吐，原因未核實，所以 C 級。",
+      "technical": "日線橫行（mixed）：收 16.17 遠高過 20 日線 9.41 同 50 日線 9.43（升得太急）。盤前 14.80–15.78，IBKR 即時價已經跌穿盤前低，喺 5 分鐘 EMA 9 下面。",
+      "setup": "開市推動（向下）：IBKR 即時價已經喺盤前低 14.80 下面，09:35 後跌穿 14.68 先沽（開市前要再核對）；未到就唔做",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:12）：QQQ −1.52%、SPY −0.54%、IWM −0.58%、SMH −5.17%、VIX 17.80（+4.7%，IBKR 延遲報價）。半導體大跌：國會通過收緊對華晶片出口管制（Seeking Alpha、MarketWatch 話 Nvidia、ASML 跌），Lam Research、Marvell 等跌 6–7%。10:00 公布 12 月消費者信心指數（預期 101.6，前值 103.3）。指數日線仍然係跌勢。 大市弱對沽空有利。",
+        "fundamentals": "冇負面消息，純粹急升後回吐。",
+        "technical": "跌穿 14.68 之後，下面 14.21（昨日低）好近，可能有支持；再下面冇近期支持，20 日線 9.41 好遠。ATR 1.41（8.7%）。",
+        "tape": "盤前成交約 40 萬股（IBKR），買 14.65／賣 14.71，差價約 0.4%。",
+        "intuition": "信心低：冇消息、波幅大，C 級，細注。"
+      },
+      "trade": {
+        "side": "Short",
+        "trigger": "09:35 後跌穿 14.68（IBKR 價已經過盤前低 14.80），首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 下面，入場前 QQQ 喺 VWAP 下面",
+        "entry": 14.68,
+        "stop": 15.39,
+        "target1": 13.26,
+        "target2": 12.55,
+        "rr": 2
+      },
+      "plan": {
+        "long": "唔做多：今日回吐，冇做多計劃。",
+        "short": "跌穿 14.68 用 Sell Stop 14.68 沽，Stop 15.39（0.5 ATR），T1 13.26、T2 12.55；到 14.21（昨日低）見承接就先減注。 11:30 前未觸發就放棄。呢個係跌穿計劃：價格要先跌穿入場價先入場。",
+        "noTrade": "09:30–09:35 唔入場；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 上面就唔沽；11:30 前未觸發就放棄。開市前要再核對：入場價係按 IBKR 即時價定；開市企返 15.78（盤前高）上面就唔沽。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 34 次、贏 2 次、約 −25.7R。"
+      },
+      "risks": [
+        "下跌原因未核實，似係獲利回吐",
+        "昨日低 14.21 好近，可能有支持",
+        "入場價係按 IBKR 即時價定，開市前要再核對",
+        "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
+      ],
+      "lists": [
+        "IBKR 跌幅掃描"
+      ],
+      "ibkr": {
+        "at": "2026-12-22T13:13:27.676Z",
+        "atET": "08:13",
+        "status": "REALTIME",
+        "last": 14.700000000000001,
+        "ts": "2026-12-22T13:06:26.000Z",
+        "halted": false,
+        "bid": 14.65,
+        "ask": 14.71,
+        "bidSize": 138,
+        "askSize": 11,
+        "volume": 397010.163602,
+        "chgPct": -9.09,
+        "spread": 0.06,
+        "spreadPct": 0.409,
+        "gapNow": -9.09
+      },
+      "spreadFrom": "IBKR"
     }
-   ],
-   "name": "MP Materials",
-   "grade": "C",
-   "beginner": "高風險",
-   "direction": "Long",
-   "score": 54,
-   "levels": {
-    "pmh": 37.89,
-    "pml": 36,
-    "pdh": 37.37,
-    "pdl": 35.66,
-    "pdc": 35.83,
-    "other": [
-     {
-      "label": "50 日線",
-      "price": 37.55
-     },
-     {
-      "label": "20 日高",
-      "price": 41.97
-     },
-     {
-      "label": "20 日線",
-      "price": 36.46
-     }
-    ]
-   },
-   "why": "稀土股盤前升約 4%（IBKR 即時 37.26），RVOL 13，盤前成交約 53 萬股（IBKR）；但今日升嘅具體原因未核實。",
-   "catalyst": "只搵到 Finviz 嘅董事任命同稀土行業文章，冇今日具體消息。原因未核實，所以 C 級。",
-   "technical": "日線跌勢：收 35.83 低過 20 日線 36.46 同 50 日線 37.55。盤前 36.00–37.89，喺 5 分鐘 EMA 9 上面少少。",
-   "setup": "開市推動：09:35 後升穿盤前高 37.89 先入；未到就唔做",
-   "pillars": {
-    "bigPicture": "IBKR 即時（08:12）：QQQ −1.52%、SPY −0.54%、IWM −0.58%、SMH −5.17%、VIX 17.80（+4.7%，IBKR 延遲報價）。半導體大跌：國會通過收緊對華晶片出口管制（Seeking Alpha、MarketWatch 話 Nvidia、ASML 跌），Lam Research、Marvell 等跌 6–7%。10:00 公布 12 月消費者信心指數（預期 101.6，前值 103.3）。指數日線仍然係跌勢。 MP 屬稀土，同對華出口題材有關聯，但未核實。",
-    "fundamentals": "冇核實到催化劑。",
-    "technical": "入場 37.95 喺 50 日線 37.55 上面；上面 41.97（20 日高）係下一個阻力。ATR 2.58（7.2%）。",
-    "tape": "盤前成交約 53 萬股（IBKR），買 37.25／賣 37.38，差價約 0.35%。",
-    "intuition": "信心低：原因唔清楚、日線跌勢。"
-   },
-   "trade": {
-    "side": "Long",
-    "trigger": "09:35 後升穿盤前高 37.89，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
-    "entry": 37.95,
-    "stop": 36.66,
-    "target1": 40.53,
-    "target2": 41.82,
-    "rr": 2
-   },
-   "plan": {
-    "long": "升穿 37.89 用 Buy Stop 37.95 入，Stop 36.66（0.5 ATR），T1 40.53、T2 41.82；+1R（39.24）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
-    "short": "唔做沽空：今日冇沽空計劃。",
-    "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。大市（QQQ −1.5%）偏弱：入場前 QQQ 要喺 VWAP 上面先做，否則今日唔做；原因未核實，細注。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 34 次、贏 2 次、約 −25.7R。"
-   },
-   "risks": [
-    "升嘅原因未核實",
-    "日線跌勢",
-    "大市（QQQ −1.5%）偏弱：入場前 QQQ 要喺 VWAP 上面先做，否則今日唔做",
-    "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
-   ],
-   "lists": [
-    "IBKR 升幅掃描"
-   ],
-   "ibkr": {
-    "at": "2026-12-22T13:13:27.676Z",
-    "atET": "08:13",
-    "status": "REALTIME",
-    "last": 37.26,
-    "ts": "2026-12-22T13:09:26.000Z",
-    "halted": false,
-    "bid": 37.25,
-    "ask": 37.38,
-    "bidSize": 100,
-    "askSize": 50,
-    "volume": 526692.668447,
-    "chgPct": 3.99,
-    "spread": 0.13,
-    "spreadPct": 0.348,
-    "gapNow": 3.99
-   },
-   "spreadFrom": "IBKR"
-  },
-  {
-   "sym": "LRCX",
-   "price": 177.14,
-   "prevClose": 191.13,
-   "gapPct": -6.85,
-   "pmVolume": 161771,
-   "pmVolPct": 1.21,
-   "avgVolume": 13389977,
-   "rvol": 3.42,
-   "spread": 0.4,
-   "spreadPct": 0.23,
-   "atr": 12.09,
-   "atrPct": 6.33,
-   "mktCapB": 221.46,
-   "floatM": 1250,
-   "rsQqq": -5.46,
-   "rsSpy": -6.41,
-   "ema9": 178.4,
-   "ema9Pct": -0.2,
-   "ema9Step": "5m",
-   "ema9Daily": 189.67,
-   "dailyTrend": "down",
-   "news": [
+  ],
+  "watch": [
     {
-     "title": "LRCX, MRVL, and LITE compared: valuation, growth, and risk",
-     "source": "Investing.com（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOakhHR2tEZm9reEsxRlk0NzcySG5IR3JESjc1TXhFWmNaNHNSeWxOMDBybmgxc0FtUVVZOExHZlQ2N1RHamkyRFZKcnpqN3FjbWpQZUprVE5vWGdVaV9UY3I4NGRTbnJZMVA1V2k0WDhZaGdGU1VOQl8zMGI3cVhZdUJ0U1ZMdnlINTRYTjdyWEVRaU5PSE56WFN1NW5ZNkcyRTVUUkFQVnc4U2xtMVFmN29WbTZ2Zw?oc=5",
-     "time": "2026-12-22T13:07"
-    },
-    {
-     "title": "Mizuho Adjusts Price Target on Lam Research to $275 From $360",
-     "source": "fiscal.ai（Alpaca）",
-     "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-lam-research-to-275-from-360-ce7850d3d188f225",
-     "time": "2026-12-22T12:32"
-    },
-    {
-     "title": "Semiconductor Stocks Decline Following New US Export Restrictions to China",
-     "source": "fiscal.ai（Alpaca）",
-     "url": "https://fourweekmba.com/ai-13-chip-stocks-lose-market-value-premarket-december-22/",
-     "time": "2026-12-22T11:31"
-    },
-    {
-     "title": "Chip, AI stocks slide as Congress advances bill to tighten China export curbs",
-     "source": "Seeking Alpha",
-     "url": "https://seekingalpha.com/symbol/LRCX/news?source=feed_symbol_LRCX",
-     "time": "2026-12-22T10:37"
+      "sym": "PEPG",
+      "why": "DM1 數據正面，盤前升 18%、RVOL 107，但股價 5.17 貼近 5 元、差價 1.56%，而且宣布 1.25 億美元配股（Finviz）。"
     }
-   ],
-   "name": "Lam Research",
-   "grade": "B",
-   "beginner": "中等",
-   "direction": "Short",
-   "score": 64,
-   "levels": {
-    "pmh": 183,
-    "pml": 177.72,
-    "pdh": 194.47,
-    "pdl": 186.09,
-    "pdc": 191.13,
-    "other": [
-     {
-      "label": "20 日低",
-      "price": 171.21
-     },
-     {
-      "label": "昨日低",
-      "price": 186.09
-     },
-     {
-      "label": "20 日線",
-      "price": 192.26
-     }
-    ]
-   },
-   "why": "國會推進收緊對華晶片出口管制，晶片設備股急跌：盤前跌約 7.3%（IBKR 即時 177.14），RVOL 3.4，盤前成交約 26 萬股（IBKR）。Mizuho 將目標價由 360 美元降到 275 美元（Alpaca/fiscal.ai）。",
-   "catalyst": "Seeking Alpha：「Chip, AI stocks slide as Congress advances bill to tighten China export curbs」；MarketWatch：Nvidia、ASML 喺 Match Act 通過後下跌；Mizuho 降目標價。屬重大板塊負面消息。",
-   "technical": "日線跌勢：收 191.13 低過 20 日線 192.26 同 50 日線 219.83。今日跳空跌穿昨日低 186.09；盤前 177.72–183.00，IBKR 即時價已經跌穿盤前低。",
-   "setup": "開市推動（向下）：IBKR 即時價已經喺盤前低 177.72 下面，09:35 後跌穿 176.95 先沽（開市前要再核對）；未到就等反彈到 EMA 9 受阻",
-   "pillars": {
-    "bigPicture": "IBKR 即時（08:12）：QQQ −1.52%、SPY −0.54%、IWM −0.58%、SMH −5.17%、VIX 17.80（+4.7%，IBKR 延遲報價）。半導體大跌：國會通過收緊對華晶片出口管制（Seeking Alpha、MarketWatch 話 Nvidia、ASML 跌），Lam Research、Marvell 等跌 6–7%。10:00 公布 12 月消費者信心指數（預期 101.6，前值 103.3）。指數日線仍然係跌勢。 大市同板塊都弱，對沽空有利。",
-    "fundamentals": "出口管制直接打擊晶片設備商對華收入，加上券商降目標價。",
-    "technical": "跌穿 176.95 之後，下面 171.21（20 日低）喺 T1 164.87 之前，可能有支持。上面 183.00（盤前高）同 186.09（昨日低）係阻力。ATR 12.09。",
-    "tape": "盤前成交約 26 萬股（IBKR），買 177.00／賣 177.40，差價約 0.23%。",
-    "intuition": "信心中等：消息清楚、日線跌勢；但已經跌 7%，開市可能先反彈。"
-   },
-   "trade": {
-    "side": "Short",
-    "trigger": "09:35 後跌穿 176.95（IBKR 價已經過盤前低 177.72），首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 下面，入場前 QQQ 喺 VWAP 下面",
-    "entry": 176.95,
-    "stop": 182.99,
-    "target1": 164.87,
-    "target2": 158.83,
-    "rr": 2
-   },
-   "plan": {
-    "long": "唔做多：出口管制利淡、日線跌勢。",
-    "short": "跌穿 176.95 用 Sell Stop 176.95 沽，Stop 182.99（0.5 ATR），T1 164.87、T2 158.83；到 171.21（20 日低）見承接就先減注。 11:30 前未觸發就放棄。呢個係跌穿計劃：價格要先跌穿入場價先入場。",
-    "noTrade": "09:30–09:35 唔入場；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 上面就唔沽；11:30 前未觸發就放棄。開市前要再核對：入場價係按 IBKR 即時價定；開市企返 183.00（盤前高）上面、或者 QQQ 喺 VWAP 上面就唔沽。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 34 次、贏 2 次、約 −25.7R。"
-   },
-   "risks": [
-    "入場價係按 IBKR 即時價定，開市前要再核對",
-    "20 日低 171.21 喺 T1 之前，可能有支持",
-    "已經跌 7%，開市可能先反彈",
-    "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
-   ],
-   "lists": [
-    "IBKR 跌幅掃描"
-   ],
-   "ibkr": {
-    "at": "2026-12-22T13:13:27.676Z",
-    "atET": "08:13",
-    "status": "REALTIME",
-    "last": 177.14000000000001,
-    "ts": "2026-12-22T13:11:15.000Z",
-    "halted": false,
-    "bid": 177,
-    "ask": 177.4,
-    "bidSize": 1,
-    "askSize": 120,
-    "volume": 259217.06974,
-    "chgPct": -7.32,
-    "spread": 0.4,
-    "spreadPct": 0.226,
-    "gapNow": -7.32
-   },
-   "spreadFrom": "IBKR"
-  },
-  {
-   "sym": "AGLT",
-   "price": 14.7,
-   "prevClose": 16.17,
-   "gapPct": -7.92,
-   "pmVolume": 212301,
-   "pmVolPct": 4.49,
-   "avgVolume": 4725232,
-   "rvol": 3.16,
-   "spread": 0.06,
-   "spreadPct": 0.41,
-   "atr": 1.41,
-   "atrPct": 8.72,
-   "mktCapB": 3.57,
-   "floatM": 159.34,
-   "rsQqq": -6.53,
-   "rsSpy": -7.48,
-   "ema9": 15.03,
-   "ema9Pct": -0.91,
-   "ema9Step": "5m",
-   "ema9Daily": 12.02,
-   "dailyTrend": "mixed",
-   "news": [
+  ],
+  "avoid": [
     {
-     "title": "What’s Behind Agility Robotics’ (AGLT) Eye-Popping 57% Rally in Just 3 Days?",
-     "source": "Yahoo Finance（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNGtsT2F5c0RkeHBxUjlYcjBfQ2Nya0ZvU3Zkb1pvMXNxcFB6anZjaFJNdURKMXBLeGJlSWhXcW5sS2lCQXFkc0xNZnlIa0RkMWM3d29ka1RlTlZCQkVjWVNpSnE2RkZlZThzWHNOUTVqSDE3aXU0dXBpQXY1YzFnanVLQkdGTzBQVnpMeWRVTXM5UnJXRW9vU2hwaFY2dw?oc=5",
-     "time": "2026-12-22T04:09"
-    },
-    {
-     "title": "AGLT Stock Jumps 9% on Digit 5 CES 2027 Plans",
-     "source": "GuruFocus（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSm9hd2owZmwzZFZUMkZ3VmdBWFFSX1FETVdNLUdzbVVlLVBDdWZ3OGFNTGJiX2E5RWZNQ2F5VDNHeEY3QmN2Tjc3dDQ2SWpuVVhnNVo4ZzVlMm0tU0ZwWnByaVdHdnpPN0lZNzBSQnBKY2dZUGFoekdTWUtoVUdrVXZFUUNSQzU3YnRz?oc=5",
-     "time": "2026-12-21T16:19"
-    },
-    {
-     "title": "Agility Robotics picks up 9%, extending its two-day advance",
-     "source": "Seeking Alpha",
-     "url": "https://seekingalpha.com/symbol/AGLT/news?source=feed_symbol_AGLT",
-     "time": "2026-12-21T15:41"
-    },
-    {
-     "title": "Agility Robotics picks up 9%, extending its two-day advance (AGLT)",
-     "source": "Seeking Alpha（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNjZKeEpFcVliMVlUVWctUDNaZ25GSUxhX0hiQldWaDlUYkg1d2xUUXhFSWV5WkxGSmZMS05TNE5vQzhRR2JiVkppZ2pGeEVtVDF1WG0tUXNnejNvNXE2UnNpYXVlbEtEUHRjSnpiVTl1YWJPQmRoZmt4dUNDMjlBZkNwczhFVk1uQk5qbjc0REh0a2QwOE0zcWx3MA?oc=5",
-     "time": "2026-12-21T15:41"
+      "sym": "CGEM",
+      "why": "盤前由 10.90 去到 6.65，波動極大、差價 1.78%，新聞標題同價格方向唔一致，唔好掂。"
     }
-   ],
-   "name": "Agility Robotics",
-   "grade": "C",
-   "beginner": "高風險",
-   "direction": "Short",
-   "score": 52,
-   "levels": {
-    "pmh": 15.78,
-    "pml": 14.8,
-    "pdh": 16.25,
-    "pdl": 14.21,
-    "pdc": 16.17,
-    "other": [
-     {
-      "label": "昨日低",
-      "price": 14.21
-     },
-     {
-      "label": "昨日高／20 日高",
-      "price": 16.25
-     },
-     {
-      "label": "20 日線",
-      "price": 9.41
-     }
-    ]
-   },
-   "why": "三日急升 57% 之後回吐：盤前跌約 9.1%（IBKR 即時 14.70），RVOL 3.2，盤前成交約 40 萬股（IBKR）；冇搵到今日具體負面消息。",
-   "catalyst": "Yahoo Finance：「What’s Behind Agility Robotics’ (AGLT) Eye-Popping 57% Rally in Just 3 Days?」；GuruFocus：尋日因 CES 2027 Digit 5 計劃升 9%。今日下跌似係獲利回吐，原因未核實，所以 C 級。",
-   "technical": "日線橫行（mixed）：收 16.17 遠高過 20 日線 9.41 同 50 日線 9.43（升得太急）。盤前 14.80–15.78，IBKR 即時價已經跌穿盤前低，喺 5 分鐘 EMA 9 下面。",
-   "setup": "開市推動（向下）：IBKR 即時價已經喺盤前低 14.80 下面，09:35 後跌穿 14.68 先沽（開市前要再核對）；未到就唔做",
-   "pillars": {
-    "bigPicture": "IBKR 即時（08:12）：QQQ −1.52%、SPY −0.54%、IWM −0.58%、SMH −5.17%、VIX 17.80（+4.7%，IBKR 延遲報價）。半導體大跌：國會通過收緊對華晶片出口管制（Seeking Alpha、MarketWatch 話 Nvidia、ASML 跌），Lam Research、Marvell 等跌 6–7%。10:00 公布 12 月消費者信心指數（預期 101.6，前值 103.3）。指數日線仍然係跌勢。 大市弱對沽空有利。",
-    "fundamentals": "冇負面消息，純粹急升後回吐。",
-    "technical": "跌穿 14.68 之後，下面 14.21（昨日低）好近，可能有支持；再下面冇近期支持，20 日線 9.41 好遠。ATR 1.41（8.7%）。",
-    "tape": "盤前成交約 40 萬股（IBKR），買 14.65／賣 14.71，差價約 0.4%。",
-    "intuition": "信心低：冇消息、波幅大，C 級，細注。"
-   },
-   "trade": {
-    "side": "Short",
-    "trigger": "09:35 後跌穿 14.68（IBKR 價已經過盤前低 14.80），首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 下面，入場前 QQQ 喺 VWAP 下面",
-    "entry": 14.68,
-    "stop": 15.39,
-    "target1": 13.26,
-    "target2": 12.55,
-    "rr": 2
-   },
-   "plan": {
-    "long": "唔做多：今日回吐，冇做多計劃。",
-    "short": "跌穿 14.68 用 Sell Stop 14.68 沽，Stop 15.39（0.5 ATR），T1 13.26、T2 12.55；到 14.21（昨日低）見承接就先減注。 11:30 前未觸發就放棄。呢個係跌穿計劃：價格要先跌穿入場價先入場。",
-    "noTrade": "09:30–09:35 唔入場；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 上面就唔沽；11:30 前未觸發就放棄。開市前要再核對：入場價係按 IBKR 即時價定；開市企返 15.78（盤前高）上面就唔沽。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 34 次、贏 2 次、約 −25.7R。"
-   },
-   "risks": [
-    "下跌原因未核實，似係獲利回吐",
-    "昨日低 14.21 好近，可能有支持",
-    "入場價係按 IBKR 即時價定，開市前要再核對",
-    "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
-   ],
-   "lists": [
-    "IBKR 跌幅掃描"
-   ],
-   "ibkr": {
-    "at": "2026-12-22T13:13:27.676Z",
-    "atET": "08:13",
-    "status": "REALTIME",
-    "last": 14.700000000000001,
-    "ts": "2026-12-22T13:06:26.000Z",
-    "halted": false,
-    "bid": 14.65,
-    "ask": 14.71,
-    "bidSize": 138,
-    "askSize": 11,
-    "volume": 397010.163602,
-    "chgPct": -9.09,
-    "spread": 0.06,
-    "spreadPct": 0.409,
-    "gapNow": -9.09
-   },
-   "spreadFrom": "IBKR"
+  ],
+  "news": [
+    {
+      "title": "Why is Gilead Sciences stock surging today?",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-gilead-sciences-stock-surging-today-93CH-5100118",
+      "time": "2026-12-22T12:33"
+    },
+    {
+      "title": "Nvidia and ASML’s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+      "time": "2026-12-22T10:57"
+    }
+  ],
+  "lesson": "板塊性大跌日（今日晶片），做多要特別睇大市：A+ 過濾嘅「QQQ 喺 VWAP 上面」就係為咗避開呢種日子；做唔到唔係錯過，係保本。",
+  "disclaimer": "Day Trade 風險極高，可能損失全部本金。報告由 AI 整理；落單前請自行核對價位，並按自己嘅風險上限計股數。",
+  "preopen": {
+    "at": "2026-12-22T13:58:00.229Z",
+    "atET": "08:58",
+    "source": "IBKR",
+    "market": [
+      {
+        "sym": "QQQ",
+        "last": 668.36,
+        "chgPct": -1.42,
+        "status": "REALTIME"
+      },
+      {
+        "sym": "SPY",
+        "last": 727.69,
+        "chgPct": -0.52,
+        "status": "REALTIME"
+      },
+      {
+        "sym": "IWM",
+        "last": 266.51,
+        "chgPct": -0.4,
+        "status": "REALTIME"
+      }
+    ],
+    "items": [
+      {
+        "sym": "AMRZ",
+        "side": "Long",
+        "entry": 46.05,
+        "stop": 45.38,
+        "target1": 47.39,
+        "last": 45.43,
+        "bid": 45.37,
+        "ask": 45.43,
+        "spreadPct": 0.132,
+        "gapNow": 4.82,
+        "gapReport": 5.79,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 0.46,
+        "status": "waiting",
+        "reason": "未到入場價 46.05（差 0.46 ATR）：按計劃等觸發",
+        "note": ""
+      },
+      {
+        "sym": "GILD",
+        "side": "Long",
+        "entry": 164.05,
+        "stop": 162.06,
+        "target1": 168.03,
+        "last": 161.03,
+        "bid": 160.55,
+        "ask": 161.25,
+        "spreadPct": 0.435,
+        "gapNow": 3.45,
+        "gapReport": 4.4,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 0.76,
+        "status": "broken",
+        "reason": "盤前已經跌穿 Stop 162.06：今日計劃作廢；買賣差價 0.435% 偏闊",
+        "note": "程式按 Stop 計，計劃未觸發：價格喺入場價 164.05 下面 0.76 ATR，未買入所以冇蝕；但升勢已經減弱，今日唔再用呢個計劃，除非開市後企返 164 上面再重新評估。"
+      },
+      {
+        "sym": "MP",
+        "side": "Long",
+        "entry": 37.95,
+        "stop": 36.66,
+        "target1": 40.53,
+        "last": 38.050000000000004,
+        "bid": 37.95,
+        "ask": 38.18,
+        "spreadPct": 0.604,
+        "gapNow": 6.2,
+        "gapReport": 5.08,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": -0.04,
+        "status": "near",
+        "reason": "已經喺入場價 37.95 附近：09:35 後見到確認先入，唔好一開市即追；買賣差價 0.604% 偏闊",
+        "note": "IBKR 價 38.05 已經略高過入場價 37.95，差價 0.6% 偏闊；開市後回落再升穿 37.95 先考慮，唔好追。"
+      },
+      {
+        "sym": "LRCX",
+        "side": "Short",
+        "entry": 176.95,
+        "stop": 182.99,
+        "target1": 164.87,
+        "last": 176.96,
+        "bid": 176.8,
+        "ask": 177.3,
+        "spreadPct": 0.282,
+        "gapNow": -7.41,
+        "gapReport": -6.85,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 0,
+        "status": "waiting",
+        "reason": "未到入場價 176.95（差 0 ATR）：按計劃等觸發；買賣差價 0.282% 偏闊",
+        "note": "IBKR 價 176.96 貼住沽空入場價 176.95；09:35 前唔入場，開市後要見到跌穿再確認。"
+      },
+      {
+        "sym": "AGLT",
+        "side": "Short",
+        "entry": 14.68,
+        "stop": 15.39,
+        "target1": 13.26,
+        "last": 15.07,
+        "bid": 15.06,
+        "ask": 15.08,
+        "spreadPct": 0.133,
+        "gapNow": -6.8,
+        "gapReport": -7.92,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 0.28,
+        "status": "waiting",
+        "reason": "未到入場價 14.68（差 0.28 ATR）：按計劃等觸發",
+        "note": "盤前由 14.70 反彈到 15.07，離 Stop 15.39 只差 0.32 元；開市企穩 15.39 上面就作廢。"
+      }
+    ],
+    "summary": "IBKR 即時（08:58）：QQQ −1.42%，大市仍然偏弱。Long 專區最好嘅 AMRZ 回落到 45.43，離入場價 46.05 差 0.46 ATR，照等觸發；MP 已經升到 38.05，喺入場價 37.95 附近，唔好一開市追。GILD 回落到 161.03，喺 Stop 162.06 下面（程式按 Stop 計，計劃未觸發），今日做多計劃唔用；沽空 LRCX 就喺入場價 176.95，AGLT 反彈到 15.07，離沽空入場價差 0.28 ATR。",
+    "newMovers": []
   }
- ],
- "watch": [
-  {
-   "sym": "PEPG",
-   "why": "DM1 數據正面，盤前升 18%、RVOL 107，但股價 5.17 貼近 5 元、差價 1.56%，而且宣布 1.25 億美元配股（Finviz）。"
-  }
- ],
- "avoid": [
-  {
-   "sym": "CGEM",
-   "why": "盤前由 10.90 去到 6.65，波動極大、差價 1.78%，新聞標題同價格方向唔一致，唔好掂。"
-  }
- ],
- "news": [
-  {
-   "title": "Why is Gilead Sciences stock surging today?",
-   "source": "Investing.com",
-   "url": "https://www.investing.com/news/stock-market-news/why-is-gilead-sciences-stock-surging-today-93CH-5100118",
-   "time": "2026-12-22T12:33"
-  },
-  {
-   "title": "Nvidia and ASML’s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire.",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-   "time": "2026-12-22T10:57"
-  }
- ],
- "lesson": "板塊性大跌日（今日晶片），做多要特別睇大市：A+ 過濾嘅「QQQ 喺 VWAP 上面」就係為咗避開呢種日子；做唔到唔係錯過，係保本。",
- "disclaimer": "Day Trade 風險極高，可能損失全部本金。報告由 AI 整理；落單前請自行核對價位，並按自己嘅風險上限計股數。"
 }
