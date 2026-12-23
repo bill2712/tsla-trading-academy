@@ -1,6 +1,55 @@
 {
- "updated": "2026-12-22T13:58:15.258Z",
+ "updated": "2026-12-23T13:14:16.289Z",
  "days": [
+  {
+   "date": "2026-12-23",
+   "version": 3,
+   "status": "premarket",
+   "bias": "中性",
+   "headline": "中國稀土風險再起，稀土股領升：MP（昨日 +1.33R，今日再升 6.5%）、UUUU、ALM（C）、USAR（C）；另外 CMPS（FDA 優先審評）。冇日線升勢股，冇沽空。08",
+   "n": 5,
+   "top": [
+    {
+     "sym": "MP",
+     "gapPct": 6.54,
+     "rvol": 16.09,
+     "beginner": "中等",
+     "grade": "B"
+    },
+    {
+     "sym": "CMPS",
+     "gapPct": 6.27,
+     "rvol": 33.51,
+     "beginner": "高風險",
+     "grade": "B"
+    },
+    {
+     "sym": "UUUU",
+     "gapPct": 5.09,
+     "rvol": 5.94,
+     "beginner": "高風險",
+     "grade": "B"
+    },
+    {
+     "sym": "ALM",
+     "gapPct": 5.87,
+     "rvol": 4.03,
+     "beginner": "高風險",
+     "grade": "C"
+    },
+    {
+     "sym": "USAR",
+     "gapPct": 7.71,
+     "rvol": 8.01,
+     "beginner": "高風險",
+     "grade": "C"
+    }
+   ],
+   "reviewed": false,
+   "again": [
+    "MP"
+   ]
+  },
   {
    "date": "2026-12-22",
    "version": 3,
@@ -45,7 +94,7 @@
      "grade": "C"
     }
    ],
-   "reviewed": false,
+   "reviewed": true,
    "preopen": "08:58",
    "again": []
   },

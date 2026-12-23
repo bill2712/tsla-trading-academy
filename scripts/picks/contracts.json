@@ -715,5 +715,25 @@
   "id": 732440574,
   "type": "STK",
   "name": "Lam Research"
+ },
+ "CMPS": {
+  "id": 446091350,
+  "type": "STK",
+  "name": "Compass Pathways"
+ },
+ "UUUU": {
+  "id": 137823153,
+  "type": "STK",
+  "name": "Energy Fuels"
+ },
+ "USAR": {
+  "id": 768545231,
+  "type": "STK",
+  "name": "USA Rare Earth"
+ },
+ "ALM": {
+  "id": 797031797,
+  "type": "STK",
+  "name": "Almonty Industries"
  }
 }
