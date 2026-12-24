@@ -1274,5 +1274,66 @@
     ],
     "summary": "IBKR 即時（08:58）：QQQ −0.20%，08:30 數據公布後大市冇大郁。4 隻仲等觸發：MP 43.33 離入場價 43.75 差 0.15 ATR，USAR 差 0.14、ALM 差 0.19、UUUU 差 0.22 ATR，四隻都係稀土題材，觸發咗揀最強嗰隻就夠。CMPS 回落到 11.65，喺 Stop 11.71 下面（程式按 Stop 計，計劃未觸發），今日計劃唔用。",
     "newMovers": []
+  },
+  "review": {
+    "writtenAt": "2026-12-24T13:09:30.234Z",
+    "summary": "主計劃小賺：UUUU 開市 6.44，09:35 成交 6.52（跳過入場價），09:50 到 Target 1，約 +1.81R；USAR 09:35 成交 6.17（跳過入場價），11:35 到 Target 1，約 +1.6R；MP 09:45 升穿 43.75 觸發，最高 45.39，之後掉頭跌到 38.79，15:50 程式按原 Stop 計 −1R（計劃寫明 +1R 即 45.18 將 Stop 移返入場價，跟足就係打和 0R）。CMPS 冇觸發；ALM 一開市已經穿入場價超過 0.3 ATR，按規則唔追。三單合計約 +2.41R（跟足移 Stop 就約 +3.41R）。後備 ORB（只作記錄）：ALM 09:35 觸發，11:50 到 2R，+2R；由 2026-10-29 起累計 35 次、贏 3 次、約 −23.7R。",
+    "items": [
+      {
+        "sym": "MP",
+        "open": 43.01,
+        "high": 45.39,
+        "low": 38.79,
+        "close": 40.08,
+        "chgFromOpenPct": -6.83,
+        "hitPmh": true,
+        "verdict": "09:45 觸發 → 15:50 中 Stop（−1R）",
+        "note": ""
+      },
+      {
+        "sym": "CMPS",
+        "open": 11.49,
+        "high": 11.51,
+        "low": 10.7,
+        "close": 11.18,
+        "chgFromOpenPct": -2.7,
+        "hitPmh": false,
+        "verdict": "未觸發（入場價冇到）｜後備 5 分鐘 ORB：入 11.52／Stop 11.17／目標 12.21 → 冇觸發",
+        "note": ""
+      },
+      {
+        "sym": "UUUU",
+        "open": 6.44,
+        "high": 7.01,
+        "low": 6.4,
+        "close": 6.53,
+        "chgFromOpenPct": 1.4,
+        "hitPmh": true,
+        "verdict": "09:35 觸發 → 09:50 到 Target 1（+1.81R）；成交價 6.52（跳過入場價）",
+        "note": ""
+      },
+      {
+        "sym": "ALM",
+        "open": 8.83,
+        "high": 9.72,
+        "low": 8.8,
+        "close": 9.2,
+        "chgFromOpenPct": 4.19,
+        "hitPmh": true,
+        "verdict": "09:35 一開已經穿入場價 0.22（> 0.3 ATR），按規則唔追｜後備 5 分鐘 ORB：入 9.15／Stop 8.86／目標 9.72 → 09:35 觸發，11:50 到 2R",
+        "note": ""
+      },
+      {
+        "sym": "USAR",
+        "open": 5.98,
+        "high": 6.99,
+        "low": 5.7,
+        "close": 5.82,
+        "chgFromOpenPct": -2.76,
+        "hitPmh": true,
+        "verdict": "09:35 觸發 → 11:35 到 Target 1（+1.6R）；成交價 6.17（跳過入場價）",
+        "note": ""
+      }
+    ]
   }
 }

@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-23T13:58:10.638Z",
+ "updated": "2026-12-24T13:12:34.065Z",
  "days": [
+  {
+   "date": "2026-12-24",
+   "version": 3,
+   "status": "premarket",
+   "bias": "中性偏好",
+   "headline": "平安夜 13:00 收市，盤前好靜：只得 1 隻合格，沽空 MP（C 級，中美休戰延長令稀土股回吐）。冇合格做多股。XIFR 被 Ares 現金收購，唔好掂。",
+   "n": 1,
+   "top": [
+    {
+     "sym": "MP",
+     "gapPct": -5.44,
+     "rvol": 2.02,
+     "beginner": "高風險",
+     "grade": "C"
+    }
+   ],
+   "reviewed": false,
+   "again": [
+    "MP"
+   ]
+  },
   {
    "date": "2026-12-23",
    "version": 3,
@@ -45,7 +66,7 @@
      "grade": "C"
     }
    ],
-   "reviewed": false,
+   "reviewed": true,
    "preopen": "08:58",
    "again": [
     "MP"
