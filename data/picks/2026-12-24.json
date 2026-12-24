@@ -1,555 +1,605 @@
 {
- "version": 3,
- "date": "2026-12-24",
- "generatedAt": "2026-12-24T13:12:29Z",
- "status": "premarket",
- "dataQuality": "partial",
- "scanTime": "08:12",
- "rules": {
-  "gapAbs": 3,
-  "rvol": 2,
-  "pmVolume": 200000,
-  "pmVolumeEarly": 100000,
-  "floatM": 30,
-  "atrPct": 2,
-  "spreadPct": 0.1
- },
- "sources": [
-  {
-   "name": "Alpaca SIP（K 線、RVOL、ATR、EMA 9、日線趨勢）",
-   "ok": true,
-   "note": "數據截至美東約 08:12"
+  "version": 3,
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T13:12:29Z",
+  "status": "premarket",
+  "dataQuality": "partial",
+  "scanTime": "08:12",
+  "rules": {
+    "gapAbs": 3,
+    "rvol": 2,
+    "pmVolume": 200000,
+    "pmVolumeEarly": 100000,
+    "floatM": 30,
+    "atrPct": 2,
+    "spreadPct": 0.1
   },
-  {
-   "name": "IBKR 掃描器（升跌幅、短線成交）",
-   "ok": true,
-   "note": "美東 08:10"
-  },
-  {
-   "name": "IBKR 即時報價（指數同候選股）",
-   "ok": true,
-   "note": "REALTIME（VIX 係延遲報價），美東 08:10–08:17"
-  },
-  {
-   "name": "IBKR 15 分鐘 K 線（Long 專區）",
-   "ok": false,
-   "note": "今日冇做多候選股，冇攞"
-  },
-  {
-   "name": "IBKR 業績摘要",
-   "ok": false,
-   "note": "今日冇業績候選股"
-  },
-  {
-   "name": "新聞（Benzinga、Seeking Alpha、Google News、MarketWatch 等）",
-   "ok": true,
-   "note": "Alpaca/Benzinga、Seeking Alpha、Google News、MarketWatch、Investing.com、Finviz、SEC"
-  },
-  {
-   "name": "經濟日曆",
-   "ok": false,
-   "note": "冇 ForexFactory 對照，冇用 Nasdaq 日曆（日期會錯開）"
-  },
-  {
-   "name": "TradingCalc（Market Profile + R:R 核對）",
-   "ok": false,
-   "note": "今日冇做；R:R 人手計"
-  },
-  {
-   "name": "trader-news／trader-analyst／trader-pelosi",
-   "ok": false,
-   "note": "skill 未裝，今日冇跑"
-  },
-  {
-   "name": "CNBC／TradeThatSwing 網上搜尋",
-   "ok": false,
-   "note": "今日冇做"
-  },
-  {
-   "name": "IBKR 即時報價同盤前 K 線",
-   "ok": true,
-   "note": "1 隻 pick，美東 08:12"
-  }
- ],
- "headline": "平安夜 13:00 收市，盤前好靜：只得 1 隻合格，沽空 MP（C 級，中美休戰延長令稀土股回吐）。冇合格做多股。XIFR 被 Ares 現金收購，唔好掂。",
- "fewPicksReason": "平安夜半日市，盤前成交好少。RVOL ≥ 2 兼跳空 ≥ 3% 嘅股，只有 MP 盤前成交夠；XIFR 係現金收購（價格貼住 11 美元），HSAI、STGW、WYFI 盤前成交太少或者流通股太少，TSLA 跳空未夠 3%。唔降標準，所以只得 1 隻。",
- "market": {
-  "bias": "中性偏好",
-  "summary": "IBKR 即時（08:16）：QQQ +0.26%、SPY +0.27%、IWM +0.26%、SMH −0.11%、VIX 15.61（IBKR 延遲報價）。今日平安夜，13:00 提早收市，成交會比平時少。Investing.com：中美貿易休戰延長，美股期貨向上；MarketWatch：聖誕行情（Santa Claus rally）由今日開始計。今日冇高影響經濟數據（收集器冇 ForexFactory 對照，冇用 Nasdaq 日曆）。",
-  "base": {
-   "spy": 0.27,
-   "qqq": 0.26
-  },
-  "indices": [
-   {
-    "sym": "QQQ",
-    "last": 679,
-    "chgPct": 0.26,
-    "note": "IBKR 即時 08:17"
-   },
-   {
-    "sym": "SPY",
-    "last": 736.4,
-    "chgPct": 0.27,
-    "note": "IBKR 即時"
-   },
-   {
-    "sym": "IWM",
-    "last": 267.46,
-    "chgPct": 0.26,
-    "note": "IBKR 即時"
-   },
-   {
-    "sym": "SMH",
-    "last": 451.2,
-    "chgPct": -0.11,
-    "note": "IBKR 即時"
-   },
-   {
-    "sym": "VIX",
-    "last": 15.61,
-    "chgPct": -0.45,
-    "note": "IBKR 延遲報價"
-   }
-  ],
-  "events": [
-   {
-    "time": "13:00 ET",
-    "name": "平安夜提早收市",
-    "impact": "medium",
-    "note": "股市 13:00 收市，12/25 聖誕節休市"
-   }
-  ],
-  "earnings": []
- },
- "scan": [
-  {
-   "sym": "MP",
-   "price": 37.9,
-   "gapPct": -5.44,
-   "rvol": 2.02,
-   "pmVolume": 474670,
-   "avgVolume": 10473926,
-   "floatM": 144.96,
-   "atrPct": 7.91,
-   "spreadPct": 0.37,
-   "rsQqq": -5.65,
-   "ema9Pct": -0.01,
-   "trend": "mixed",
-   "catalyst": "中美貿易休戰延長",
-   "verdict": "pick",
-   "note": "C 級沽空：RVOL 2.0、中美休戰延長"
-  },
-  {
-   "sym": "XIFR",
-   "price": 10.65,
-   "gapPct": 93.28,
-   "rvol": 83.56,
-   "pmVolume": 352367,
-   "avgVolume": 2438048,
-   "floatM": 91.16,
-   "atrPct": 4.36,
-   "spreadPct": 0.19,
-   "rsQqq": 93.07,
-   "ema9Pct": 32.38,
-   "trend": "down",
-   "catalyst": "Ares 現金收購",
-   "verdict": "avoid",
-   "note": "Ares 以每單位 11 美元現金收購，價格會貼住收購價，唔適合 Day Trade"
-  },
-  {
-   "sym": "HSAI",
-   "price": 17.97,
-   "gapPct": 6.9,
-   "rvol": 5.78,
-   "pmVolume": 20663,
-   "avgVolume": 1600450,
-   "floatM": 130.53,
-   "atrPct": 5.18,
-   "spreadPct": 0.22,
-   "rsQqq": 6.69,
-   "ema9Pct": 0.92,
-   "trend": "up",
-   "catalyst": "回購 1 億美元；納入恒生科技指數",
-   "verdict": "watch",
-   "note": "日線升勢、RVOL 5.8，但盤前成交只有約 2 萬股"
-  },
-  {
-   "sym": "TSLA",
-   "price": 396.31,
-   "gapPct": 0.58,
-   "rvol": 2.23,
-   "pmVolume": 1050862,
-   "avgVolume": 34994130,
-   "floatM": 2820,
-   "atrPct": 4.55,
-   "spreadPct": 0.08,
-   "rsQqq": 0.37,
-   "ema9Pct": -0.04,
-   "trend": "up",
-   "catalyst": "Cybercab 首次交付私人客戶",
-   "verdict": "watch",
-   "note": "RVOL 2.2、日線升勢，但 Gap 0.6% 未夠 3%"
-  },
-  {
-   "sym": "WYFI",
-   "price": 7.94,
-   "gapPct": -13.41,
-   "rvol": 5.14,
-   "pmVolume": 50458,
-   "avgVolume": 1712647,
-   "floatM": 10.96,
-   "atrPct": 11.78,
-   "spreadPct": 0.88,
-   "rsQqq": -13.62,
-   "ema9Pct": -0.82,
-   "trend": "mixed",
-   "catalyst": "Bit Digital 申請轉售股份",
-   "verdict": "skip",
-   "note": "流通股約 1,100 萬，低過 3,000 萬；盤前成交約 5 萬股"
-  },
-  {
-   "sym": "STGW",
-   "price": 11.45,
-   "gapPct": 7.01,
-   "rvol": 2.57,
-   "pmVolume": 1500,
-   "avgVolume": 1494001,
-   "floatM": 107.84,
-   "atrPct": 4.02,
-   "spreadPct": 6.77,
-   "rsQqq": 6.8,
-   "ema9Pct": 4.28,
-   "trend": "mixed",
-   "catalyst": "—",
-   "verdict": "skip",
-   "note": "盤前成交約 2 千股、差價 6.8%"
-  },
-  {
-   "sym": "USAR",
-   "price": 5.28,
-   "gapPct": -9.28,
-   "rvol": 1.66,
-   "pmVolume": 1795994,
-   "avgVolume": 31804689,
-   "floatM": 215.36,
-   "atrPct": 12.71,
-   "spreadPct": 0.19,
-   "rsQqq": -9.49,
-   "ema9Pct": -0.16,
-   "trend": "down",
-   "catalyst": "中美休戰延長",
-   "verdict": "skip",
-   "note": "RVOL 1.7"
-  },
-  {
-   "sym": "UUUU",
-   "price": 6.21,
-   "gapPct": -5.19,
-   "rvol": 1.42,
-   "pmVolume": 242394,
-   "avgVolume": 13397564,
-   "floatM": 260.8,
-   "atrPct": 7.63,
-   "spreadPct": 0.32,
-   "rsQqq": -5.4,
-   "ema9Pct": -1.57,
-   "trend": "mixed",
-   "catalyst": "中美休戰延長",
-   "verdict": "skip",
-   "note": "RVOL 1.4"
-  },
-  {
-   "sym": "MSTR",
-   "price": 63.65,
-   "gapPct": 3.65,
-   "rvol": 0.86,
-   "pmVolume": 601903,
-   "avgVolume": 38160037,
-   "floatM": 401.73,
-   "atrPct": 7.64,
-   "spreadPct": 0.14,
-   "rsQqq": 3.44,
-   "ema9Pct": 0.17,
-   "trend": "down",
-   "catalyst": "—",
-   "verdict": "skip",
-   "note": "RVOL 0.9"
-  },
-  {
-   "sym": "NVDA",
-   "price": 140.18,
-   "gapPct": -0.45,
-   "rvol": 0.33,
-   "pmVolume": 2099774,
-   "avgVolume": 275806716,
-   "floatM": 23090,
-   "atrPct": 5.54,
-   "spreadPct": 0.04,
-   "rsQqq": -0.66,
-   "ema9Pct": -0.11,
-   "trend": "mixed",
-   "catalyst": "—",
-   "verdict": "skip",
-   "note": "RVOL 0.3"
-  }
- ],
- "longFocus": {
-  "summary": "今日冇合格做多股：日線升勢嘅 TSLA（跳空 0.6%）同 HSAI（盤前成交約 2 萬股）都未達標，唔降標準。今日半日市，開市頭 2 小時唔做多都唔係損失。",
-  "items": []
- },
- "carryover": {
-  "fromDate": "2026-12-23",
-  "summary": "上一份報告係 12/23（上一個交易日）。MP again，但方向轉做沽空：今日盤前 RVOL 2.02，通過正常選股，用今日新價位寫計劃；其餘 4 隻 RVOL 未夠 2，skip。",
-  "items": [
-   {
-    "sym": "MP",
-    "prevSide": "Long",
-    "prevResult": "09:45 觸發 → 15:50 中 Stop（−1R）",
-    "yClose": 40.08,
-    "yChgPct": -1.84,
-    "yClosePos": 0.2,
-    "yVolRatio": 5.93,
-    "price": 37.9,
-    "gapPct": -5.44,
-    "rvol": 2.02,
-    "levels": "盤前低 37.40、盤前高 38.35、昨日低 38.79",
-    "verdict": "again",
-    "side": "Short",
-    "reason": "今日盤前 37.90（−5.44%）、RVOL 2.02，通過正常選股；方向同昨日相反，因為中美休戰延長，稀土股回吐。今日用新價位寫沽空計劃：跌穿盤前低 37.40 先沽（Entry 37.39／Stop 38.98）。"
-   },
-   {
-    "sym": "CMPS",
-    "prevSide": "Long",
-    "prevResult": "未觸發（入場價冇到）",
-    "yClose": 11.18,
-    "yChgPct": 0.09,
-    "yClosePos": 0.6,
-    "yVolRatio": 2.16,
-    "price": 11.2,
-    "gapPct": 0.18,
-    "rvol": 0.27,
-    "levels": "上一日高 11.51、上一日低 10.7、上一日收 11.18",
-    "verdict": "skip",
-    "side": null,
-    "reason": "今日盤前 11.2（+0.18%）、RVOL 0.27，未夠 2。上一日：未觸發（入場價冇到），收 11.18。"
-   },
-   {
-    "sym": "UUUU",
-    "prevSide": "Long",
-    "prevResult": "09:35 觸發 → 09:50 到 Target 1（+1.81R）；成交價 6.52（跳過入場價）",
-    "yClose": 6.55,
-    "yChgPct": 7.55,
-    "yClosePos": 0.25,
-    "yVolRatio": 3.76,
-    "price": 6.21,
-    "gapPct": -5.19,
-    "rvol": 1.42,
-    "levels": "上一日高 7.01、上一日低 6.4、上一日收 6.55",
-    "verdict": "skip",
-    "side": null,
-    "reason": "今日盤前 6.21（-5.19%）、RVOL 1.42，未夠 2。上一日：09:35 觸發 → 09:50 到 Target 1（+1.81R）；成交價 6.52（跳過入場價），收 6.55。"
-   },
-   {
-    "sym": "ALM",
-    "prevSide": "Long",
-    "prevResult": "09:35 一開已經穿入場價 0.22（> 0.3 ATR），按規則唔追",
-    "yClose": 9.21,
-    "yChgPct": 10.3,
-    "yClosePos": 0.45,
-    "yVolRatio": 2.8,
-    "price": 8.98,
-    "gapPct": -2.5,
-    "rvol": 0.76,
-    "levels": "上一日高 9.72、上一日低 8.8、上一日收 9.21",
-    "verdict": "skip",
-    "side": null,
-    "reason": "今日盤前 8.98（-2.50%）、RVOL 0.76，未夠 2。上一日：09:35 一開已經穿入場價 0.22（> 0.3 ATR），按規則唔追，收 9.21。"
-   },
-   {
-    "sym": "USAR",
-    "prevSide": "Long",
-    "prevResult": "09:35 觸發 → 11:35 到 Target 1（+1.6R）；成交價 6.17（跳過入場價）",
-    "yClose": 5.82,
-    "yChgPct": 4.3,
-    "yClosePos": 0.09,
-    "yVolRatio": 6.62,
-    "price": 5.28,
-    "gapPct": -9.28,
-    "rvol": 1.66,
-    "levels": "上一日高 6.99、上一日低 5.7、上一日收 5.82",
-    "verdict": "skip",
-    "side": null,
-    "reason": "今日盤前 5.28（-9.28%）、RVOL 1.66，未夠 2。上一日：09:35 觸發 → 11:35 到 Target 1（+1.6R）；成交價 6.17（跳過入場價），收 5.82。"
-   }
-  ]
- },
- "picks": [
-  {
-   "sym": "MP",
-   "price": 37.92,
-   "prevClose": 40.08,
-   "gapPct": -5.44,
-   "pmVolume": 474670,
-   "pmVolPct": 4.53,
-   "avgVolume": 10473926,
-   "rvol": 2.02,
-   "spread": 0.14,
-   "spreadPct": 0.37,
-   "atr": 3.17,
-   "atrPct": 7.91,
-   "mktCapB": 6.75,
-   "floatM": 144.96,
-   "rsQqq": -5.65,
-   "rsSpy": -5.69,
-   "ema9": 37.9,
-   "ema9Pct": -0.01,
-   "ema9Step": "5m",
-   "ema9Daily": 37,
-   "dailyTrend": "mixed",
-   "news": [
+  "sources": [
     {
-     "title": "MP Materials Shed 20% in 2026: This Analyst Says Rare Earths Will Rebound and MP Shares Will Gain 55%",
-     "source": "24/7 Wall St.（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaF9qWVVTNzdMS3VWOVBDek84RlNFOWxfT1NlWVg2azExblVUT1FxT1puUTIwN2VMa3ZaTS05OW03b2dDamRtNE5FcE80bjdHYWpGVkpDMDB2ZFZ4bjB4aFBSNzNsYUd2aGpjMVFjRWlUcHJsNDRZcWdDY2w3YUE5WUZ5LUhBQXhtYXh4SHdhTlR3eFBqZmtadElCMG9seW9wNFBHakRMTkxmak5yR0xTZ0tGR0I3WGRzS2FaN0VSRmotZXFWUm13a3kyNG1KQko1REEtaFNyZ0hzUQ?oc=5",
-     "time": "2026-12-24T12:21"
+      "name": "Alpaca SIP（K 線、RVOL、ATR、EMA 9、日線趨勢）",
+      "ok": true,
+      "note": "數據截至美東約 08:12"
     },
     {
-     "title": "MP Materials Stock Falls 6% as US-China Truce Is Extended",
-     "source": "FinanceFeeds（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9rRUdEcWNGZG1WdW1yTmdIR29tQVVwaG10NndNcWpraDVkdlkwTmhTbUN6UU1kNloyMkNuR2EyMEJnQ0JYb0V1LXNoQy1yTzEzemtBS0JycDNVd1VucVI4UmRuZnY2UU9KTkJ6d3l3eWNZdWE4cTBweA?oc=5",
-     "time": "2026-12-24T12:10"
+      "name": "IBKR 掃描器（升跌幅、短線成交）",
+      "ok": true,
+      "note": "美東 08:10"
     },
     {
-     "title": "Why is MP Materials stock sliding today?",
-     "source": "Investing.com（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdUpWbGlfMjRpRjFmM3ozT3ZTSmhPSXA4dWZHNno4Zld2cURvcUVqeWgyRUwwVk1kOG9ITEtEaFJ3UFZXNG41d3NFM3gxNndqVENpRUFOTUlYbDdJX3VvbGVzVVJPSDZub3NFelhPa0J1c3VCbHd4MEVLUGRyUkF4aDloM2VBYnh1RnhqOUp6NlRucjk1ZWJaZlcxaXpFaXM5R1J3?oc=5",
-     "time": "2026-12-24T11:51"
+      "name": "IBKR 即時報價（指數同候選股）",
+      "ok": true,
+      "note": "REALTIME（VIX 係延遲報價），美東 08:10–08:17"
     },
     {
-     "title": "Biggest stock movers Thursday: RGP, CMRC, WYFI, and rare-earth stocks",
-     "source": "Seeking Alpha",
-     "url": "https://seekingalpha.com/symbol/MP/news?source=feed_symbol_MP",
-     "time": "2026-12-24T09:22"
+      "name": "IBKR 15 分鐘 K 線（Long 專區）",
+      "ok": false,
+      "note": "今日冇做多候選股，冇攞"
+    },
+    {
+      "name": "IBKR 業績摘要",
+      "ok": false,
+      "note": "今日冇業績候選股"
+    },
+    {
+      "name": "新聞（Benzinga、Seeking Alpha、Google News、MarketWatch 等）",
+      "ok": true,
+      "note": "Alpaca/Benzinga、Seeking Alpha、Google News、MarketWatch、Investing.com、Finviz、SEC"
+    },
+    {
+      "name": "經濟日曆",
+      "ok": false,
+      "note": "冇 ForexFactory 對照，冇用 Nasdaq 日曆（日期會錯開）"
+    },
+    {
+      "name": "TradingCalc（Market Profile + R:R 核對）",
+      "ok": false,
+      "note": "今日冇做；R:R 人手計"
+    },
+    {
+      "name": "trader-news／trader-analyst／trader-pelosi",
+      "ok": false,
+      "note": "skill 未裝，今日冇跑"
+    },
+    {
+      "name": "CNBC／TradeThatSwing 網上搜尋",
+      "ok": false,
+      "note": "今日冇做"
+    },
+    {
+      "name": "IBKR 即時報價同盤前 K 線",
+      "ok": true,
+      "note": "1 隻 pick，美東 08:12"
     }
-   ],
-   "name": "MP Materials",
-   "grade": "C",
-   "beginner": "高風險",
-   "direction": "Short",
-   "score": 52,
-   "levels": {
-    "pmh": 38.35,
-    "pml": 37.4,
-    "pdh": 45.39,
-    "pdl": 38.79,
-    "pdc": 40.08,
-    "other": [
-     {
-      "label": "50 日線",
-      "price": 37.45
-     },
-     {
-      "label": "20 日線",
-      "price": 36.93
-     },
-     {
-      "label": "昨日低",
-      "price": 38.79
-     }
+  ],
+  "headline": "平安夜 13:00 收市，盤前好靜：只得 1 隻合格，沽空 MP（C 級，中美休戰延長令稀土股回吐）。冇合格做多股。XIFR 被 Ares 現金收購，唔好掂。",
+  "fewPicksReason": "平安夜半日市，盤前成交好少。RVOL ≥ 2 兼跳空 ≥ 3% 嘅股，只有 MP 盤前成交夠；XIFR 係現金收購（價格貼住 11 美元），HSAI、STGW、WYFI 盤前成交太少或者流通股太少，TSLA 跳空未夠 3%。唔降標準，所以只得 1 隻。",
+  "market": {
+    "bias": "中性偏好",
+    "summary": "IBKR 即時（08:16）：QQQ +0.26%、SPY +0.27%、IWM +0.26%、SMH −0.11%、VIX 15.61（IBKR 延遲報價）。今日平安夜，13:00 提早收市，成交會比平時少。Investing.com：中美貿易休戰延長，美股期貨向上；MarketWatch：聖誕行情（Santa Claus rally）由今日開始計。今日冇高影響經濟數據（收集器冇 ForexFactory 對照，冇用 Nasdaq 日曆）。",
+    "base": {
+      "spy": 0.27,
+      "qqq": 0.26
+    },
+    "indices": [
+      {
+        "sym": "QQQ",
+        "last": 679,
+        "chgPct": 0.26,
+        "note": "IBKR 即時 08:17"
+      },
+      {
+        "sym": "SPY",
+        "last": 736.4,
+        "chgPct": 0.27,
+        "note": "IBKR 即時"
+      },
+      {
+        "sym": "IWM",
+        "last": 267.46,
+        "chgPct": 0.26,
+        "note": "IBKR 即時"
+      },
+      {
+        "sym": "SMH",
+        "last": 451.2,
+        "chgPct": -0.11,
+        "note": "IBKR 即時"
+      },
+      {
+        "sym": "VIX",
+        "last": 15.61,
+        "chgPct": -0.45,
+        "note": "IBKR 延遲報價"
+      }
+    ],
+    "events": [
+      {
+        "time": "13:00 ET",
+        "name": "平安夜提早收市",
+        "impact": "medium",
+        "note": "股市 13:00 收市，12/25 聖誕節休市"
+      }
+    ],
+    "earnings": []
+  },
+  "scan": [
+    {
+      "sym": "MP",
+      "price": 37.9,
+      "gapPct": -5.44,
+      "rvol": 2.02,
+      "pmVolume": 474670,
+      "avgVolume": 10473926,
+      "floatM": 144.96,
+      "atrPct": 7.91,
+      "spreadPct": 0.37,
+      "rsQqq": -5.65,
+      "ema9Pct": -0.01,
+      "trend": "mixed",
+      "catalyst": "中美貿易休戰延長",
+      "verdict": "pick",
+      "note": "C 級沽空：RVOL 2.0、中美休戰延長"
+    },
+    {
+      "sym": "XIFR",
+      "price": 10.65,
+      "gapPct": 93.28,
+      "rvol": 83.56,
+      "pmVolume": 352367,
+      "avgVolume": 2438048,
+      "floatM": 91.16,
+      "atrPct": 4.36,
+      "spreadPct": 0.19,
+      "rsQqq": 93.07,
+      "ema9Pct": 32.38,
+      "trend": "down",
+      "catalyst": "Ares 現金收購",
+      "verdict": "avoid",
+      "note": "Ares 以每單位 11 美元現金收購，價格會貼住收購價，唔適合 Day Trade"
+    },
+    {
+      "sym": "HSAI",
+      "price": 17.97,
+      "gapPct": 6.9,
+      "rvol": 5.78,
+      "pmVolume": 20663,
+      "avgVolume": 1600450,
+      "floatM": 130.53,
+      "atrPct": 5.18,
+      "spreadPct": 0.22,
+      "rsQqq": 6.69,
+      "ema9Pct": 0.92,
+      "trend": "up",
+      "catalyst": "回購 1 億美元；納入恒生科技指數",
+      "verdict": "watch",
+      "note": "日線升勢、RVOL 5.8，但盤前成交只有約 2 萬股"
+    },
+    {
+      "sym": "TSLA",
+      "price": 396.31,
+      "gapPct": 0.58,
+      "rvol": 2.23,
+      "pmVolume": 1050862,
+      "avgVolume": 34994130,
+      "floatM": 2820,
+      "atrPct": 4.55,
+      "spreadPct": 0.08,
+      "rsQqq": 0.37,
+      "ema9Pct": -0.04,
+      "trend": "up",
+      "catalyst": "Cybercab 首次交付私人客戶",
+      "verdict": "watch",
+      "note": "RVOL 2.2、日線升勢，但 Gap 0.6% 未夠 3%"
+    },
+    {
+      "sym": "WYFI",
+      "price": 7.94,
+      "gapPct": -13.41,
+      "rvol": 5.14,
+      "pmVolume": 50458,
+      "avgVolume": 1712647,
+      "floatM": 10.96,
+      "atrPct": 11.78,
+      "spreadPct": 0.88,
+      "rsQqq": -13.62,
+      "ema9Pct": -0.82,
+      "trend": "mixed",
+      "catalyst": "Bit Digital 申請轉售股份",
+      "verdict": "skip",
+      "note": "流通股約 1,100 萬，低過 3,000 萬；盤前成交約 5 萬股"
+    },
+    {
+      "sym": "STGW",
+      "price": 11.45,
+      "gapPct": 7.01,
+      "rvol": 2.57,
+      "pmVolume": 1500,
+      "avgVolume": 1494001,
+      "floatM": 107.84,
+      "atrPct": 4.02,
+      "spreadPct": 6.77,
+      "rsQqq": 6.8,
+      "ema9Pct": 4.28,
+      "trend": "mixed",
+      "catalyst": "—",
+      "verdict": "skip",
+      "note": "盤前成交約 2 千股、差價 6.8%"
+    },
+    {
+      "sym": "USAR",
+      "price": 5.28,
+      "gapPct": -9.28,
+      "rvol": 1.66,
+      "pmVolume": 1795994,
+      "avgVolume": 31804689,
+      "floatM": 215.36,
+      "atrPct": 12.71,
+      "spreadPct": 0.19,
+      "rsQqq": -9.49,
+      "ema9Pct": -0.16,
+      "trend": "down",
+      "catalyst": "中美休戰延長",
+      "verdict": "skip",
+      "note": "RVOL 1.7"
+    },
+    {
+      "sym": "UUUU",
+      "price": 6.21,
+      "gapPct": -5.19,
+      "rvol": 1.42,
+      "pmVolume": 242394,
+      "avgVolume": 13397564,
+      "floatM": 260.8,
+      "atrPct": 7.63,
+      "spreadPct": 0.32,
+      "rsQqq": -5.4,
+      "ema9Pct": -1.57,
+      "trend": "mixed",
+      "catalyst": "中美休戰延長",
+      "verdict": "skip",
+      "note": "RVOL 1.4"
+    },
+    {
+      "sym": "MSTR",
+      "price": 63.65,
+      "gapPct": 3.65,
+      "rvol": 0.86,
+      "pmVolume": 601903,
+      "avgVolume": 38160037,
+      "floatM": 401.73,
+      "atrPct": 7.64,
+      "spreadPct": 0.14,
+      "rsQqq": 3.44,
+      "ema9Pct": 0.17,
+      "trend": "down",
+      "catalyst": "—",
+      "verdict": "skip",
+      "note": "RVOL 0.9"
+    },
+    {
+      "sym": "NVDA",
+      "price": 140.18,
+      "gapPct": -0.45,
+      "rvol": 0.33,
+      "pmVolume": 2099774,
+      "avgVolume": 275806716,
+      "floatM": 23090,
+      "atrPct": 5.54,
+      "spreadPct": 0.04,
+      "rsQqq": -0.66,
+      "ema9Pct": -0.11,
+      "trend": "mixed",
+      "catalyst": "—",
+      "verdict": "skip",
+      "note": "RVOL 0.3"
+    }
+  ],
+  "longFocus": {
+    "summary": "今日冇合格做多股：日線升勢嘅 TSLA（跳空 0.6%）同 HSAI（盤前成交約 2 萬股）都未達標，唔降標準。今日半日市，開市頭 2 小時唔做多都唔係損失。",
+    "items": []
+  },
+  "carryover": {
+    "fromDate": "2026-12-23",
+    "summary": "上一份報告係 12/23（上一個交易日）。MP again，但方向轉做沽空：今日盤前 RVOL 2.02，通過正常選股，用今日新價位寫計劃；其餘 4 隻 RVOL 未夠 2，skip。",
+    "items": [
+      {
+        "sym": "MP",
+        "prevSide": "Long",
+        "prevResult": "09:45 觸發 → 15:50 中 Stop（−1R）",
+        "yClose": 40.08,
+        "yChgPct": -1.84,
+        "yClosePos": 0.2,
+        "yVolRatio": 5.93,
+        "price": 37.9,
+        "gapPct": -5.44,
+        "rvol": 2.02,
+        "levels": "盤前低 37.40、盤前高 38.35、昨日低 38.79",
+        "verdict": "again",
+        "side": "Short",
+        "reason": "今日盤前 37.90（−5.44%）、RVOL 2.02，通過正常選股；方向同昨日相反，因為中美休戰延長，稀土股回吐。今日用新價位寫沽空計劃：跌穿盤前低 37.40 先沽（Entry 37.39／Stop 38.98）。"
+      },
+      {
+        "sym": "CMPS",
+        "prevSide": "Long",
+        "prevResult": "未觸發（入場價冇到）",
+        "yClose": 11.18,
+        "yChgPct": 0.09,
+        "yClosePos": 0.6,
+        "yVolRatio": 2.16,
+        "price": 11.2,
+        "gapPct": 0.18,
+        "rvol": 0.27,
+        "levels": "上一日高 11.51、上一日低 10.7、上一日收 11.18",
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 11.2（+0.18%）、RVOL 0.27，未夠 2。上一日：未觸發（入場價冇到），收 11.18。"
+      },
+      {
+        "sym": "UUUU",
+        "prevSide": "Long",
+        "prevResult": "09:35 觸發 → 09:50 到 Target 1（+1.81R）；成交價 6.52（跳過入場價）",
+        "yClose": 6.55,
+        "yChgPct": 7.55,
+        "yClosePos": 0.25,
+        "yVolRatio": 3.76,
+        "price": 6.21,
+        "gapPct": -5.19,
+        "rvol": 1.42,
+        "levels": "上一日高 7.01、上一日低 6.4、上一日收 6.55",
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 6.21（-5.19%）、RVOL 1.42，未夠 2。上一日：09:35 觸發 → 09:50 到 Target 1（+1.81R）；成交價 6.52（跳過入場價），收 6.55。"
+      },
+      {
+        "sym": "ALM",
+        "prevSide": "Long",
+        "prevResult": "09:35 一開已經穿入場價 0.22（> 0.3 ATR），按規則唔追",
+        "yClose": 9.21,
+        "yChgPct": 10.3,
+        "yClosePos": 0.45,
+        "yVolRatio": 2.8,
+        "price": 8.98,
+        "gapPct": -2.5,
+        "rvol": 0.76,
+        "levels": "上一日高 9.72、上一日低 8.8、上一日收 9.21",
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 8.98（-2.50%）、RVOL 0.76，未夠 2。上一日：09:35 一開已經穿入場價 0.22（> 0.3 ATR），按規則唔追，收 9.21。"
+      },
+      {
+        "sym": "USAR",
+        "prevSide": "Long",
+        "prevResult": "09:35 觸發 → 11:35 到 Target 1（+1.6R）；成交價 6.17（跳過入場價）",
+        "yClose": 5.82,
+        "yChgPct": 4.3,
+        "yClosePos": 0.09,
+        "yVolRatio": 6.62,
+        "price": 5.28,
+        "gapPct": -9.28,
+        "rvol": 1.66,
+        "levels": "上一日高 6.99、上一日低 5.7、上一日收 5.82",
+        "verdict": "skip",
+        "side": null,
+        "reason": "今日盤前 5.28（-9.28%）、RVOL 1.66，未夠 2。上一日：09:35 觸發 → 11:35 到 Target 1（+1.6R）；成交價 6.17（跳過入場價），收 5.82。"
+      }
     ]
-   },
-   "why": "中美貿易休戰延長，稀土股回吐：MP 盤前跌約 5.4%（IBKR 即時 37.92），RVOL 2.0（啱啱夠標準），盤前成交約 85 萬股（IBKR），已經跌穿昨日低 38.79。",
-   "catalyst": "FinanceFeeds：「MP Materials Stock Falls 6% as US-China Truce Is Extended」；Investing.com：「Why is MP Materials stock sliding today?」；Seeking Alpha 將稀土股列入今日最大異動股。消息清楚，但係板塊回吐，唔係公司本身壞消息。",
-   "technical": "日線橫行（mixed）：昨日由 45.39 高位掉頭收 40.08（收喺全日波幅 20% 位），成交 5.9 倍。今日跳空跌穿昨日低 38.79；盤前 37.40–38.35，貼住 5 分鐘 EMA 9。",
-   "setup": "開市推動（向下）：09:35 後跌穿盤前低 37.40 先沽；未到就等反彈到 EMA 9 受阻",
-   "pillars": {
-    "bigPicture": "IBKR 即時（08:16）：QQQ +0.26%、SPY +0.27%、IWM +0.26%、SMH −0.11%、VIX 15.61（IBKR 延遲報價）。今日平安夜，13:00 提早收市，成交會比平時少。Investing.com：中美貿易休戰延長，美股期貨向上；MarketWatch：聖誕行情（Santa Claus rally）由今日開始計。今日冇高影響經濟數據（收集器冇 ForexFactory 對照，冇用 Nasdaq 日曆）。 大市向上，對沽空唔利。",
-    "fundamentals": "中美休戰延長，市場覺得稀土供應風險減低。",
-    "technical": "入場 37.39 啱啱喺 50 日線 37.45 下面；下面 36.93（20 日線）好近，喺 T1 34.21 之前，可能有支持。上面 38.35（盤前高）同 38.79（昨日低）係阻力。ATR 3.17（7.9%）。",
-    "tape": "盤前成交約 85 萬股（IBKR），買 37.85／賣 37.99，差價約 0.37%。",
-    "intuition": "信心低：RVOL 啱啱夠 2、大市向上、半日市成交少，C 級，細注。"
-   },
-   "trade": {
-    "side": "Short",
-    "trigger": "09:35 後跌穿盤前低 37.40，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 下面，入場前 QQQ 喺 VWAP 下面",
-    "entry": 37.39,
-    "stop": 38.98,
-    "target1": 34.21,
-    "target2": 32.62,
-    "rr": 2
-   },
-   "plan": {
-    "long": "唔做多：消息利淡。",
-    "short": "跌穿 37.40 用 Sell Stop 37.39 沽，Stop 38.98（0.5 ATR），T1 34.21、T2 32.62；到 36.93（20 日線）見承接就先減注。 11:30 前未觸發就放棄。呢個係跌穿計劃：價格要先跌穿入場價先入場。",
-    "noTrade": "09:30–09:35 唔入場；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 上面就唔沽；11:30 前未觸發就放棄。大市（QQQ +0.3%）向上：入場前 QQQ 要喺 VWAP 下面先沽；開市企返 38.35（盤前高）上面就唔做。今日 13:00 收市，成交少。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 35 次、贏 3 次、約 −23.7R。"
-   },
-   "risks": [
-    "RVOL 2.02，啱啱夠標準",
-    "大市向上，對沽空唔利",
-    "20 日線 36.93 喺 T1 之前，可能有支持",
-    "平安夜半日市，成交少、波動可能唔夠",
-    "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
-   ],
-   "lists": [
-    "IBKR 跌幅掃描"
-   ],
-   "ibkr": {
-    "at": "2026-12-24T13:12:33.864Z",
-    "atET": "08:12",
-    "status": "REALTIME",
-    "last": 37.92,
-    "ts": "2026-12-24T13:10:57.000Z",
-    "halted": false,
-    "bid": 37.85,
-    "ask": 37.99,
-    "bidSize": 10,
-    "askSize": 720,
-    "volume": 845681.65403,
-    "chgPct": -5.39,
-    "spread": 0.14,
-    "spreadPct": 0.369,
-    "gapNow": -5.39
-   },
-   "spreadFrom": "IBKR"
-  }
- ],
- "watch": [
-  {
-   "sym": "TSLA",
-   "why": "日線升勢、RVOL 2.2，Cybercab 首次交付私人客戶（Alpaca/fiscal.ai），但盤前只升 0.6%，未夠 3% 跳空標準；開市升穿盤前高 396.98 兼成交夠先睇。"
   },
-  {
-   "sym": "HSAI",
-   "why": "日線升勢、盤前升 6.9%、RVOL 5.8（回購 1 億美元、納入恒生科技指數），但盤前成交只有約 2 萬股；開市首 5 分鐘成交夠平時 2 倍先考慮。"
+  "picks": [
+    {
+      "sym": "MP",
+      "price": 37.92,
+      "prevClose": 40.08,
+      "gapPct": -5.44,
+      "pmVolume": 474670,
+      "pmVolPct": 4.53,
+      "avgVolume": 10473926,
+      "rvol": 2.02,
+      "spread": 0.14,
+      "spreadPct": 0.37,
+      "atr": 3.17,
+      "atrPct": 7.91,
+      "mktCapB": 6.75,
+      "floatM": 144.96,
+      "rsQqq": -5.65,
+      "rsSpy": -5.69,
+      "ema9": 37.9,
+      "ema9Pct": -0.01,
+      "ema9Step": "5m",
+      "ema9Daily": 37,
+      "dailyTrend": "mixed",
+      "news": [
+        {
+          "title": "MP Materials Shed 20% in 2026: This Analyst Says Rare Earths Will Rebound and MP Shares Will Gain 55%",
+          "source": "24/7 Wall St.（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaF9qWVVTNzdMS3VWOVBDek84RlNFOWxfT1NlWVg2azExblVUT1FxT1puUTIwN2VMa3ZaTS05OW03b2dDamRtNE5FcE80bjdHYWpGVkpDMDB2ZFZ4bjB4aFBSNzNsYUd2aGpjMVFjRWlUcHJsNDRZcWdDY2w3YUE5WUZ5LUhBQXhtYXh4SHdhTlR3eFBqZmtadElCMG9seW9wNFBHakRMTkxmak5yR0xTZ0tGR0I3WGRzS2FaN0VSRmotZXFWUm13a3kyNG1KQko1REEtaFNyZ0hzUQ?oc=5",
+          "time": "2026-12-24T12:21"
+        },
+        {
+          "title": "MP Materials Stock Falls 6% as US-China Truce Is Extended",
+          "source": "FinanceFeeds（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9rRUdEcWNGZG1WdW1yTmdIR29tQVVwaG10NndNcWpraDVkdlkwTmhTbUN6UU1kNloyMkNuR2EyMEJnQ0JYb0V1LXNoQy1yTzEzemtBS0JycDNVd1VucVI4UmRuZnY2UU9KTkJ6d3l3eWNZdWE4cTBweA?oc=5",
+          "time": "2026-12-24T12:10"
+        },
+        {
+          "title": "Why is MP Materials stock sliding today?",
+          "source": "Investing.com（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdUpWbGlfMjRpRjFmM3ozT3ZTSmhPSXA4dWZHNno4Zld2cURvcUVqeWgyRUwwVk1kOG9ITEtEaFJ3UFZXNG41d3NFM3gxNndqVENpRUFOTUlYbDdJX3VvbGVzVVJPSDZub3NFelhPa0J1c3VCbHd4MEVLUGRyUkF4aDloM2VBYnh1RnhqOUp6NlRucjk1ZWJaZlcxaXpFaXM5R1J3?oc=5",
+          "time": "2026-12-24T11:51"
+        },
+        {
+          "title": "Biggest stock movers Thursday: RGP, CMRC, WYFI, and rare-earth stocks",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/MP/news?source=feed_symbol_MP",
+          "time": "2026-12-24T09:22"
+        }
+      ],
+      "name": "MP Materials",
+      "grade": "C",
+      "beginner": "高風險",
+      "direction": "Short",
+      "score": 52,
+      "levels": {
+        "pmh": 38.35,
+        "pml": 37.4,
+        "pdh": 45.39,
+        "pdl": 38.79,
+        "pdc": 40.08,
+        "other": [
+          {
+            "label": "50 日線",
+            "price": 37.45
+          },
+          {
+            "label": "20 日線",
+            "price": 36.93
+          },
+          {
+            "label": "昨日低",
+            "price": 38.79
+          }
+        ]
+      },
+      "why": "中美貿易休戰延長，稀土股回吐：MP 盤前跌約 5.4%（IBKR 即時 37.92），RVOL 2.0（啱啱夠標準），盤前成交約 85 萬股（IBKR），已經跌穿昨日低 38.79。",
+      "catalyst": "FinanceFeeds：「MP Materials Stock Falls 6% as US-China Truce Is Extended」；Investing.com：「Why is MP Materials stock sliding today?」；Seeking Alpha 將稀土股列入今日最大異動股。消息清楚，但係板塊回吐，唔係公司本身壞消息。",
+      "technical": "日線橫行（mixed）：昨日由 45.39 高位掉頭收 40.08（收喺全日波幅 20% 位），成交 5.9 倍。今日跳空跌穿昨日低 38.79；盤前 37.40–38.35，貼住 5 分鐘 EMA 9。",
+      "setup": "開市推動（向下）：09:35 後跌穿盤前低 37.40 先沽；未到就等反彈到 EMA 9 受阻",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:16）：QQQ +0.26%、SPY +0.27%、IWM +0.26%、SMH −0.11%、VIX 15.61（IBKR 延遲報價）。今日平安夜，13:00 提早收市，成交會比平時少。Investing.com：中美貿易休戰延長，美股期貨向上；MarketWatch：聖誕行情（Santa Claus rally）由今日開始計。今日冇高影響經濟數據（收集器冇 ForexFactory 對照，冇用 Nasdaq 日曆）。 大市向上，對沽空唔利。",
+        "fundamentals": "中美休戰延長，市場覺得稀土供應風險減低。",
+        "technical": "入場 37.39 啱啱喺 50 日線 37.45 下面；下面 36.93（20 日線）好近，喺 T1 34.21 之前，可能有支持。上面 38.35（盤前高）同 38.79（昨日低）係阻力。ATR 3.17（7.9%）。",
+        "tape": "盤前成交約 85 萬股（IBKR），買 37.85／賣 37.99，差價約 0.37%。",
+        "intuition": "信心低：RVOL 啱啱夠 2、大市向上、半日市成交少，C 級，細注。"
+      },
+      "trade": {
+        "side": "Short",
+        "trigger": "09:35 後跌穿盤前低 37.40，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 下面，入場前 QQQ 喺 VWAP 下面",
+        "entry": 37.39,
+        "stop": 38.98,
+        "target1": 34.21,
+        "target2": 32.62,
+        "rr": 2
+      },
+      "plan": {
+        "long": "唔做多：消息利淡。",
+        "short": "跌穿 37.40 用 Sell Stop 37.39 沽，Stop 38.98（0.5 ATR），T1 34.21、T2 32.62；到 36.93（20 日線）見承接就先減注。 11:30 前未觸發就放棄。呢個係跌穿計劃：價格要先跌穿入場價先入場。",
+        "noTrade": "09:30–09:35 唔入場；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 上面就唔沽；11:30 前未觸發就放棄。大市（QQQ +0.3%）向上：入場前 QQQ 要喺 VWAP 下面先沽；開市企返 38.35（盤前高）上面就唔做。今日 13:00 收市，成交少。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 35 次、贏 3 次、約 −23.7R。"
+      },
+      "risks": [
+        "RVOL 2.02，啱啱夠標準",
+        "大市向上，對沽空唔利",
+        "20 日線 36.93 喺 T1 之前，可能有支持",
+        "平安夜半日市，成交少、波動可能唔夠",
+        "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
+      ],
+      "lists": [
+        "IBKR 跌幅掃描"
+      ],
+      "ibkr": {
+        "at": "2026-12-24T13:12:33.864Z",
+        "atET": "08:12",
+        "status": "REALTIME",
+        "last": 37.92,
+        "ts": "2026-12-24T13:10:57.000Z",
+        "halted": false,
+        "bid": 37.85,
+        "ask": 37.99,
+        "bidSize": 10,
+        "askSize": 720,
+        "volume": 845681.65403,
+        "chgPct": -5.39,
+        "spread": 0.14,
+        "spreadPct": 0.369,
+        "gapNow": -5.39
+      },
+      "spreadFrom": "IBKR"
+    }
+  ],
+  "watch": [
+    {
+      "sym": "TSLA",
+      "why": "日線升勢、RVOL 2.2，Cybercab 首次交付私人客戶（Alpaca/fiscal.ai），但盤前只升 0.6%，未夠 3% 跳空標準；開市升穿盤前高 396.98 兼成交夠先睇。"
+    },
+    {
+      "sym": "HSAI",
+      "why": "日線升勢、盤前升 6.9%、RVOL 5.8（回購 1 億美元、納入恒生科技指數），但盤前成交只有約 2 萬股；開市首 5 分鐘成交夠平時 2 倍先考慮。"
+    }
+  ],
+  "avoid": [
+    {
+      "sym": "XIFR",
+      "why": "Ares Management 以每單位 11 美元現金收購（Seeking Alpha），盤前已經升到 10.65，價格會貼住收購價，冇 Day Trade 空間。"
+    }
+  ],
+  "news": [
+    {
+      "title": "Ares Management to acquire XPLR Infrastructure for cash consideration of $11.00 per unit",
+      "source": "Seeking Alpha 快訊",
+      "url": "https://seekingalpha.com/news/4686597-ares-management-to-acquire-xplr-infrastructure-for-cash-consideration-of-1100-per-unit?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "time": "2026-12-24T13:03"
+    },
+    {
+      "title": "US stock futures rise as US-China trade truce lifts sentiment",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-edge-higher-as-uschina-trade-truce-lifts-sentiment-5103746",
+      "time": "2026-12-24T12:18"
+    },
+    {
+      "title": "The Santa Claus rally starts today. Can it snap a historic S&P 500 holiday losing streak?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/the-santa-claus-rally-starts-today-can-it-snap-a-historic-s-p-500-holiday-losing-streak-38235367?mod=mw_rss_topstories",
+      "time": "2026-12-24T12:06"
+    }
+  ],
+  "lesson": "半日市同假期前成交少，好多股 RVOL 睇落高但實際成交好少；寧願少做，唔好為咗有嘢做降標準。",
+  "disclaimer": "Day Trade 風險極高，可能損失全部本金。報告由 AI 整理；落單前請自行核對價位，並按自己嘅風險上限計股數。",
+  "preopen": {
+    "at": "2026-12-24T13:57:46.037Z",
+    "atET": "08:57",
+    "source": "IBKR",
+    "market": [
+      {
+        "sym": "QQQ",
+        "last": 679.6,
+        "chgPct": 0.35,
+        "status": "REALTIME"
+      },
+      {
+        "sym": "SPY",
+        "last": 736.99,
+        "chgPct": 0.35,
+        "status": "REALTIME"
+      },
+      {
+        "sym": "IWM",
+        "last": 267.69,
+        "chgPct": 0.34,
+        "status": "REALTIME"
+      }
+    ],
+    "items": [
+      {
+        "sym": "MP",
+        "side": "Short",
+        "entry": 37.39,
+        "stop": 38.98,
+        "target1": 34.21,
+        "last": 37.980000000000004,
+        "bid": 37.9,
+        "ask": 38.01,
+        "spreadPct": 0.29,
+        "gapNow": -5.24,
+        "gapReport": -5.44,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 0.19,
+        "status": "waiting",
+        "reason": "未到入場價 37.39（差 0.19 ATR）：按計劃等觸發；買賣差價 0.29% 偏闊",
+        "note": "C 級沽空：大市向上對沽空唔利；開市企返 38.35（盤前高）上面就唔做。"
+      }
+    ],
+    "summary": "IBKR 即時（08:57）：QQQ +0.35%，大市向上。今日冇做多候選股；唯一嘅沽空 MP 37.98，離入場價 37.39 差 0.19 ATR，照等觸發，但大市升緊，入場前 QQQ 要喺 VWAP 下面先沽。今日 13:00 收市。",
+    "newMovers": []
   }
- ],
- "avoid": [
-  {
-   "sym": "XIFR",
-   "why": "Ares Management 以每單位 11 美元現金收購（Seeking Alpha），盤前已經升到 10.65，價格會貼住收購價，冇 Day Trade 空間。"
-  }
- ],
- "news": [
-  {
-   "title": "Ares Management to acquire XPLR Infrastructure for cash consideration of $11.00 per unit",
-   "source": "Seeking Alpha 快訊",
-   "url": "https://seekingalpha.com/news/4686597-ares-management-to-acquire-xplr-infrastructure-for-cash-consideration-of-1100-per-unit?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "time": "2026-12-24T13:03"
-  },
-  {
-   "title": "US stock futures rise as US-China trade truce lifts sentiment",
-   "source": "Investing.com",
-   "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-edge-higher-as-uschina-trade-truce-lifts-sentiment-5103746",
-   "time": "2026-12-24T12:18"
-  },
-  {
-   "title": "The Santa Claus rally starts today. Can it snap a historic S&P 500 holiday losing streak?",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/the-santa-claus-rally-starts-today-can-it-snap-a-historic-s-p-500-holiday-losing-streak-38235367?mod=mw_rss_topstories",
-   "time": "2026-12-24T12:06"
-  }
- ],
- "lesson": "半日市同假期前成交少，好多股 RVOL 睇落高但實際成交好少；寧願少做，唔好為咗有嘢做降標準。",
- "disclaimer": "Day Trade 風險極高，可能損失全部本金。報告由 AI 整理；落單前請自行核對價位，並按自己嘅風險上限計股數。"
 }
