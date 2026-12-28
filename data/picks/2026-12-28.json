@@ -1,1049 +1,1183 @@
 {
- "version": 3,
- "date": "2026-12-28",
- "generatedAt": "2026-12-28T13:12:27Z",
- "status": "premarket",
- "dataQuality": "partial",
- "scanTime": "08:12",
- "rules": {
-  "gapAbs": 3,
-  "rvol": 2,
-  "pmVolume": 200000,
-  "pmVolumeEarly": 100000,
-  "floatM": 30,
-  "atrPct": 2,
-  "spreadPct": 0.1
- },
- "sources": [
-  {
-   "name": "Alpaca SIP（K 線、RVOL、ATR、EMA 9、日線趨勢）",
-   "ok": true,
-   "note": "數據截至美東約 08:12"
+  "version": 3,
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T13:12:27Z",
+  "status": "premarket",
+  "dataQuality": "partial",
+  "scanTime": "08:12",
+  "rules": {
+    "gapAbs": 3,
+    "rvol": 2,
+    "pmVolume": 200000,
+    "pmVolumeEarly": 100000,
+    "floatM": 30,
+    "atrPct": 2,
+    "spreadPct": 0.1
   },
-  {
-   "name": "IBKR 掃描器（升跌幅、短線成交）",
-   "ok": true,
-   "note": "美東 08:10"
-  },
-  {
-   "name": "IBKR 即時報價（指數同 5 隻候選股）",
-   "ok": true,
-   "note": "REALTIME（VIX 係延遲報價），美東 08:10–08:12"
-  },
-  {
-   "name": "IBKR 15 分鐘 K 線（Long 專區）",
-   "ok": false,
-   "note": "今日冇攞；RVOL 用 Alpaca 同時段計"
-  },
-  {
-   "name": "IBKR 業績摘要",
-   "ok": false,
-   "note": "今日冇業績候選股"
-  },
-  {
-   "name": "新聞（Benzinga、Seeking Alpha、Google News、MarketWatch 等）",
-   "ok": true,
-   "note": "Alpaca/Benzinga、Seeking Alpha、Google News、MarketWatch、Investing.com、Finviz、SEC；ALM、UUUU 冇自己消息"
-  },
-  {
-   "name": "經濟日曆",
-   "ok": false,
-   "note": "Nasdaq 日曆日期錯開一日，冇用；ForexFactory 冇對照"
-  },
-  {
-   "name": "TradingCalc（Market Profile + R:R 核對）",
-   "ok": false,
-   "note": "今日冇做；R:R 人手計"
-  },
-  {
-   "name": "trader-news／trader-analyst／trader-pelosi",
-   "ok": false,
-   "note": "skill 未裝，今日冇跑"
-  },
-  {
-   "name": "CNBC／TradeThatSwing 網上搜尋",
-   "ok": false,
-   "note": "今日冇做"
-  },
-  {
-   "name": "IBKR 即時報價同盤前 K 線",
-   "ok": true,
-   "note": "5 隻 pick，美東 08:12"
-  }
- ],
- "headline": "晶片出口法案生效、美國空襲古巴，大市偏弱（QQQ −1.0%、VIX +15.6%）。稀土股再升：MP（again，轉做多）、USAR（C）、UUUU（C）、ALM（C）；沽空 SMCI（C，增發授權）。冇日線升勢做多股。",
- "market": {
-  "bias": "偏弱",
-  "summary": "IBKR 即時（08:12）：QQQ −0.99%、SPY −0.62%、IWM −0.50%、SMH −2.06%、VIX 17.13（+15.6%，IBKR 延遲報價）。大市偏弱：特朗普冇簽名就令收緊對華晶片出口嘅法案生效（Stocktwits、TradingView），Nvidia、Micron 盤前跌；美國空襲古巴（MarketWatch）；比特幣跌，加密股盤前跌（Investing.com）。稀土股反而再升（Investing.com：「Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps」）。今日冇高影響經濟數據（Nasdaq 日曆日期錯開一日，冇用）。",
-  "base": {
-   "spy": -0.62,
-   "qqq": -0.99
-  },
-  "indices": [
-   {
-    "sym": "QQQ",
-    "last": 674.11,
-    "chgPct": -0.99,
-    "note": "IBKR 即時 08:12"
-   },
-   {
-    "sym": "SPY",
-    "last": 735.65,
-    "chgPct": -0.62,
-    "note": "IBKR 即時"
-   },
-   {
-    "sym": "IWM",
-    "last": 266.73,
-    "chgPct": -0.5,
-    "note": "IBKR 即時"
-   },
-   {
-    "sym": "SMH",
-    "last": 439.4,
-    "chgPct": -2.06,
-    "note": "IBKR 即時"
-   },
-   {
-    "sym": "VIX",
-    "last": 17.13,
-    "chgPct": 15.59,
-    "note": "IBKR 延遲報價"
-   }
+  "sources": [
+    {
+      "name": "Alpaca SIP（K 線、RVOL、ATR、EMA 9、日線趨勢）",
+      "ok": true,
+      "note": "數據截至美東約 08:12"
+    },
+    {
+      "name": "IBKR 掃描器（升跌幅、短線成交）",
+      "ok": true,
+      "note": "美東 08:10"
+    },
+    {
+      "name": "IBKR 即時報價（指數同 5 隻候選股）",
+      "ok": true,
+      "note": "REALTIME（VIX 係延遲報價），美東 08:10–08:12"
+    },
+    {
+      "name": "IBKR 15 分鐘 K 線（Long 專區）",
+      "ok": false,
+      "note": "今日冇攞；RVOL 用 Alpaca 同時段計"
+    },
+    {
+      "name": "IBKR 業績摘要",
+      "ok": false,
+      "note": "今日冇業績候選股"
+    },
+    {
+      "name": "新聞（Benzinga、Seeking Alpha、Google News、MarketWatch 等）",
+      "ok": true,
+      "note": "Alpaca/Benzinga、Seeking Alpha、Google News、MarketWatch、Investing.com、Finviz、SEC；ALM、UUUU 冇自己消息"
+    },
+    {
+      "name": "經濟日曆",
+      "ok": false,
+      "note": "Nasdaq 日曆日期錯開一日，冇用；ForexFactory 冇對照"
+    },
+    {
+      "name": "TradingCalc（Market Profile + R:R 核對）",
+      "ok": false,
+      "note": "今日冇做；R:R 人手計"
+    },
+    {
+      "name": "trader-news／trader-analyst／trader-pelosi",
+      "ok": false,
+      "note": "skill 未裝，今日冇跑"
+    },
+    {
+      "name": "CNBC／TradeThatSwing 網上搜尋",
+      "ok": false,
+      "note": "今日冇做"
+    },
+    {
+      "name": "IBKR 即時報價同盤前 K 線",
+      "ok": true,
+      "note": "5 隻 pick，美東 08:12"
+    }
   ],
-  "events": [],
-  "earnings": []
- },
- "scan": [
-  {
-   "sym": "MP",
-   "price": 43.43,
-   "gapPct": 4.5,
-   "rvol": 3.87,
-   "pmVolume": 1124696,
-   "avgVolume": 11279995,
-   "floatM": 144.96,
-   "atrPct": 7.84,
-   "spreadPct": 0.18,
-   "rsQqq": 5.49,
-   "ema9Pct": 0.33,
-   "trend": "mixed",
-   "catalyst": "晶片法案生效、稀土反制憂慮",
-   "verdict": "pick",
-   "note": "RVOL 3.9、稀土板塊；昨日沽空 −1R，今日轉做多"
+  "headline": "晶片出口法案生效、美國空襲古巴，大市偏弱（QQQ −1.0%、VIX +15.6%）。稀土股再升：MP（again，轉做多）、USAR（C）、UUUU（C）、ALM（C）；沽空 SMCI（C，增發授權）。冇日線升勢做多股。",
+  "market": {
+    "bias": "偏弱",
+    "summary": "IBKR 即時（08:12）：QQQ −0.99%、SPY −0.62%、IWM −0.50%、SMH −2.06%、VIX 17.13（+15.6%，IBKR 延遲報價）。大市偏弱：特朗普冇簽名就令收緊對華晶片出口嘅法案生效（Stocktwits、TradingView），Nvidia、Micron 盤前跌；美國空襲古巴（MarketWatch）；比特幣跌，加密股盤前跌（Investing.com）。稀土股反而再升（Investing.com：「Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps」）。今日冇高影響經濟數據（Nasdaq 日曆日期錯開一日，冇用）。",
+    "base": {
+      "spy": -0.62,
+      "qqq": -0.99
+    },
+    "indices": [
+      {
+        "sym": "QQQ",
+        "last": 674.11,
+        "chgPct": -0.99,
+        "note": "IBKR 即時 08:12"
+      },
+      {
+        "sym": "SPY",
+        "last": 735.65,
+        "chgPct": -0.62,
+        "note": "IBKR 即時"
+      },
+      {
+        "sym": "IWM",
+        "last": 266.73,
+        "chgPct": -0.5,
+        "note": "IBKR 即時"
+      },
+      {
+        "sym": "SMH",
+        "last": 439.4,
+        "chgPct": -2.06,
+        "note": "IBKR 即時"
+      },
+      {
+        "sym": "VIX",
+        "last": 17.13,
+        "chgPct": 15.59,
+        "note": "IBKR 延遲報價"
+      }
+    ],
+    "events": [],
+    "earnings": []
   },
-  {
-   "sym": "USAR",
-   "price": 6.65,
-   "gapPct": 9.02,
-   "rvol": 4.28,
-   "pmVolume": 5526038,
-   "avgVolume": 33686737,
-   "floatM": 247.12,
-   "atrPct": 12.31,
-   "spreadPct": 0.3,
-   "rsQqq": 10.01,
-   "ema9Pct": 0.26,
-   "trend": "down",
-   "catalyst": "稀土板塊",
-   "verdict": "pick",
-   "note": "C 級：日線跌勢"
-  },
-  {
-   "sym": "UUUU",
-   "price": 7.18,
-   "gapPct": 6.37,
-   "rvol": 2.2,
-   "pmVolume": 412151,
-   "avgVolume": 13699871,
-   "floatM": 260.8,
-   "atrPct": 7.56,
-   "spreadPct": 0.7,
-   "rsQqq": 7.36,
-   "ema9Pct": -0.02,
-   "trend": "mixed",
-   "catalyst": "稀土板塊",
-   "verdict": "pick",
-   "note": "C 級：RVOL 啱啱夠"
-  },
-  {
-   "sym": "ALM",
-   "price": 9.8,
-   "gapPct": 4.81,
-   "rvol": 4.18,
-   "pmVolume": 160845,
-   "avgVolume": 7441151,
-   "floatM": 212.91,
-   "atrPct": 6.84,
-   "spreadPct": 0.61,
-   "rsQqq": 5.8,
-   "ema9Pct": -0.01,
-   "trend": "mixed",
-   "catalyst": "跟板塊",
-   "verdict": "pick",
-   "note": "C 級：冇自己消息"
-  },
-  {
-   "sym": "SMCI",
-   "price": 26.01,
-   "gapPct": -6.03,
-   "rvol": 2.23,
-   "pmVolume": 582719,
-   "avgVolume": 30389923,
-   "floatM": 577.76,
-   "atrPct": 5.67,
-   "spreadPct": 0.42,
-   "rsQqq": -5.04,
-   "ema9Pct": 0.23,
-   "trend": "mixed",
-   "catalyst": "增發授權、攤薄憂慮",
-   "verdict": "pick",
-   "note": "C 級沽空：增發授權"
-  },
-  {
-   "sym": "KTOS",
-   "price": 34.61,
-   "gapPct": 3.01,
-   "rvol": 8.7,
-   "pmVolume": 79346,
-   "avgVolume": 3501009,
-   "floatM": 186.05,
-   "atrPct": 4.31,
-   "spreadPct": 1.39,
-   "rsQqq": 4,
-   "ema9Pct": 0.41,
-   "trend": "mixed",
-   "catalyst": "—",
-   "verdict": "skip",
-   "note": "盤前成交約 8 萬股、差價 1.4%"
-  },
-  {
-   "sym": "KC",
-   "price": 6.4,
-   "gapPct": -7.51,
-   "rvol": 4.26,
-   "pmVolume": 48255,
-   "avgVolume": 1345554,
-   "floatM": 310.21,
-   "atrPct": 4.05,
-   "spreadPct": 3.67,
-   "rsQqq": -6.52,
-   "ema9Pct": -1.95,
-   "trend": "down",
-   "catalyst": "—",
-   "verdict": "skip",
-   "note": "盤前成交約 5 萬股、差價 3.7%"
-  },
-  {
-   "sym": "CRML",
-   "price": 3.36,
-   "gapPct": 14.29,
-   "rvol": 3.81,
-   "pmVolume": 2315482,
-   "avgVolume": 14836266,
-   "floatM": null,
-   "atrPct": 12.24,
-   "spreadPct": 0.3,
-   "rsQqq": 15.28,
-   "ema9Pct": 1.3,
-   "trend": "mixed",
-   "catalyst": "稀土板塊",
-   "verdict": "skip",
-   "note": "股價低過 5 元"
-  },
-  {
-   "sym": "GPRO",
-   "price": 0.82,
-   "gapPct": 15.49,
-   "rvol": 10.89,
-   "pmVolume": 4735544,
-   "avgVolume": 22291427,
-   "floatM": 172.9,
-   "atrPct": 9.83,
-   "spreadPct": 0.07,
-   "rsQqq": 16.48,
-   "ema9Pct": 1.65,
-   "trend": "mixed",
-   "catalyst": "—",
-   "verdict": "skip",
-   "note": "股價低過 5 元"
-  },
-  {
-   "sym": "FRSX",
-   "price": 6.23,
-   "gapPct": 30.06,
-   "rvol": 662.74,
-   "pmVolume": 1583941,
-   "avgVolume": 355898,
-   "floatM": 0,
-   "atrPct": 19,
-   "spreadPct": 1.18,
-   "rsQqq": 31.05,
-   "ema9Pct": 14.63,
-   "trend": "down",
-   "catalyst": "未核實",
-   "verdict": "avoid",
-   "note": "流通股數據缺失、差價 1.2%，盤前升 30%"
-  },
-  {
-   "sym": "NVDA",
-   "price": 138.42,
-   "gapPct": -2.4,
-   "rvol": 0.4,
-   "pmVolume": 2464281,
-   "avgVolume": 263195336,
-   "floatM": 23090,
-   "atrPct": 4.98,
-   "spreadPct": 0.01,
-   "rsQqq": -1.41,
-   "ema9Pct": 0.2,
-   "trend": "mixed",
-   "catalyst": "晶片出口法案",
-   "verdict": "skip",
-   "note": "RVOL 0.4"
-  },
-  {
-   "sym": "TSLA",
-   "price": 386.4,
-   "gapPct": -1.81,
-   "rvol": 0.71,
-   "pmVolume": 400439,
-   "avgVolume": 33920412,
-   "floatM": 2830,
-   "atrPct": 4.37,
-   "spreadPct": 0.05,
-   "rsQqq": -0.82,
-   "ema9Pct": 0.15,
-   "trend": "up",
-   "catalyst": "交付預覽",
-   "verdict": "skip",
-   "note": "Gap -1.81%、RVOL 0.71，未達標"
-  }
- ],
- "longFocus": {
-  "summary": "今日冇日線升勢嘅做多股。做多候選 4 隻全部係稀土／關鍵礦產題材，會一齊郁：MP（RVOL 3.9、成交最大、B 級）係最值得睇嗰隻，其餘 3 隻都係 C 級。大市偏弱（QQQ −1.0%），A+ 過濾要 QQQ 喺 VWAP 上面，好可能做唔到，唔好勉強。09:35 後升穿先入，11:30 前未觸發就放棄。",
-  "items": [
-   {
-    "sym": "MP",
-    "trend": "mixed",
-    "setups": "開市推動（44.20）→ EMA 9 回調 → Bull Flag → 30 分鐘 ORB",
-    "note": "44.50、45.39 阻力近"
-   },
-   {
-    "sym": "USAR",
-    "trend": "down",
-    "setups": "開市推動（6.97）→ 30 分鐘 ORB",
-    "note": "C 級：日線跌勢"
-   },
-   {
-    "sym": "UUUU",
-    "trend": "mixed",
-    "setups": "開市推動（7.32）→ EMA 9 回調",
-    "note": "C 級：RVOL 啱啱夠"
-   },
-   {
-    "sym": "ALM",
-    "trend": "mixed",
-    "setups": "開市推動（10.01）→ 30 分鐘 ORB",
-    "note": "C 級：冇自己消息"
-   }
-  ]
- },
- "carryover": {
-  "fromDate": "2026-12-24",
-  "summary": "上一份報告係 12/24（上一個交易日，中間 12/25 聖誕節休市）。MP again，方向由沽空轉做多：今日盤前 RVOL 3.9，通過正常選股，用今日新價位寫計劃。",
-  "items": [
-   {
-    "sym": "MP",
-    "prevSide": "Short",
-    "prevResult": "09:35 觸發 → 10:05 中 Stop（−1R）",
-    "yClose": 41.56,
-    "yChgPct": 3.69,
-    "yClosePos": 0.62,
-    "yVolRatio": 2.19,
-    "price": 43.43,
-    "gapPct": 4.5,
-    "rvol": 3.87,
-    "verdict": "again",
-    "side": "Long",
-    "reason": "今日盤前 43.43（+4.50%）、RVOL 3.87，通過正常選股；方向同 12/24 相反：晶片出口法案生效，稀土股再升。今日用新價位寫做多計劃：升穿盤前高 44.15 先入（Entry 44.20／Stop 42.57）。",
-    "levels": "盤前高 44.15、昨日高 44.50、盤前低 41.56"
-   }
-  ]
- },
- "picks": [
-  {
-   "sym": "MP",
-   "price": 43.59,
-   "prevClose": 41.56,
-   "gapPct": 4.5,
-   "pmVolume": 1124696,
-   "pmVolPct": 9.97,
-   "avgVolume": 11279995,
-   "rvol": 3.87,
-   "spread": 0.08,
-   "spreadPct": 0.18,
-   "atr": 3.26,
-   "atrPct": 7.84,
-   "mktCapB": 7.76,
-   "floatM": 144.96,
-   "rsQqq": 5.49,
-   "rsSpy": 5.11,
-   "ema9": 43.29,
-   "ema9Pct": 0.33,
-   "ema9Step": "5m",
-   "ema9Daily": 37.91,
-   "dailyTrend": "mixed",
-   "news": [
+  "scan": [
     {
-     "title": "Biggest stock movers Monday: ALM, USAR, UUUU, CRML, RCAT, AGLT, and others",
-     "source": "Seeking Alpha",
-     "url": "https://seekingalpha.com/symbol/MP/news?source=feed_symbol_MP",
-     "time": "2026-12-28T09:35"
+      "sym": "MP",
+      "price": 43.43,
+      "gapPct": 4.5,
+      "rvol": 3.87,
+      "pmVolume": 1124696,
+      "avgVolume": 11279995,
+      "floatM": 144.96,
+      "atrPct": 7.84,
+      "spreadPct": 0.18,
+      "rsQqq": 5.49,
+      "ema9Pct": 0.33,
+      "trend": "mixed",
+      "catalyst": "晶片法案生效、稀土反制憂慮",
+      "verdict": "pick",
+      "note": "RVOL 3.9、稀土板塊；昨日沽空 −1R，今日轉做多"
     },
     {
-     "title": "Zacks Investment Ideas feature highlights: MP Materials, Delek US, General Motors and Apple",
-     "source": "Nasdaq（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQVhSeS1icEw2OGpJT3VBTndJRFdsVWExQl9zSTkzcUhnTm5pUmEwWWFaMGUtWHdKNmhKbU1CcU1xZmhkSmJ2MHAzeHNHRHZOdHpPUXNNVGVUTWF1Y2EyT1hvVmV5c3J0VC02Rk9BWGxzalM3MzY2ZUliZlpHWEhreFQtcEd6WjdJa2ZaV3dZaWFObV9feGJWeURaTlcwQWh2UUE0bWE3UmxTQTRlVzhSMTNqMFRpV1RDTjFjdA?oc=5",
-     "time": "2026-12-28T06:09"
+      "sym": "USAR",
+      "price": 6.65,
+      "gapPct": 9.02,
+      "rvol": 4.28,
+      "pmVolume": 5526038,
+      "avgVolume": 33686737,
+      "floatM": 247.12,
+      "atrPct": 12.31,
+      "spreadPct": 0.3,
+      "rsQqq": 10.01,
+      "ema9Pct": 0.26,
+      "trend": "down",
+      "catalyst": "稀土板塊",
+      "verdict": "pick",
+      "note": "C 級：日線跌勢"
     },
     {
-     "title": "NVDA, AMD, INTC Stocks Slide As Trump Lets China Chip Bill Become Law Without His Signature – USAR, UUUU, MP Shares Rally",
-     "source": "Stocktwits（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQN2tpNTZDM1FicXJpMkd4bTlqTU5JZFp1bFhLMEJkZ2htV2RWeGhpVlFpV2w3UFRqZkNNeWV4UkZUYTlZUWF4WVd3OS1MZHFjd0U3VEhkalliQXZqbnN4X0RGeFlRQ2J4enVKVzFnUjVvVURtT0ZObTdVekliNzY2ZWJCME1JVUUteV9kbzA0N0U5TURnWnJ5TFI3ZUd4ZWhHQVlxM0JKN1RuYzVjck1lVnVfX19pb0YzYnNvSU5pbUYzMVAxUTc5c0ZGclhqSkVKdEE?oc=5",
-     "time": "2026-12-28T01:53"
+      "sym": "UUUU",
+      "price": 7.18,
+      "gapPct": 6.37,
+      "rvol": 2.2,
+      "pmVolume": 412151,
+      "avgVolume": 13699871,
+      "floatM": 260.8,
+      "atrPct": 7.56,
+      "spreadPct": 0.7,
+      "rsQqq": 7.36,
+      "ema9Pct": -0.02,
+      "trend": "mixed",
+      "catalyst": "稀土板塊",
+      "verdict": "pick",
+      "note": "C 級：RVOL 啱啱夠"
     },
     {
-     "title": "MP Dec 2026 55.000 put (MP261231P00055000) interactive stock chart",
-     "source": "Yahoo Finance UK（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vQUI0Qno4SWR0WUZhb3k1QURpREtITWt0UDJ5a1lyT3pVMFo4SFM3cjR4U3h0TnhVY3JQZ0R3RUFKbHo5REZTS2V5R2VaYU5xLTY2UHlfZlFYU3JxQUQ5RFVCV043NzVXRDR3?oc=5",
-     "time": "2026-12-27T18:47"
+      "sym": "ALM",
+      "price": 9.8,
+      "gapPct": 4.81,
+      "rvol": 4.18,
+      "pmVolume": 160845,
+      "avgVolume": 7441151,
+      "floatM": 212.91,
+      "atrPct": 6.84,
+      "spreadPct": 0.61,
+      "rsQqq": 5.8,
+      "ema9Pct": -0.01,
+      "trend": "mixed",
+      "catalyst": "跟板塊",
+      "verdict": "pick",
+      "note": "C 級：冇自己消息"
+    },
+    {
+      "sym": "SMCI",
+      "price": 26.01,
+      "gapPct": -6.03,
+      "rvol": 2.23,
+      "pmVolume": 582719,
+      "avgVolume": 30389923,
+      "floatM": 577.76,
+      "atrPct": 5.67,
+      "spreadPct": 0.42,
+      "rsQqq": -5.04,
+      "ema9Pct": 0.23,
+      "trend": "mixed",
+      "catalyst": "增發授權、攤薄憂慮",
+      "verdict": "pick",
+      "note": "C 級沽空：增發授權"
+    },
+    {
+      "sym": "KTOS",
+      "price": 34.61,
+      "gapPct": 3.01,
+      "rvol": 8.7,
+      "pmVolume": 79346,
+      "avgVolume": 3501009,
+      "floatM": 186.05,
+      "atrPct": 4.31,
+      "spreadPct": 1.39,
+      "rsQqq": 4,
+      "ema9Pct": 0.41,
+      "trend": "mixed",
+      "catalyst": "—",
+      "verdict": "skip",
+      "note": "盤前成交約 8 萬股、差價 1.4%"
+    },
+    {
+      "sym": "KC",
+      "price": 6.4,
+      "gapPct": -7.51,
+      "rvol": 4.26,
+      "pmVolume": 48255,
+      "avgVolume": 1345554,
+      "floatM": 310.21,
+      "atrPct": 4.05,
+      "spreadPct": 3.67,
+      "rsQqq": -6.52,
+      "ema9Pct": -1.95,
+      "trend": "down",
+      "catalyst": "—",
+      "verdict": "skip",
+      "note": "盤前成交約 5 萬股、差價 3.7%"
+    },
+    {
+      "sym": "CRML",
+      "price": 3.36,
+      "gapPct": 14.29,
+      "rvol": 3.81,
+      "pmVolume": 2315482,
+      "avgVolume": 14836266,
+      "floatM": null,
+      "atrPct": 12.24,
+      "spreadPct": 0.3,
+      "rsQqq": 15.28,
+      "ema9Pct": 1.3,
+      "trend": "mixed",
+      "catalyst": "稀土板塊",
+      "verdict": "skip",
+      "note": "股價低過 5 元"
+    },
+    {
+      "sym": "GPRO",
+      "price": 0.82,
+      "gapPct": 15.49,
+      "rvol": 10.89,
+      "pmVolume": 4735544,
+      "avgVolume": 22291427,
+      "floatM": 172.9,
+      "atrPct": 9.83,
+      "spreadPct": 0.07,
+      "rsQqq": 16.48,
+      "ema9Pct": 1.65,
+      "trend": "mixed",
+      "catalyst": "—",
+      "verdict": "skip",
+      "note": "股價低過 5 元"
+    },
+    {
+      "sym": "FRSX",
+      "price": 6.23,
+      "gapPct": 30.06,
+      "rvol": 662.74,
+      "pmVolume": 1583941,
+      "avgVolume": 355898,
+      "floatM": 0,
+      "atrPct": 19,
+      "spreadPct": 1.18,
+      "rsQqq": 31.05,
+      "ema9Pct": 14.63,
+      "trend": "down",
+      "catalyst": "未核實",
+      "verdict": "avoid",
+      "note": "流通股數據缺失、差價 1.2%，盤前升 30%"
+    },
+    {
+      "sym": "NVDA",
+      "price": 138.42,
+      "gapPct": -2.4,
+      "rvol": 0.4,
+      "pmVolume": 2464281,
+      "avgVolume": 263195336,
+      "floatM": 23090,
+      "atrPct": 4.98,
+      "spreadPct": 0.01,
+      "rsQqq": -1.41,
+      "ema9Pct": 0.2,
+      "trend": "mixed",
+      "catalyst": "晶片出口法案",
+      "verdict": "skip",
+      "note": "RVOL 0.4"
+    },
+    {
+      "sym": "TSLA",
+      "price": 386.4,
+      "gapPct": -1.81,
+      "rvol": 0.71,
+      "pmVolume": 400439,
+      "avgVolume": 33920412,
+      "floatM": 2830,
+      "atrPct": 4.37,
+      "spreadPct": 0.05,
+      "rsQqq": -0.82,
+      "ema9Pct": 0.15,
+      "trend": "up",
+      "catalyst": "交付預覽",
+      "verdict": "skip",
+      "note": "Gap -1.81%、RVOL 0.71，未達標"
     }
-   ],
-   "name": "MP Materials",
-   "grade": "B",
-   "beginner": "中等",
-   "direction": "Long",
-   "score": 62,
-   "levels": {
-    "pmh": 44.15,
-    "pml": 41.56,
-    "pdh": 44.5,
-    "pdl": 36.8,
-    "pdc": 41.56,
-    "other": [
-     {
-      "label": "昨日高",
-      "price": 44.5
-     },
-     {
-      "label": "20 日高",
-      "price": 45.39
-     },
-     {
-      "label": "20 日線",
-      "price": 37.24
-     }
+  ],
+  "longFocus": {
+    "summary": "今日冇日線升勢嘅做多股。做多候選 4 隻全部係稀土／關鍵礦產題材，會一齊郁：MP（RVOL 3.9、成交最大、B 級）係最值得睇嗰隻，其餘 3 隻都係 C 級。大市偏弱（QQQ −1.0%），A+ 過濾要 QQQ 喺 VWAP 上面，好可能做唔到，唔好勉強。09:35 後升穿先入，11:30 前未觸發就放棄。",
+    "items": [
+      {
+        "sym": "MP",
+        "trend": "mixed",
+        "setups": "開市推動（44.20）→ EMA 9 回調 → Bull Flag → 30 分鐘 ORB",
+        "note": "44.50、45.39 阻力近"
+      },
+      {
+        "sym": "USAR",
+        "trend": "down",
+        "setups": "開市推動（6.97）→ 30 分鐘 ORB",
+        "note": "C 級：日線跌勢"
+      },
+      {
+        "sym": "UUUU",
+        "trend": "mixed",
+        "setups": "開市推動（7.32）→ EMA 9 回調",
+        "note": "C 級：RVOL 啱啱夠"
+      },
+      {
+        "sym": "ALM",
+        "trend": "mixed",
+        "setups": "開市推動（10.01）→ 30 分鐘 ORB",
+        "note": "C 級：冇自己消息"
+      }
     ]
-   },
-   "why": "晶片出口管制法案生效，市場擔心中國用稀土反制，稀土股齊升：MP 盤前升約 4.9%（IBKR 即時 43.59），RVOL 3.9，盤前成交約 212 萬股（IBKR）。",
-   "catalyst": "Stocktwits：「NVDA, AMD, INTC Stocks Slide As Trump Lets China Chip Bill Become Law Without His Signature – USAR, UUUU, MP Shares Rally」；Seeking Alpha 將稀土股列入今日最大異動股。屬板塊催化劑；稀土股近幾日已經大上大落（12/23 升、12/24 開市先跌後急升）。",
-   "technical": "日線橫行（mixed）：12/24 由 36.80 急升到 44.50，收 41.56，高過 20 日線 37.24 同 50 日線 37.49。今日盤前 41.56–44.15，喺 5 分鐘 EMA 9 上面少少。",
-   "setup": "開市推動：09:35 後升穿盤前高 44.15 先入；未到就等 EMA 9 回調企穩",
-   "pillars": {
-    "bigPicture": "IBKR 即時（08:12）：QQQ −0.99%、SPY −0.62%、IWM −0.50%、SMH −2.06%、VIX 17.13（+15.6%，IBKR 延遲報價）。大市偏弱：特朗普冇簽名就令收緊對華晶片出口嘅法案生效（Stocktwits、TradingView），Nvidia、Micron 盤前跌；美國空襲古巴（MarketWatch）；比特幣跌，加密股盤前跌（Investing.com）。稀土股反而再升（Investing.com：「Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps」）。今日冇高影響經濟數據（Nasdaq 日曆日期錯開一日，冇用）。",
-    "fundamentals": "中國稀土反制風險推動板塊；MP 係美國最大稀土生產商。",
-    "technical": "入場 44.20 之後，上面 44.50（昨日高）好近，45.39（20 日高）喺 T1 47.46 之前，阻力多。ATR 3.26（7.8%），波幅大。",
-    "tape": "盤前成交約 212 萬股（IBKR），買 43.56／賣 43.64，差價約 0.18%。",
-    "intuition": "信心中等：消息清楚、成交大，但大市弱、阻力近，近幾日波動極大。"
-   },
-   "trade": {
-    "side": "Long",
-    "trigger": "09:35 後升穿盤前高 44.15，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
-    "entry": 44.2,
-    "stop": 42.57,
-    "target1": 47.46,
-    "target2": 49.09,
-    "rr": 2
-   },
-   "plan": {
-    "long": "升穿 44.15 用 Buy Stop 44.20 入，Stop 42.57（0.5 ATR），T1 47.46（2R）、T2 49.09（3R）；+1R（45.83）將 Stop 移返入場價，到 45.39（20 日高）見滯就先減注。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
-    "short": "唔做沽空：消息正面。",
-    "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。大市（QQQ −1.0%）偏弱：入場前 QQQ 要喺 VWAP 上面先做，否則今日唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 35 次、贏 3 次、約 −23.7R。"
-   },
-   "risks": [
-    "昨日高 44.50 同 20 日高 45.39 喺 T1 之前，阻力多",
-    "近幾日波動極大（12/24 由 36.80 升到 44.50）",
-    "大市（QQQ −1.0%）偏弱：入場前 QQQ 要喺 VWAP 上面先做，否則今日唔做",
-    "4 隻做多候選股都係稀土／關鍵礦產題材，會一齊郁：唔好同時重注幾隻，揀最強嗰隻就夠",
-    "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
-   ],
-   "lists": [
-    "IBKR 升幅掃描"
-   ],
-   "ibkr": {
-    "at": "2026-12-28T13:12:27.222Z",
-    "atET": "08:12",
-    "status": "REALTIME",
-    "last": 43.59,
-    "ts": "2026-12-28T13:08:20.000Z",
-    "halted": false,
-    "bid": 43.56,
-    "ask": 43.64,
-    "bidSize": 100,
-    "askSize": 1,
-    "volume": 2121646.363603,
-    "chgPct": 4.88,
-    "spread": 0.08,
-    "spreadPct": 0.183,
-    "gapNow": 4.88
-   },
-   "spreadFrom": "IBKR"
   },
-  {
-   "sym": "USAR",
-   "price": 6.66,
-   "prevClose": 6.1,
-   "gapPct": 9.02,
-   "pmVolume": 5526038,
-   "pmVolPct": 16.4,
-   "avgVolume": 33686737,
-   "rvol": 4.28,
-   "spread": 0.02,
-   "spreadPct": 0.3,
-   "atr": 0.75,
-   "atrPct": 12.31,
-   "mktCapB": 2.86,
-   "floatM": 247.12,
-   "rsQqq": 10.01,
-   "rsSpy": 9.63,
-   "ema9": 6.63,
-   "ema9Pct": 0.26,
-   "ema9Step": "5m",
-   "ema9Daily": 5.67,
-   "dailyTrend": "down",
-   "news": [
+  "carryover": {
+    "fromDate": "2026-12-24",
+    "summary": "上一份報告係 12/24（上一個交易日，中間 12/25 聖誕節休市）。MP again，方向由沽空轉做多：今日盤前 RVOL 3.9，通過正常選股，用今日新價位寫計劃。",
+    "items": [
+      {
+        "sym": "MP",
+        "prevSide": "Short",
+        "prevResult": "09:35 觸發 → 10:05 中 Stop（−1R）",
+        "yClose": 41.56,
+        "yChgPct": 3.69,
+        "yClosePos": 0.62,
+        "yVolRatio": 2.19,
+        "price": 43.43,
+        "gapPct": 4.5,
+        "rvol": 3.87,
+        "verdict": "again",
+        "side": "Long",
+        "reason": "今日盤前 43.43（+4.50%）、RVOL 3.87，通過正常選股；方向同 12/24 相反：晶片出口法案生效，稀土股再升。今日用新價位寫做多計劃：升穿盤前高 44.15 先入（Entry 44.20／Stop 42.57）。",
+        "levels": "盤前高 44.15、昨日高 44.50、盤前低 41.56"
+      }
+    ]
+  },
+  "picks": [
     {
-     "title": "Why Is USA Rare Earth Up 12.7% Pre-Market as Critical Metals Jumps 14.6%, and What Does It Mean for USA Rare Earth (NASDAQ:USAR)?",
-     "source": "kalkine.com（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPeFZZT0ZHSkhtRTZta0kzYnpNdHYzdFNLSjkwTGRYM1dOaV9wTmFwMC1jeHpBOHVhM1hTNVNuRXhyUkNMaWpDYUlrMGx1Yjc3X3dTVnZmVjFfcThjd3VlUUhoMzdvLVo5WUVXTEhDRVRNTnBVN3F3X1R6VW90alkxRVlCbFZXMWk2eDZBYUpiMjQyN09NUFhVN2FSY19nSW5KR1dPMjZsdWJ0a1lEYTdnMk1Da3U1Y0ZLSmptNXN1dVVYenI5X19vYTBqMl9qUzRNMzdTaENkbHl4NGZrV2l0ZWJLSmVzd28?oc=5",
-     "time": "2026-12-28T11:53"
+      "sym": "MP",
+      "price": 43.59,
+      "prevClose": 41.56,
+      "gapPct": 4.5,
+      "pmVolume": 1124696,
+      "pmVolPct": 9.97,
+      "avgVolume": 11279995,
+      "rvol": 3.87,
+      "spread": 0.08,
+      "spreadPct": 0.18,
+      "atr": 3.26,
+      "atrPct": 7.84,
+      "mktCapB": 7.76,
+      "floatM": 144.96,
+      "rsQqq": 5.49,
+      "rsSpy": 5.11,
+      "ema9": 43.29,
+      "ema9Pct": 0.33,
+      "ema9Step": "5m",
+      "ema9Daily": 37.91,
+      "dailyTrend": "mixed",
+      "news": [
+        {
+          "title": "Biggest stock movers Monday: ALM, USAR, UUUU, CRML, RCAT, AGLT, and others",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/MP/news?source=feed_symbol_MP",
+          "time": "2026-12-28T09:35"
+        },
+        {
+          "title": "Zacks Investment Ideas feature highlights: MP Materials, Delek US, General Motors and Apple",
+          "source": "Nasdaq（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQVhSeS1icEw2OGpJT3VBTndJRFdsVWExQl9zSTkzcUhnTm5pUmEwWWFaMGUtWHdKNmhKbU1CcU1xZmhkSmJ2MHAzeHNHRHZOdHpPUXNNVGVUTWF1Y2EyT1hvVmV5c3J0VC02Rk9BWGxzalM3MzY2ZUliZlpHWEhreFQtcEd6WjdJa2ZaV3dZaWFObV9feGJWeURaTlcwQWh2UUE0bWE3UmxTQTRlVzhSMTNqMFRpV1RDTjFjdA?oc=5",
+          "time": "2026-12-28T06:09"
+        },
+        {
+          "title": "NVDA, AMD, INTC Stocks Slide As Trump Lets China Chip Bill Become Law Without His Signature – USAR, UUUU, MP Shares Rally",
+          "source": "Stocktwits（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQN2tpNTZDM1FicXJpMkd4bTlqTU5JZFp1bFhLMEJkZ2htV2RWeGhpVlFpV2w3UFRqZkNNeWV4UkZUYTlZUWF4WVd3OS1MZHFjd0U3VEhkalliQXZqbnN4X0RGeFlRQ2J4enVKVzFnUjVvVURtT0ZObTdVekliNzY2ZWJCME1JVUUteV9kbzA0N0U5TURnWnJ5TFI3ZUd4ZWhHQVlxM0JKN1RuYzVjck1lVnVfX19pb0YzYnNvSU5pbUYzMVAxUTc5c0ZGclhqSkVKdEE?oc=5",
+          "time": "2026-12-28T01:53"
+        },
+        {
+          "title": "MP Dec 2026 55.000 put (MP261231P00055000) interactive stock chart",
+          "source": "Yahoo Finance UK（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vQUI0Qno4SWR0WUZhb3k1QURpREtITWt0UDJ5a1lyT3pVMFo4SFM3cjR4U3h0TnhVY3JQZ0R3RUFKbHo5REZTS2V5R2VaYU5xLTY2UHlfZlFYU3JxQUQ5RFVCV043NzVXRDR3?oc=5",
+          "time": "2026-12-27T18:47"
+        }
+      ],
+      "name": "MP Materials",
+      "grade": "B",
+      "beginner": "中等",
+      "direction": "Long",
+      "score": 62,
+      "levels": {
+        "pmh": 44.15,
+        "pml": 41.56,
+        "pdh": 44.5,
+        "pdl": 36.8,
+        "pdc": 41.56,
+        "other": [
+          {
+            "label": "昨日高",
+            "price": 44.5
+          },
+          {
+            "label": "20 日高",
+            "price": 45.39
+          },
+          {
+            "label": "20 日線",
+            "price": 37.24
+          }
+        ]
+      },
+      "why": "晶片出口管制法案生效，市場擔心中國用稀土反制，稀土股齊升：MP 盤前升約 4.9%（IBKR 即時 43.59），RVOL 3.9，盤前成交約 212 萬股（IBKR）。",
+      "catalyst": "Stocktwits：「NVDA, AMD, INTC Stocks Slide As Trump Lets China Chip Bill Become Law Without His Signature – USAR, UUUU, MP Shares Rally」；Seeking Alpha 將稀土股列入今日最大異動股。屬板塊催化劑；稀土股近幾日已經大上大落（12/23 升、12/24 開市先跌後急升）。",
+      "technical": "日線橫行（mixed）：12/24 由 36.80 急升到 44.50，收 41.56，高過 20 日線 37.24 同 50 日線 37.49。今日盤前 41.56–44.15，喺 5 分鐘 EMA 9 上面少少。",
+      "setup": "開市推動：09:35 後升穿盤前高 44.15 先入；未到就等 EMA 9 回調企穩",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:12）：QQQ −0.99%、SPY −0.62%、IWM −0.50%、SMH −2.06%、VIX 17.13（+15.6%，IBKR 延遲報價）。大市偏弱：特朗普冇簽名就令收緊對華晶片出口嘅法案生效（Stocktwits、TradingView），Nvidia、Micron 盤前跌；美國空襲古巴（MarketWatch）；比特幣跌，加密股盤前跌（Investing.com）。稀土股反而再升（Investing.com：「Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps」）。今日冇高影響經濟數據（Nasdaq 日曆日期錯開一日，冇用）。",
+        "fundamentals": "中國稀土反制風險推動板塊；MP 係美國最大稀土生產商。",
+        "technical": "入場 44.20 之後，上面 44.50（昨日高）好近，45.39（20 日高）喺 T1 47.46 之前，阻力多。ATR 3.26（7.8%），波幅大。",
+        "tape": "盤前成交約 212 萬股（IBKR），買 43.56／賣 43.64，差價約 0.18%。",
+        "intuition": "信心中等：消息清楚、成交大，但大市弱、阻力近，近幾日波動極大。"
+      },
+      "trade": {
+        "side": "Long",
+        "trigger": "09:35 後升穿盤前高 44.15，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+        "entry": 44.2,
+        "stop": 42.57,
+        "target1": 47.46,
+        "target2": 49.09,
+        "rr": 2
+      },
+      "plan": {
+        "long": "升穿 44.15 用 Buy Stop 44.20 入，Stop 42.57（0.5 ATR），T1 47.46（2R）、T2 49.09（3R）；+1R（45.83）將 Stop 移返入場價，到 45.39（20 日高）見滯就先減注。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+        "short": "唔做沽空：消息正面。",
+        "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。大市（QQQ −1.0%）偏弱：入場前 QQQ 要喺 VWAP 上面先做，否則今日唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 35 次、贏 3 次、約 −23.7R。"
+      },
+      "risks": [
+        "昨日高 44.50 同 20 日高 45.39 喺 T1 之前，阻力多",
+        "近幾日波動極大（12/24 由 36.80 升到 44.50）",
+        "大市（QQQ −1.0%）偏弱：入場前 QQQ 要喺 VWAP 上面先做，否則今日唔做",
+        "4 隻做多候選股都係稀土／關鍵礦產題材，會一齊郁：唔好同時重注幾隻，揀最強嗰隻就夠",
+        "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
+      ],
+      "lists": [
+        "IBKR 升幅掃描"
+      ],
+      "ibkr": {
+        "at": "2026-12-28T13:12:27.222Z",
+        "atET": "08:12",
+        "status": "REALTIME",
+        "last": 43.59,
+        "ts": "2026-12-28T13:08:20.000Z",
+        "halted": false,
+        "bid": 43.56,
+        "ask": 43.64,
+        "bidSize": 100,
+        "askSize": 1,
+        "volume": 2121646.363603,
+        "chgPct": 4.88,
+        "spread": 0.08,
+        "spreadPct": 0.183,
+        "gapNow": 4.88
+      },
+      "spreadFrom": "IBKR"
     },
     {
-     "title": "Biggest stock movers Monday: ALM, USAR, UUUU, CRML, RCAT, AGLT, and others",
-     "source": "Seeking Alpha",
-     "url": "https://seekingalpha.com/symbol/USAR/news?source=feed_symbol_USAR",
-     "time": "2026-12-28T09:35"
+      "sym": "USAR",
+      "price": 6.66,
+      "prevClose": 6.1,
+      "gapPct": 9.02,
+      "pmVolume": 5526038,
+      "pmVolPct": 16.4,
+      "avgVolume": 33686737,
+      "rvol": 4.28,
+      "spread": 0.02,
+      "spreadPct": 0.3,
+      "atr": 0.75,
+      "atrPct": 12.31,
+      "mktCapB": 2.86,
+      "floatM": 247.12,
+      "rsQqq": 10.01,
+      "rsSpy": 9.63,
+      "ema9": 6.63,
+      "ema9Pct": 0.26,
+      "ema9Step": "5m",
+      "ema9Daily": 5.67,
+      "dailyTrend": "down",
+      "news": [
+        {
+          "title": "Why Is USA Rare Earth Up 12.7% Pre-Market as Critical Metals Jumps 14.6%, and What Does It Mean for USA Rare Earth (NASDAQ:USAR)?",
+          "source": "kalkine.com（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPeFZZT0ZHSkhtRTZta0kzYnpNdHYzdFNLSjkwTGRYM1dOaV9wTmFwMC1jeHpBOHVhM1hTNVNuRXhyUkNMaWpDYUlrMGx1Yjc3X3dTVnZmVjFfcThjd3VlUUhoMzdvLVo5WUVXTEhDRVRNTnBVN3F3X1R6VW90alkxRVlCbFZXMWk2eDZBYUpiMjQyN09NUFhVN2FSY19nSW5KR1dPMjZsdWJ0a1lEYTdnMk1Da3U1Y0ZLSmptNXN1dVVYenI5X19vYTBqMl9qUzRNMzdTaENkbHl4NGZrV2l0ZWJLSmVzd28?oc=5",
+          "time": "2026-12-28T11:53"
+        },
+        {
+          "title": "Biggest stock movers Monday: ALM, USAR, UUUU, CRML, RCAT, AGLT, and others",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/USAR/news?source=feed_symbol_USAR",
+          "time": "2026-12-28T09:35"
+        },
+        {
+          "title": "Dow, S&P 500, Nasdaq Futures Slip Overnight After Trump Lets Tighter Chip Export Controls Move Forward Without His Signature — INTC, USAR, ANT, IREN Stocks In Focus",
+          "source": "TradingView（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQZzFMSWpURXUyMnlHUG1tOHhSQnhpWG9LRU1feHVqMVpLcURkTjZ3UmpSWng3ZURFOGVrWEd5N1RUaXRRTVlYZmhfcXoxa1d3bkJDTDBDbk1TSEhTMGx5bWFzYkcwR3F4M2xsRnZmYzNqZmJVTlN1bm5kcm04LUZleXRMWWlsQUlJMHV2UzNnbktYR285ZFVER0M3UTFNaXNCVXZUMkNMV096ZmpPaWw3R1pTN1locFZPb0JSQjBVcDg2azJlRnBmSEVUalJqZGhQMWxVeG5TOFR4ZkxRWVpueDBQN3JMTXZVd2h3akZRMHVfSkJ2UE4wcXJvLXN5OGotUkRrS0c1UDJfVWRMcGxUdFpRa1RROVN3UWJ6REpxYWF4dXliWERVc3ZESXZDNk9Ibndfc016X284VlZJeGMw?oc=5",
+          "time": "2026-12-28T03:26"
+        },
+        {
+          "title": "NVDA, AMD, INTC Stocks Slide As Trump Lets China Chip Bill Become Law Without His Signature – USAR, UUUU, MP Shares Rally",
+          "source": "Stocktwits（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQN2tpNTZDM1FicXJpMkd4bTlqTU5JZFp1bFhLMEJkZ2htV2RWeGhpVlFpV2w3UFRqZkNNeWV4UkZUYTlZUWF4WVd3OS1MZHFjd0U3VEhkalliQXZqbnN4X0RGeFlRQ2J4enVKVzFnUjVvVURtT0ZObTdVekliNzY2ZWJCME1JVUUteV9kbzA0N0U5TURnWnJ5TFI3ZUd4ZWhHQVlxM0JKN1RuYzVjck1lVnVfX19pb0YzYnNvSU5pbUYzMVAxUTc5c0ZGclhqSkVKdEE?oc=5",
+          "time": "2026-12-28T01:53"
+        }
+      ],
+      "name": "USA Rare Earth",
+      "grade": "C",
+      "beginner": "高風險",
+      "direction": "Long",
+      "score": 56,
+      "levels": {
+        "pmh": 6.95,
+        "pml": 6.35,
+        "pdh": 6.5,
+        "pdl": 5.24,
+        "pdc": 6.1,
+        "other": [
+          {
+            "label": "20 日線",
+            "price": 6.24
+          },
+          {
+            "label": "50 日線",
+            "price": 7.64
+          },
+          {
+            "label": "昨日高",
+            "price": 6.5
+          }
+        ]
+      },
+      "why": "稀土股齊升：USA Rare Earth 盤前升約 9.4%（IBKR 即時 6.66），RVOL 4.3，盤前成交約 1,160 萬股（IBKR），係今日最活躍嘅稀土股；但日線跌勢。",
+      "catalyst": "kalkine：「Why Is USA Rare Earth Up 12.7% Pre-Market as Critical Metals Jumps 14.6%」；Investing.com 盤前異動：USA Rare Earth 急升；同晶片出口法案生效有關。日線跌勢，所以 C 級。",
+      "technical": "日線跌勢：昨日收 6.10 低過 50 日線 7.64，但企返 20 日線 6.24 上面。今日跳空高過昨日高 6.50；盤前 6.35–6.95，IBKR 即時價喺盤前高下面。",
+      "setup": "開市推動：09:35 後升穿盤前高 6.95 先入；未到就唔做",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:12）：QQQ −0.99%、SPY −0.62%、IWM −0.50%、SMH −2.06%、VIX 17.13（+15.6%，IBKR 延遲報價）。大市偏弱：特朗普冇簽名就令收緊對華晶片出口嘅法案生效（Stocktwits、TradingView），Nvidia、Micron 盤前跌；美國空襲古巴（MarketWatch）；比特幣跌，加密股盤前跌（Investing.com）。稀土股反而再升（Investing.com：「Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps」）。今日冇高影響經濟數據（Nasdaq 日曆日期錯開一日，冇用）。",
+        "fundamentals": "跟稀土板塊消息。",
+        "technical": "入場 6.97 之後，上面 7.64（50 日線）喺 T1 7.71 之前，係大阻力。ATR 0.75（12.3%），波幅大。",
+        "tape": "盤前成交約 1,160 萬股（IBKR），買 6.65／賣 6.67，差價細。",
+        "intuition": "信心低：日線跌勢，C 級，細注。"
+      },
+      "trade": {
+        "side": "Long",
+        "trigger": "09:35 後升穿盤前高 6.95，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+        "entry": 6.97,
+        "stop": 6.6,
+        "target1": 7.71,
+        "target2": 8.08,
+        "rr": 2
+      },
+      "plan": {
+        "long": "升穿 6.95 用 Buy Stop 6.97 入，Stop 6.60（0.5 ATR），T1 7.71、T2 8.08；到 7.64（50 日線）見滯就先減注。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+        "short": "唔做沽空：消息正面。",
+        "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。大市（QQQ −1.0%）偏弱：入場前 QQQ 要喺 VWAP 上面先做，否則今日唔做；日線跌勢，細注。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 35 次、贏 3 次、約 −23.7R。"
+      },
+      "risks": [
+        "日線跌勢",
+        "50 日線 7.64 喺 T1 之前，係大阻力",
+        "ATR 12.3%，波幅大，股數要細",
+        "4 隻做多候選股都係稀土／關鍵礦產題材，會一齊郁：唔好同時重注幾隻，揀最強嗰隻就夠",
+        "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
+      ],
+      "lists": [
+        "IBKR 升幅掃描",
+        "IBKR 短線成交掃描"
+      ],
+      "ibkr": {
+        "at": "2026-12-28T13:12:27.222Z",
+        "atET": "08:12",
+        "status": "REALTIME",
+        "last": 6.66,
+        "ts": "2026-12-28T13:10:57.000Z",
+        "halted": false,
+        "bid": 6.65,
+        "ask": 6.67,
+        "bidSize": 864,
+        "askSize": 1399,
+        "volume": 11615278.870162,
+        "chgPct": 9.36,
+        "spread": 0.02,
+        "spreadPct": 0.3,
+        "gapNow": 9.18
+      },
+      "spreadFrom": "IBKR"
     },
     {
-     "title": "Dow, S&P 500, Nasdaq Futures Slip Overnight After Trump Lets Tighter Chip Export Controls Move Forward Without His Signature — INTC, USAR, ANT, IREN Stocks In Focus",
-     "source": "TradingView（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQZzFMSWpURXUyMnlHUG1tOHhSQnhpWG9LRU1feHVqMVpLcURkTjZ3UmpSWng3ZURFOGVrWEd5N1RUaXRRTVlYZmhfcXoxa1d3bkJDTDBDbk1TSEhTMGx5bWFzYkcwR3F4M2xsRnZmYzNqZmJVTlN1bm5kcm04LUZleXRMWWlsQUlJMHV2UzNnbktYR285ZFVER0M3UTFNaXNCVXZUMkNMV096ZmpPaWw3R1pTN1locFZPb0JSQjBVcDg2azJlRnBmSEVUalJqZGhQMWxVeG5TOFR4ZkxRWVpueDBQN3JMTXZVd2h3akZRMHVfSkJ2UE4wcXJvLXN5OGotUkRrS0c1UDJfVWRMcGxUdFpRa1RROVN3UWJ6REpxYWF4dXliWERVc3ZESXZDNk9Ibndfc016X284VlZJeGMw?oc=5",
-     "time": "2026-12-28T03:26"
+      "sym": "UUUU",
+      "price": 7.17,
+      "prevClose": 6.75,
+      "gapPct": 6.37,
+      "pmVolume": 412151,
+      "pmVolPct": 3.01,
+      "avgVolume": 13699871,
+      "rvol": 2.2,
+      "spread": 0.05,
+      "spreadPct": 0.7,
+      "atr": 0.51,
+      "atrPct": 7.56,
+      "mktCapB": 1.9,
+      "floatM": 260.8,
+      "rsQqq": 7.36,
+      "rsSpy": 6.98,
+      "ema9": 7.18,
+      "ema9Pct": -0.02,
+      "ema9Step": "5m",
+      "ema9Daily": 6.05,
+      "dailyTrend": "mixed",
+      "news": [
+        {
+          "title": "Biggest stock movers Monday: ALM, USAR, UUUU, CRML, RCAT, AGLT, and others",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/UUUU/news?source=feed_symbol_UUUU",
+          "time": "2026-12-28T09:35"
+        },
+        {
+          "title": "UUUU Breaks Below $6.78 Support",
+          "source": "Stock Traders Daily（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUDhPZnVQc1ZpVDRfb0VJUi0tQkktaHNCS0h6VnV6SUptc1k2STdibEF5NVgzUlFxVVFFSXFRRGgwT1kySElRSElFUHdDc2pVZHdkQmFlMmZsR1RGR2RGRkExNUFxdExuN3NtM0E5ODl0dFNVZVE4a2E5aXFiVjNGUjA3Tjhrd1JPVFdBb2QxT1cteDN1LVdQeERlYXJ4OFZoUFhVQkJHNXhpaU9yVmttU01DSXFiZnZ5NXZyRUM3Zw?oc=5",
+          "time": "2026-12-28T09:18"
+        },
+        {
+          "title": "UUUU Dec 2026 8.000 call (UUUU261231C00008000) stock price, news, quote and history",
+          "source": "Yahoo Finance UK（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Td1pBVG0xQWg4V3VRM1FSaEJWWXhOSG9UajZ0TE1uT25wQXJxNnJabVNQd0RLX3FMZk5RVWZpdlRGRl8zcXMwZzFzV0Nxc0loV1BXc1BkRW50QUEzQkxSMUZrX0xqdw?oc=5",
+          "time": "2026-12-28T08:38"
+        },
+        {
+          "title": "UUUU Dec 2026 4.500 put (UUUU261231P00004500) interactive stock chart",
+          "source": "Yahoo Finance UK（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6bW1yNkhhb0dCc1dBeEVhai1VZnFXT0Q0WnpVSzJuNlBvaFlIMnBzVGRDa1hwM1RfOVlGa3VPNVVtWl9MeVNRYnNua09JVEV3bVhkUnVIa1VtZHJfNUpmdFBDczlVOU4xRFN3a1hR?oc=5",
+          "time": "2026-12-28T08:16"
+        }
+      ],
+      "name": "Energy Fuels",
+      "grade": "C",
+      "beginner": "高風險",
+      "direction": "Long",
+      "score": 54,
+      "levels": {
+        "pmh": 7.29,
+        "pml": 7.08,
+        "pdh": 7,
+        "pdl": 6.2,
+        "pdc": 6.75,
+        "other": [
+          {
+            "label": "昨日高",
+            "price": 7
+          },
+          {
+            "label": "20 日高",
+            "price": 7.01
+          },
+          {
+            "label": "50 日線",
+            "price": 6.53
+          }
+        ]
+      },
+      "why": "稀土股齊升：Energy Fuels 盤前升約 6.2%（IBKR 即時 7.17），RVOL 2.2（啱啱夠），盤前成交約 98 萬股（IBKR），已經高過 20 日高 7.01。",
+      "catalyst": "Seeking Alpha 將 UUUU 列入今日最大異動股；冇公司自己嘅新消息，跟稀土板塊。RVOL 啱啱夠，所以 C 級。",
+      "technical": "日線橫行（mixed）：昨日收 6.75 高過 20 日線 5.83 同 50 日線 6.53。今日跳空高過昨日高 7.00 同 20 日高 7.01；盤前 7.08–7.29，貼住 5 分鐘 EMA 9（−0.02%）。",
+      "setup": "開市推動：09:35 後升穿盤前高 7.29 先入；未到就唔做",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:12）：QQQ −0.99%、SPY −0.62%、IWM −0.50%、SMH −2.06%、VIX 17.13（+15.6%，IBKR 延遲報價）。大市偏弱：特朗普冇簽名就令收緊對華晶片出口嘅法案生效（Stocktwits、TradingView），Nvidia、Micron 盤前跌；美國空襲古巴（MarketWatch）；比特幣跌，加密股盤前跌（Investing.com）。稀土股反而再升（Investing.com：「Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps」）。今日冇高影響經濟數據（Nasdaq 日曆日期錯開一日，冇用）。",
+        "fundamentals": "稀土同鈾業務，跟板塊。",
+        "technical": "升穿 7.29 之後上面冇近期日線阻力（52 週高 27.90 好遠）；下面 7.00–7.01 係支持。ATR 0.51（7.6%）。",
+        "tape": "盤前成交約 98 萬股（IBKR），買 7.15／賣 7.20，差價約 0.7%。",
+        "intuition": "信心低：RVOL 啱啱夠、冇自己消息。"
+      },
+      "trade": {
+        "side": "Long",
+        "trigger": "09:35 後升穿盤前高 7.29，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+        "entry": 7.32,
+        "stop": 7.07,
+        "target1": 7.82,
+        "target2": 8.07,
+        "rr": 2
+      },
+      "plan": {
+        "long": "升穿 7.29 用 Buy Stop 7.32 入，Stop 7.07（0.5 ATR），T1 7.82、T2 8.07；+1R（7.57）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+        "short": "唔做沽空：消息正面。",
+        "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。大市（QQQ −1.0%）偏弱：入場前 QQQ 要喺 VWAP 上面先做，否則今日唔做；跌穿 7.00 就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 35 次、贏 3 次、約 −23.7R。"
+      },
+      "risks": [
+        "RVOL 2.2，啱啱夠標準",
+        "盤前價貼住 5 分鐘 EMA 9（−0.02%）：開市要企穩 EMA 9 上面先考慮",
+        "4 隻做多候選股都係稀土／關鍵礦產題材，會一齊郁：唔好同時重注幾隻，揀最強嗰隻就夠",
+        "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
+      ],
+      "lists": [
+        "IBKR 升幅掃描"
+      ],
+      "ibkr": {
+        "at": "2026-12-28T13:12:27.222Z",
+        "atET": "08:12",
+        "status": "REALTIME",
+        "last": 7.17,
+        "ts": "2026-12-28T13:08:46.000Z",
+        "halted": false,
+        "bid": 7.15,
+        "ask": 7.2,
+        "bidSize": 450,
+        "askSize": 12038,
+        "volume": 984653.410468,
+        "chgPct": 6.22,
+        "spread": 0.05,
+        "spreadPct": 0.697,
+        "gapNow": 6.22
+      },
+      "spreadFrom": "IBKR"
     },
     {
-     "title": "NVDA, AMD, INTC Stocks Slide As Trump Lets China Chip Bill Become Law Without His Signature – USAR, UUUU, MP Shares Rally",
-     "source": "Stocktwits（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQN2tpNTZDM1FicXJpMkd4bTlqTU5JZFp1bFhLMEJkZ2htV2RWeGhpVlFpV2w3UFRqZkNNeWV4UkZUYTlZUWF4WVd3OS1MZHFjd0U3VEhkalliQXZqbnN4X0RGeFlRQ2J4enVKVzFnUjVvVURtT0ZObTdVekliNzY2ZWJCME1JVUUteV9kbzA0N0U5TURnWnJ5TFI3ZUd4ZWhHQVlxM0JKN1RuYzVjck1lVnVfX19pb0YzYnNvSU5pbUYzMVAxUTc5c0ZGclhqSkVKdEE?oc=5",
-     "time": "2026-12-28T01:53"
+      "sym": "ALM",
+      "price": 9.76,
+      "prevClose": 9.35,
+      "gapPct": 4.81,
+      "pmVolume": 160845,
+      "pmVolPct": 2.16,
+      "avgVolume": 7441151,
+      "rvol": 4.18,
+      "spread": 0.06,
+      "spreadPct": 0.61,
+      "atr": 0.64,
+      "atrPct": 6.84,
+      "mktCapB": 2.79,
+      "floatM": 212.91,
+      "rsQqq": 5.8,
+      "rsSpy": 5.42,
+      "ema9": 9.8,
+      "ema9Pct": -0.01,
+      "ema9Step": "5m",
+      "ema9Daily": 8.38,
+      "dailyTrend": "mixed",
+      "news": [
+        {
+          "title": "Tesla deliveries preview: Europe strength puts the annual record in sight (TSLA)",
+          "source": "Seeking Alpha（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRUc3ejFvWXFUVzhyR0tlVmdIUDVfSm1YcG1TY05hbU0zTzlLVmxvaE9nTEp3YmgyQ01MVEtlcDlZYkpQWEpGZ0dsRmhrOFI2Y2UxYjZvN3JzXzFweEVwU1VGSFdFSWdOaDBJQkVleFZ5S2lfbkJQaEFJTzBNUjJydkpWbWh4VUx0cE5pNjB5Q3poYmNMTVVBYS13NHN3OEx5aU9LYkJlbWxlelBYWUo4?oc=5",
+          "time": "2026-12-28T12:23"
+        },
+        {
+          "title": "Twilio: More Selling Pressure As CPaaS Growth Decelerates - Reiterate Hold (NYSE:TWLO)",
+          "source": "Seeking Alpha（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR3cxRzFVOGg3d0dQRUQzenUxTDd0TWJUdFh4aGt6N2FHU1dMemtsTy1QdFRPWk1YazdRT3lIZTBWd181ZUJmT2I5WnJ4VnUwWk0yLVpjOU1hMWZuYjNZNWM3bUZxME1xRWpzeDhZWmlTNm1MMWVqVlBXZjFlRWlxRWYyZW1lWWcyMjBXM3d2WjBoQ0ZiQzJJTDhNVWNVcnRJd0lRam4yU3l0Y3lBZjkxM2JtOTNsdw?oc=5",
+          "time": "2026-12-28T12:01"
+        },
+        {
+          "title": "Outfront Media: More Billboard Revenue, Little Extra Profit (NYSE:OUT)",
+          "source": "Seeking Alpha（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV1hGMmswdlhCMnozdU5lMnItZ3ViUmdSNVNhZzNnRDBnUUI0MVptRGJLbU12SzQyenhrSVlXaUo0RXNTVHZkQ3NvQjIwcXQ3N3daWFota0d5S2tPQlRrdzNCNTkzeldGU2syTzVSRjJPU2dsczZ4dnY0UkRramhGRDR3OE13T2RfUG9BUnI4WXdhNkY2SE5pYTdsNERBYWVxQnBXQTBDbS1QQk5VeHNwelRZdlRGSWZZWk84Wll6ZEE?oc=5",
+          "time": "2026-12-28T11:39"
+        },
+        {
+          "title": "Ten most overbought energy stocks heading into year-end 2026 (XLE)",
+          "source": "Seeking Alpha（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVTlyaXVLdXNoelJ0ZmNZYzFrT0R1SVJWcEM1ZjNtQUFBS0ZiT1k0eUlhUkhiZlJ5aEtGbDlOcVlOckE0SE9fUktiTWMzV1ZsSjgtT3A5UThDZTEzTjVvbi1KWjJEU0Q1dDItSUlkWG5JRTg1YTRyeVRod09qRlloblBKUmhoQlFfc1FsSlZqakJMRXQ0aW1jX0hTNkNVTG8?oc=5",
+          "time": "2026-12-28T11:36"
+        }
+      ],
+      "name": "Almonty Industries",
+      "grade": "C",
+      "beginner": "高風險",
+      "direction": "Long",
+      "score": 52,
+      "levels": {
+        "pmh": 9.98,
+        "pml": 9.71,
+        "pdh": 9.6,
+        "pdl": 8.57,
+        "pdc": 9.35,
+        "other": [
+          {
+            "label": "20 日高",
+            "price": 9.72
+          },
+          {
+            "label": "昨日高",
+            "price": 9.6
+          },
+          {
+            "label": "52 週高",
+            "price": 24.41
+          }
+        ]
+      },
+      "why": "鎢礦股跟關鍵礦產股一齊升：盤前升約 4.4%（IBKR 即時 9.76），RVOL 4.2，盤前成交約 34 萬股（IBKR）／16 萬股（Alpaca）。",
+      "catalyst": "Seeking Alpha：「Biggest stock movers Monday: ALM, USAR, UUUU, CRML…」；冇搵到 Almonty 自己今日嘅消息，跟板塊，所以 C 級。",
+      "technical": "日線橫行（mixed）：昨日收 9.35 高過 20 日線 7.84 同 50 日線 8.19。今日跳空高過昨日高 9.60 同 20 日高 9.72；盤前 9.71–9.98，貼住 5 分鐘 EMA 9（−0.01%）。",
+      "setup": "開市推動：09:35 後升穿盤前高 9.98 先入；未到就唔做",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:12）：QQQ −0.99%、SPY −0.62%、IWM −0.50%、SMH −2.06%、VIX 17.13（+15.6%，IBKR 延遲報價）。大市偏弱：特朗普冇簽名就令收緊對華晶片出口嘅法案生效（Stocktwits、TradingView），Nvidia、Micron 盤前跌；美國空襲古巴（MarketWatch）；比特幣跌，加密股盤前跌（Investing.com）。稀土股反而再升（Investing.com：「Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps」）。今日冇高影響經濟數據（Nasdaq 日曆日期錯開一日，冇用）。",
+        "fundamentals": "冇自己消息，跟關鍵礦產板塊。",
+        "technical": "升穿 10.00 整數關口之後上面冇近期阻力（52 週高 24.41 好遠）。ATR 0.64（6.8%）。",
+        "tape": "盤前成交約 34 萬股（IBKR），買 9.76／賣 9.82，差價約 0.6%。",
+        "intuition": "信心低：冇自己消息，C 級，細注。"
+      },
+      "trade": {
+        "side": "Long",
+        "trigger": "09:35 後升穿盤前高 9.98，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+        "entry": 10.01,
+        "stop": 9.69,
+        "target1": 10.65,
+        "target2": 10.97,
+        "rr": 2
+      },
+      "plan": {
+        "long": "升穿 9.98 用 Buy Stop 10.01 入，Stop 9.69（0.5 ATR），T1 10.65、T2 10.97；+1R（10.33）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+        "short": "唔做沽空：消息正面。",
+        "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。大市（QQQ −1.0%）偏弱：入場前 QQQ 要喺 VWAP 上面先做，否則今日唔做；細注。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 35 次、贏 3 次、約 −23.7R。"
+      },
+      "risks": [
+        "今日冇自己消息，原因係跟板塊",
+        "Alpaca 盤前成交約 16 萬股，低過 20 萬股標準",
+        "盤前價貼住 5 分鐘 EMA 9（−0.01%）：開市要企穩 EMA 9 上面先考慮",
+        "4 隻做多候選股都係稀土／關鍵礦產題材，會一齊郁：唔好同時重注幾隻，揀最強嗰隻就夠",
+        "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
+      ],
+      "lists": [
+        "IBKR 升幅掃描"
+      ],
+      "ibkr": {
+        "at": "2026-12-28T13:12:27.222Z",
+        "atET": "08:12",
+        "status": "REALTIME",
+        "last": 9.76,
+        "ts": "2026-12-28T12:51:54.000Z",
+        "halted": false,
+        "bid": 9.76,
+        "ask": 9.82,
+        "bidSize": 3,
+        "askSize": 1,
+        "volume": 336747.611807,
+        "chgPct": 4.39,
+        "spread": 0.06,
+        "spreadPct": 0.613,
+        "gapNow": 4.39
+      },
+      "spreadFrom": "IBKR"
+    },
+    {
+      "sym": "SMCI",
+      "price": 26,
+      "prevClose": 27.68,
+      "gapPct": -6.03,
+      "pmVolume": 582719,
+      "pmVolPct": 1.92,
+      "avgVolume": 30389923,
+      "rvol": 2.23,
+      "spread": 0.11,
+      "spreadPct": 0.42,
+      "atr": 1.57,
+      "atrPct": 5.67,
+      "mktCapB": 17.21,
+      "floatM": 577.76,
+      "rsQqq": -5.04,
+      "rsSpy": -5.42,
+      "ema9": 25.95,
+      "ema9Pct": 0.23,
+      "ema9Step": "5m",
+      "ema9Daily": 25.68,
+      "dailyTrend": "mixed",
+      "news": [
+        {
+          "title": "SMCI Stock Sinks 6% as Supermicro Share Authorization Plan Stirs Dilution Fears",
+          "source": "CoinCodex（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOWVpa2w5RWY5RjYxZy04Uy1aaExGWC1abnRTa0JXc2xrbWhCNjZOUEVFb09Td3hucHpYd2YwWU5PaWVKMlZfbVJZTktONGpDQnNvb1J1MkdkQjBoSVVLb3oxZ2k1UW1NNlQxVkJEcWFSSVZnMUZpRF9Uc2F2Q2gyblVWNXJCN25Gd0hhV3N6R3U2RGFuQW04bWlUZGIwck05UTlsM0J2QXpsbmVFangzNy14blN4QQ?oc=5",
+          "time": "2026-12-28T12:59"
+        },
+        {
+          "title": "Stock Market Today: Dow Jones, S&P 500 Futures Fall After Trump Announces US Strike on Cuba— SMCI, RKLB, NVDA in Focus",
+          "source": "TradingView（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPZUxsa2dod29qYmpZemw2UWloZ05jT2ZreXhQSGpjNE8xMnB2c1hnWjU3eUZqZ3RBZmk1cWxvRWlHcmwxS1BCaXhQWkFMY0pQX1ZMVXRHMHhlMjU4Sk1FaXdJOGtBNWRSNVJUWkpJS3ZacGRDUjM1eGY0enFYQmlhOTkycDJZVC1aYmtKN1VaZVRweHdUdTZaTkVUcF9CZkNlR1NhQnctNFRoYWs3RHEzRTF5Ym9uQ2NWNkUwNUhhWFh0MnBoR0MxOVdSOFJvMExBdEctX2pKWW9sUERheGd0YzVrMGlraUF3eFg4dWp5NEhvRUhWd0JUcUNZcnY0X2JfTXc?oc=5",
+          "time": "2026-12-28T10:15"
+        },
+        {
+          "title": "SMCI Aug 2027 20.000 put (SMCI270820P00020000) Stock Price, News, Quote & History",
+          "source": "Yahoo! Finance Canada（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56clBuTEVQc1VSLW84emdoaXdQYlVTY1dtN0ZCeC1yeFh0XzNGZXk3eW4wOGNjS0d5TTk2ekxUNTN2T0N1NGY4M01oM3otcEY0NXd4dWhHUmlYUXdUXzFqa0dRR2U1Zw?oc=5",
+          "time": "2026-12-28T05:28"
+        },
+        {
+          "title": "Nvidia Stock Hobbles Into New Year on Perfect Storm of Bad Omens",
+          "source": "Finviz",
+          "url": "https://www.barrons.com/articles/nvidia-stock-china-chip-exports-trump-3027daaf?mod=bar_FV",
+          "time": ""
+        }
+      ],
+      "name": "Super Micro Computer",
+      "grade": "C",
+      "beginner": "高風險",
+      "direction": "Short",
+      "score": 52,
+      "levels": {
+        "pmh": 26.43,
+        "pml": 25.83,
+        "pdh": 28.3,
+        "pdl": 27.26,
+        "pdc": 27.68,
+        "other": [
+          {
+            "label": "20 日線",
+            "price": 24.34
+          },
+          {
+            "label": "50 日線",
+            "price": 27.37
+          },
+          {
+            "label": "昨日低",
+            "price": 27.26
+          }
+        ]
+      },
+      "why": "Supermicro 增發股份授權計劃引起攤薄憂慮，加上晶片出口法案生效：盤前跌約 6.1%（IBKR 即時 26.00），RVOL 2.2，盤前成交約 177 萬股（IBKR）。",
+      "catalyst": "CoinCodex：「SMCI Stock Sinks 6% as Supermicro Share Authorization Plan Stirs Dilution Fears」；TradingView 將 SMCI 列入今日焦點。增發授權屬中度利淡；具體細節未經 SEC 文件核實，所以 C 級。",
+      "technical": "日線橫行（mixed）：昨日收 27.68 高過 20 日線 24.34，貼住 50 日線 27.37。今日跳空跌穿昨日低 27.26；盤前 25.83–26.43，但價格喺 5 分鐘 EMA 9 上面少少（+0.23%）。",
+      "setup": "開市推動（向下）：09:35 後跌穿盤前低 25.83 先沽；未到就等反彈到 EMA 9 受阻",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:12）：QQQ −0.99%、SPY −0.62%、IWM −0.50%、SMH −2.06%、VIX 17.13（+15.6%，IBKR 延遲報價）。大市偏弱：特朗普冇簽名就令收緊對華晶片出口嘅法案生效（Stocktwits、TradingView），Nvidia、Micron 盤前跌；美國空襲古巴（MarketWatch）；比特幣跌，加密股盤前跌（Investing.com）。稀土股反而再升（Investing.com：「Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps」）。今日冇高影響經濟數據（Nasdaq 日曆日期錯開一日，冇用）。 大市弱對沽空有利。",
+        "fundamentals": "增發授權可能攤薄股東權益。",
+        "technical": "跌穿 25.82 之後，下面 24.34（20 日線）喺 T1 24.24 附近，可能有支持。上面 26.43（盤前高）同 27.26（昨日低）係阻力。ATR 1.57（5.7%）。",
+        "tape": "盤前成交約 177 萬股（IBKR），買 25.97／賣 26.08，差價約 0.4%。",
+        "intuition": "信心低：消息未經 SEC 核實、盤前喺 EMA 9 上面，C 級，細注。"
+      },
+      "trade": {
+        "side": "Short",
+        "trigger": "09:35 後跌穿盤前低 25.83，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 下面，入場前 QQQ 喺 VWAP 下面",
+        "entry": 25.82,
+        "stop": 26.61,
+        "target1": 24.24,
+        "target2": 23.45,
+        "rr": 2
+      },
+      "plan": {
+        "long": "唔做多：消息利淡。",
+        "short": "跌穿 25.83 用 Sell Stop 25.82 沽，Stop 26.61（0.5 ATR），T1 24.24、T2 23.45；到 24.34（20 日線）見承接就先減注。 11:30 前未觸發就放棄。呢個係跌穿計劃：價格要先跌穿入場價先入場。",
+        "noTrade": "09:30–09:35 唔入場；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 上面就唔沽；11:30 前未觸發就放棄。開市企返 26.43（盤前高）上面就唔沽。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 35 次、贏 3 次、約 −23.7R。"
+      },
+      "risks": [
+        "增發授權消息未經 SEC 文件核實",
+        "盤前價喺 5 分鐘 EMA 9 上面（+0.23%）：開市要跌返 EMA 9 下面先考慮",
+        "20 日線 24.34 貼近 T1，可能有支持",
+        "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
+      ],
+      "lists": [
+        "IBKR 跌幅掃描"
+      ],
+      "ibkr": {
+        "at": "2026-12-28T13:12:27.222Z",
+        "atET": "08:12",
+        "status": "REALTIME",
+        "last": 26,
+        "ts": "2026-12-28T13:03:09.000Z",
+        "halted": false,
+        "bid": 25.97,
+        "ask": 26.08,
+        "bidSize": 205,
+        "askSize": 1,
+        "volume": 1773785.355459,
+        "chgPct": -6.07,
+        "spread": 0.11,
+        "spreadPct": 0.423,
+        "gapNow": -6.07
+      },
+      "spreadFrom": "IBKR"
     }
-   ],
-   "name": "USA Rare Earth",
-   "grade": "C",
-   "beginner": "高風險",
-   "direction": "Long",
-   "score": 56,
-   "levels": {
-    "pmh": 6.95,
-    "pml": 6.35,
-    "pdh": 6.5,
-    "pdl": 5.24,
-    "pdc": 6.1,
-    "other": [
-     {
-      "label": "20 日線",
-      "price": 6.24
-     },
-     {
-      "label": "50 日線",
-      "price": 7.64
-     },
-     {
-      "label": "昨日高",
-      "price": 6.5
-     }
-    ]
-   },
-   "why": "稀土股齊升：USA Rare Earth 盤前升約 9.4%（IBKR 即時 6.66），RVOL 4.3，盤前成交約 1,160 萬股（IBKR），係今日最活躍嘅稀土股；但日線跌勢。",
-   "catalyst": "kalkine：「Why Is USA Rare Earth Up 12.7% Pre-Market as Critical Metals Jumps 14.6%」；Investing.com 盤前異動：USA Rare Earth 急升；同晶片出口法案生效有關。日線跌勢，所以 C 級。",
-   "technical": "日線跌勢：昨日收 6.10 低過 50 日線 7.64，但企返 20 日線 6.24 上面。今日跳空高過昨日高 6.50；盤前 6.35–6.95，IBKR 即時價喺盤前高下面。",
-   "setup": "開市推動：09:35 後升穿盤前高 6.95 先入；未到就唔做",
-   "pillars": {
-    "bigPicture": "IBKR 即時（08:12）：QQQ −0.99%、SPY −0.62%、IWM −0.50%、SMH −2.06%、VIX 17.13（+15.6%，IBKR 延遲報價）。大市偏弱：特朗普冇簽名就令收緊對華晶片出口嘅法案生效（Stocktwits、TradingView），Nvidia、Micron 盤前跌；美國空襲古巴（MarketWatch）；比特幣跌，加密股盤前跌（Investing.com）。稀土股反而再升（Investing.com：「Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps」）。今日冇高影響經濟數據（Nasdaq 日曆日期錯開一日，冇用）。",
-    "fundamentals": "跟稀土板塊消息。",
-    "technical": "入場 6.97 之後，上面 7.64（50 日線）喺 T1 7.71 之前，係大阻力。ATR 0.75（12.3%），波幅大。",
-    "tape": "盤前成交約 1,160 萬股（IBKR），買 6.65／賣 6.67，差價細。",
-    "intuition": "信心低：日線跌勢，C 級，細注。"
-   },
-   "trade": {
-    "side": "Long",
-    "trigger": "09:35 後升穿盤前高 6.95，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
-    "entry": 6.97,
-    "stop": 6.6,
-    "target1": 7.71,
-    "target2": 8.08,
-    "rr": 2
-   },
-   "plan": {
-    "long": "升穿 6.95 用 Buy Stop 6.97 入，Stop 6.60（0.5 ATR），T1 7.71、T2 8.08；到 7.64（50 日線）見滯就先減注。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
-    "short": "唔做沽空：消息正面。",
-    "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。大市（QQQ −1.0%）偏弱：入場前 QQQ 要喺 VWAP 上面先做，否則今日唔做；日線跌勢，細注。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 35 次、贏 3 次、約 −23.7R。"
-   },
-   "risks": [
-    "日線跌勢",
-    "50 日線 7.64 喺 T1 之前，係大阻力",
-    "ATR 12.3%，波幅大，股數要細",
-    "4 隻做多候選股都係稀土／關鍵礦產題材，會一齊郁：唔好同時重注幾隻，揀最強嗰隻就夠",
-    "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
-   ],
-   "lists": [
-    "IBKR 升幅掃描",
-    "IBKR 短線成交掃描"
-   ],
-   "ibkr": {
-    "at": "2026-12-28T13:12:27.222Z",
-    "atET": "08:12",
-    "status": "REALTIME",
-    "last": 6.66,
-    "ts": "2026-12-28T13:10:57.000Z",
-    "halted": false,
-    "bid": 6.65,
-    "ask": 6.67,
-    "bidSize": 864,
-    "askSize": 1399,
-    "volume": 11615278.870162,
-    "chgPct": 9.36,
-    "spread": 0.02,
-    "spreadPct": 0.3,
-    "gapNow": 9.18
-   },
-   "spreadFrom": "IBKR"
-  },
-  {
-   "sym": "UUUU",
-   "price": 7.17,
-   "prevClose": 6.75,
-   "gapPct": 6.37,
-   "pmVolume": 412151,
-   "pmVolPct": 3.01,
-   "avgVolume": 13699871,
-   "rvol": 2.2,
-   "spread": 0.05,
-   "spreadPct": 0.7,
-   "atr": 0.51,
-   "atrPct": 7.56,
-   "mktCapB": 1.9,
-   "floatM": 260.8,
-   "rsQqq": 7.36,
-   "rsSpy": 6.98,
-   "ema9": 7.18,
-   "ema9Pct": -0.02,
-   "ema9Step": "5m",
-   "ema9Daily": 6.05,
-   "dailyTrend": "mixed",
-   "news": [
+  ],
+  "watch": [
     {
-     "title": "Biggest stock movers Monday: ALM, USAR, UUUU, CRML, RCAT, AGLT, and others",
-     "source": "Seeking Alpha",
-     "url": "https://seekingalpha.com/symbol/UUUU/news?source=feed_symbol_UUUU",
-     "time": "2026-12-28T09:35"
-    },
-    {
-     "title": "UUUU Breaks Below $6.78 Support",
-     "source": "Stock Traders Daily（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUDhPZnVQc1ZpVDRfb0VJUi0tQkktaHNCS0h6VnV6SUptc1k2STdibEF5NVgzUlFxVVFFSXFRRGgwT1kySElRSElFUHdDc2pVZHdkQmFlMmZsR1RGR2RGRkExNUFxdExuN3NtM0E5ODl0dFNVZVE4a2E5aXFiVjNGUjA3Tjhrd1JPVFdBb2QxT1cteDN1LVdQeERlYXJ4OFZoUFhVQkJHNXhpaU9yVmttU01DSXFiZnZ5NXZyRUM3Zw?oc=5",
-     "time": "2026-12-28T09:18"
-    },
-    {
-     "title": "UUUU Dec 2026 8.000 call (UUUU261231C00008000) stock price, news, quote and history",
-     "source": "Yahoo Finance UK（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Td1pBVG0xQWg4V3VRM1FSaEJWWXhOSG9UajZ0TE1uT25wQXJxNnJabVNQd0RLX3FMZk5RVWZpdlRGRl8zcXMwZzFzV0Nxc0loV1BXc1BkRW50QUEzQkxSMUZrX0xqdw?oc=5",
-     "time": "2026-12-28T08:38"
-    },
-    {
-     "title": "UUUU Dec 2026 4.500 put (UUUU261231P00004500) interactive stock chart",
-     "source": "Yahoo Finance UK（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6bW1yNkhhb0dCc1dBeEVhai1VZnFXT0Q0WnpVSzJuNlBvaFlIMnBzVGRDa1hwM1RfOVlGa3VPNVVtWl9MeVNRYnNua09JVEV3bVhkUnVIa1VtZHJfNUpmdFBDczlVOU4xRFN3a1hR?oc=5",
-     "time": "2026-12-28T08:16"
+      "sym": "KTOS",
+      "why": "盤前升 3%、RVOL 8.7，但盤前成交約 8 萬股、差價 1.4%；開市首 5 分鐘成交夠平時 2 倍兼差價收窄先睇。"
     }
-   ],
-   "name": "Energy Fuels",
-   "grade": "C",
-   "beginner": "高風險",
-   "direction": "Long",
-   "score": 54,
-   "levels": {
-    "pmh": 7.29,
-    "pml": 7.08,
-    "pdh": 7,
-    "pdl": 6.2,
-    "pdc": 6.75,
-    "other": [
-     {
-      "label": "昨日高",
-      "price": 7
-     },
-     {
-      "label": "20 日高",
-      "price": 7.01
-     },
-     {
-      "label": "50 日線",
-      "price": 6.53
-     }
-    ]
-   },
-   "why": "稀土股齊升：Energy Fuels 盤前升約 6.2%（IBKR 即時 7.17），RVOL 2.2（啱啱夠），盤前成交約 98 萬股（IBKR），已經高過 20 日高 7.01。",
-   "catalyst": "Seeking Alpha 將 UUUU 列入今日最大異動股；冇公司自己嘅新消息，跟稀土板塊。RVOL 啱啱夠，所以 C 級。",
-   "technical": "日線橫行（mixed）：昨日收 6.75 高過 20 日線 5.83 同 50 日線 6.53。今日跳空高過昨日高 7.00 同 20 日高 7.01；盤前 7.08–7.29，貼住 5 分鐘 EMA 9（−0.02%）。",
-   "setup": "開市推動：09:35 後升穿盤前高 7.29 先入；未到就唔做",
-   "pillars": {
-    "bigPicture": "IBKR 即時（08:12）：QQQ −0.99%、SPY −0.62%、IWM −0.50%、SMH −2.06%、VIX 17.13（+15.6%，IBKR 延遲報價）。大市偏弱：特朗普冇簽名就令收緊對華晶片出口嘅法案生效（Stocktwits、TradingView），Nvidia、Micron 盤前跌；美國空襲古巴（MarketWatch）；比特幣跌，加密股盤前跌（Investing.com）。稀土股反而再升（Investing.com：「Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps」）。今日冇高影響經濟數據（Nasdaq 日曆日期錯開一日，冇用）。",
-    "fundamentals": "稀土同鈾業務，跟板塊。",
-    "technical": "升穿 7.29 之後上面冇近期日線阻力（52 週高 27.90 好遠）；下面 7.00–7.01 係支持。ATR 0.51（7.6%）。",
-    "tape": "盤前成交約 98 萬股（IBKR），買 7.15／賣 7.20，差價約 0.7%。",
-    "intuition": "信心低：RVOL 啱啱夠、冇自己消息。"
-   },
-   "trade": {
-    "side": "Long",
-    "trigger": "09:35 後升穿盤前高 7.29，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
-    "entry": 7.32,
-    "stop": 7.07,
-    "target1": 7.82,
-    "target2": 8.07,
-    "rr": 2
-   },
-   "plan": {
-    "long": "升穿 7.29 用 Buy Stop 7.32 入，Stop 7.07（0.5 ATR），T1 7.82、T2 8.07；+1R（7.57）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
-    "short": "唔做沽空：消息正面。",
-    "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。大市（QQQ −1.0%）偏弱：入場前 QQQ 要喺 VWAP 上面先做，否則今日唔做；跌穿 7.00 就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 35 次、贏 3 次、約 −23.7R。"
-   },
-   "risks": [
-    "RVOL 2.2，啱啱夠標準",
-    "盤前價貼住 5 分鐘 EMA 9（−0.02%）：開市要企穩 EMA 9 上面先考慮",
-    "4 隻做多候選股都係稀土／關鍵礦產題材，會一齊郁：唔好同時重注幾隻，揀最強嗰隻就夠",
-    "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
-   ],
-   "lists": [
-    "IBKR 升幅掃描"
-   ],
-   "ibkr": {
-    "at": "2026-12-28T13:12:27.222Z",
-    "atET": "08:12",
-    "status": "REALTIME",
-    "last": 7.17,
-    "ts": "2026-12-28T13:08:46.000Z",
-    "halted": false,
-    "bid": 7.15,
-    "ask": 7.2,
-    "bidSize": 450,
-    "askSize": 12038,
-    "volume": 984653.410468,
-    "chgPct": 6.22,
-    "spread": 0.05,
-    "spreadPct": 0.697,
-    "gapNow": 6.22
-   },
-   "spreadFrom": "IBKR"
-  },
-  {
-   "sym": "ALM",
-   "price": 9.76,
-   "prevClose": 9.35,
-   "gapPct": 4.81,
-   "pmVolume": 160845,
-   "pmVolPct": 2.16,
-   "avgVolume": 7441151,
-   "rvol": 4.18,
-   "spread": 0.06,
-   "spreadPct": 0.61,
-   "atr": 0.64,
-   "atrPct": 6.84,
-   "mktCapB": 2.79,
-   "floatM": 212.91,
-   "rsQqq": 5.8,
-   "rsSpy": 5.42,
-   "ema9": 9.8,
-   "ema9Pct": -0.01,
-   "ema9Step": "5m",
-   "ema9Daily": 8.38,
-   "dailyTrend": "mixed",
-   "news": [
+  ],
+  "avoid": [
     {
-     "title": "Tesla deliveries preview: Europe strength puts the annual record in sight (TSLA)",
-     "source": "Seeking Alpha（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRUc3ejFvWXFUVzhyR0tlVmdIUDVfSm1YcG1TY05hbU0zTzlLVmxvaE9nTEp3YmgyQ01MVEtlcDlZYkpQWEpGZ0dsRmhrOFI2Y2UxYjZvN3JzXzFweEVwU1VGSFdFSWdOaDBJQkVleFZ5S2lfbkJQaEFJTzBNUjJydkpWbWh4VUx0cE5pNjB5Q3poYmNMTVVBYS13NHN3OEx5aU9LYkJlbWxlelBYWUo4?oc=5",
-     "time": "2026-12-28T12:23"
-    },
-    {
-     "title": "Twilio: More Selling Pressure As CPaaS Growth Decelerates - Reiterate Hold (NYSE:TWLO)",
-     "source": "Seeking Alpha（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR3cxRzFVOGg3d0dQRUQzenUxTDd0TWJUdFh4aGt6N2FHU1dMemtsTy1QdFRPWk1YazdRT3lIZTBWd181ZUJmT2I5WnJ4VnUwWk0yLVpjOU1hMWZuYjNZNWM3bUZxME1xRWpzeDhZWmlTNm1MMWVqVlBXZjFlRWlxRWYyZW1lWWcyMjBXM3d2WjBoQ0ZiQzJJTDhNVWNVcnRJd0lRam4yU3l0Y3lBZjkxM2JtOTNsdw?oc=5",
-     "time": "2026-12-28T12:01"
-    },
-    {
-     "title": "Outfront Media: More Billboard Revenue, Little Extra Profit (NYSE:OUT)",
-     "source": "Seeking Alpha（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV1hGMmswdlhCMnozdU5lMnItZ3ViUmdSNVNhZzNnRDBnUUI0MVptRGJLbU12SzQyenhrSVlXaUo0RXNTVHZkQ3NvQjIwcXQ3N3daWFota0d5S2tPQlRrdzNCNTkzeldGU2syTzVSRjJPU2dsczZ4dnY0UkRramhGRDR3OE13T2RfUG9BUnI4WXdhNkY2SE5pYTdsNERBYWVxQnBXQTBDbS1QQk5VeHNwelRZdlRGSWZZWk84Wll6ZEE?oc=5",
-     "time": "2026-12-28T11:39"
-    },
-    {
-     "title": "Ten most overbought energy stocks heading into year-end 2026 (XLE)",
-     "source": "Seeking Alpha（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVTlyaXVLdXNoelJ0ZmNZYzFrT0R1SVJWcEM1ZjNtQUFBS0ZiT1k0eUlhUkhiZlJ5aEtGbDlOcVlOckE0SE9fUktiTWMzV1ZsSjgtT3A5UThDZTEzTjVvbi1KWjJEU0Q1dDItSUlkWG5JRTg1YTRyeVRod09qRlloblBKUmhoQlFfc1FsSlZqakJMRXQ0aW1jX0hTNkNVTG8?oc=5",
-     "time": "2026-12-28T11:36"
+      "sym": "FRSX",
+      "why": "盤前升 30%，但流通股數據缺失、差價 1.2%，原因未核實。"
     }
-   ],
-   "name": "Almonty Industries",
-   "grade": "C",
-   "beginner": "高風險",
-   "direction": "Long",
-   "score": 52,
-   "levels": {
-    "pmh": 9.98,
-    "pml": 9.71,
-    "pdh": 9.6,
-    "pdl": 8.57,
-    "pdc": 9.35,
-    "other": [
-     {
-      "label": "20 日高",
-      "price": 9.72
-     },
-     {
-      "label": "昨日高",
-      "price": 9.6
-     },
-     {
-      "label": "52 週高",
-      "price": 24.41
-     }
-    ]
-   },
-   "why": "鎢礦股跟關鍵礦產股一齊升：盤前升約 4.4%（IBKR 即時 9.76），RVOL 4.2，盤前成交約 34 萬股（IBKR）／16 萬股（Alpaca）。",
-   "catalyst": "Seeking Alpha：「Biggest stock movers Monday: ALM, USAR, UUUU, CRML…」；冇搵到 Almonty 自己今日嘅消息，跟板塊，所以 C 級。",
-   "technical": "日線橫行（mixed）：昨日收 9.35 高過 20 日線 7.84 同 50 日線 8.19。今日跳空高過昨日高 9.60 同 20 日高 9.72；盤前 9.71–9.98，貼住 5 分鐘 EMA 9（−0.01%）。",
-   "setup": "開市推動：09:35 後升穿盤前高 9.98 先入；未到就唔做",
-   "pillars": {
-    "bigPicture": "IBKR 即時（08:12）：QQQ −0.99%、SPY −0.62%、IWM −0.50%、SMH −2.06%、VIX 17.13（+15.6%，IBKR 延遲報價）。大市偏弱：特朗普冇簽名就令收緊對華晶片出口嘅法案生效（Stocktwits、TradingView），Nvidia、Micron 盤前跌；美國空襲古巴（MarketWatch）；比特幣跌，加密股盤前跌（Investing.com）。稀土股反而再升（Investing.com：「Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps」）。今日冇高影響經濟數據（Nasdaq 日曆日期錯開一日，冇用）。",
-    "fundamentals": "冇自己消息，跟關鍵礦產板塊。",
-    "technical": "升穿 10.00 整數關口之後上面冇近期阻力（52 週高 24.41 好遠）。ATR 0.64（6.8%）。",
-    "tape": "盤前成交約 34 萬股（IBKR），買 9.76／賣 9.82，差價約 0.6%。",
-    "intuition": "信心低：冇自己消息，C 級，細注。"
-   },
-   "trade": {
-    "side": "Long",
-    "trigger": "09:35 後升穿盤前高 9.98，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
-    "entry": 10.01,
-    "stop": 9.69,
-    "target1": 10.65,
-    "target2": 10.97,
-    "rr": 2
-   },
-   "plan": {
-    "long": "升穿 9.98 用 Buy Stop 10.01 入，Stop 9.69（0.5 ATR），T1 10.65、T2 10.97；+1R（10.33）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
-    "short": "唔做沽空：消息正面。",
-    "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。大市（QQQ −1.0%）偏弱：入場前 QQQ 要喺 VWAP 上面先做，否則今日唔做；細注。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 35 次、贏 3 次、約 −23.7R。"
-   },
-   "risks": [
-    "今日冇自己消息，原因係跟板塊",
-    "Alpaca 盤前成交約 16 萬股，低過 20 萬股標準",
-    "盤前價貼住 5 分鐘 EMA 9（−0.01%）：開市要企穩 EMA 9 上面先考慮",
-    "4 隻做多候選股都係稀土／關鍵礦產題材，會一齊郁：唔好同時重注幾隻，揀最強嗰隻就夠",
-    "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
-   ],
-   "lists": [
-    "IBKR 升幅掃描"
-   ],
-   "ibkr": {
-    "at": "2026-12-28T13:12:27.222Z",
-    "atET": "08:12",
-    "status": "REALTIME",
-    "last": 9.76,
-    "ts": "2026-12-28T12:51:54.000Z",
-    "halted": false,
-    "bid": 9.76,
-    "ask": 9.82,
-    "bidSize": 3,
-    "askSize": 1,
-    "volume": 336747.611807,
-    "chgPct": 4.39,
-    "spread": 0.06,
-    "spreadPct": 0.613,
-    "gapNow": 4.39
-   },
-   "spreadFrom": "IBKR"
-  },
-  {
-   "sym": "SMCI",
-   "price": 26,
-   "prevClose": 27.68,
-   "gapPct": -6.03,
-   "pmVolume": 582719,
-   "pmVolPct": 1.92,
-   "avgVolume": 30389923,
-   "rvol": 2.23,
-   "spread": 0.11,
-   "spreadPct": 0.42,
-   "atr": 1.57,
-   "atrPct": 5.67,
-   "mktCapB": 17.21,
-   "floatM": 577.76,
-   "rsQqq": -5.04,
-   "rsSpy": -5.42,
-   "ema9": 25.95,
-   "ema9Pct": 0.23,
-   "ema9Step": "5m",
-   "ema9Daily": 25.68,
-   "dailyTrend": "mixed",
-   "news": [
+  ],
+  "news": [
     {
-     "title": "SMCI Stock Sinks 6% as Supermicro Share Authorization Plan Stirs Dilution Fears",
-     "source": "CoinCodex（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOWVpa2w5RWY5RjYxZy04Uy1aaExGWC1abnRTa0JXc2xrbWhCNjZOUEVFb09Td3hucHpYd2YwWU5PaWVKMlZfbVJZTktONGpDQnNvb1J1MkdkQjBoSVVLb3oxZ2k1UW1NNlQxVkJEcWFSSVZnMUZpRF9Uc2F2Q2gyblVWNXJCN25Gd0hhV3N6R3U2RGFuQW04bWlUZGIwck05UTlsM0J2QXpsbmVFangzNy14blN4QQ?oc=5",
-     "time": "2026-12-28T12:59"
+      "title": "Crypto stocks slide premarket as Bitcoin drops on chip-curb jitters",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/crypto-stocks-slide-premarket-as-bitcoin-drops-on-chipcurb-jitters-5104513",
+      "time": "2026-12-28T12:42"
     },
     {
-     "title": "Stock Market Today: Dow Jones, S&P 500 Futures Fall After Trump Announces US Strike on Cuba— SMCI, RKLB, NVDA in Focus",
-     "source": "TradingView（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPZUxsa2dod29qYmpZemw2UWloZ05jT2ZreXhQSGpjNE8xMnB2c1hnWjU3eUZqZ3RBZmk1cWxvRWlHcmwxS1BCaXhQWkFMY0pQX1ZMVXRHMHhlMjU4Sk1FaXdJOGtBNWRSNVJUWkpJS3ZacGRDUjM1eGY0enFYQmlhOTkycDJZVC1aYmtKN1VaZVRweHdUdTZaTkVUcF9CZkNlR1NhQnctNFRoYWs3RHEzRTF5Ym9uQ2NWNkUwNUhhWFh0MnBoR0MxOVdSOFJvMExBdEctX2pKWW9sUERheGd0YzVrMGlraUF3eFg4dWp5NEhvRUhWd0JUcUNZcnY0X2JfTXc?oc=5",
-     "time": "2026-12-28T10:15"
+      "title": "Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5104498",
+      "time": "2026-12-28T12:27"
     },
     {
-     "title": "SMCI Aug 2027 20.000 put (SMCI270820P00020000) Stock Price, News, Quote & History",
-     "source": "Yahoo! Finance Canada（Google News）",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56clBuTEVQc1VSLW84emdoaXdQYlVTY1dtN0ZCeC1yeFh0XzNGZXk3eW4wOGNjS0d5TTk2ekxUNTN2T0N1NGY4M01oM3otcEY0NXd4dWhHUmlYUXdUXzFqa0dRR2U1Zw?oc=5",
-     "time": "2026-12-28T05:28"
-    },
-    {
-     "title": "Nvidia Stock Hobbles Into New Year on Perfect Storm of Bad Omens",
-     "source": "Finviz",
-     "url": "https://www.barrons.com/articles/nvidia-stock-china-chip-exports-trump-3027daaf?mod=bar_FV",
-     "time": ""
+      "title": "U.S. strikes Cuba. Why tech stocks were already falling.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818?mod=mw_rss_topstories",
+      "time": "2026-12-28T12:16"
     }
-   ],
-   "name": "Super Micro Computer",
-   "grade": "C",
-   "beginner": "高風險",
-   "direction": "Short",
-   "score": 52,
-   "levels": {
-    "pmh": 26.43,
-    "pml": 25.83,
-    "pdh": 28.3,
-    "pdl": 27.26,
-    "pdc": 27.68,
-    "other": [
-     {
-      "label": "20 日線",
-      "price": 24.34
-     },
-     {
-      "label": "50 日線",
-      "price": 27.37
-     },
-     {
-      "label": "昨日低",
-      "price": 27.26
-     }
-    ]
-   },
-   "why": "Supermicro 增發股份授權計劃引起攤薄憂慮，加上晶片出口法案生效：盤前跌約 6.1%（IBKR 即時 26.00），RVOL 2.2，盤前成交約 177 萬股（IBKR）。",
-   "catalyst": "CoinCodex：「SMCI Stock Sinks 6% as Supermicro Share Authorization Plan Stirs Dilution Fears」；TradingView 將 SMCI 列入今日焦點。增發授權屬中度利淡；具體細節未經 SEC 文件核實，所以 C 級。",
-   "technical": "日線橫行（mixed）：昨日收 27.68 高過 20 日線 24.34，貼住 50 日線 27.37。今日跳空跌穿昨日低 27.26；盤前 25.83–26.43，但價格喺 5 分鐘 EMA 9 上面少少（+0.23%）。",
-   "setup": "開市推動（向下）：09:35 後跌穿盤前低 25.83 先沽；未到就等反彈到 EMA 9 受阻",
-   "pillars": {
-    "bigPicture": "IBKR 即時（08:12）：QQQ −0.99%、SPY −0.62%、IWM −0.50%、SMH −2.06%、VIX 17.13（+15.6%，IBKR 延遲報價）。大市偏弱：特朗普冇簽名就令收緊對華晶片出口嘅法案生效（Stocktwits、TradingView），Nvidia、Micron 盤前跌；美國空襲古巴（MarketWatch）；比特幣跌，加密股盤前跌（Investing.com）。稀土股反而再升（Investing.com：「Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps」）。今日冇高影響經濟數據（Nasdaq 日曆日期錯開一日，冇用）。 大市弱對沽空有利。",
-    "fundamentals": "增發授權可能攤薄股東權益。",
-    "technical": "跌穿 25.82 之後，下面 24.34（20 日線）喺 T1 24.24 附近，可能有支持。上面 26.43（盤前高）同 27.26（昨日低）係阻力。ATR 1.57（5.7%）。",
-    "tape": "盤前成交約 177 萬股（IBKR），買 25.97／賣 26.08，差價約 0.4%。",
-    "intuition": "信心低：消息未經 SEC 核實、盤前喺 EMA 9 上面，C 級，細注。"
-   },
-   "trade": {
-    "side": "Short",
-    "trigger": "09:35 後跌穿盤前低 25.83，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 下面，入場前 QQQ 喺 VWAP 下面",
-    "entry": 25.82,
-    "stop": 26.61,
-    "target1": 24.24,
-    "target2": 23.45,
-    "rr": 2
-   },
-   "plan": {
-    "long": "唔做多：消息利淡。",
-    "short": "跌穿 25.83 用 Sell Stop 25.82 沽，Stop 26.61（0.5 ATR），T1 24.24、T2 23.45；到 24.34（20 日線）見承接就先減注。 11:30 前未觸發就放棄。呢個係跌穿計劃：價格要先跌穿入場價先入場。",
-    "noTrade": "09:30–09:35 唔入場；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 上面就唔沽；11:30 前未觸發就放棄。開市企返 26.43（盤前高）上面就唔沽。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 35 次、贏 3 次、約 −23.7R。"
-   },
-   "risks": [
-    "增發授權消息未經 SEC 文件核實",
-    "盤前價喺 5 分鐘 EMA 9 上面（+0.23%）：開市要跌返 EMA 9 下面先考慮",
-    "20 日線 24.34 貼近 T1，可能有支持",
-    "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
-   ],
-   "lists": [
-    "IBKR 跌幅掃描"
-   ],
-   "ibkr": {
-    "at": "2026-12-28T13:12:27.222Z",
-    "atET": "08:12",
-    "status": "REALTIME",
-    "last": 26,
-    "ts": "2026-12-28T13:03:09.000Z",
-    "halted": false,
-    "bid": 25.97,
-    "ask": 26.08,
-    "bidSize": 205,
-    "askSize": 1,
-    "volume": 1773785.355459,
-    "chgPct": -6.07,
-    "spread": 0.11,
-    "spreadPct": 0.423,
-    "gapNow": -6.07
-   },
-   "spreadFrom": "IBKR"
+  ],
+  "lesson": "MP 12/24 沽空中 Stop、今日又轉做多：題材股方向轉得好快，每日要用當日消息同價位重新判斷，唔好因為昨日方向而估今日。",
+  "disclaimer": "Day Trade 風險極高，可能損失全部本金。報告由 AI 整理；落單前請自行核對價位，並按自己嘅風險上限計股數。",
+  "preopen": {
+    "at": "2026-12-28T13:58:00.995Z",
+    "atET": "08:58",
+    "source": "IBKR",
+    "market": [
+      {
+        "sym": "QQQ",
+        "last": 675.87,
+        "chgPct": -0.73,
+        "status": "REALTIME"
+      },
+      {
+        "sym": "SPY",
+        "last": 736.59,
+        "chgPct": -0.49,
+        "status": "REALTIME"
+      },
+      {
+        "sym": "IWM",
+        "last": 267.03000000000003,
+        "chgPct": -0.39,
+        "status": "REALTIME"
+      }
+    ],
+    "items": [
+      {
+        "sym": "MP",
+        "side": "Long",
+        "entry": 44.2,
+        "stop": 42.57,
+        "target1": 47.46,
+        "last": 43.04,
+        "bid": 43.08,
+        "ask": 43.2,
+        "spreadPct": 0.278,
+        "gapNow": 3.56,
+        "gapReport": 4.5,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 0.36,
+        "status": "waiting",
+        "reason": "未到入場價 44.2（差 0.36 ATR）：按計劃等觸發；買賣差價 0.278% 偏闊",
+        "note": "由 08:12 嘅 43.59 回落到 43.04；09:35 後升穿 44.20 先入，入場前 QQQ 要喺 VWAP 上面。"
+      },
+      {
+        "sym": "USAR",
+        "side": "Long",
+        "entry": 6.97,
+        "stop": 6.6,
+        "target1": 7.71,
+        "last": 6.68,
+        "bid": 6.68,
+        "ask": 6.7,
+        "spreadPct": 0.299,
+        "gapNow": 9.51,
+        "gapReport": 9.02,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 0.39,
+        "status": "waiting",
+        "reason": "未到入場價 6.97（差 0.39 ATR）：按計劃等觸發；買賣差價 0.299% 偏闊",
+        "note": ""
+      },
+      {
+        "sym": "UUUU",
+        "side": "Long",
+        "entry": 7.32,
+        "stop": 7.07,
+        "target1": 7.82,
+        "last": 7.3500000000000005,
+        "bid": 7.3,
+        "ask": 7.37,
+        "spreadPct": 0.954,
+        "gapNow": 8.89,
+        "gapReport": 6.37,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": -0.06,
+        "status": "near",
+        "reason": "已經喺入場價 7.32 附近：09:35 後見到確認先入，唔好一開市即追；買賣差價 0.954% 偏闊",
+        "note": "IBKR 價 7.35 已經略高過入場價 7.32，差價約 1% 好闊；開市後回落再升穿 7.32 兼差價收窄先考慮，唔好追。"
+      },
+      {
+        "sym": "ALM",
+        "side": "Long",
+        "entry": 10.01,
+        "stop": 9.69,
+        "target1": 10.65,
+        "last": 9.8,
+        "bid": 9.75,
+        "ask": 9.84,
+        "spreadPct": 0.919,
+        "gapNow": 4.81,
+        "gapReport": 4.81,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 0.33,
+        "status": "waiting",
+        "reason": "未到入場價 10.01（差 0.33 ATR）：按計劃等觸發；買賣差價 0.919% 偏闊",
+        "note": "差價 0.9% 偏闊，開市差價未收窄就唔做。"
+      },
+      {
+        "sym": "SMCI",
+        "side": "Short",
+        "entry": 25.82,
+        "stop": 26.61,
+        "target1": 24.24,
+        "last": 26.27,
+        "bid": 26.26,
+        "ask": 26.35,
+        "spreadPct": 0.342,
+        "gapNow": -5.09,
+        "gapReport": -6.03,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 0.29,
+        "status": "waiting",
+        "reason": "未到入場價 25.82（差 0.29 ATR）：按計劃等觸發；買賣差價 0.342% 偏闊",
+        "note": ""
+      }
+    ],
+    "summary": "IBKR 即時（08:58）：QQQ −0.73%，大市仍然偏弱。Long 專區最好嘅 MP 回落到 43.04，離入場價 44.20 差 0.36 ATR，照等觸發；USAR 差 0.39、ALM 差 0.33 ATR；UUUU 已經升到 7.35，喺入場價 7.32 附近，唔好一開市追。沽空 SMCI 反彈到 26.27，離入場價 25.82 差 0.29 ATR，照等。冇計劃作廢。",
+    "newMovers": []
   }
- ],
- "watch": [
-  {
-   "sym": "KTOS",
-   "why": "盤前升 3%、RVOL 8.7，但盤前成交約 8 萬股、差價 1.4%；開市首 5 分鐘成交夠平時 2 倍兼差價收窄先睇。"
-  }
- ],
- "avoid": [
-  {
-   "sym": "FRSX",
-   "why": "盤前升 30%，但流通股數據缺失、差價 1.2%，原因未核實。"
-  }
- ],
- "news": [
-  {
-   "title": "Crypto stocks slide premarket as Bitcoin drops on chip-curb jitters",
-   "source": "Investing.com",
-   "url": "https://www.investing.com/news/stock-market-news/crypto-stocks-slide-premarket-as-bitcoin-drops-on-chipcurb-jitters-5104513",
-   "time": "2026-12-28T12:42"
-  },
-  {
-   "title": "Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps",
-   "source": "Investing.com",
-   "url": "https://www.investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5104498",
-   "time": "2026-12-28T12:27"
-  },
-  {
-   "title": "U.S. strikes Cuba. Why tech stocks were already falling.",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818?mod=mw_rss_topstories",
-   "time": "2026-12-28T12:16"
-  }
- ],
- "lesson": "MP 12/24 沽空中 Stop、今日又轉做多：題材股方向轉得好快，每日要用當日消息同價位重新判斷，唔好因為昨日方向而估今日。",
- "disclaimer": "Day Trade 風險極高，可能損失全部本金。報告由 AI 整理；落單前請自行核對價位，並按自己嘅風險上限計股數。"
 }
