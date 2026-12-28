@@ -1,6 +1,55 @@
 {
- "updated": "2026-12-24T13:57:55.112Z",
+ "updated": "2026-12-28T13:12:27.392Z",
  "days": [
+  {
+   "date": "2026-12-28",
+   "version": 3,
+   "status": "premarket",
+   "bias": "偏弱",
+   "headline": "晶片出口法案生效、美國空襲古巴，大市偏弱（QQQ −1.0%、VIX +15.6%）。稀土股再升：MP（again，轉做多）、USAR（C）、UUUU（C）、ALM（C）；沽空 S",
+   "n": 5,
+   "top": [
+    {
+     "sym": "MP",
+     "gapPct": 4.5,
+     "rvol": 3.87,
+     "beginner": "中等",
+     "grade": "B"
+    },
+    {
+     "sym": "USAR",
+     "gapPct": 9.02,
+     "rvol": 4.28,
+     "beginner": "高風險",
+     "grade": "C"
+    },
+    {
+     "sym": "UUUU",
+     "gapPct": 6.37,
+     "rvol": 2.2,
+     "beginner": "高風險",
+     "grade": "C"
+    },
+    {
+     "sym": "ALM",
+     "gapPct": 4.81,
+     "rvol": 4.18,
+     "beginner": "高風險",
+     "grade": "C"
+    },
+    {
+     "sym": "SMCI",
+     "gapPct": -6.03,
+     "rvol": 2.23,
+     "beginner": "高風險",
+     "grade": "C"
+    }
+   ],
+   "reviewed": false,
+   "again": [
+    "MP"
+   ]
+  },
   {
    "date": "2026-12-24",
    "version": 3,
@@ -17,7 +66,7 @@
      "grade": "C"
     }
    ],
-   "reviewed": false,
+   "reviewed": true,
    "preopen": "08:57",
    "again": [
     "MP"

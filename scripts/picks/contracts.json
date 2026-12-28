@@ -735,5 +735,10 @@
   "id": 797031797,
   "type": "STK",
   "name": "Almonty Industries"
+ },
+ "SMCI": {
+  "id": 731466419,
+  "type": "STK",
+  "name": "Super Micro Computer"
  }
 }
