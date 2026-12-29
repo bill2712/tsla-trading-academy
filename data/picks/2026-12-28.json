@@ -1179,5 +1179,66 @@
     ],
     "summary": "IBKR 即時（08:58）：QQQ −0.73%，大市仍然偏弱。Long 專區最好嘅 MP 回落到 43.04，離入場價 44.20 差 0.36 ATR，照等觸發；USAR 差 0.39、ALM 差 0.33 ATR；UUUU 已經升到 7.35，喺入場價 7.32 附近，唔好一開市追。沽空 SMCI 反彈到 26.27，離入場價 25.82 差 0.29 ATR，照等。冇計劃作廢。",
     "newMovers": []
+  },
+  "review": {
+    "writtenAt": "2026-12-29T13:09:33.740Z",
+    "summary": "主計劃冇成交：MP、UUUU、ALM 同沽空 SMCI 全部未到入場價；USAR 12:20 先升穿 6.97，已經過咗計劃寫明嘅 11:30 放棄時間，所以按計劃唔做（程式按收市計 −0.2R，唔計入）。大市偏弱，稀土股開市後回落（MP 收 42.10、ALM 收 9.36），A+ 過濾令我哋避開咗。後備 ORB（只作記錄）：UUUU 09:55 觸發 7.29、11:45 中 Stop，−1R；MP、ALM、SMCI 冇觸發。由 2026-10-29 起累計 36 次、贏 3 次、約 −24.7R。",
+    "items": [
+      {
+        "sym": "MP",
+        "open": 43,
+        "high": 43.73,
+        "low": 40.59,
+        "close": 42.1,
+        "chgFromOpenPct": -2.1,
+        "hitPmh": false,
+        "verdict": "未觸發（入場價冇到）｜後備 5 分鐘 ORB：入 43.74／Stop 42.11／目標 47 → 冇觸發",
+        "note": ""
+      },
+      {
+        "sym": "USAR",
+        "open": 6.7,
+        "high": 7.15,
+        "low": 6.19,
+        "close": 6.9,
+        "chgFromOpenPct": 2.91,
+        "hitPmh": true,
+        "verdict": "12:20 觸發 → 收市前未到 Stop／Target（收市計 -0.2R）",
+        "note": ""
+      },
+      {
+        "sym": "UUUU",
+        "open": 7.25,
+        "high": 7.3,
+        "low": 6.93,
+        "close": 7.13,
+        "chgFromOpenPct": -1.66,
+        "hitPmh": true,
+        "verdict": "未觸發（入場價冇到）｜後備 5 分鐘 ORB：入 7.29／Stop 7.05／目標 7.77 → 09:55 觸發，11:45 中 Stop（−1R）",
+        "note": ""
+      },
+      {
+        "sym": "ALM",
+        "open": 9.75,
+        "high": 9.88,
+        "low": 9.07,
+        "close": 9.36,
+        "chgFromOpenPct": -4,
+        "hitPmh": false,
+        "verdict": "未觸發（入場價冇到）｜後備 5 分鐘 ORB：入 9.89／Stop 9.57／目標 10.53 → 冇觸發",
+        "note": ""
+      },
+      {
+        "sym": "SMCI",
+        "open": 26.52,
+        "high": 27.09,
+        "low": 26.44,
+        "close": 26.74,
+        "chgFromOpenPct": 0.81,
+        "hitPmh": true,
+        "verdict": "未觸發（入場價冇到）｜後備 5 分鐘 ORB：入 26.43／Stop 26.97／目標 25.36 → 冇觸發",
+        "note": ""
+      }
+    ]
   }
 }

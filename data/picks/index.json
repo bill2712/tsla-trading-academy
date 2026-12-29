@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-28T13:58:13.385Z",
+ "updated": "2026-12-29T13:12:35.791Z",
  "days": [
+  {
+   "date": "2026-12-29",
+   "version": 3,
+   "status": "premarket",
+   "bias": "中性",
+   "headline": "大市平穩（QQQ −0.1%），年尾成交少，只有 2 隻合格：IONQ（B，加入 S&P MidCap 400）同 XPEV（C，子公司 AI 合作）。冇日線升勢做多股；昨日 5 ",
+   "n": 2,
+   "top": [
+    {
+     "sym": "IONQ",
+     "gapPct": 5.95,
+     "rvol": 2.59,
+     "beginner": "中等",
+     "grade": "B"
+    },
+    {
+     "sym": "XPEV",
+     "gapPct": 3.2,
+     "rvol": 2.64,
+     "beginner": "高風險",
+     "grade": "C"
+    }
+   ],
+   "reviewed": false,
+   "again": []
+  },
   {
    "date": "2026-12-28",
    "version": 3,
@@ -45,7 +71,7 @@
      "grade": "C"
     }
    ],
-   "reviewed": false,
+   "reviewed": true,
    "preopen": "08:58",
    "again": [
     "MP"
