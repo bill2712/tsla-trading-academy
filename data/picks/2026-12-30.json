@@ -1,0 +1,1103 @@
+{
+ "version": 3,
+ "date": "2026-12-30",
+ "generatedAt": "2026-12-30T13:12:35Z",
+ "status": "premarket",
+ "dataQuality": "partial",
+ "scanTime": "08:12",
+ "rules": {
+  "gapAbs": 3,
+  "rvol": 2,
+  "pmVolume": 200000,
+  "pmVolumeEarly": 100000,
+  "floatM": 30,
+  "atrPct": 2,
+  "spreadPct": 0.1
+ },
+ "sources": [
+  {
+   "name": "Alpaca SIP（K 線、RVOL、ATR、EMA 9、日線趨勢）",
+   "ok": true,
+   "note": "數據截至美東約 08:12"
+  },
+  {
+   "name": "IBKR 掃描器（升跌幅、短線成交）",
+   "ok": true,
+   "note": "美東 08:10"
+  },
+  {
+   "name": "IBKR 即時報價（指數同 5 隻候選股）",
+   "ok": true,
+   "note": "REALTIME（VIX 係延遲報價），美東 08:10–08:13"
+  },
+  {
+   "name": "IBKR 15 分鐘 K 線（Long 專區）",
+   "ok": false,
+   "note": "今日冇攞；RVOL 用 Alpaca 同時段計"
+  },
+  {
+   "name": "IBKR 業績摘要",
+   "ok": false,
+   "note": "今日冇業績候選股"
+  },
+  {
+   "name": "新聞（Benzinga、Seeking Alpha、Google News、MarketWatch 等）",
+   "ok": true,
+   "note": "Alpaca/fiscal.ai、Seeking Alpha、Google News、MarketWatch、Investing.com、Finviz；SHAZ 有 SEC 8-K"
+  },
+  {
+   "name": "經濟日曆",
+   "ok": true,
+   "note": "Nasdaq 日曆（收集器已校正日期錯開一日）；FOMC 紀錄有 Investing.com 對照；冇 ForexFactory"
+  },
+  {
+   "name": "TradingCalc（Market Profile + R:R 核對）",
+   "ok": false,
+   "note": "今日冇做；R:R 人手計"
+  },
+  {
+   "name": "trader-news／trader-analyst／trader-pelosi",
+   "ok": false,
+   "note": "skill 未裝，今日冇跑"
+  },
+  {
+   "name": "CNBC／TradeThatSwing 網上搜尋",
+   "ok": false,
+   "note": "今日冇做"
+  },
+  {
+   "name": "IBKR 即時報價同盤前 K 線",
+   "ok": true,
+   "note": "5 隻 pick，美東 08:12"
+  }
+ ],
+ "headline": "Google AI 代碼外洩，網絡安全股齊升，大市偏好（QQQ +0.5%）。5 隻做多全部日線升勢：S、SHAZ（$9.2 億 GPU 合約）、NTSK 係 B 級，CRWD、PANW 係 C 級。14:00 有聯儲局會議紀錄。",
+ "market": {
+  "bias": "偏好",
+  "summary": "IBKR 即時（08:12）：QQQ +0.52%、SPY +0.15%、IWM +0.16%、SMH +1.06%、VIX 15.53（IBKR 延遲報價）。大市偏好：Seeking Alpha 報道 Google AI 代碼外洩之後網絡安全股齊升（Investing.com：「Premarket movers: Cybersecurity stocks jump」）。14:00 公佈聯儲局會議紀錄（FOMC Minutes，高影響；Investing.com 都提到市場等緊 Fed minutes），喺頭 2 小時之後；MarketWatch 提到道指同標普出現「死亡交叉」。年尾成交偏少。",
+  "base": {
+   "spy": 0.15,
+   "qqq": 0.52
+  },
+  "indices": [
+   {
+    "sym": "QQQ",
+    "last": 678.25,
+    "chgPct": 0.52,
+    "note": "IBKR 即時 08:12"
+   },
+   {
+    "sym": "SPY",
+    "last": 737.45,
+    "chgPct": 0.16,
+    "note": "IBKR 即時"
+   },
+   {
+    "sym": "IWM",
+    "last": 267.01,
+    "chgPct": 0.16,
+    "note": "IBKR 即時"
+   },
+   {
+    "sym": "SMH",
+    "last": 448.75,
+    "chgPct": 1.06,
+    "note": "IBKR 即時"
+   },
+   {
+    "sym": "VIX",
+    "last": 15.53,
+    "chgPct": -0.13,
+    "note": "IBKR 延遲報價"
+   }
+  ],
+  "events": [
+   {
+    "time": "09:45",
+    "name": "Chicago PMI",
+    "impact": "low",
+    "note": "預期 56.2，上次 57.4"
+   },
+   {
+    "time": "10:30",
+    "name": "原油庫存",
+    "impact": "low",
+    "note": "預期 0.5M"
+   },
+   {
+    "time": "14:00",
+    "name": "聯儲局會議紀錄（FOMC Minutes）",
+    "impact": "high",
+    "note": "喺頭 2 小時之後；持倉過 14:00 要小心"
+   }
+  ],
+  "earnings": []
+ },
+ "scan": [
+  {
+   "sym": "S",
+   "price": 37.94,
+   "gapPct": 3.72,
+   "rvol": 6.57,
+   "pmVolume": 269807,
+   "avgVolume": 13932925,
+   "floatM": 330.25,
+   "atrPct": 4.18,
+   "spreadPct": 0.21,
+   "rsQqq": 3.13,
+   "ema9Pct": 0.08,
+   "trend": "up",
+   "catalyst": "網絡安全板塊",
+   "verdict": "pick",
+   "note": "RVOL 6.6、創 52 週新高"
+  },
+  {
+   "sym": "SHAZ",
+   "price": 33.3,
+   "gapPct": 9.14,
+   "rvol": 8.28,
+   "pmVolume": 244580,
+   "avgVolume": 2920697,
+   "floatM": 33.79,
+   "atrPct": 10.62,
+   "spreadPct": 0.32,
+   "rsQqq": 8.55,
+   "ema9Pct": 1.31,
+   "trend": "up",
+   "catalyst": "$9.2 億 GPU 合約",
+   "verdict": "pick",
+   "note": "RVOL 8.3、$9.2 億 GPU 合約（8-K）"
+  },
+  {
+   "sym": "NTSK",
+   "price": 43.29,
+   "gapPct": 4.34,
+   "rvol": 4.67,
+   "pmVolume": 221680,
+   "avgVolume": 12940566,
+   "floatM": 272.52,
+   "atrPct": 5.66,
+   "spreadPct": 0.63,
+   "rsQqq": 3.75,
+   "ema9Pct": 0.25,
+   "trend": "up",
+   "catalyst": "網絡安全板塊、升目標價",
+   "verdict": "pick",
+   "note": "RVOL 4.7、創新高、升目標價"
+  },
+  {
+   "sym": "CRWD",
+   "price": 272.19,
+   "gapPct": 3.44,
+   "rvol": 2.39,
+   "pmVolume": 152269,
+   "avgVolume": 10455815,
+   "floatM": 1000,
+   "atrPct": 4.21,
+   "spreadPct": 0.11,
+   "rsQqq": 2.85,
+   "ema9Pct": 0.18,
+   "trend": "up",
+   "catalyst": "網絡安全板塊",
+   "verdict": "pick",
+   "note": "C 級：RVOL 2.4、阻力近"
+  },
+  {
+   "sym": "PANW",
+   "price": 524,
+   "gapPct": 3.21,
+   "rvol": 4.09,
+   "pmVolume": 150464,
+   "avgVolume": 7787431,
+   "floatM": 813.61,
+   "atrPct": 3.92,
+   "spreadPct": 0.11,
+   "rsQqq": 2.62,
+   "ema9Pct": 0.07,
+   "trend": "up",
+   "catalyst": "網絡安全板塊、降級",
+   "verdict": "pick",
+   "note": "C 級：StoneX 降級"
+  },
+  {
+   "sym": "IONQ",
+   "price": 32.9,
+   "gapPct": 2.65,
+   "rvol": 2.83,
+   "pmVolume": 1811865,
+   "avgVolume": 33573960,
+   "floatM": 455.92,
+   "atrPct": 8.46,
+   "spreadPct": 0.15,
+   "rsQqq": 2.06,
+   "ema9Pct": -0.32,
+   "trend": "up",
+   "catalyst": "加入 S&P MidCap 400",
+   "verdict": "watch",
+   "note": "RVOL 2.8，但 Gap 2.6% 未夠 3%"
+  },
+  {
+   "sym": "FTNT",
+   "price": 213.9,
+   "gapPct": 2.83,
+   "rvol": 10.66,
+   "pmVolume": 126894,
+   "avgVolume": 6432476,
+   "floatM": 608.66,
+   "atrPct": 3.94,
+   "spreadPct": 0.18,
+   "rsQqq": 2.24,
+   "ema9Pct": -0.09,
+   "trend": "up",
+   "catalyst": "網絡安全板塊",
+   "verdict": "watch",
+   "note": "RVOL 10.7，但 Gap 2.8% 未夠 3%"
+  },
+  {
+   "sym": "OKTA",
+   "price": 251.84,
+   "gapPct": 3.85,
+   "rvol": 13.5,
+   "pmVolume": 94445,
+   "avgVolume": 3641104,
+   "floatM": 166.5,
+   "atrPct": 4.53,
+   "spreadPct": 0.12,
+   "rsQqq": 3.26,
+   "ema9Pct": 0.07,
+   "trend": "up",
+   "catalyst": "網絡安全板塊",
+   "verdict": "skip",
+   "note": "盤前成交約 9 萬股"
+  },
+  {
+   "sym": "AKAM",
+   "price": 127.85,
+   "gapPct": 4.8,
+   "rvol": 10.4,
+   "pmVolume": 44696,
+   "avgVolume": 5587718,
+   "floatM": 141.01,
+   "atrPct": 3.74,
+   "spreadPct": 0.39,
+   "rsQqq": 4.21,
+   "ema9Pct": 0.76,
+   "trend": "up",
+   "catalyst": "網絡安全板塊",
+   "verdict": "skip",
+   "note": "盤前成交約 4.5 萬股"
+  },
+  {
+   "sym": "ZS",
+   "price": 303.11,
+   "gapPct": 3.2,
+   "rvol": 4.12,
+   "pmVolume": 6592,
+   "avgVolume": 2181073,
+   "floatM": 107.16,
+   "atrPct": 4.11,
+   "spreadPct": 0.47,
+   "rsQqq": 2.61,
+   "ema9Pct": 0.06,
+   "trend": "up",
+   "catalyst": "網絡安全板塊",
+   "verdict": "skip",
+   "note": "盤前成交約 7 千股"
+  },
+  {
+   "sym": "CRML",
+   "price": 4.4,
+   "gapPct": 5.26,
+   "rvol": 2.39,
+   "pmVolume": 2417374,
+   "avgVolume": 24037390,
+   "floatM": 145.34,
+   "atrPct": 10.77,
+   "spreadPct": 0.45,
+   "rsQqq": 4.67,
+   "ema9Pct": 0.83,
+   "trend": "mixed",
+   "catalyst": "—",
+   "verdict": "skip",
+   "note": "股價低過 5 元"
+  },
+  {
+   "sym": "SGLY",
+   "price": 8.17,
+   "gapPct": 31.56,
+   "rvol": 11.54,
+   "pmVolume": 2516407,
+   "avgVolume": 2577296,
+   "floatM": null,
+   "atrPct": 13.69,
+   "spreadPct": 1.1,
+   "rsQqq": 30.97,
+   "ema9Pct": -0.88,
+   "trend": "mixed",
+   "catalyst": "未核實",
+   "verdict": "avoid",
+   "note": "盤前升 32%，冇新聞、流通股數據缺失"
+  },
+  {
+   "sym": "TSLA",
+   "price": 387,
+   "gapPct": 0.72,
+   "rvol": 0.47,
+   "pmVolume": 224720,
+   "avgVolume": 32108334,
+   "floatM": 2830,
+   "atrPct": 3.57,
+   "spreadPct": 0.03,
+   "rsQqq": 0.13,
+   "ema9Pct": 0.05,
+   "trend": "mixed",
+   "catalyst": "—",
+   "verdict": "skip",
+   "note": "Gap 0.72%、RVOL 0.47，未達標"
+  }
+ ],
+ "longFocus": {
+  "summary": "今日有 5 隻日線升勢做多股。S（RVOL 6.6、差價細、創新高）同 SHAZ（$9.2 億合約、RVOL 8.3）最值得睇；NTSK 係 B 級但差價偏闊；CRWD、PANW 係 C 級。4 隻網絡安全股會一齊郁，揀最強嗰隻就夠。09:35 後升穿先入，入場前 QQQ 要喺 VWAP 上面，11:30 前未觸發就放棄。",
+  "items": [
+   {
+    "sym": "S",
+    "trend": "up",
+    "setups": "開市推動（38.30）→ Flat Top 38.25 → EMA 9 回調 → Bull Flag",
+    "note": "創 52 週新高"
+   },
+   {
+    "sym": "SHAZ",
+    "trend": "up",
+    "setups": "開市推動（33.95）→ EMA 9 回調 → 30 分鐘 ORB",
+    "note": "入場價開市前要再核對；波幅大"
+   },
+   {
+    "sym": "NTSK",
+    "trend": "up",
+    "setups": "開市推動（43.47）→ EMA 9 回調 → Bull Flag",
+    "note": "差價偏闊"
+   },
+   {
+    "sym": "CRWD",
+    "trend": "up",
+    "setups": "開市推動（274.50）→ 30 分鐘 ORB",
+    "note": "C 級：阻力近"
+   },
+   {
+    "sym": "PANW",
+    "trend": "up",
+    "setups": "開市推動（529.10）→ EMA 9 回調",
+    "note": "C 級：有降級"
+   }
+  ]
+ },
+ "carryover": {
+  "fromDate": "2026-12-29",
+  "summary": "12/29 嘅 IONQ 今日 RVOL 2.8 但 Gap 2.6% 未夠 3%，放 watch；XPEV RVOL 0.3，skip。",
+  "items": [
+   {
+    "sym": "IONQ",
+    "prevSide": "Long",
+    "prevResult": "09:35 一開已經穿入場價 1.77（> 0.3 ATR），按規則唔追",
+    "yClose": 32.05,
+    "yChgPct": 8.39,
+    "yClosePos": 0.18,
+    "yVolRatio": 2.11,
+    "price": 32.9,
+    "gapPct": 2.65,
+    "rvol": 2.83,
+    "verdict": "watch",
+    "reason": "今日盤前 32.9（+2.65%）、RVOL 2.83，但 Gap 未夠 3%，冇通過正常選股。昨日最高 34.45 之後收喺波幅 18% 位，上面有沽壓。開市後升穿盤前高 33.64、首 5 分鐘成交夠平時 2 倍、企穩 VWAP 先考慮升級。",
+    "levels": "盤前高 33.64、昨日高 34.45、盤前低 32.20"
+   },
+   {
+    "sym": "XPEV",
+    "prevSide": "Long",
+    "prevResult": "09:35 一開已經穿入場價 0.19（> 0.3 ATR），按規則唔追",
+    "yClose": 9.31,
+    "yChgPct": 2.65,
+    "yClosePos": 0.13,
+    "yVolRatio": 1.29,
+    "price": 9.37,
+    "gapPct": 0.64,
+    "rvol": 0.33,
+    "verdict": "skip",
+    "reason": "今日盤前 9.37（+0.64%）、RVOL 0.33，低過 2，冇通過今日選股；昨日開市後跌 4.5%。",
+    "levels": "昨日高 9.78、昨日低 9.24、昨日收 9.31"
+   }
+  ]
+ },
+ "picks": [
+  {
+   "sym": "S",
+   "price": 37.88,
+   "prevClose": 36.58,
+   "gapPct": 3.72,
+   "pmVolume": 269807,
+   "pmVolPct": 1.94,
+   "avgVolume": 13932925,
+   "rvol": 6.57,
+   "spread": 0.08,
+   "spreadPct": 0.21,
+   "atr": 1.53,
+   "atrPct": 4.18,
+   "mktCapB": 13.12,
+   "floatM": 330.25,
+   "rsQqq": 3.13,
+   "rsSpy": 3.5,
+   "ema9": 37.92,
+   "ema9Pct": 0.08,
+   "ema9Step": "5m",
+   "ema9Daily": 34.14,
+   "dailyTrend": "up",
+   "news": [
+    {
+     "title": "Cybersecurity stocks rise after Google AI code breach",
+     "source": "Seeking Alpha",
+     "url": "https://seekingalpha.com/symbol/S/news?source=feed_symbol_S",
+     "time": "2026-12-30T10:57"
+    },
+    {
+     "title": "Koppers Outlook Is Not Improving, But The Stock Is More Discounted (NYSE:KOP)",
+     "source": "Seeking Alpha（Google News）",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdnlhQTIwb0syTC05eUo1QVA4NEltTlBxMGJXc3AtQU9Bc0lYTFVYdnhVbmJjZ1c3WnZQN3FScHdVem4zdUQ3ZHBIU1M1MHpqTW41X2M0b2FoUnBXRFdBX3NNWUdNMGUyRWFYcHhMWUJZenhYYzVfUURmN3lYZ0RDdG9vSDdtak85dEZVNlpfUmpsdW42cXZnTjVfWkpkRUR5YjFERWtXY2g?oc=5",
+     "time": "2026-12-30T02:07"
+    },
+    {
+     "title": "The Stock Market Is Sounding an Alarm for the First Time in Nearly 30 Years. Here's Where the S&P 500 Is Headed in 2027, According to History.",
+     "source": "The Motley Fool（Google News）",
+     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPd01OMkFsMDVrdDVXaXJldEZZS2ktRXRqR3BXX1d1X1M0T19lMVk2NTFvODNxd09Sc19CcW9rLWg1RkVMNjh5eXpHMmFoc2hWdEFRQnhxLWFfYlZzN0doT0lsYmxmN2RZU0E1cVg4N19sWWlyMWxNVVloM1JoT1lHbU9HbEhPdmdkNHdRQ19VdkJNYjhfWVl1RTBNZ1dzSnU2d3NxQWFvLXdwZngweEhRdUh0MG81Q1YycUp2SVotMVRXMnlOcTBrOVUzSkhIeGFUdXdqaDE4WFRMYWNFS1BvUDZMT1AxdVJ3SGxvWU1nR3FKaTBabDRvekVoTjVydm5mMm1FM1RJbDVfdlRoN1FLX056YVM?oc=5",
+     "time": "2026-12-30T00:00"
+    },
+    {
+     "title": "Sherritt International Corporation Issues Early Warning Report",
+     "source": "fiscal.ai（Alpaca）",
+     "url": "https://www.mining.com/press-release?id=6b33976e6a923f2d6231ee73",
+     "time": "2026-12-29T14:04"
+    }
+   ],
+   "name": "SentinelOne",
+   "grade": "B",
+   "beginner": "中等",
+   "direction": "Long",
+   "score": 66,
+   "levels": {
+    "pmh": 38.25,
+    "pml": 37.62,
+    "pdh": 36.61,
+    "pdl": 34.82,
+    "pdc": 36.58,
+    "other": [
+     {
+      "label": "昨日高（52 週高）",
+      "price": 36.61
+     },
+     {
+      "label": "20 日線",
+      "price": 31.98
+     },
+     {
+      "label": "50 日線",
+      "price": 26.91
+     }
+    ]
+   },
+   "why": "網絡安全股齊升：SentinelOne 盤前升約 3.6%（IBKR 即時 37.88），RVOL 6.6，盤前成交約 39 萬股（IBKR），跳空高過 52 週高 36.61。",
+   "catalyst": "Seeking Alpha：「Cybersecurity stocks rise after Google AI code breach」；Investing.com：「Premarket movers: Cybersecurity stocks jump」。屬板塊催化劑，SentinelOne 冇自己嘅新消息。",
+   "technical": "日線升勢：昨日收 36.58，高過 20 日線 31.98 同 50 日線 26.91。今日跳空高過昨日高 36.61（亦係 52 週高）；盤前 37.62–38.25，喺 5 分鐘 EMA 9 上面少少（+0.08%）。",
+   "setup": "開市推動：09:35 後升穿盤前高 38.25 先入；未到就等 EMA 9 回調企穩（Flat Top 38.25）",
+   "pillars": {
+    "bigPicture": "IBKR 即時（08:12）：QQQ +0.52%、SPY +0.15%、IWM +0.16%、SMH +1.06%、VIX 15.53（IBKR 延遲報價）。大市偏好：Seeking Alpha 報道 Google AI 代碼外洩之後網絡安全股齊升（Investing.com：「Premarket movers: Cybersecurity stocks jump」）。14:00 公佈聯儲局會議紀錄（FOMC Minutes，高影響；Investing.com 都提到市場等緊 Fed minutes），喺頭 2 小時之後；MarketWatch 提到道指同標普出現「死亡交叉」。年尾成交偏少。",
+    "fundamentals": "板塊消息帶動，冇自己消息。",
+    "technical": "已經升穿 52 週高，上面冇日線阻力；下面 36.61 係支持。ATR 1.53（4.2%）。",
+    "tape": "盤前成交約 39 萬股（IBKR），買 37.82／賣 37.90，差價約 0.2%。",
+    "intuition": "信心中等：板塊強、創新高、差價細；但冇自己消息。"
+   },
+   "trade": {
+    "side": "Long",
+    "trigger": "09:35 後升穿盤前高 38.25，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+    "entry": 38.3,
+    "stop": 37.53,
+    "target1": 39.84,
+    "target2": 40.61,
+    "rr": 2
+   },
+   "plan": {
+    "long": "升穿 38.25 用 Buy Stop 38.30 入，Stop 37.53（0.5 ATR），T1 39.84（2R）、T2 40.61（3R）；+1R（39.07）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+    "short": "唔做沽空：消息正面。",
+    "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。跌穿 37.62（盤前低）就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 37 次、贏 3 次、約 −25.7R。"
+   },
+   "risks": [
+    "冇自己消息，靠板塊帶動",
+    "4 隻做多候選股都係網絡安全股，會一齊郁：唔好同時重注幾隻，揀最強嗰隻就夠",
+    "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
+   ],
+   "lists": [
+    "IBKR 升幅掃描"
+   ],
+   "ibkr": {
+    "at": "2026-12-30T13:12:35.086Z",
+    "atET": "08:12",
+    "status": "REALTIME",
+    "last": 37.88,
+    "ts": "2026-12-30T13:08:16.000Z",
+    "halted": false,
+    "bid": 37.82,
+    "ask": 37.9,
+    "bidSize": 50,
+    "askSize": 1500,
+    "volume": 391687.466158,
+    "chgPct": 3.55,
+    "spread": 0.08,
+    "spreadPct": 0.211,
+    "gapNow": 3.55
+   },
+   "spreadFrom": "IBKR"
+  },
+  {
+   "sym": "SHAZ",
+   "price": 33.9,
+   "prevClose": 30.51,
+   "gapPct": 9.14,
+   "pmVolume": 244580,
+   "pmVolPct": 8.37,
+   "avgVolume": 2920697,
+   "rvol": 8.28,
+   "spread": 0.11,
+   "spreadPct": 0.32,
+   "atr": 3.24,
+   "atrPct": 10.62,
+   "mktCapB": 1.3,
+   "floatM": 33.79,
+   "rsQqq": 8.55,
+   "rsSpy": 8.92,
+   "ema9": 32.87,
+   "ema9Pct": 1.31,
+   "ema9Step": "5m",
+   "ema9Daily": 29.93,
+   "dailyTrend": "up",
+   "news": [
+    {
+     "title": "SHAZ Signs $330M Funding Deal for 80 MW AI Data Center",
+     "source": "GuruFocus（Google News）",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZXBwREZ6b19vVElwWEZxUThIZjI2ckE4SXl5MFNzUnVNbWMxWUh1ZV9HY044OWFpdF9JRU1OTGlHYUlUQjR0YnVmXzl3cWt6R3BrY01GbEh4R1V5VFhTLWhSUG9oOExhNWYyckpZMGg2aG1jandGWXhXWklWbDBXb3k0clpyZDNyendsRDJQbVRjWGxnWkVJ?oc=5",
+     "time": "2026-12-30T12:50"
+    },
+    {
+     "title": "SHAZ Signs $920M GPU Compute Deal With AI Firm",
+     "source": "GuruFocus（Google News）",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdVJfR2NDS0IzWm9kUXBBa3ZpVXVuWWVCLTlsZ2ozVTFHVXUwbWduS3M3NFRxWHNmdjZCQVVXMlloZlRfc3h3bnFRdE9fNEwtdldCamFiMFdYOWc1Zks3dWZVWm9KdlNQUGxSd1pEejV2WjltTUxjX3JzSUdwT2ZudHJTeElIcWRoUjVGYg?oc=5",
+     "time": "2026-12-30T12:50"
+    },
+    {
+     "title": "SHAZ: SharonAI Holdings Inc. filed SEC Form 8-K: Regulation FD Disclosure, Financial Statements and Exhibits",
+     "source": "Quantisnow（Google News）",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLVF2YU9ZSzdiVDlFUmE1dDRmNm1NcGRYcllJdlJKdV9zR2hzZTdlWkRpY1FRUjZ6Vlk0NDNQWFhUY21YTWQxdXpyTWRleFZYOGF4bllqYlRNdHpfNWNPMEIzT2l2OEdKM2FlSXVwU3lWLTFTbkRhZ0pDM3pKYWYyZ2ZaajFPMld2ZW00VFNtMWJMM0ZyUlRYZHAwdnBNMkhZU0JybjNEbUN5SjZt?oc=5",
+     "time": "2026-12-30T12:45"
+    },
+    {
+     "title": "SHAZ: SharonAI Holdings Inc. filed SEC Form 8-K: Entry into a...",
+     "source": "Quantisnow（Google News）",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSVdiTldEaXdfOEtPc3NZZHRNc2xGNlIzemhHOW1iX2tSYlR3S2JJNUJuS3FIalVSQm1EM19XYXhuZXMtTWYxdEZlcTBRam4zb3lsSm9YLXBKeTctM3BTQkMzdDRnWHdsNEtZZGNyOHZTM1N2bXJFc1FSdVlLSVNLNGdjRWVieUl2dzg0aG9iRTFiYnBHcTVxWlNhY0g?oc=5",
+     "time": "2026-12-30T12:40"
+    }
+   ],
+   "name": "SharonAI",
+   "grade": "B",
+   "beginner": "高風險",
+   "direction": "Long",
+   "score": 64,
+   "levels": {
+    "pmh": 33.75,
+    "pml": 30.4,
+    "pdh": 33.29,
+    "pdl": 29.92,
+    "pdc": 30.51,
+    "other": [
+     {
+      "label": "20 日高",
+      "price": 34.28
+     },
+     {
+      "label": "昨日高",
+      "price": 33.29
+     },
+     {
+      "label": "20 日線",
+      "price": 27.21
+     }
+    ]
+   },
+   "why": "SharonAI 簽咗 $9.2 億 GPU 算力合約同 $3.3 億數據中心融資：盤前升約 11.1%（IBKR 即時 33.90），RVOL 8.3，盤前成交約 29 萬股（IBKR），流通股約 3,400 萬股。",
+   "catalyst": "Seeking Alpha：「Sharon AI signs $920M GPU contract for 10.6 MW over 4.75 years」；Quantisnow：公司已經向 SEC 交 8-K（Entry into a Material Definitive Agreement）；Investing.com 都有報道。消息有 SEC 文件支持。",
+   "technical": "日線升勢：昨日收 30.51，高過 20 日線 27.21 同 50 日線 24.48。今日跳空高過昨日高 33.29；盤前 30.40–33.75，IBKR 即時 33.90 已經高過盤前高，喺 5 分鐘 EMA 9 上面（+1.31%）。",
+   "setup": "開市推動：09:35 後升穿 33.95 先入；未到就等 EMA 9 回調企穩",
+   "pillars": {
+    "bigPicture": "IBKR 即時（08:12）：QQQ +0.52%、SPY +0.15%、IWM +0.16%、SMH +1.06%、VIX 15.53（IBKR 延遲報價）。大市偏好：Seeking Alpha 報道 Google AI 代碼外洩之後網絡安全股齊升（Investing.com：「Premarket movers: Cybersecurity stocks jump」）。14:00 公佈聯儲局會議紀錄（FOMC Minutes，高影響；Investing.com 都提到市場等緊 Fed minutes），喺頭 2 小時之後；MarketWatch 提到道指同標普出現「死亡交叉」。年尾成交偏少。",
+    "fundamentals": "$9.2 億 GPU 合約（4.75 年）同 $3.3 億融資，有 8-K。",
+    "technical": "入場 33.95 之後，上面 34.28（20 日高）好近，之後冇近期阻力（52 週高 97.48 好遠）。ATR 3.24（10.6%），波幅大。",
+    "tape": "盤前成交約 29 萬股（IBKR），買 33.88／賣 33.99，差價約 0.3%（Alpaca 早段 1.5%）。",
+    "intuition": "信心中等：消息最實在，但細價股波幅大，股數要細。"
+   },
+   "trade": {
+    "side": "Long",
+    "trigger": "09:35 後升穿 33.95（IBKR 即時價已高過盤前高 33.75），首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+    "entry": 33.95,
+    "stop": 32.33,
+    "target1": 37.19,
+    "target2": 38.81,
+    "rr": 2
+   },
+   "plan": {
+    "long": "升穿 33.95 用 Buy Stop 33.95 入，Stop 32.33（0.5 ATR），T1 37.19、T2 38.81；到 34.28（20 日高）見滯就先減注。IBKR 價已經過咗盤前高，入場價開市前要再核對。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+    "short": "唔做沽空：消息正面。",
+    "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。跌返 33.29（昨日高）下面就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 37 次、贏 3 次、約 −25.7R。"
+   },
+   "risks": [
+    "入場價開市前要再核對（IBKR 價已過盤前高 33.75）",
+    "ATR 10.6%，波幅大，股數要細",
+    "20 日高 34.28 貼近入場價",
+    "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
+   ],
+   "lists": [
+    "IBKR 升幅掃描"
+   ],
+   "ibkr": {
+    "at": "2026-12-30T13:12:35.086Z",
+    "atET": "08:12",
+    "status": "REALTIME",
+    "last": 33.9,
+    "ts": "2026-12-30T13:10:36.000Z",
+    "halted": false,
+    "bid": 33.88,
+    "ask": 33.99,
+    "bidSize": 100,
+    "askSize": 10,
+    "volume": 288554.394787,
+    "chgPct": 11.11,
+    "spread": 0.11,
+    "spreadPct": 0.324,
+    "gapNow": 11.11
+   },
+   "spreadFrom": "IBKR"
+  },
+  {
+   "sym": "NTSK",
+   "price": 43.12,
+   "prevClose": 41.49,
+   "gapPct": 4.34,
+   "pmVolume": 221680,
+   "pmVolPct": 1.71,
+   "avgVolume": 12940566,
+   "rvol": 4.67,
+   "spread": 0.27,
+   "spreadPct": 0.63,
+   "atr": 2.35,
+   "atrPct": 5.66,
+   "mktCapB": 18.02,
+   "floatM": 272.52,
+   "rsQqq": 3.75,
+   "rsSpy": 4.12,
+   "ema9": 43.18,
+   "ema9Pct": 0.25,
+   "ema9Step": "5m",
+   "ema9Daily": 38.84,
+   "dailyTrend": "up",
+   "news": [
+    {
+     "title": "Netskope (NASDAQ:NTSK) Fits Minervini Trend and High-Growth Momentum, but Setup Quality Lags",
+     "source": "ChartMill（Google News）",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOThLcDhBcTZzZklHU1hsaXJ4NGg4bThoQzRzNnRGOGhyVWZWQ3RLUV9LZnlhTmhDM3pMMDBQa2hKWW93S2lacERiU1JhWHZOT0FsUGJUdlBILWxCUndNTEJzWUhQZTliWHkzMlJOMzR4YTRsOFN5cnM2SHExQlJiYk1GVDZYZWx4YUZZZjdENTl5bFpfUnpWSlZBSUozeVRjQVgtc003UVowZjFFOGVxNWNHS0dOVzZZMGJPVGNRNXNka09KbU9hWUo4dUoweWJaUTBCckU1Zw?oc=5",
+     "time": "2026-12-30T10:20"
+    },
+    {
+     "title": "Rosenblatt Securities Maintains Netskope(NTSK.US) With Buy Rating, Raises Target Price to $48",
+     "source": "Moomoo（Google News）",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaE0yTGloaXNiNkF4X3JpcTBDTkxiMkZVSEFpSUF5bXh2QWhGT0Fqa3NYT2YzZjBlRmdRRGZET3FfWU5Sd0FVQmVYcTZ3V2NsWnNPSmdYN0dOV0tzdFBmRjByTTJKamJocWVQdTBKVV9OTU9Zdm5aZlc0dFlWemExanl0LWhVX2pFb0c4V2JIQnNaUHRjYVZHb1laSWxma0w4cTYxcFZKUTBYZklGMjhfZ0ktSm5NMHptdkl4VnJB?oc=5",
+     "time": "2026-12-30T01:38"
+    },
+    {
+     "title": "NTSK Feb 2027 29.000 call (NTSK270219C00029000) Stock Price, News, Quote & History",
+     "source": "Yahoo! Finance Canada（Google News）",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xWk91N1FkcUNndHBSTllORWNaRTdzLWhYTzk3MktTek1jTmRzRldyWXRrTkVCREZuSTJNYUlNNmd1WlZ3YTBYX1VpOGJiWjNLVjZQV0MwUVp3YThNQ2N3eWpWaGw0QQ?oc=5",
+     "time": "2026-12-29T18:39"
+    },
+    {
+     "title": "NTSK Apr 2027 11.000 put (NTSK270416P00011000) interactive stock chart",
+     "source": "Yahoo Finance UK（Google News）",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44bUpJcjVoa01DSVVxU2hVRzN6MkNlRjJfS1hYVEtLZGJVN0h4OXJsS0p6VDVuc2NRelN1bEVreUNJYzY1R2dGU1VMdElfcWdYUUFKU05WMDFhYUdWa2ZmUE5Mcjl3VDBSNHl2Qm1B?oc=5",
+     "time": "2026-12-29T13:51"
+    }
+   ],
+   "name": "Netskope",
+   "grade": "B",
+   "beginner": "中等",
+   "direction": "Long",
+   "score": 62,
+   "levels": {
+    "pmh": 43.42,
+    "pml": 42.03,
+    "pdh": 41.69,
+    "pdl": 39.87,
+    "pdc": 41.49,
+    "other": [
+     {
+      "label": "昨日高（52 週高）",
+      "price": 41.69
+     },
+     {
+      "label": "20 日線",
+      "price": 36.04
+     },
+     {
+      "label": "50 日線",
+      "price": 28.53
+     }
+    ]
+   },
+   "why": "網絡安全股齊升，加上 Rosenblatt 將 Netskope 目標價升到 $48：盤前升約 3.9%（IBKR 即時 43.12），RVOL 4.7，盤前成交約 29 萬股（IBKR），跳空高過 52 週高。",
+   "catalyst": "Seeking Alpha：「Cybersecurity stocks rise after Google AI code breach」；Investing.com：「Premarket movers: Cybersecurity stocks jump」。屬板塊催化劑，Moomoo：「Rosenblatt Securities Maintains Netskope With Buy Rating, Raises Target Price to $48」。",
+   "technical": "日線升勢：昨日收 41.49，高過 20 日線 36.04 同 50 日線 28.53。今日跳空高過昨日高 41.69（52 週高）；盤前 42.03–43.42，喺 5 分鐘 EMA 9 上面（+0.25%）。",
+   "setup": "開市推動：09:35 後升穿盤前高 43.42 先入；未到就等 EMA 9 回調企穩",
+   "pillars": {
+    "bigPicture": "IBKR 即時（08:12）：QQQ +0.52%、SPY +0.15%、IWM +0.16%、SMH +1.06%、VIX 15.53（IBKR 延遲報價）。大市偏好：Seeking Alpha 報道 Google AI 代碼外洩之後網絡安全股齊升（Investing.com：「Premarket movers: Cybersecurity stocks jump」）。14:00 公佈聯儲局會議紀錄（FOMC Minutes，高影響；Investing.com 都提到市場等緊 Fed minutes），喺頭 2 小時之後；MarketWatch 提到道指同標普出現「死亡交叉」。年尾成交偏少。",
+    "fundamentals": "分析師升目標價到 $48，加板塊消息。",
+    "technical": "創新高，上面冇日線阻力；下面 41.69 係支持。ATR 2.35（5.7%）。",
+    "tape": "盤前成交約 29 萬股（IBKR），買 43.01／賣 43.28，差價約 0.6%，偏闊。",
+    "intuition": "信心中等：創新高、有分析師支持；差價偏闊。"
+   },
+   "trade": {
+    "side": "Long",
+    "trigger": "09:35 後升穿盤前高 43.42，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+    "entry": 43.47,
+    "stop": 42.3,
+    "target1": 45.81,
+    "target2": 46.98,
+    "rr": 2
+   },
+   "plan": {
+    "long": "升穿 43.42 用 Buy Stop 43.47 入，Stop 42.30（0.5 ATR），T1 45.81（2R）、T2 46.98（3R）；+1R（44.64）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+    "short": "唔做沽空：消息正面。",
+    "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。跌穿 42.03（盤前低）就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 37 次、贏 3 次、約 −25.7R。"
+   },
+   "risks": [
+    "IBKR 差價約 0.6%，開市未收窄就唔做",
+    "4 隻做多候選股都係網絡安全股，會一齊郁：唔好同時重注幾隻，揀最強嗰隻就夠",
+    "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
+   ],
+   "lists": [
+    "IBKR 升幅掃描"
+   ],
+   "ibkr": {
+    "at": "2026-12-30T13:12:35.086Z",
+    "atET": "08:12",
+    "status": "REALTIME",
+    "last": 43.12,
+    "ts": "2026-12-30T13:04:40.000Z",
+    "halted": false,
+    "bid": 43.01,
+    "ask": 43.28,
+    "bidSize": 32,
+    "askSize": 10,
+    "volume": 288401.91598,
+    "chgPct": 3.93,
+    "spread": 0.27,
+    "spreadPct": 0.626,
+    "gapNow": 3.93
+   },
+   "spreadFrom": "IBKR"
+  },
+  {
+   "sym": "CRWD",
+   "price": 272.54,
+   "prevClose": 263.13,
+   "gapPct": 3.44,
+   "pmVolume": 152269,
+   "pmVolPct": 1.46,
+   "avgVolume": 10455815,
+   "rvol": 2.39,
+   "spread": 0.29,
+   "spreadPct": 0.11,
+   "atr": 11.09,
+   "atrPct": 4.21,
+   "mktCapB": 280.88,
+   "floatM": 1000,
+   "rsQqq": 2.85,
+   "rsSpy": 3.22,
+   "ema9": 271.69,
+   "ema9Pct": 0.18,
+   "ema9Step": "5m",
+   "ema9Daily": 254.43,
+   "dailyTrend": "up",
+   "news": [
+    {
+     "title": "CRWD vs. PANW: Which Cybersecurity Stock Wins for 2027?",
+     "source": "Zacks Investment Research（Google News）",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLWRub1ZIT3k4bHliZi15MkJBVFdxTkdrZG9ETUEyNzJrQzNSSUlCdzYxejBnX1lTNk9UN2Y4bGRYT3R2Z2RrNGd2aFdtN0NsQi1GWjZac2F2VjE5UmtDRVdsUVpmd2l6YUVnM21PaWIwalliYVFyTjdRYjVTSTJQWTBjZWpwUDc3YnV3SV9HVzhhWTF5eENqSg?oc=5",
+     "time": "2026-12-30T13:01"
+    },
+    {
+     "title": "Microsoft, Palantir, Apple, CrowdStrike and Amazon are Dan Ives&#x2019; top tech picks for 2027",
+     "source": "Seeking Alpha",
+     "url": "https://seekingalpha.com/symbol/CRWD/news?source=feed_symbol_CRWD",
+     "time": "2026-12-30T11:10"
+    },
+    {
+     "title": "Cybersecurity stocks rise after Google AI code breach",
+     "source": "Seeking Alpha",
+     "url": "https://seekingalpha.com/symbol/CRWD/news?source=feed_symbol_CRWD",
+     "time": "2026-12-30T10:57"
+    },
+    {
+     "title": "CRWD Stock Quote Price and Forecast",
+     "source": "CNN（Google News）",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xZE5TVjR3TmhUdHhOcl9ibU1ieUpfd05kR0U3UU1qV1I0amtKNWZFUV9EYy1kMGE5elAtWlpfYVRLYXBEcHBZeGRHV1J5LUJr?oc=5",
+     "time": "2026-12-30T10:21"
+    }
+   ],
+   "name": "CrowdStrike",
+   "grade": "C",
+   "beginner": "中等",
+   "direction": "Long",
+   "score": 56,
+   "levels": {
+    "pmh": 274.4,
+    "pml": 270.67,
+    "pdh": 266.9,
+    "pdl": 260.42,
+    "pdc": 263.13,
+    "other": [
+     {
+      "label": "20 日高",
+      "price": 278.37
+     },
+     {
+      "label": "52 週高",
+      "price": 286.99
+     },
+     {
+      "label": "昨日高",
+      "price": 266.9
+     }
+    ]
+   },
+   "why": "網絡安全股齊升：CrowdStrike 盤前升約 3.6%（IBKR 即時 272.54），RVOL 2.4，盤前成交約 26 萬股（IBKR）；Dan Ives 將佢列入 2027 年科技股首選。",
+   "catalyst": "Seeking Alpha：「Cybersecurity stocks rise after Google AI code breach」；Investing.com：「Premarket movers: Cybersecurity stocks jump」。屬板塊催化劑，Seeking Alpha：Dan Ives 2027 年科技股首選包括 CrowdStrike。RVOL 2.4 唔算高、上面阻力近，所以 C 級。",
+   "technical": "日線升勢：昨日收 263.13，高過 20 日線 248.27 同 50 日線 239.99。今日跳空高過昨日高 266.90；盤前 270.67–274.40，喺 5 分鐘 EMA 9 上面（+0.18%）。",
+   "setup": "開市推動：09:35 後升穿盤前高 274.40 先入；未到就唔做",
+   "pillars": {
+    "bigPicture": "IBKR 即時（08:12）：QQQ +0.52%、SPY +0.15%、IWM +0.16%、SMH +1.06%、VIX 15.53（IBKR 延遲報價）。大市偏好：Seeking Alpha 報道 Google AI 代碼外洩之後網絡安全股齊升（Investing.com：「Premarket movers: Cybersecurity stocks jump」）。14:00 公佈聯儲局會議紀錄（FOMC Minutes，高影響；Investing.com 都提到市場等緊 Fed minutes），喺頭 2 小時之後；MarketWatch 提到道指同標普出現「死亡交叉」。年尾成交偏少。",
+    "fundamentals": "板塊消息加分析師推介。",
+    "technical": "入場 274.50 之後，上面 278.37（20 日高）同 286.99（52 週高）喺 T1 285.60 附近，阻力多。ATR 11.09（4.2%）。",
+    "tape": "盤前成交約 26 萬股（IBKR），買 272.40／賣 272.69，差價約 0.1%。",
+    "intuition": "信心低：RVOL 一般、阻力近，C 級。"
+   },
+   "trade": {
+    "side": "Long",
+    "trigger": "09:35 後升穿盤前高 274.40，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+    "entry": 274.5,
+    "stop": 268.95,
+    "target1": 285.6,
+    "target2": 291.15,
+    "rr": 2
+   },
+   "plan": {
+    "long": "升穿 274.40 用 Buy Stop 274.50 入，Stop 268.95（0.5 ATR），T1 285.60、T2 291.15；到 278.37（20 日高）見滯就先減注。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+    "short": "唔做沽空：消息正面。",
+    "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。細注。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 37 次、贏 3 次、約 −25.7R。"
+   },
+   "risks": [
+    "20 日高 278.37 同 52 週高 286.99 喺 T1 之前或者附近，阻力多",
+    "RVOL 2.4，啱啱過標準",
+    "4 隻做多候選股都係網絡安全股，會一齊郁：唔好同時重注幾隻，揀最強嗰隻就夠",
+    "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
+   ],
+   "lists": [
+    "IBKR 升幅掃描"
+   ],
+   "ibkr": {
+    "at": "2026-12-30T13:12:35.086Z",
+    "atET": "08:12",
+    "status": "REALTIME",
+    "last": 272.54,
+    "ts": "2026-12-30T13:07:54.000Z",
+    "halted": false,
+    "bid": 272.4,
+    "ask": 272.69,
+    "bidSize": 75,
+    "askSize": 3,
+    "volume": 256270.187796,
+    "chgPct": 3.58,
+    "spread": 0.29,
+    "spreadPct": 0.106,
+    "gapNow": 3.58
+   },
+   "spreadFrom": "IBKR"
+  },
+  {
+   "sym": "PANW",
+   "price": 524.07,
+   "prevClose": 507.71,
+   "gapPct": 3.21,
+   "pmVolume": 150464,
+   "pmVolPct": 1.93,
+   "avgVolume": 7787431,
+   "rvol": 4.09,
+   "spread": 0.58,
+   "spreadPct": 0.11,
+   "atr": 19.9,
+   "atrPct": 3.92,
+   "mktCapB": 430.69,
+   "floatM": 813.61,
+   "rsQqq": 2.62,
+   "rsSpy": 2.99,
+   "ema9": 523.63,
+   "ema9Pct": 0.07,
+   "ema9Step": "5m",
+   "ema9Daily": 488.07,
+   "dailyTrend": "up",
+   "news": [
+    {
+     "title": "CRWD vs. PANW: Which Cybersecurity Stock Wins for 2027?",
+     "source": "Zacks Investment Research（Google News）",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLWRub1ZIT3k4bHliZi15MkJBVFdxTkdrZG9ETUEyNzJrQzNSSUlCdzYxejBnX1lTNk9UN2Y4bGRYT3R2Z2RrNGd2aFdtN0NsQi1GWjZac2F2VjE5UmtDRVdsUVpmd2l6YUVnM21PaWIwalliYVFyTjdRYjVTSTJQWTBjZWpwUDc3YnV3SV9HVzhhWTF5eENqSg?oc=5",
+     "time": "2026-12-30T13:01"
+    },
+    {
+     "title": "PANW Stock: StoneX Downgrades Palo Alto Networks as Valuation Looks Stretched",
+     "source": "TipRanks（Google News）",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORHZ1SmsyTFJjbVpKYkhjY3pKdXJ3azN4ek5OVC05eVAycDEzeGhXejNEQ0lYdzNtV05fUTBUMjFsV3R2SWtMbnVQUFVmY2lRNkNSenZLNzJQR2VmS045a1dWcTZCbkdwaWNVcUZKM3VKVmVzbnBGNmNWNlc5aDFBZTRkWllhTllFczNfaXcyeTdOWWhPbjFzT21pbnZGd0s3dWgza0J5U0RpUQ?oc=5",
+     "time": "2026-12-30T12:59"
+    },
+    {
+     "title": "PANW Downgraded to Hold on Slowing Growth, Valuation",
+     "source": "GuruFocus（Google News）",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTHkwcVFTeTYweGh5M1AzWWZ3T1M3ZEtqMjdQMGpZSklWQ1U2c0s0SURXbFJrdnB2MVhrOHd6WkQxSUo4OUhCbGxoWkZqYVd3YjhHRVFoSWFlTGpQa3MwR2RpR3FVak5sc3NhZ0NndGJ3Q0NySjJ6N21hXy1BRnZKdzZBaTkxNTRKSGszZnhIejQ0Qi1B?oc=5",
+     "time": "2026-12-30T12:50"
+    },
+    {
+     "title": "StoneX Downgrades Palo Alto Networks to Hold",
+     "source": "fiscal.ai（Alpaca）",
+     "url": "https://www.moomoo.com/hans/news/flash/1008855325/palo-alto-networks-inc-stonex-cuts-to-hold-from-buy",
+     "time": "2026-12-30T12:31"
+    }
+   ],
+   "name": "Palo Alto Networks",
+   "grade": "C",
+   "beginner": "中等",
+   "direction": "Long",
+   "score": 54,
+   "levels": {
+    "pmh": 528.99,
+    "pml": 521.21,
+    "pdh": 513.68,
+    "pdl": 499.33,
+    "pdc": 507.71,
+    "other": [
+     {
+      "label": "昨日高（52 週高）",
+      "price": 513.68
+     },
+     {
+      "label": "20 日線",
+      "price": 463.09
+     },
+     {
+      "label": "50 日線",
+      "price": 395.67
+     }
+    ]
+   },
+   "why": "網絡安全股齊升：Palo Alto 盤前升約 3.2%（IBKR 即時 524.07），RVOL 4.1，盤前成交約 22 萬股（IBKR）；但今朝 StoneX 將佢降級到 Hold。",
+   "catalyst": "Seeking Alpha：「Cybersecurity stocks rise after Google AI code breach」；Investing.com：「Premarket movers: Cybersecurity stocks jump」。屬板塊催化劑，但 fiscal.ai／TipRanks：「StoneX Downgrades Palo Alto Networks to Hold」（估值偏高、增長放慢）。正負消息都有，所以 C 級。",
+   "technical": "日線升勢：昨日收 507.71，高過 20 日線 463.09 同 50 日線 395.67。今日跳空高過昨日高 513.68（52 週高）；盤前 521.21–528.99，貼住 5 分鐘 EMA 9（+0.07%）。",
+   "setup": "開市推動：09:35 後升穿盤前高 528.99 先入；未到就唔做",
+   "pillars": {
+    "bigPicture": "IBKR 即時（08:12）：QQQ +0.52%、SPY +0.15%、IWM +0.16%、SMH +1.06%、VIX 15.53（IBKR 延遲報價）。大市偏好：Seeking Alpha 報道 Google AI 代碼外洩之後網絡安全股齊升（Investing.com：「Premarket movers: Cybersecurity stocks jump」）。14:00 公佈聯儲局會議紀錄（FOMC Minutes，高影響；Investing.com 都提到市場等緊 Fed minutes），喺頭 2 小時之後；MarketWatch 提到道指同標普出現「死亡交叉」。年尾成交偏少。",
+    "fundamentals": "板塊正面，但有降級。",
+    "technical": "創新高，上面冇日線阻力；下面 513.68 係支持。ATR 19.90（3.9%）。",
+    "tape": "盤前成交約 22 萬股（IBKR），買 523.72／賣 524.30，差價約 0.1%。",
+    "intuition": "信心低：降級消息會壓住升勢，C 級。"
+   },
+   "trade": {
+    "side": "Long",
+    "trigger": "09:35 後升穿盤前高 528.99，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+    "entry": 529.1,
+    "stop": 519.15,
+    "target1": 549,
+    "target2": 558.95,
+    "rr": 2
+   },
+   "plan": {
+    "long": "升穿 528.99 用 Buy Stop 529.10 入，Stop 519.15（0.5 ATR），T1 549.00、T2 558.95；+1R（539.05）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+    "short": "唔做沽空：消息正面。",
+    "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。細注；跌穿 521.21（盤前低）就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 37 次、贏 3 次、約 −25.7R。"
+   },
+   "risks": [
+    "StoneX 今朝降級到 Hold",
+    "股價高，一手已經好大，要按風險計股數",
+    "4 隻做多候選股都係網絡安全股，會一齊郁：唔好同時重注幾隻，揀最強嗰隻就夠",
+    "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
+   ],
+   "lists": [
+    "IBKR 升幅掃描"
+   ],
+   "ibkr": {
+    "at": "2026-12-30T13:12:35.086Z",
+    "atET": "08:12",
+    "status": "REALTIME",
+    "last": 524.07,
+    "ts": "2026-12-30T13:06:00.000Z",
+    "halted": false,
+    "bid": 523.72,
+    "ask": 524.3,
+    "bidSize": 1,
+    "askSize": 21,
+    "volume": 218264.331426,
+    "chgPct": 3.22,
+    "spread": 0.58,
+    "spreadPct": 0.111,
+    "gapNow": 3.22
+   },
+   "spreadFrom": "IBKR"
+  }
+ ],
+ "watch": [
+  {
+   "sym": "IONQ",
+   "why": "昨日候選股；RVOL 2.8 但 Gap 2.6%。開市升穿 33.64、首 5 分鐘成交夠平時 2 倍、企穩 VWAP 先考慮。"
+  },
+  {
+   "sym": "FTNT",
+   "why": "網絡安全股，RVOL 10.7，但 Gap 2.8% 未夠 3%；開市升穿盤前高兼成交夠先睇。"
+  }
+ ],
+ "avoid": [
+  {
+   "sym": "SGLY",
+   "why": "連續兩日大升（今日盤前 +32%），但搵唔到新聞、流通股數據缺失。"
+  }
+ ],
+ "news": [
+  {
+   "title": "Sharon AI stock soars on fresh funding, $920 million compute deal",
+   "source": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/sharon-ai-stock-soars-on-fresh-funding-920-million-compute-deal-5107287",
+   "time": "2026-12-30T12:40"
+  },
+  {
+   "title": "Premarket movers: Cybersecurity stocks jump; Northrop Grumman, Roper slide",
+   "source": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/premarket-movers-cybersecurity-stocks-jump-northrop-grumman-roper-slide-5107269",
+   "time": "2026-12-30T12:22"
+  },
+  {
+   "title": "Wall Street faces two ‘death crosses.’ Can Santa Claus still deliver a rally?",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories",
+   "time": "2026-12-30T12:01"
+  }
+ ],
+ "lesson": "昨日 IONQ 同 XPEV 一開市已經跳過入場價，按規則唔追：IONQ 之後升到 34.45 但收返 32.09，XPEV 收市跌 4.5%。唔追高可以避開「開市即頂」嘅風險。",
+ "disclaimer": "Day Trade 風險極高，可能損失全部本金。報告由 AI 整理；落單前請自行核對價位，並按自己嘅風險上限計股數。"
+}

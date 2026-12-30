@@ -1,6 +1,53 @@
 {
- "updated": "2026-12-29T13:57:58.037Z",
+ "updated": "2026-12-30T13:12:35.164Z",
  "days": [
+  {
+   "date": "2026-12-30",
+   "version": 3,
+   "status": "premarket",
+   "bias": "偏好",
+   "headline": "Google AI 代碼外洩，網絡安全股齊升，大市偏好（QQQ +0.5%）。5 隻做多全部日線升勢：S、SHAZ（$9.2 億 GPU 合約）、NTSK 係 B 級，CRWD、P",
+   "n": 5,
+   "top": [
+    {
+     "sym": "S",
+     "gapPct": 3.72,
+     "rvol": 6.57,
+     "beginner": "中等",
+     "grade": "B"
+    },
+    {
+     "sym": "SHAZ",
+     "gapPct": 9.14,
+     "rvol": 8.28,
+     "beginner": "高風險",
+     "grade": "B"
+    },
+    {
+     "sym": "NTSK",
+     "gapPct": 4.34,
+     "rvol": 4.67,
+     "beginner": "中等",
+     "grade": "B"
+    },
+    {
+     "sym": "CRWD",
+     "gapPct": 3.44,
+     "rvol": 2.39,
+     "beginner": "中等",
+     "grade": "C"
+    },
+    {
+     "sym": "PANW",
+     "gapPct": 3.21,
+     "rvol": 4.09,
+     "beginner": "中等",
+     "grade": "C"
+    }
+   ],
+   "reviewed": false,
+   "again": []
+  },
   {
    "date": "2026-12-29",
    "version": 3,
@@ -24,7 +71,7 @@
      "grade": "C"
     }
    ],
-   "reviewed": false,
+   "reviewed": true,
    "preopen": "08:57",
    "again": []
   },
