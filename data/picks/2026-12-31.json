@@ -835,5 +835,97 @@
     }
   ],
   "lesson": "昨日 S 一開市跳過入場價唔追，之後升到 41.23；PANW 過咗 11:30 仲揸到 15:05 先中 Stop。頭 2 小時規則要連出場都跟：11:30 前未到 Target 就考慮收手，唔好留到收市。",
-  "disclaimer": "Day Trade 風險極高，可能損失全部本金。報告由 AI 整理；落單前請自行核對價位，並按自己嘅風險上限計股數。"
+  "disclaimer": "Day Trade 風險極高，可能損失全部本金。報告由 AI 整理；落單前請自行核對價位，並按自己嘅風險上限計股數。",
+  "preopen": {
+    "at": "2026-12-31T13:57:54.692Z",
+    "atET": "08:57",
+    "source": "IBKR",
+    "market": [
+      {
+        "sym": "QQQ",
+        "last": 667,
+        "chgPct": -0.39,
+        "status": "REALTIME"
+      },
+      {
+        "sym": "SPY",
+        "last": 727.6800000000001,
+        "chgPct": -0.26,
+        "status": "REALTIME"
+      },
+      {
+        "sym": "IWM",
+        "last": 261.58,
+        "chgPct": -0.33,
+        "status": "REALTIME"
+      }
+    ],
+    "items": [
+      {
+        "sym": "FCX",
+        "side": "Long",
+        "entry": 55.77,
+        "stop": 54.97,
+        "target1": 57.37,
+        "last": 55.33,
+        "bid": 55.3,
+        "ask": 55.4,
+        "spreadPct": 0.181,
+        "gapNow": 10.59,
+        "gapReport": 9.93,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 0.28,
+        "status": "waiting",
+        "reason": "未到入場價 55.77（差 0.28 ATR）：按計劃等觸發；買賣差價 0.181% 偏闊",
+        "note": "由 08:12 嘅 54.60 回升到 55.33，差價收窄到約 0.2%；09:35 後重上 55.72（50 日線）、升穿 55.77 先入，入場前 QQQ 要喺 VWAP 上面。"
+      },
+      {
+        "sym": "HBM",
+        "side": "Long",
+        "entry": 20.46,
+        "stop": 20.12,
+        "target1": 21.14,
+        "last": 19.8,
+        "bid": 19.83,
+        "ask": 19.95,
+        "spreadPct": 0.603,
+        "gapNow": 9.51,
+        "gapReport": 11.95,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 0.99,
+        "status": "broken",
+        "reason": "盤前已經跌穿 Stop 20.12：今日計劃作廢；買賣差價 0.603% 偏闊",
+        "note": "程式按 Stop 計，計劃未觸發：價格 19.80 喺 Stop 20.12 下面，離入場價 20.46 差約 1 ATR（ATR 0.67）。開市要先升返 20.41 盤前高上面先有機會；差價 0.6% 仍然偏闊。"
+      },
+      {
+        "sym": "PURR",
+        "side": "Long",
+        "entry": 8.33,
+        "stop": 8.07,
+        "target1": 8.85,
+        "last": 8.19,
+        "bid": 8.17,
+        "ask": 8.23,
+        "spreadPct": 0.732,
+        "gapNow": 7.06,
+        "gapReport": 7.84,
+        "rvol": null,
+        "pmh": null,
+        "pml": null,
+        "dataStatus": "REALTIME",
+        "distAtr": 0.27,
+        "status": "waiting",
+        "reason": "未到入場價 8.33（差 0.27 ATR）：按計劃等觸發；買賣差價 0.732% 偏闊",
+        "note": ""
+      }
+    ],
+    "summary": "IBKR 即時（08:57）：QQQ −0.39%，大市仍然偏弱，但跌幅收窄。Long 專區最好嘅 FCX 由 54.60 回升到 55.33，離入場價 55.77 差 0.28 ATR，照等觸發；PURR 8.19，差 0.27 ATR。HBM 19.80，程式按 Stop 計顯示作廢，但計劃未觸發，離入場價 20.46 差約 1 ATR，今日好難觸發。",
+    "newMovers": []
+  }
 }
