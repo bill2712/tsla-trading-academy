@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-30T13:58:16.841Z",
+ "updated": "2026-12-31T13:13:06.308Z",
  "days": [
+  {
+   "date": "2026-12-31",
+   "version": 3,
+   "status": "premarket",
+   "bias": "偏弱",
+   "headline": "除夕，大市偏弱（QQQ −0.7%、VIX +7%）。特朗普宣佈精煉銅入口徵 15% 關稅，銅礦股急升：FCX（B，盤前回落）、HBM（C，差價闊）；加密股 PURR（C）。冇日線",
+   "n": 3,
+   "top": [
+    {
+     "sym": "FCX",
+     "gapPct": 9.93,
+     "rvol": 42.21,
+     "beginner": "中等",
+     "grade": "B"
+    },
+    {
+     "sym": "HBM",
+     "gapPct": 11.95,
+     "rvol": 20.83,
+     "beginner": "高風險",
+     "grade": "C"
+    },
+    {
+     "sym": "PURR",
+     "gapPct": 7.84,
+     "rvol": 2.67,
+     "beginner": "高風險",
+     "grade": "C"
+    }
+   ],
+   "reviewed": false,
+   "again": []
+  },
   {
    "date": "2026-12-30",
    "version": 3,
@@ -45,7 +78,7 @@
      "grade": "C"
     }
    ],
-   "reviewed": false,
+   "reviewed": true,
    "preopen": "08:58",
    "again": []
   },

@@ -745,5 +745,20 @@
   "id": 841509781,
   "type": "STK",
   "name": "SharonAI Holdings"
+ },
+ "FCX": {
+  "id": 7089,
+  "type": "STK",
+  "name": "Freeport-McMoRan"
+ },
+ "HBM": {
+  "id": 38590542,
+  "type": "STK",
+  "name": "Hudbay Minerals"
+ },
+ "PURR": {
+  "id": 836159610,
+  "type": "STK",
+  "name": "Hyperliquid Strategies"
  }
 }

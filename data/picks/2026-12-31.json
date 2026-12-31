@@ -1,0 +1,839 @@
+{
+  "version": 3,
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T13:12:54Z",
+  "status": "premarket",
+  "dataQuality": "partial",
+  "scanTime": "08:12",
+  "rules": {
+    "gapAbs": 3,
+    "rvol": 2,
+    "pmVolume": 200000,
+    "pmVolumeEarly": 100000,
+    "floatM": 30,
+    "atrPct": 2,
+    "spreadPct": 0.1
+  },
+  "sources": [
+    {
+      "name": "Alpaca SIP（K 線、RVOL、ATR、EMA 9、日線趨勢）",
+      "ok": true,
+      "note": "數據截至美東約 08:12"
+    },
+    {
+      "name": "IBKR 掃描器（升跌幅、短線成交）",
+      "ok": true,
+      "note": "美東 08:10"
+    },
+    {
+      "name": "IBKR 即時報價（指數同 3 隻候選股）",
+      "ok": true,
+      "note": "REALTIME（VIX 係延遲報價），美東 08:10–08:13"
+    },
+    {
+      "name": "IBKR 15 分鐘 K 線（Long 專區）",
+      "ok": false,
+      "note": "今日冇攞；RVOL 用 Alpaca 同時段計"
+    },
+    {
+      "name": "IBKR 業績摘要",
+      "ok": false,
+      "note": "今日冇業績候選股"
+    },
+    {
+      "name": "新聞（Benzinga、Seeking Alpha、Google News、MarketWatch 等）",
+      "ok": true,
+      "note": "Alpaca/fiscal.ai、Seeking Alpha、Google News、MarketWatch、Investing.com、Finviz；PURR 冇自己消息"
+    },
+    {
+      "name": "經濟日曆",
+      "ok": false,
+      "note": "Nasdaq 日曆日期錯開一日；今日冇高影響數據，冇 ForexFactory 對照"
+    },
+    {
+      "name": "TradingCalc（Market Profile + R:R 核對）",
+      "ok": false,
+      "note": "今日冇做；R:R 人手計"
+    },
+    {
+      "name": "trader-news／trader-analyst／trader-pelosi",
+      "ok": false,
+      "note": "skill 未裝，今日冇跑"
+    },
+    {
+      "name": "CNBC／TradeThatSwing 網上搜尋",
+      "ok": false,
+      "note": "今日冇做"
+    },
+    {
+      "name": "IBKR 即時報價同盤前 K 線",
+      "ok": true,
+      "note": "3 隻 pick，美東 08:12"
+    }
+  ],
+  "headline": "除夕，大市偏弱（QQQ −0.7%、VIX +7%）。特朗普宣佈精煉銅入口徵 15% 關稅，銅礦股急升：FCX（B，盤前回落）、HBM（C，差價闊）；加密股 PURR（C）。冇日線升勢做多股；聽日元旦休市。",
+  "fewPicksReason": "合格嘅只有 3 隻：銅礦股入面 IE、TGB 差價 2% 以上，SCCO、ERO 盤前成交太少；CYPH 流通股太少；S、NTSK RVOL 夠但 Gap 未夠 3%。冇降低標準湊數。",
+  "market": {
+    "bias": "偏弱",
+    "summary": "IBKR 即時（08:13）：QQQ −0.69%、SPY −0.43%、IWM −0.47%、SMH −1.00%、VIX 18.05（+7.3%，IBKR 延遲報價）。大市偏弱，今日冇搵到單一原因（MarketWatch 提到年尾沽壓）。今日係除夕，正常時間收市；聽日（1/1）元旦休市。主題：fiscal.ai 報道特朗普宣佈對精煉銅入口徵 15% 關稅，銅礦股盤前急升；比特幣升穿 5 萬美元（MarketWatch），加密股盤前向上。今日冇高影響經濟數據。",
+    "base": {
+      "spy": -0.43,
+      "qqq": -0.69
+    },
+    "indices": [
+      {
+        "sym": "QQQ",
+        "last": 665.04,
+        "chgPct": -0.69,
+        "note": "IBKR 即時 08:13"
+      },
+      {
+        "sym": "SPY",
+        "last": 726.49,
+        "chgPct": -0.43,
+        "note": "IBKR 即時"
+      },
+      {
+        "sym": "IWM",
+        "last": 261.21,
+        "chgPct": -0.47,
+        "note": "IBKR 即時"
+      },
+      {
+        "sym": "SMH",
+        "last": 432.75,
+        "chgPct": -1,
+        "note": "IBKR 即時"
+      },
+      {
+        "sym": "VIX",
+        "last": 18.05,
+        "chgPct": 7.31,
+        "note": "IBKR 延遲報價"
+      }
+    ],
+    "events": [
+      {
+        "time": "16:00",
+        "name": "除夕正常收市；1/1 元旦休市",
+        "impact": "low",
+        "note": "年尾成交少"
+      }
+    ],
+    "earnings": []
+  },
+  "scan": [
+    {
+      "sym": "FCX",
+      "price": 55,
+      "gapPct": 9.93,
+      "rvol": 42.21,
+      "pmVolume": 754428,
+      "avgVolume": 12058776,
+      "floatM": 1430,
+      "atrPct": 3.2,
+      "spreadPct": 0.66,
+      "rsQqq": 10.59,
+      "ema9Pct": -0.7,
+      "trend": "down",
+      "catalyst": "精煉銅 15% 關稅",
+      "verdict": "pick",
+      "note": "RVOL 42、銅關稅；盤前回落"
+    },
+    {
+      "sym": "HBM",
+      "price": 20.24,
+      "gapPct": 11.95,
+      "rvol": 20.83,
+      "pmVolume": 156524,
+      "avgVolume": 3787078,
+      "floatM": 427.53,
+      "atrPct": 3.71,
+      "spreadPct": 2.03,
+      "rsQqq": 12.61,
+      "ema9Pct": 0.06,
+      "trend": "down",
+      "catalyst": "精煉銅 15% 關稅",
+      "verdict": "pick",
+      "note": "C 級：IBKR 差價約 2%"
+    },
+    {
+      "sym": "PURR",
+      "price": 8.25,
+      "gapPct": 7.84,
+      "rvol": 2.67,
+      "pmVolume": 278251,
+      "avgVolume": 12829875,
+      "floatM": 253.73,
+      "atrPct": 6.67,
+      "spreadPct": 0.85,
+      "rsQqq": 8.5,
+      "ema9Pct": 0.26,
+      "trend": "down",
+      "catalyst": "比特幣年尾升",
+      "verdict": "pick",
+      "note": "C 級：跟加密幣價"
+    },
+    {
+      "sym": "IE",
+      "price": 6.14,
+      "gapPct": 16.29,
+      "rvol": 15.18,
+      "pmVolume": 163613,
+      "avgVolume": 2472912,
+      "floatM": 116.45,
+      "atrPct": 6.63,
+      "spreadPct": 1.95,
+      "rsQqq": 16.95,
+      "ema9Pct": 0.3,
+      "trend": "down",
+      "catalyst": "銅關稅",
+      "verdict": "skip",
+      "note": "差價 1.95%"
+    },
+    {
+      "sym": "TGB",
+      "price": 6.64,
+      "gapPct": 14.68,
+      "rvol": 154.98,
+      "pmVolume": 303602,
+      "avgVolume": 3432299,
+      "floatM": 360.51,
+      "atrPct": 4.15,
+      "spreadPct": 2.73,
+      "rsQqq": 15.34,
+      "ema9Pct": -0.62,
+      "trend": "down",
+      "catalyst": "銅關稅",
+      "verdict": "skip",
+      "note": "差價 2.7%"
+    },
+    {
+      "sym": "SCCO",
+      "price": 147.6,
+      "gapPct": 5.73,
+      "rvol": 76.28,
+      "pmVolume": 87108,
+      "avgVolume": 1530280,
+      "floatM": 76.74,
+      "atrPct": 3.12,
+      "spreadPct": 1.27,
+      "rsQqq": 6.39,
+      "ema9Pct": -1.42,
+      "trend": "down",
+      "catalyst": "銅關稅",
+      "verdict": "skip",
+      "note": "盤前成交約 9 萬股、差價 1.3%"
+    },
+    {
+      "sym": "ERO",
+      "price": 20.4,
+      "gapPct": 6.08,
+      "rvol": 8.16,
+      "pmVolume": 51884,
+      "avgVolume": 1361931,
+      "floatM": 102.1,
+      "atrPct": 4.52,
+      "spreadPct": 0.44,
+      "rsQqq": 6.74,
+      "ema9Pct": -0.5,
+      "trend": "down",
+      "catalyst": "銅關稅",
+      "verdict": "skip",
+      "note": "盤前成交約 5 萬股"
+    },
+    {
+      "sym": "CYPH",
+      "price": 21.24,
+      "gapPct": 6.47,
+      "rvol": 2.88,
+      "pmVolume": 120127,
+      "avgVolume": 2007373,
+      "floatM": 11.12,
+      "atrPct": 10.13,
+      "spreadPct": 0.66,
+      "rsQqq": 7.13,
+      "ema9Pct": -0.9,
+      "trend": "mixed",
+      "catalyst": "加密股",
+      "verdict": "skip",
+      "note": "流通股約 1,100 萬，低過 3,000 萬標準"
+    },
+    {
+      "sym": "S",
+      "price": 39.62,
+      "gapPct": 0.53,
+      "rvol": 3.25,
+      "pmVolume": 225925,
+      "avgVolume": 15022586,
+      "floatM": 330.25,
+      "atrPct": 4.44,
+      "spreadPct": 0.33,
+      "rsQqq": 1.19,
+      "ema9Pct": -0.49,
+      "trend": "up",
+      "catalyst": "—",
+      "verdict": "watch",
+      "note": "RVOL 3.3，但 Gap 0.5% 未夠 3%"
+    },
+    {
+      "sym": "MSTR",
+      "price": 66.74,
+      "gapPct": 6.92,
+      "rvol": 1.1,
+      "pmVolume": 558080,
+      "avgVolume": 37615750,
+      "floatM": 401.73,
+      "atrPct": 6.78,
+      "spreadPct": 0.12,
+      "rsQqq": 7.58,
+      "ema9Pct": 0.06,
+      "trend": "down",
+      "catalyst": "比特幣升",
+      "verdict": "skip",
+      "note": "RVOL 1.1"
+    },
+    {
+      "sym": "TSLA",
+      "price": 384.8,
+      "gapPct": -0.71,
+      "rvol": 0.27,
+      "pmVolume": 106208,
+      "avgVolume": 31333137,
+      "floatM": 2830,
+      "atrPct": 3.39,
+      "spreadPct": 0.05,
+      "rsQqq": -0.05,
+      "ema9Pct": -0.18,
+      "trend": "mixed",
+      "catalyst": "—",
+      "verdict": "skip",
+      "note": "Gap -0.71%、RVOL 0.27，未達標"
+    }
+  ],
+  "longFocus": {
+    "summary": "今日冇日線升勢嘅合格做多股；3 隻候選股全部日線跌勢。最值得睇係 FCX（銅關稅、RVOL 42），但盤前已經由 57.50 回落到 54.60，要開市重上 55.72（50 日線）先入。HBM、PURR 係 C 級。大市偏弱，A+ 過濾要 QQQ 喺 VWAP 上面，好可能做唔到，唔好勉強。11:30 前未觸發就放棄。",
+    "items": [
+      {
+        "sym": "FCX",
+        "trend": "down",
+        "setups": "開市推動（55.77 重上 50 日線）→ EMA 9 回調 → 30 分鐘 ORB",
+        "note": "盤前回落，要先企返 EMA 9"
+      },
+      {
+        "sym": "HBM",
+        "trend": "down",
+        "setups": "開市推動（20.46）→ 30 分鐘 ORB",
+        "note": "C 級：差價闊"
+      },
+      {
+        "sym": "PURR",
+        "trend": "down",
+        "setups": "開市推動（8.33）→ 30 分鐘 ORB",
+        "note": "C 級：阻力多"
+      }
+    ]
+  },
+  "carryover": {
+    "fromDate": "2026-12-30",
+    "summary": "12/30 嘅 5 隻候選股今日全部 Gap 未夠 3%：S RVOL 3.3，放 watch；NTSK、SHAZ、CRWD、PANW skip。",
+    "items": [
+      {
+        "sym": "S",
+        "prevSide": "Long",
+        "prevResult": "09:35 一開已經穿入場價 0.59（> 0.3 ATR），按規則唔追",
+        "yClose": 39.41,
+        "yChgPct": 7.74,
+        "yClosePos": 0.51,
+        "yVolRatio": 2.39,
+        "price": 39.62,
+        "gapPct": 0.53,
+        "rvol": 3.25,
+        "verdict": "watch",
+        "reason": "今日盤前 39.62（+0.53%）、RVOL 3.25，但 Gap 未夠 3%，冇通過正常選股。開市後升穿昨日高 41.23、首 5 分鐘成交夠平時 2 倍、QQQ 喺 VWAP 上面先考慮升級。",
+        "levels": "昨日高 41.23、昨日收 39.41、昨日低 37.5"
+      },
+      {
+        "sym": "SHAZ",
+        "prevSide": "Long",
+        "prevResult": "未觸發（入場價冇到）",
+        "yClose": 28.39,
+        "yChgPct": -6.95,
+        "yClosePos": 0.04,
+        "yVolRatio": 1.68,
+        "price": 27.1,
+        "gapPct": -4.54,
+        "rvol": 0.28,
+        "verdict": "skip",
+        "reason": "今日盤前 27.1（-4.54%）、RVOL 0.28，冇通過今日選股。",
+        "levels": "昨日高 33.13、昨日低 28.19、昨日收 28.39"
+      },
+      {
+        "sym": "NTSK",
+        "prevSide": "Long",
+        "prevResult": "09:35 觸發 → 收市前未到 Stop／Target（收市計 1.2R）",
+        "yClose": 44.88,
+        "yChgPct": 8.17,
+        "yClosePos": 0.85,
+        "yVolRatio": 1.04,
+        "price": 44.64,
+        "gapPct": -0.53,
+        "rvol": 2.2,
+        "verdict": "skip",
+        "reason": "今日盤前 44.64（-0.53%）、RVOL 2.2，RVOL 有 2.2 但 Gap 未夠 3%，冇通過今日選股。",
+        "levels": "昨日高 45.37、昨日低 42.05、昨日收 44.88"
+      },
+      {
+        "sym": "CRWD",
+        "prevSide": "Long",
+        "prevResult": "09:35 觸發 → 收市前未到 Stop／Target（收市計 -0.53R）；成交價 275.5（跳過入場價）",
+        "yClose": 272.1,
+        "yChgPct": 3.41,
+        "yClosePos": 0.21,
+        "yVolRatio": 1.04,
+        "price": 274.81,
+        "gapPct": 1,
+        "rvol": 1.35,
+        "verdict": "skip",
+        "reason": "今日盤前 274.81（+1.00%）、RVOL 1.35，冇通過今日選股。",
+        "levels": "昨日高 280.66、昨日低 269.85、昨日收 272.1"
+      },
+      {
+        "sym": "PANW",
+        "prevSide": "Long",
+        "prevResult": "09:35 觸發 → 15:05 中 Stop（−1R）",
+        "yClose": 522.92,
+        "yChgPct": 3,
+        "yClosePos": 0.35,
+        "yVolRatio": 1.05,
+        "price": 525.71,
+        "gapPct": 0.53,
+        "rvol": 1.8,
+        "verdict": "skip",
+        "reason": "今日盤前 525.71（+0.53%）、RVOL 1.8，冇通過今日選股。",
+        "levels": "昨日高 535.85、昨日低 516.09、昨日收 522.92"
+      }
+    ]
+  },
+  "picks": [
+    {
+      "sym": "FCX",
+      "price": 54.6,
+      "prevClose": 50.03,
+      "gapPct": 9.93,
+      "pmVolume": 754428,
+      "pmVolPct": 6.26,
+      "avgVolume": 12058776,
+      "rvol": 42.21,
+      "spread": 0.36,
+      "spreadPct": 0.66,
+      "atr": 1.6,
+      "atrPct": 3.2,
+      "mktCapB": 78.37,
+      "floatM": 1430,
+      "rsQqq": 10.59,
+      "rsSpy": 10.36,
+      "ema9": 55.39,
+      "ema9Pct": -0.7,
+      "ema9Step": "5m",
+      "ema9Daily": 50.78,
+      "dailyTrend": "down",
+      "news": [
+        {
+          "title": "President Trump Announces 15% Tariff on Refined Copper Imports",
+          "source": "fiscal.ai（Alpaca）",
+          "url": "https://www.marketscreener.com/news/copper-stocks-rise-pre-bell-after-trump-imposes-15-tariff-on-refined-copper-imports-ce7959d9db88fe20",
+          "time": "2026-12-31T11:32"
+        },
+        {
+          "title": "Biggest stock movers Thursday: CAI, VEEA, and copper tariff lifts FCX, HBM",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/FCX/news?source=feed_symbol_FCX",
+          "time": "2026-12-31T09:50"
+        },
+        {
+          "title": "PT Freeport Indonesia Completes Redemption of $750 Million in Senior Notes",
+          "source": "fiscal.ai（Alpaca）",
+          "url": "https://ayondo.com/en/market-news/newswire?isin=US12021E1091",
+          "time": "2026-12-29T19:02"
+        },
+        {
+          "title": "Palo Alto, Freeport-McMoRan, Strategy, Exxon, and More Stocks That Explain Today's Market",
+          "source": "Finviz",
+          "url": "https://www.barrons.com/articles/stock-movers-b9f1b811?mod=bar_FV",
+          "time": ""
+        }
+      ],
+      "name": "Freeport-McMoRan",
+      "grade": "B",
+      "beginner": "中等",
+      "direction": "Long",
+      "score": 60,
+      "levels": {
+        "pmh": 57.5,
+        "pml": 54.93,
+        "pdh": 51.31,
+        "pdl": 49.9,
+        "pdc": 50.03,
+        "other": [
+          {
+            "label": "50 日線",
+            "price": 55.72
+          },
+          {
+            "label": "盤前高",
+            "price": 57.5
+          },
+          {
+            "label": "20 日高",
+            "price": 54.75
+          }
+        ]
+      },
+      "why": "特朗普宣佈精煉銅入口徵 15% 關稅：Freeport 盤前升約 9.1%（IBKR 即時 54.60），RVOL 42，盤前成交約 142 萬股（IBKR）；IBKR 差價約 0.7%（Alpaca 早段 0.09%）。",
+      "catalyst": "fiscal.ai：「President Trump Announces 15% Tariff on Refined Copper Imports」；Seeking Alpha：「Biggest stock movers Thursday: … copper tariff lifts FCX, HBM」。關稅直接推高美國銅價，對美國最大銅礦商屬清楚正面消息。",
+      "technical": "日線跌勢：昨日收 50.03，低過 50 日線 55.72。今日跳空高過昨日高 51.31 同 20 日高 54.75；盤前一度去到 57.50，之後回落到 54.60（IBKR），已經跌穿 Alpaca 盤前低 54.93，喺 5 分鐘 EMA 9 下面（−0.70%）。",
+      "setup": "開市推動：09:35 後重上 50 日線 55.72、升穿 55.77 先入；未到就唔做",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:13）：QQQ −0.69%、SPY −0.43%、IWM −0.47%、SMH −1.00%、VIX 18.05（+7.3%，IBKR 延遲報價）。大市偏弱，今日冇搵到單一原因（MarketWatch 提到年尾沽壓）。今日係除夕，正常時間收市；聽日（1/1）元旦休市。主題：fiscal.ai 報道特朗普宣佈對精煉銅入口徵 15% 關稅，銅礦股盤前急升；比特幣升穿 5 萬美元（MarketWatch），加密股盤前向上。今日冇高影響經濟數據。",
+        "fundamentals": "銅關稅直接受惠。",
+        "technical": "盤前高 57.50 離得遠（約 1.8 ATR），所以用 50 日線 55.72 做入場位；57.50 就喺 T1 57.37 附近，係阻力。ATR 1.60（3.2%）。",
+        "tape": "盤前成交約 142 萬股（IBKR），買 54.34／賣 54.70；盤前由高位回落，有人沽。",
+        "intuition": "信心中等：消息同成交最好，但盤前一路回落、日線跌勢。"
+      },
+      "trade": {
+        "side": "Long",
+        "trigger": "09:35 後重上 50 日線、升穿 55.77，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+        "entry": 55.77,
+        "stop": 54.97,
+        "target1": 57.37,
+        "target2": 58.17,
+        "rr": 2
+      },
+      "plan": {
+        "long": "重上 55.72（50 日線）用 Buy Stop 55.77 入，Stop 54.97（0.5 ATR），T1 57.37（2R，貼近盤前高 57.50）、T2 58.17（3R）；+1R（56.57）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+        "short": "唔做沽空：消息正面。",
+        "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。大市（QQQ −0.7%）偏弱：入場前 QQQ 要喺 VWAP 上面先做，否則今日唔做；開市守唔住 54.00 就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 38 次、贏 4 次、約 −23.7R。"
+      },
+      "risks": [
+        "日線跌勢",
+        "盤前由 57.50 回落到 54.60，已經跌穿盤前低，喺 5 分鐘 EMA 9 下面（−0.70%）：開市要企返 EMA 9 同 55.72 上面先考慮",
+        "盤前高 57.50 貼近 T1",
+        "大市（QQQ −0.7%）偏弱：入場前 QQQ 要喺 VWAP 上面先做，否則今日唔做",
+        "FCX 同 HBM 都係銅礦股，會一齊郁：唔好同時重注，揀最強嗰隻就夠",
+        "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
+      ],
+      "lists": [
+        "IBKR 升幅掃描",
+        "IBKR 短線成交掃描"
+      ],
+      "ibkr": {
+        "at": "2026-12-31T13:12:54.895Z",
+        "atET": "08:12",
+        "status": "REALTIME",
+        "last": 54.6,
+        "ts": "2026-12-31T13:11:26.000Z",
+        "halted": false,
+        "bid": 54.34,
+        "ask": 54.7,
+        "bidSize": 1,
+        "askSize": 40,
+        "volume": 1419635.330437,
+        "chgPct": 9.13,
+        "spread": 0.36,
+        "spreadPct": 0.66,
+        "gapNow": 9.13
+      },
+      "spreadFrom": "IBKR"
+    },
+    {
+      "sym": "HBM",
+      "price": 19.875,
+      "prevClose": 18.08,
+      "gapPct": 11.95,
+      "pmVolume": 156524,
+      "pmVolPct": 4.13,
+      "avgVolume": 3787078,
+      "rvol": 20.83,
+      "spread": 0.4,
+      "spreadPct": 2.03,
+      "atr": 0.67,
+      "atrPct": 3.71,
+      "mktCapB": 8.82,
+      "floatM": 427.53,
+      "rsQqq": 12.61,
+      "rsSpy": 12.38,
+      "ema9": 20.23,
+      "ema9Pct": 0.06,
+      "ema9Step": "5m",
+      "ema9Daily": 18.46,
+      "dailyTrend": "down",
+      "news": [
+        {
+          "title": "Biggest stock movers Thursday: CAI, VEEA, and copper tariff lifts FCX, HBM",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/symbol/HBM/news?source=feed_symbol_HBM",
+          "time": "2026-12-31T09:50"
+        },
+        {
+          "title": "Global copper stocks soar as U.S. tariff decision lifts metal prices",
+          "source": "Finviz",
+          "url": "https://finance.yahoo.com/markets/commodities/articles/chinese-copper-stocks-surge-u-060250308.html",
+          "time": ""
+        },
+        {
+          "title": "Hudbay begins construction of Copper World project in Arizona",
+          "source": "Finviz",
+          "url": "https://finance.yahoo.com/news/hudbay-begins-construction-copper-world-083402967.html",
+          "time": ""
+        },
+        {
+          "title": "Hudbay Breaks Ground on Copper World, Advances Next Major U.S. Copper Mine",
+          "source": "Finviz",
+          "url": "https://finviz.com/news/431511/hudbay-breaks-ground-on-copper-world-advances-next-major-us-copper-mine",
+          "time": ""
+        }
+      ],
+      "name": "Hudbay Minerals",
+      "grade": "C",
+      "beginner": "高風險",
+      "direction": "Long",
+      "score": 54,
+      "levels": {
+        "pmh": 20.41,
+        "pml": 19.95,
+        "pdh": 18.54,
+        "pdl": 18.04,
+        "pdc": 18.08,
+        "other": [
+          {
+            "label": "20 日高",
+            "price": 20.26
+          },
+          {
+            "label": "50 日線",
+            "price": 19.94
+          },
+          {
+            "label": "昨日高",
+            "price": 18.54
+          }
+        ]
+      },
+      "why": "銅關稅消息：Hudbay 盤前升約 9.9%（IBKR 即時 19.875），RVOL 20.8，盤前成交約 26 萬股（IBKR）；但 IBKR 買賣差價約 2%，好闊。",
+      "catalyst": "fiscal.ai：「President Trump Announces 15% Tariff on Refined Copper Imports」；Seeking Alpha：「Biggest stock movers Thursday: … copper tariff lifts FCX, HBM」。Hudbay 喺美國亞利桑那有 Copper World 項目（Finviz：已經動工）。差價太闊，所以 C 級。",
+      "technical": "日線跌勢：昨日收 18.08，低過 50 日線 19.94。今日跳空高過 50 日線同昨日高 18.54；盤前 19.95–20.41，IBKR 即時 19.875 已經回落到盤前低下面。",
+      "setup": "開市推動：09:35 後升穿盤前高 20.41 先入；未到就唔做",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:13）：QQQ −0.69%、SPY −0.43%、IWM −0.47%、SMH −1.00%、VIX 18.05（+7.3%，IBKR 延遲報價）。大市偏弱，今日冇搵到單一原因（MarketWatch 提到年尾沽壓）。今日係除夕，正常時間收市；聽日（1/1）元旦休市。主題：fiscal.ai 報道特朗普宣佈對精煉銅入口徵 15% 關稅，銅礦股盤前急升；比特幣升穿 5 萬美元（MarketWatch），加密股盤前向上。今日冇高影響經濟數據。",
+        "fundamentals": "銅關稅受惠，有美國項目。",
+        "technical": "入場 20.46 之後上面 20.26（20 日高）已經過咗，之後冇近期阻力；下面 19.94（50 日線）係支持。ATR 0.67（3.7%）。",
+        "tape": "盤前成交約 26 萬股（IBKR），買 19.50／賣 19.90，差價約 2%。",
+        "intuition": "信心低：差價太闊、盤前回落，C 級。"
+      },
+      "trade": {
+        "side": "Long",
+        "trigger": "09:35 後升穿盤前高 20.41，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+        "entry": 20.46,
+        "stop": 20.12,
+        "target1": 21.14,
+        "target2": 21.48,
+        "rr": 2
+      },
+      "plan": {
+        "long": "升穿 20.41 用 Buy Stop 20.46 入，Stop 20.12（0.5 ATR），T1 21.14、T2 21.48；+1R（20.80）將 Stop 移返入場價。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+        "short": "唔做沽空：消息正面。",
+        "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。大市（QQQ −0.7%）偏弱：入場前 QQQ 要喺 VWAP 上面先做，否則今日唔做；差價未收窄到 0.2% 以下就唔做。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 38 次、贏 4 次、約 −23.7R。"
+      },
+      "risks": [
+        "IBKR 差價約 2%，好闊，開市未收窄就唔做",
+        "日線跌勢",
+        "盤前回落到盤前低下面",
+        "Alpaca 盤前成交約 16 萬股，低過 20 萬股標準",
+        "FCX 同 HBM 都係銅礦股，會一齊郁：唔好同時重注，揀最強嗰隻就夠",
+        "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
+      ],
+      "lists": [
+        "IBKR 升幅掃描"
+      ],
+      "ibkr": {
+        "at": "2026-12-31T13:12:54.895Z",
+        "atET": "08:12",
+        "status": "REALTIME",
+        "last": 19.875,
+        "ts": "2026-12-31T13:10:19.000Z",
+        "halted": false,
+        "bid": 19.5,
+        "ask": 19.9,
+        "bidSize": 405,
+        "askSize": 500,
+        "volume": 258951.728924,
+        "chgPct": 9.93,
+        "spread": 0.4,
+        "spreadPct": 2.03,
+        "gapNow": 9.93
+      },
+      "spreadFrom": "IBKR"
+    },
+    {
+      "sym": "PURR",
+      "price": 8.2,
+      "prevClose": 7.65,
+      "gapPct": 7.84,
+      "pmVolume": 278251,
+      "pmVolPct": 2.17,
+      "avgVolume": 12829875,
+      "rvol": 2.67,
+      "spread": 0.07,
+      "spreadPct": 0.85,
+      "atr": 0.51,
+      "atrPct": 6.67,
+      "mktCapB": 2.27,
+      "floatM": 253.73,
+      "rsQqq": 8.5,
+      "rsSpy": 8.27,
+      "ema9": 8.23,
+      "ema9Pct": 0.26,
+      "ema9Step": "5m",
+      "ema9Daily": 7.9,
+      "dailyTrend": "down",
+      "news": [
+        {
+          "title": "T-REX 2X Long PURR Daily Target ETF (KATT) ETF Price and Holdings",
+          "source": "Business Insider（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE54WlY0SlRYSHRQOG9nZGp6bG5FaDItMkRCUTRXTnBiaTNlMThIaGtPM2tYZzk0eEp6TzhDUHRQbTJRbmFMZjVUMEpHVzFGREVXZDB5eGZwVUF3VVBkZUE?oc=5",
+          "time": "2026-12-30T17:02"
+        },
+        {
+          "title": "What Is Behind the 3.75% Climb in Hyperliquid Strategies (NASDAQ:PURR) and Its 38.98 Million HYPE?",
+          "source": "kalkine.ca（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaFc1dXpxTzhhTTJZeVlVTnBBSjlzVnJEUENQb2hYbGhlUkVDN0pSME1fWnVtZXU3RFpQa1NsOXgyYmRGcTQwR1h3Z2FzcFV5d2FpMWNLLUdqRkcyYTZ3d3RXaEduYjF6WURDa2xDZFFPbTJqVkJUd0ZzSW1nNlJka0poeW83ejMzTS1Nc29iNzZDMGxvN0ZJSmxLVXQ5SjAwR2FxMmQzeTZmSVBJRW5Oa2w4Ti0tc3NKcEpnUzJvTDNFLUE?oc=5",
+          "time": "2026-12-30T16:16"
+        },
+        {
+          "title": "How Is Hyperliquid Strategies (NASDAQ:PURR) Up 3.75% While Sitting on 38.98 Million HYPE?",
+          "source": "Kalkine（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNc1h5bEN6Z3RQY2hrMWx2aEpHbmY1alZfWXVRU1U1cDFlRjJncnMydy1uYl9JTUR5clFxV3Q4WllQdVJWS3VBdmZFUGEwc0VuVUlWVVNRZjZKVHdFYmVpRm9iTERXQmxqaDVzbU42OEtPdVcxWk1DTmU4ME5IMDUzUVJ3QXpDM0FvVlM2aGEwLUdGYUdDRXVQMVlxdmdSaTV1Wi1sWjBWbThDSTZVWEotaHBzR1Q2UVdEYjA1aQ?oc=5",
+          "time": "2026-12-30T16:13"
+        },
+        {
+          "title": "Options Action: Hyperliquid's PURR bounces back",
+          "source": "CNBC（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVERCa1RhelVJbXBkTFZnNVF5X21ITjAzek1oQUpTbUpfdnphLW0wMjVDdXVxUlA5eXRuSTBOX1Z0TDBwVzBuUVZwYVdhUlNPTFVoQ0haSUpqQUNmeEU2dUc1Z2txZHhMemNWa2RnVHNIS2s1MGJVbzNRSEZNTXdtT3lBSTJPLXFQaENrb1ZHaFk1UQ?oc=5",
+          "time": "2026-12-30T16:12"
+        }
+      ],
+      "name": "Hyperliquid Strategies",
+      "grade": "C",
+      "beginner": "高風險",
+      "direction": "Long",
+      "score": 52,
+      "levels": {
+        "pmh": 8.3,
+        "pml": 8.08,
+        "pdh": 7.86,
+        "pdl": 7.55,
+        "pdc": 7.65,
+        "other": [
+          {
+            "label": "50 日線",
+            "price": 8.43
+          },
+          {
+            "label": "20 日高",
+            "price": 8.72
+          },
+          {
+            "label": "昨日高",
+            "price": 7.86
+          }
+        ]
+      },
+      "why": "加密貨幣年尾升（MarketWatch：比特幣升穿 5 萬美元）：持有 HYPE 幣嘅 Hyperliquid Strategies 盤前升約 7.2%（IBKR 即時 8.20），RVOL 2.7，盤前成交約 57 萬股（IBKR）。",
+      "catalyst": "MarketWatch：「Bitcoin’s year-end rally bursts through $50,000 on cryptography hopes」；CNBC（Google News）：「Options Action: Hyperliquid’s PURR bounces back」（昨日）。冇公司自己今日嘅新消息，跟加密幣價，所以 C 級。",
+      "technical": "日線跌勢：昨日收 7.65，低過 50 日線 8.43。今日跳空高過昨日高 7.86；盤前 8.08–8.30，喺 5 分鐘 EMA 9 上面（+0.26%）。",
+      "setup": "開市推動：09:35 後升穿盤前高 8.30 先入；未到就唔做",
+      "pillars": {
+        "bigPicture": "IBKR 即時（08:13）：QQQ −0.69%、SPY −0.43%、IWM −0.47%、SMH −1.00%、VIX 18.05（+7.3%，IBKR 延遲報價）。大市偏弱，今日冇搵到單一原因（MarketWatch 提到年尾沽壓）。今日係除夕，正常時間收市；聽日（1/1）元旦休市。主題：fiscal.ai 報道特朗普宣佈對精煉銅入口徵 15% 關稅，銅礦股盤前急升；比特幣升穿 5 萬美元（MarketWatch），加密股盤前向上。今日冇高影響經濟數據。",
+        "fundamentals": "跟 HYPE 幣價，冇自己消息。",
+        "technical": "入場 8.33 之後，上面 8.43（50 日線）同 8.72（20 日高）喺 T1 8.85 之前，阻力多。ATR 0.51（6.7%）。",
+        "tape": "盤前成交約 57 萬股（IBKR），買 8.18／賣 8.25，差價約 0.9%。",
+        "intuition": "信心低：跟幣價、阻力多，C 級，細注。"
+      },
+      "trade": {
+        "side": "Long",
+        "trigger": "09:35 後升穿盤前高 8.30，首 5 分鐘成交 ≥ 平時 2 倍，價格喺 VWAP 同 5 分鐘 EMA 9 之上，入場前 QQQ 喺 VWAP 上面",
+        "entry": 8.33,
+        "stop": 8.07,
+        "target1": 8.85,
+        "target2": 9.11,
+        "rr": 2
+      },
+      "plan": {
+        "long": "升穿 8.30 用 Buy Stop 8.33 入，Stop 8.07（0.5 ATR），T1 8.85、T2 9.11；到 8.43（50 日線）見滯就先減注。 11:30 前未觸發就放棄。呢個係突破計劃：價格要先升穿入場價先入場。",
+        "short": "唔做沽空：消息正面。",
+        "noTrade": "09:30–09:35 唔入場；唔好一開市追昨日高位（PDH）突破；首 5 分鐘成交未夠平時 2 倍、或者入場前 QQQ 喺自己 VWAP 下面（A+ 過濾唔齊）就唔做；11:30 前未觸發就放棄。大市（QQQ −0.7%）偏弱：入場前 QQQ 要喺 VWAP 上面先做，否則今日唔做；細注。後備 5 分鐘 ORB（⚠️ 只作記錄，唔好用真錢做）：主計劃唔追或者冇觸發時，記錄首 5 分鐘區間突破、Stop 放區間另一邊（最多 0.5 ATR）、Target 2R。由 10/29 起累計 38 次、贏 4 次、約 −23.7R。"
+      },
+      "risks": [
+        "冇自己消息，跟加密幣價",
+        "50 日線 8.43 同 20 日高 8.72 喺 T1 之前",
+        "日線跌勢",
+        "盤前差價高過 0.1% 標準：揀佢係因為 RVOL 同消息達標，開市後差價通常收窄，未收窄就唔做"
+      ],
+      "lists": [
+        "IBKR 升幅掃描"
+      ],
+      "ibkr": {
+        "at": "2026-12-31T13:12:54.895Z",
+        "atET": "08:12",
+        "status": "REALTIME",
+        "last": 8.2,
+        "ts": "2026-12-31T13:04:16.000Z",
+        "halted": false,
+        "bid": 8.18,
+        "ask": 8.25,
+        "bidSize": 200,
+        "askSize": 700,
+        "volume": 573984.582533,
+        "chgPct": 7.19,
+        "spread": 0.07,
+        "spreadPct": 0.852,
+        "gapNow": 7.19
+      },
+      "spreadFrom": "IBKR"
+    }
+  ],
+  "watch": [
+    {
+      "sym": "S",
+      "why": "昨日候選股，日線升勢、RVOL 3.3，但 Gap 只有 0.5%；開市升穿昨日高 41.23 兼成交夠先睇。"
+    },
+    {
+      "sym": "IE",
+      "why": "銅礦股盤前升 16%、RVOL 15，但差價約 2%；開市差價收窄先睇。"
+    }
+  ],
+  "avoid": [],
+  "news": [
+    {
+      "title": "After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3?mod=mw_rss_topstories",
+      "time": "2026-12-31T12:30"
+    },
+    {
+      "title": "Three copper stocks earn bullish Quant ratings as metal futures surge on tariff outlook",
+      "source": "Seeking Alpha 快訊",
+      "url": "https://seekingalpha.com/news/4687805-three-copper-stocks-earn-bullish-quant-ratings-as-metal-futures-surge-on-tariff-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "time": "2026-12-31T12:20"
+    },
+    {
+      "title": "Quantum of solace? Bitcoin’s year-end rally bursts through $50,000 on cryptography hopes.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/quantum-of-solace-bitcoins-year-end-rally-bursts-through-50-000-on-cryptography-hopes-3ee7dc6a?mod=mw_rss_topstories",
+      "time": "2026-12-31T11:28"
+    }
+  ],
+  "lesson": "昨日 S 一開市跳過入場價唔追，之後升到 41.23；PANW 過咗 11:30 仲揸到 15:05 先中 Stop。頭 2 小時規則要連出場都跟：11:30 前未到 Target 就考慮收手，唔好留到收市。",
+  "disclaimer": "Day Trade 風險極高，可能損失全部本金。報告由 AI 整理；落單前請自行核對價位，並按自己嘅風險上限計股數。"
+}

@@ -1233,5 +1233,66 @@
     ],
     "summary": "IBKR 即時（08:57）：QQQ +0.50%，大市仍然偏好。5 隻全部未到入場價，照等觸發：Long 專區最好嘅 S 37.73，差 0.37 ATR；NTSK 最近，差 0.17 ATR；SHAZ 由 33.90 回落到 33.09，差 0.27 ATR；CRWD 差 0.26、PANW 差 0.34 ATR。冇唔追、冇作廢。",
     "newMovers": []
+  },
+  "review": {
+    "writtenAt": "2026-12-31T13:09:37.267Z",
+    "summary": "主計劃合共約 −0.33R：NTSK 09:35 觸發，最高 45.37（未到 T1 45.81），收市計 +1.2R；CRWD 09:35 跳過入場價，成交 275.50，收市計 −0.53R；PANW 09:35 觸發，15:05 中 Stop，−1R（過咗 11:30 仲揸住，頭 2 小時用戶應該已經按計劃處理）。S 一開市已經高過入場價 0.59，按規則唔追，之後升到 41.23；SHAZ 未觸發，收市跌到 28.38（開市後 −8.6%）。後備 ORB（只作記錄）：S 09:35 觸發 38.93、10:35 到 2R，+2R；其餘冇另外記錄。由 2026-10-29 起累計 38 次、贏 4 次、約 −23.7R。",
+    "items": [
+      {
+        "sym": "S",
+        "open": 37.67,
+        "high": 41.23,
+        "low": 37.5,
+        "close": 39.43,
+        "chgFromOpenPct": 4.67,
+        "hitPmh": true,
+        "verdict": "09:35 一開已經穿入場價 0.59（> 0.3 ATR），按規則唔追｜後備 5 分鐘 ORB：入 38.93／Stop 38.17／目標 40.46 → 09:35 觸發，10:35 到 2R",
+        "note": ""
+      },
+      {
+        "sym": "SHAZ",
+        "open": 31.05,
+        "high": 33.13,
+        "low": 28.19,
+        "close": 28.38,
+        "chgFromOpenPct": -8.6,
+        "hitPmh": false,
+        "verdict": "未觸發（入場價冇到）｜後備 5 分鐘 ORB：入 33.14／Stop 31.52／目標 36.38 → 冇觸發",
+        "note": ""
+      },
+      {
+        "sym": "NTSK",
+        "open": 42.5,
+        "high": 45.37,
+        "low": 42.05,
+        "close": 44.87,
+        "chgFromOpenPct": 5.58,
+        "hitPmh": true,
+        "verdict": "09:35 觸發 → 收市前未到 Stop／Target（收市計 1.2R）",
+        "note": ""
+      },
+      {
+        "sym": "CRWD",
+        "open": 271.42,
+        "high": 280.66,
+        "low": 269.85,
+        "close": 272.03,
+        "chgFromOpenPct": 0.22,
+        "hitPmh": true,
+        "verdict": "09:35 觸發 → 收市前未到 Stop／Target（收市計 -0.53R）；成交價 275.5（跳過入場價）",
+        "note": ""
+      },
+      {
+        "sym": "PANW",
+        "open": 517,
+        "high": 535.85,
+        "low": 516.09,
+        "close": 522.9,
+        "chgFromOpenPct": 1.14,
+        "hitPmh": true,
+        "verdict": "09:35 觸發 → 15:05 中 Stop（−1R）",
+        "note": ""
+      }
+    ]
   }
 }
